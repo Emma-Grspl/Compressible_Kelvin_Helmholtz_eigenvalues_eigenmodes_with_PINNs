@@ -1,0 +1,9 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Method & N & Spectral success & Modal success & Uncertified & Joint & Mean (s) & Median (s) & P95 (s) & CPU s / joint \\
+\midrule
+Direct PINN & 6000 & 5664/6000 & 5991/6000 & 0 & 5659/6000 & 0.0113556 & 0.0113213 & 0.0119424 & 0.0120399 \\
+PINN seeded shooting & 6000 & 5878/6000 & 5854/6000 & 24 & 5854/6000 & 1.7072 & 1.23565 & 1.92431 & 1.74978 \\
+Random shooting & 6000 & 3087/6000 & 3079/6000 & 14 & 3079/6000 & 19.5573 & 17.1818 & 62.736 & 38.111 \\
+\bottomrule
+\end{tabular}

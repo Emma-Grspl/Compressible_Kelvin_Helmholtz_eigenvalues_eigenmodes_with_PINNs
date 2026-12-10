@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETE",
+  "n_budget": 1,
+  "n_test": 2000,
+  "baseline_joint": 1985,
+  "baseline_pct": 99.25,
+  "router_sha256": "196ebe693b47c5bf3d24361de6d2cf295d831a1b978e0db54c983921c49b8478",
+  "classical_reference_sha256": "6416310026857048601eb17a12f0eee4919be87ad76737dbf3c081b9e4473ead",
+  "strict_pointwise_thresholds_pct": {
+    "cr": 5,
+    "ci": 5,
+    "modal": 7
+  },
+  "global_mean_thresholds_pct": {
+    "cr": 2,
+    "ci": 2,
+    "modal": 5
+  },
+  "protocol": "Matched K3+5 deterministic routing, 1 x 2000 fresh N130 checkpoint spectral+modal inferences",
+  "limits": "Router corrections chosen on REF2000 previously: in-sample ablation, not independent holdout",
+  "budgets": [
+    {
+      "budget": 130,
+      "total": 2000,
+      "joint_n": 1975,
+      "joint_pct": 98.75,
+      "spectral_n": 1982,
+      "modal_n": 1993,
+      "failed_ids": [
+        21,
+        22,
+        32,
+        48,
+        49,
+        68,
+        87,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        198,
+        199,
+        200,
+        201,
+        1849,
+        1850,
+        1851,
+        1852,
+        1853
+      ],
+      "mean_cr_pct": 0.6691043467080197,
+      "mean_ci_pct": 0.8716427384820812,
+      "mean_modal_pct": 1.5416685747316505,
+      "max_cr_pct_all": 5.277376749362316,
+      "max_ci_pct_all": 13.951238332602813,
+      "max_modal_pct_all": 8.703355435759182,
+      "max_cr_pct_accepted": 4.83348955765568,
+      "max_ci_pct_accepted": 4.960254124257434,
+      "max_modal_pct_accepted": 6.683495133608343,
+      "means_ok": true,
+      "pointwise_99_ok": false,
+      "joint_acceptance_ok": false
+    }
+  ]
+}

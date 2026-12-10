@@ -1,0 +1,23 @@
+{
+  "status": "VERIFIED_FROZEN_COORDINATES_ONLY",
+  "created_utc": "2026-10-20T08:33:47.626029+00:00",
+  "source_zip_sha256": "67c6ae05f512c32d06ab530ca806679d024171a5048c6de28559f2816c4b1460",
+  "source_zip": "/linkhome/rech/gencph01/usv13rn/C50_N720_FIXED_DATA_DESIGN_v1.zip",
+  "train_unique": 720,
+  "test_unique": 2000,
+  "historical_holdout_count": 2048,
+  "train_test_overlap_6_to_12_digits": 0,
+  "test_old_holdout_overlap_6_to_12_digits": 0,
+  "min_test_train_Euclidean_Mach_eta": 0.002074769842863476,
+  "charts": 50,
+  "min_anchors_in_chart": 10,
+  "train_anchor_sha256": "f457bbceba8f908a4676d365423db3e82aee89d18c9cad93efd4ff742b32b787",
+  "sealed_test_coordinates_sha256": "2d9d334d9a166ba4bc4ca1d1320e054ee5d2123bf1350a8525969bddb347c2f5",
+  "test_labels_created": false,
+  "train_classical_labels_created": false,
+  "rules": [
+    "No supervised point outside frozen TRAIN720",
+    "TEST labels for scoring only; NEVER training or model selection",
+    "No silent point replacements on classical solver failures"
+  ]
+}

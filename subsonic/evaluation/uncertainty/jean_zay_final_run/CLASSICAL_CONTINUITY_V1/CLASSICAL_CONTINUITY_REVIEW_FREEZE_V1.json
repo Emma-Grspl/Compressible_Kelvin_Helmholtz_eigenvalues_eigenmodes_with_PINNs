@@ -1,0 +1,31 @@
+{
+  "status": "LOCAL_CONTINUITY_REVIEW_COMPLETED",
+  "numerical_convergence": {
+    "TEST": "2000/2000 PASS",
+    "P1_P2": "12/12 PASS",
+    "criterion": "1e-4"
+  },
+  "spectral_modal_screening": {
+    "test_points": 2000,
+    "neighbor_edges": 6789,
+    "review_candidates": 47,
+    "joint_candidates": [
+      "T2000_0159",
+      "T2000_1237",
+      "T2000_1982"
+    ],
+    "min_nearest_pressure_overlap": 0.9564222492902001,
+    "min_p12_pressure_overlap": 0.9712452323926553
+  },
+  "interpretation": "No unambiguous branch discontinuity identified in sampled local spectral/modal screening.",
+  "global_branch_continuity_proven": false,
+  "frozen_references_modified": false,
+  "files_sha256": {
+    "FINAL_CONTINUITY_STATUS.json": "294730359bd523ad66f29ea13c4ef284eba2884c30393220e720c58d80ceb6a3",
+    "TEST_LOCAL_CONTINUITY_2000.csv": "dbeff4eb10775c4c113920c03f327082dcd1a1ea92fd6b441ffe1c9d634b2f55",
+    "TEST_NEIGHBOR_EDGES.csv": "ea65d58294802d9db98e08c8283fbdd0bbb00d39ac324397ea5347af03873d04",
+    "TEST_REVIEW_CANDIDATES.csv": "6f28c9996360adf3e00e9a20ecacc1c3744020340807217e047068b8e73ca66e",
+    "P12_CHAIN_CONTINUITY_11_EDGES.csv": "dcbfbd92aa73eee0d39453ecd1da3549cae6bf4740d00309660cb751a2425523",
+    "P12_R0_REPRODUCTION_12.csv": "1dc0a90d5a29132143c2d6cd7ca864e9dafa578a52f0aefea9b9186067b2a921"
+  }
+}

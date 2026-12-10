@@ -1,0 +1,110 @@
+{
+  "version": "P1_TARGETED_REPAIR_V2",
+  "status": "DIAGNOSTIC_ONLY_NOT_CERTIFIED",
+  "timestamp_utc": "2026-10-14T05:49:30.015946+00:00",
+  "task_index": 2,
+  "Mach": 1.75,
+  "alpha": 0.235,
+  "original_audit_path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/audit/tasks/task_002",
+  "frozen_code_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/code",
+  "failed_settings": [
+    {
+      "setting": "accuracy_nominal",
+      "old_residual": 6.230001712074467e-08,
+      "old_cr": 0.476309728371302,
+      "old_ci": 0.0001598081213591,
+      "strict_cr": 0.4763099427323524,
+      "strict_ci": 0.0001589758792652,
+      "direct_residual_at_strict_L50": 2.8922636863171766e-07,
+      "direct_residual_components": [
+        1.6944152823883396e-07,
+        -2.3439594881306857e-07
+      ],
+      "direct_integration_failures": 0,
+      "restarts": [
+        {
+          "seed_source": "accepted_box_L50",
+          "linear_ci_diff_step": 0.001,
+          "accepted": true,
+          "residual_norm": 1.9040054467627233e-10,
+          "cr": 0.47630972514200776,
+          "ci": 0.00015965280980159095,
+          "delta_c_vs_strict": 7.110418476961784e-07,
+          "relative_ci_difference_vs_strict": 0.004258070718147714,
+          "optimizer_success": true,
+          "optimizer_nfev": 3,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "integration_failures": 0,
+          "active_lower_ci": false,
+          "active_upper_ci": false
+        },
+        {
+          "seed_source": "accepted_box_L50",
+          "linear_ci_diff_step": 0.02,
+          "accepted": true,
+          "residual_norm": 2.7415265275457606e-10,
+          "cr": 0.47630972547798134,
+          "ci": 0.00015965352148031257,
+          "delta_c_vs_strict": 7.116167742840706e-07,
+          "relative_ci_difference_vs_strict": 0.004262547364069808,
+          "optimizer_success": true,
+          "optimizer_nfev": 3,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "integration_failures": 0,
+          "active_lower_ci": false,
+          "active_upper_ci": false
+        }
+      ]
+    },
+    {
+      "setting": "matching_y0p5",
+      "old_residual": 1.2280403640064648e-08,
+      "old_cr": 0.4762994308359091,
+      "old_ci": 0.0001659878864715,
+      "strict_cr": 0.4763099427323524,
+      "strict_ci": 0.0001589758792652,
+      "direct_residual_at_strict_L50": 1.6118775351373922e-11,
+      "direct_residual_components": [
+        1.9875057545928887e-12,
+        1.5995772557257735e-11
+      ],
+      "direct_integration_failures": 0,
+      "restarts": [
+        {
+          "seed_source": "accepted_box_L50",
+          "linear_ci_diff_step": 0.001,
+          "accepted": true,
+          "residual_norm": 1.6118775351373922e-11,
+          "cr": 0.4763099427323524,
+          "ci": 0.0001589758792652,
+          "delta_c_vs_strict": 0.0,
+          "relative_ci_difference_vs_strict": 0.0,
+          "optimizer_success": true,
+          "optimizer_nfev": 1,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "integration_failures": 0,
+          "active_lower_ci": false,
+          "active_upper_ci": false
+        },
+        {
+          "seed_source": "accepted_box_L50",
+          "linear_ci_diff_step": 0.02,
+          "accepted": true,
+          "residual_norm": 1.6118775351373922e-11,
+          "cr": 0.4763099427323524,
+          "ci": 0.0001589758792652,
+          "delta_c_vs_strict": 0.0,
+          "relative_ci_difference_vs_strict": 0.0,
+          "optimizer_success": true,
+          "optimizer_nfev": 1,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "integration_failures": 0,
+          "active_lower_ci": false,
+          "active_upper_ci": false
+        }
+      ]
+    }
+  ],
+  "all_old_failed_settings_recovered": true,
+  "conditions": "Unmodified classical equation/integration settings and 1e-8 residual threshold. Restarted from accepted L50, with diagnostic finite-difference variations; initial failures preserved."
+}

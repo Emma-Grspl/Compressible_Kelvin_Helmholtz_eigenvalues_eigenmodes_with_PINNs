@@ -1,0 +1,106 @@
+{
+  "Mach": 1.1,
+  "alpha": 0.094,
+  "anchor_id": 111,
+  "cross_route": {
+    "abs_delta_c": 0.0,
+    "modal_overlap": 1.0
+  },
+  "frozen_modified": false,
+  "index": 4,
+  "other_v1_seed": {
+    "abs_delta_c": 0.005895268390315603,
+    "modal_overlap": 0.9999784650134945,
+    "seed": {
+      "M": 1.1,
+      "alpha": 0.09436402780699993,
+      "ci": 0.14436894554676263,
+      "cr": 0.010947216505199062,
+      "residual": 0.0
+    },
+    "strict_pass": true
+  },
+  "reverse_M_first": {
+    "max_trajectory_eigenvalue_difference": 1.8386446376086854e-07,
+    "min_modal_overlap": 0.9999769060503167,
+    "pass": true,
+    "return_abs_complex_error": 1.8386446376086854e-07
+  },
+  "routes": {
+    "ALPHA_FIRST": {
+      "end": {
+        "M": 1.1,
+        "alpha": 0.094,
+        "ci": 0.14164908247242128,
+        "cr": -7.273293868215376e-08
+      },
+      "max_eigenvalue_jump": 0.005363012185035569,
+      "min_modal_overlap": 0.9999769047602002,
+      "n_steps": 2,
+      "strict_spectral_modal_pass": true,
+      "trajectory": [
+        {
+          "M": 1.1,
+          "alpha": 0.09382402780699993,
+          "ci": 0.13628607028777748,
+          "cr": -7.909229310388743e-09
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.094,
+          "ci": 0.14164908247242128,
+          "cr": -7.273293868215376e-08
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.094,
+          "ci": 0.14164908247242128,
+          "cr": -7.273293868215376e-08
+        }
+      ]
+    },
+    "M_FIRST": {
+      "end": {
+        "M": 1.1,
+        "alpha": 0.094,
+        "ci": 0.14164908247242128,
+        "cr": -7.273293868215376e-08
+      },
+      "max_eigenvalue_jump": 0.005363012185035569,
+      "min_modal_overlap": 0.9999769047602002,
+      "n_steps": 2,
+      "strict_spectral_modal_pass": true,
+      "trajectory": [
+        {
+          "M": 1.1,
+          "alpha": 0.09382402780699993,
+          "ci": 0.13628607028777748,
+          "cr": -7.909229310388743e-09
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.09382402780699993,
+          "ci": 0.13628607028777748,
+          "cr": -7.909229310388743e-09
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.094,
+          "ci": 0.14164908247242128,
+          "cr": -7.273293868215376e-08
+        }
+      ]
+    }
+  },
+  "seed": {
+    "M": 1.1,
+    "alpha": 0.09382402780699993,
+    "ci": 0.13628607028777748,
+    "cr": -7.909229310388743e-09,
+    "residual": 0.0
+  },
+  "seed_source": "certified Blumen V1 M=1.1 35-point trajectory",
+  "status": "MATCHED_BRANCH_WITH_UNRESOLVED_REVERSE_OR_INDEPENDENCE",
+  "trained": false,
+  "uses_test2000_as_solver_seed": false
+}

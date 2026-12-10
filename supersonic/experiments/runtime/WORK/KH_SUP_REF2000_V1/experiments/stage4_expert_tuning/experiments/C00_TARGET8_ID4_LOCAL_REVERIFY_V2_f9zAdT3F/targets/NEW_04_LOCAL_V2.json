@@ -1,0 +1,99 @@
+{
+  "Mach": 1.1,
+  "alpha": 0.094,
+  "anchor_id": 111,
+  "ci": 0.14164977663262396,
+  "comparison": {
+    "historical_v1_endpoint_deltas": [
+      9.96948436335776e-07,
+      9.96948436335776e-07
+    ],
+    "local_abs_delta_c": 2.0133409460765484e-06,
+    "local_modal_overlap": 0.9999999999974484,
+    "matches_original_blumen_v1_endpoints": true,
+    "one_or_more_local_reverse_closes": true,
+    "two_certified_neighbor_routes_agree": true
+  },
+  "cr": 6.428422130158587e-07,
+  "frozen_modified": false,
+  "index": 4,
+  "modal_npz": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C00_TARGET8_ID4_LOCAL_REVERIFY_V2_f9zAdT3F/modes/new_c00_target_anchor_111.npz",
+  "modal_npz_sha256": "52c06f4ce217fc8007b9acf173e9a2d487f16a9b79ce61e12e3b052f7f3eaa50",
+  "mode_generated": true,
+  "nominal_metrics": {
+    "gamma_mismatch_at_match": 3.4834946580406135e-09,
+    "left_far_amplitude": 1.0000000000000004e-06,
+    "mu_left": 0.030032111481254863,
+    "mu_right": 0.03003220281411678,
+    "right_far_amplitude": 1.0000000000000004e-06
+  },
+  "original_v1_cross_route": {
+    "abs_delta_c": 0.0,
+    "modal_overlap": 1.0
+  },
+  "original_v1_other_seed": {
+    "abs_delta_c": 0.005895268390315603,
+    "modal_overlap": 0.9999784650134945,
+    "seed": {
+      "M": 1.1,
+      "alpha": 0.09436402780699993,
+      "ci": 0.14436894554676263,
+      "cr": 0.010947216505199062,
+      "residual": 0.0
+    },
+    "strict_pass": true
+  },
+  "original_v1_reverse": {
+    "max_trajectory_eigenvalue_difference": 1.8386446376086854e-07,
+    "min_modal_overlap": 0.9999769060503167,
+    "pass": true,
+    "return_abs_complex_error": 1.8386446376086854e-07
+  },
+  "original_v1_status": "MATCHED_BRANCH_WITH_UNRESOLVED_REVERSE_OR_INDEPENDENCE",
+  "routes": {
+    "3": {
+      "endpoint": {
+        "Mach": 1.1,
+        "alpha": 0.094,
+        "ci": 0.14164977663262396,
+        "cr": 6.428422130158587e-07
+      },
+      "max_forward_eigenvalue_jump": 0.013961443276234298,
+      "min_forward_modal_overlap": 0.9998111315197067,
+      "n_steps": 4,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 1.6463388529322596e-08,
+        "min_modal_overlap": 0.999811131599918,
+        "pass": true,
+        "return_abs_complex_error": 6.469623050274479e-09
+      },
+      "source_Mach": 1.1,
+      "source_alpha": 0.089,
+      "strict_endpoint_spectral_and_modal_pass": true
+    },
+    "5": {
+      "endpoint": {
+        "Mach": 1.1,
+        "alpha": 0.094,
+        "ci": 0.14164986551634756,
+        "cr": 2.654220210515779e-06
+      },
+      "max_forward_eigenvalue_jump": 0.014274548862328151,
+      "min_forward_modal_overlap": 0.9998268580238959,
+      "n_steps": 5,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 2.791535644349401e-07,
+        "min_modal_overlap": 0.9998268589950392,
+        "pass": true,
+        "return_abs_complex_error": 4.287581533513492e-08
+      },
+      "source_Mach": 1.1,
+      "source_alpha": 0.101,
+      "strict_endpoint_spectral_and_modal_pass": true
+    }
+  },
+  "status": "QUALIFIED_BLUMEN_ANCHOR_AND_MODAL_LOCAL_V2",
+  "test2000_values_read": false,
+  "training": false,
+  "version": "C00_TARGET8_ID4_LOCAL_REVERIFY_V2"
+}

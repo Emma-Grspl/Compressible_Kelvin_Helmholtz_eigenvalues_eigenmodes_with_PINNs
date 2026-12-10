@@ -1,0 +1,62 @@
+{
+  "mach": 0.5,
+  "alpha_min": 0.1,
+  "alpha_max": 0.8,
+  "seeds": [
+    1234,
+    2345,
+    3456,
+    4567,
+    5678
+  ],
+  "variants": [
+    "physics_only",
+    "hybrid"
+  ],
+  "checkpoint_epoch": 20000,
+  "checkpoint_policy": "terminal fixed-budget checkpoint only",
+  "spectral_points": 121,
+  "audit_alphas": [
+    0.1,
+    0.17,
+    0.24000000000000002,
+    0.31000000000000005,
+    0.38,
+    0.45000000000000007,
+    0.52,
+    0.5900000000000001,
+    0.66,
+    0.7300000000000001,
+    0.8
+  ],
+  "anchor_alphas": [
+    0.1,
+    0.287,
+    0.52,
+    0.8
+  ],
+  "physics_alphas": 21,
+  "physics_xi_center": [
+    -0.3,
+    0.3
+  ],
+  "gamma_xi_max": 0.95,
+  "gamma_n_xi": 801,
+  "gamma_core_threshold": 0.15,
+  "shooting_steps": 4096,
+  "shooting_xi_boundary": 0.995,
+  "final_spectral_priors": {
+    "w_ci_low_alpha_zero": 0.0,
+    "w_ci_smoothness": 0.0
+  },
+  "supervision": {
+    "physics_only": {
+      "w_ci": 0.0,
+      "w_gamma": 0.0
+    },
+    "hybrid": {
+      "w_ci": 5.0,
+      "w_gamma": 1.0
+    }
+  }
+}

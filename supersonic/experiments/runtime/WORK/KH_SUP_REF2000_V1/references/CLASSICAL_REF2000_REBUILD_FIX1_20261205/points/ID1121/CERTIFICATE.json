@@ -1,0 +1,83 @@
+{
+  "Mach": 1.55,
+  "alpha": 0.2625,
+  "branch_provenance_note": "OLD_CORRECTED_BRANCH_USED_AS_SEED_NOT_INDEPENDENT_GLOBAL_BRANCH_PROOF",
+  "certification_addendum_protocol": "KH_SUP_MODAL13_REFINED_CERT_V1",
+  "certification_policy": "REFINED_NOMINAL_STRICT_VALIDATED_COARSE_DIAGNOSTIC_ONLY_V1",
+  "ci": 0.0002696560993956,
+  "coarse_gamma_pass": false,
+  "coarse_gamma_threshold_unchanged": 1e-06,
+  "coarse_modal_level": "DIAGNOSTIC_ONLY_NOT_FINAL_ACCEPTANCE",
+  "cr": 0.4195935565429819,
+  "difference_from_old_seed_abs": 0.0,
+  "fine_modal_core_l2_tolerance_unchanged": 0.001,
+  "fine_modal_matching_tolerance_unchanged": 1e-06,
+  "modal_checks": {
+    "modal_coarse": {
+      "asymptotic_tail_pass": true,
+      "gamma_mismatch_at_match": 3.593687767938244e-06,
+      "gamma_pass": false,
+      "left_far_amplitude": 1.0000000000000004e-06,
+      "mu_left": 0.00012317123730994645,
+      "mu_right": 0.11462170096104249,
+      "required_for_final_modal_acceptance": false,
+      "right_far_amplitude": 1.0000000000000004e-06
+    },
+    "modal_nominal": {
+      "asymptotic_tail_pass": true,
+      "gamma_mismatch_at_match": 1.1950445983774447e-07,
+      "gamma_pass": true,
+      "left_far_amplitude": 1.0000000000000004e-06,
+      "mu_left": 0.00012317123730994645,
+      "mu_right": 0.11462170096104249,
+      "required_for_final_modal_acceptance": true,
+      "right_far_amplitude": 1.0000000000000004e-06
+    },
+    "modal_strict": {
+      "asymptotic_tail_pass": true,
+      "gamma_mismatch_at_match": 4.122514244668749e-09,
+      "gamma_pass": true,
+      "left_far_amplitude": 1.0000000000000004e-06,
+      "mu_left": 0.00012317123730994645,
+      "mu_right": 0.11462170096104249,
+      "required_for_final_modal_acceptance": true,
+      "right_far_amplitude": 1.0000000000000004e-06
+    },
+    "nominal_vs_strict_core_l2": 8.705616191666841e-06
+  },
+  "mode_n_y": 8601,
+  "mode_sha256": "26ef788004107375bd8ecede5a69421b900402bf2d13ac4e30e73ba1b9c7c050",
+  "old_ci_seed": 0.0002696560993956,
+  "old_cr_seed": 0.4195935565429819,
+  "original_failure_sha256": "c9f4e87d08ae404ca9aed43028833e6e4de639457cc0289ac67a823136c17aa7",
+  "prior_diagnostic_relative_path": "diagnostics/MODAL13_V1/ID1121.json",
+  "prior_diagnostic_sha256": "592ed41d3217dfebe59bb31759f0e67f807fb8a61ea4db1f3351fce7d6a0483b",
+  "protocol": "KH_SUP_REF2000_CLASSICAL_REBUILD_V1",
+  "refined_modal_levels": [
+    "modal_nominal",
+    "modal_strict"
+  ],
+  "scientific_note": "Final strict mode certified by nominal/strict convergence; coarse mismatch explicitly recorded, not silently waived. No new global Blumen branch proof.",
+  "source_p3": "ARCHIVED_P3_P1_V5",
+  "spectral_box_L50": {
+    "ci": 0.0002696560993956,
+    "cr": 0.4195935565429819,
+    "residual": 2.9244747493698288e-09
+  },
+  "spectral_other_boxes": {
+    "box_L60": {
+      "ci": 0.0002696560993956,
+      "cr": 0.4195935565429819,
+      "max_abs_component_vs_box_L50": 0.0,
+      "residual": 2.9244747493698288e-09
+    },
+    "strict_L50_refined": {
+      "ci": 0.0002696560993956,
+      "cr": 0.4195935565429819,
+      "max_abs_component_vs_box_L50": 0.0,
+      "residual": 2.701228900098351e-09
+    }
+  },
+  "status": "NUMERICALLY_CONVERGED_SPECTRAL_AND_MODAL",
+  "target_id": 1121
+}

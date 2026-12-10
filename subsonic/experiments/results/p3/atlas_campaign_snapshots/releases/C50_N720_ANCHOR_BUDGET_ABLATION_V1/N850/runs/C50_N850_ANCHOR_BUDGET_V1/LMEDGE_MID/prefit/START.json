@@ -1,0 +1,363 @@
+{
+  "campaign": "C50_N850_ANCHOR_BUDGET_V1",
+  "chart": "LMEDGE_MID",
+  "stage": "prefit",
+  "predecessor": {
+    "stage": "primary",
+    "sha256": "94236886d7118ab95dd7c464c9be6a9faf830de13852c15be31c47f0b076ca08"
+  },
+  "device": "cuda",
+  "gpu": "Tesla V100-SXM2-32GB",
+  "package_lock_sha256": "42ec175a4feb8f281d657645c72eb11787c5e19218a393905aa62035c47e02f4",
+  "config": {
+    "index": 3,
+    "chart": "LMEDGE_MID",
+    "family": "pq_etaaware",
+    "domain": {
+      "mach_min": 0.02,
+      "mach_max": 0.06,
+      "eta_min": 0.35,
+      "eta_max": 0.55
+    },
+    "primary": {
+      "epochs": 40000,
+      "n_train": 4096,
+      "n_sym": 768,
+      "n_y": 5001,
+      "ymax": 80,
+      "central_ymax": 20,
+      "sym_ymax": 25.0,
+      "lr": 0.0002,
+      "width": 256,
+      "depth": 7,
+      "n_freq": 12,
+      "w_compat": 20.0,
+      "w_ode": 1.0,
+      "w_bc": 30.0,
+      "w_gauge": 100.0,
+      "w_q_center": 2.0,
+      "w_parity": 0.2,
+      "amp_mask_frac": 0.05,
+      "ci_idw_eta_scale": 0.25,
+      "ci_idw_mach_scale": 0.25,
+      "ci_idw_power": 4.0,
+      "seed": 1234
+    },
+    "joint": {
+      "epochs": 40000,
+      "n_train": 4096,
+      "n_sym": 768,
+      "n_y": 5001,
+      "ymax": 80.0,
+      "central_ymax": 20.0,
+      "sym_ymax": 25.0,
+      "width": 256,
+      "depth": 7,
+      "n_freq": 12,
+      "w_compat": 20.0,
+      "w_ode": 1.0,
+      "w_bc": 30.0,
+      "w_gauge": 100.0,
+      "w_q_center": 2.0,
+      "w_parity": 0.2,
+      "amp_mask_frac": 0.05,
+      "field_lr": 5e-05,
+      "ci_lr": 0.0002,
+      "ci_prefit_steps": 3000,
+      "ci_width": 96,
+      "ci_depth": 3,
+      "w_ci": 1000.0,
+      "seed": 1234
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "primary_weight_decay": 1e-08,
+      "prefit_weight_decay": 1e-10,
+      "joint_weight_decay": 1e-08,
+      "foreach": false,
+      "betas": "PYTORCH_DEFAULT_UNSPECIFIED_IN_SOURCE",
+      "eps": "PYTORCH_DEFAULT_UNSPECIFIED_IN_SOURCE"
+    },
+    "scheduler": {
+      "primary": "CosineAnnealingLR",
+      "joint": "LambdaLR cosine",
+      "minimum_fraction": 0.05,
+      "prefit": null
+    },
+    "clip_norm": 10.0,
+    "dtype": "float64",
+    "selection": "minimum observed pre-update training loss; save post-update weights",
+    "modal_labels_role": "post-training diagnostics only; no Gamma term",
+    "blockers": [],
+    "parameter_provenance": {
+      "primary.epochs": {
+        "source": "provenance/primary_launchers/slurm/atlas_fullrect/03_LMEDGE_MID.slurm --epochs",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.n_train": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:419",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.n_sym": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:420",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.n_y": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:421",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.ymax": {
+        "source": "provenance/primary_launchers/slurm/atlas_fullrect/03_LMEDGE_MID.slurm --ymax",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.central_ymax": {
+        "source": "provenance/primary_launchers/slurm/atlas_fullrect/03_LMEDGE_MID.slurm --central-ymax",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.sym_ymax": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:416",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.lr": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:423",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.width": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:425",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.depth": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:426",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.n_freq": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:427",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.w_compat": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:429",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.w_ode": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:430",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.w_bc": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:431",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.w_gauge": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:432",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.w_q_center": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:433",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.w_parity": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:434",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.amp_mask_frac": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:436",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.ci_idw_eta_scale": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:438",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.ci_idw_mach_scale": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:439",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.ci_idw_power": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py:440",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.seed": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py main torch.manual_seed(1234)",
+        "status": "SOURCE_LITERAL"
+      },
+      "joint.epochs": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.epochs",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_train": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.n_train",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_sym": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.n_sym",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_y": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.n_y",
+        "status": "DOCUMENTED"
+      },
+      "joint.ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.central_ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.central_ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.sym_ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.sym_ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.width": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.width",
+        "status": "DOCUMENTED"
+      },
+      "joint.depth": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.depth",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_freq": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.n_freq",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_compat": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.w_compat",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_ode": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.w_ode",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_bc": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.w_bc",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_gauge": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.w_gauge",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_q_center": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.w_q_center",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_parity": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.w_parity",
+        "status": "DOCUMENTED"
+      },
+      "joint.amp_mask_frac": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.amp_mask_frac",
+        "status": "DOCUMENTED"
+      },
+      "joint.field_lr": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.field_lr",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_lr": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.ci_lr",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_prefit_steps": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.ci_prefit_steps",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_width": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.ci_width",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_depth": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.ci_depth",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_ci": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.w_ci",
+        "status": "DOCUMENTED"
+      },
+      "joint.seed": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:LMEDGE_MID.args.seed",
+        "status": "DOCUMENTED"
+      },
+      "domain.mach_min": {
+        "source": "data/CHART_USAGE_50.csv:LMEDGE_MID",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.mach_max": {
+        "source": "data/CHART_USAGE_50.csv:LMEDGE_MID",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.eta_min": {
+        "source": "data/CHART_USAGE_50.csv:LMEDGE_MID",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.eta_max": {
+        "source": "data/CHART_USAGE_50.csv:LMEDGE_MID",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "family": {
+        "source": "data/CHART_USAGE_50.csv and historical checkpoint args",
+        "status": "DOCUMENTED"
+      },
+      "optimizer.name": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.primary_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.prefit_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.joint_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.foreach": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.betas": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "PYTORCH_IMPLICIT_DEFAULT_PIN_RUNTIME"
+      },
+      "optimizer.eps": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "PYTORCH_IMPLICIT_DEFAULT_PIN_RUNTIME"
+      },
+      "scheduler.primary": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.joint": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.minimum_fraction": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.prefit": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "clip_norm": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "dtype": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "selection": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "modal_labels_role": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      }
+    },
+    "common_source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main"
+  },
+  "labels_manifest_sha256": "22b6658e7e4ff57807174cf269ae721770c4a07c50504fbf6f0d43e8d6a9f223",
+  "modal_supervision": false,
+  "modal_config": null
+}

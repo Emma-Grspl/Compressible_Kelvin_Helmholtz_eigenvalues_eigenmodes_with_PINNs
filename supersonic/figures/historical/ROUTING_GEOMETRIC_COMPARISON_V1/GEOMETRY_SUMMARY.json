@@ -1,0 +1,64 @@
+{
+  "n_targets": 2000,
+  "n_identical": 1074,
+  "n_changed": 926,
+  "n_uncovered": 0,
+  "n_near_area_ties": 243,
+  "n_required_new_predictions": 2778,
+  "multiplicity": {
+    "1": 812,
+    "2": 959,
+    "3": 53,
+    "4": 159,
+    "5": 17
+  },
+  "historical_performance": {
+    "REFERENCE": {
+      "historical_spectral_pass": 1929,
+      "historical_modal_pass": 1995,
+      "historical_joint_pass": 1924,
+      "unchanged_joint_pass": 1043,
+      "changed_historical_pass": 881,
+      "changed_historical_fail": 45,
+      "new_joint_pass_lower_bound": 1043,
+      "new_joint_pass_upper_bound": 1969
+    },
+    "SEED_2345": {
+      "historical_spectral_pass": 1858,
+      "historical_modal_pass": 2000,
+      "historical_joint_pass": 1858,
+      "unchanged_joint_pass": 979,
+      "changed_historical_pass": 879,
+      "changed_historical_fail": 47,
+      "new_joint_pass_lower_bound": 979,
+      "new_joint_pass_upper_bound": 1905
+    },
+    "SEED_3456": {
+      "historical_spectral_pass": 1877,
+      "historical_modal_pass": 1996,
+      "historical_joint_pass": 1877,
+      "unchanged_joint_pass": 1015,
+      "changed_historical_pass": 862,
+      "changed_historical_fail": 64,
+      "new_joint_pass_lower_bound": 1015,
+      "new_joint_pass_upper_bound": 1941
+    }
+  },
+  "routing_rule": {
+    "tolerance": 5e-10,
+    "preferred": null,
+    "sort": [
+      "chart_area",
+      "route_center_distance",
+      "chart_id"
+    ],
+    "coordinates": [
+      "Mach",
+      "alpha"
+    ],
+    "implementation": "stdlib_float_transposition"
+  },
+  "inference_performed": false,
+  "training_performed": false,
+  "shooting_performed": false
+}

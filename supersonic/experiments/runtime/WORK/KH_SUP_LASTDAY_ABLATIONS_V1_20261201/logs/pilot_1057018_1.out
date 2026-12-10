@@ -1,0 +1,37 @@
+FOCUS_ABLATION_GPU_COMMAND P01_MODAL_KQ_X2 pilot /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_01_trainer.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P01_MODAL_KQ_X2/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/pilot_runs/P01_MODAL_KQ_X2 --device cuda --prefit-steps 3 --modal-steps 3 --joint-steps 3 --spectral-lr 0.00015 --modal-lr 0.00015 --joint-spectral-lr 4e-05 --joint-modal-lr 7e-05 --n-interior 1024 --n-boundary 96 --print-every 1
+train Mach: 1.00 1.03 1.05 1.06 1.10 1.11 1.11 1.11 1.13 1.13 1.13 1.15 1.18 1.18 1.20 1.21 1.21 1.25
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.00 loss=7.052444e+01
+[spectral_prefit] 2/3 M=1.03 loss=4.681181e+01
+[spectral_prefit] 3/3 M=1.21 loss=1.997456e+01
+[modal_frozen] 1/3 M=1.13 loss=2.015095e+02 rk=8.586e-02 rq=6.547e-02
+[modal_frozen] 2/3 M=1.15 loss=1.209208e+02 rk=9.256e-02 rq=6.791e-02
+[modal_frozen] 3/3 M=1.17 loss=9.459809e+01 rk=8.563e-02 rq=6.579e-02
+[joint] 1/3 Mphys=1.098 Manchor=1.11 loss=9.726227e+02 spec=1.856e+01
+[joint] 2/3 Mphys=1.233 Manchor=1.18 loss=7.171479e+02 spec=1.337e+01
+[joint] 3/3 Mphys=1.143 Manchor=1.00 loss=3.304705e+03 spec=6.427e+01
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/pilot_runs/P01_MODAL_KQ_X2/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 23,
+    "n_mach": 18,
+    "cr_mae": 0.1997237805396839,
+    "cr_max_abs": 0.32826432565140795,
+    "ci_mae": 0.03110807190165078,
+    "ci_max_abs": 0.12416902353228207,
+    "omega_i_mae": 0.002654522621340695,
+    "spectral_error_mean": 0.20473980409467224,
+    "spectral_error_max": 0.3297811473549134
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/pilot_runs/P01_MODAL_KQ_X2
+LASTDAY_ABLATION_GPU_PASS P01_MODAL_KQ_X2 pilot BEST_SHA 3020f5a877cf1248801d43ad0a2ba521b18847c606b84270bdb07f570825ec7b

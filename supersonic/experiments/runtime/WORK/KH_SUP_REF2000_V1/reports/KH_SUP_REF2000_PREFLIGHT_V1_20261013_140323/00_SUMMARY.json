@@ -1,0 +1,75 @@
+{
+  "date_utc": "2026-10-13T14:03:23.223322+00:00",
+  "root_read_only": "/Users/emma.grospellier/Thèse/Compressible_Kelvin_Helmholtz_eigenvalues_eigenmodes_with_PINNs",
+  "git_HEAD": "d3131f7e82661bc736aa467643d5ab3c24c28937",
+  "n_existing_reference_rows": 895,
+  "n_existing_coords": 895,
+  "n_spectral_rows": 895,
+  "n_modal_index_rows": 895,
+  "historical_subset_counts": {
+    "lowM_canonical_full_branches": 125,
+    "base_dense_campaign": 770
+  },
+  "historical_audit_status": "FAIL",
+  "historical_thresholds_and_passes": {
+    "accuracy_nominal_vs_strict_complex_error_max": {
+      "limit": 1e-05,
+      "operator": "<=",
+      "passed": true,
+      "value": 8.609015267563155e-07
+    },
+    "all_modal_reruns_completed": {
+      "limit": 1.0,
+      "operator": "==",
+      "passed": true,
+      "value": 1.0
+    },
+    "all_spectral_reruns_accepted": {
+      "limit": 1.0,
+      "operator": "==",
+      "passed": false,
+      "value": 0.9901960784313726
+    },
+    "box_L40_vs_L50_complex_error_max": {
+      "limit": 1e-05,
+      "operator": "<=",
+      "passed": true,
+      "value": 1.5844522118909545e-09
+    },
+    "dense_reference_residual_max": {
+      "limit": 1e-08,
+      "operator": "<=",
+      "passed": true,
+      "value": 9.536208903643116e-09
+    },
+    "matching_location_complex_error_max": {
+      "limit": 1e-05,
+      "operator": "<=",
+      "passed": false,
+      "value": 1.2637451371352585e-05
+    },
+    "modal_nominal_p_rel_l2_max": {
+      "limit": 0.005,
+      "operator": "<=",
+      "passed": true,
+      "value": 1.047141605658018e-05
+    },
+    "spectral_run_residual_max": {
+      "limit": 1e-08,
+      "operator": "<=",
+      "passed": false,
+      "value": 6.230001712074467e-08
+    }
+  },
+  "planned_n_M": 41,
+  "planned_nominal_slots": 2000,
+  "planned_M_min": 1.0,
+  "planned_M_max": 2.0,
+  "planned_M_step": 0.025,
+  "geometry_frozen": false,
+  "solver_runs": 0,
+  "modal_runs": 0,
+  "sources_modified": false,
+  "all_checks_passed": true,
+  "preflight_issues": []
+}

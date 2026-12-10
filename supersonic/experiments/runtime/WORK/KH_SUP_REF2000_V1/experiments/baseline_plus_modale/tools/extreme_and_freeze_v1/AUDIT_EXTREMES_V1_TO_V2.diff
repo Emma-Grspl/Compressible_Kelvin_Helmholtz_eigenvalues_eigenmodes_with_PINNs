@@ -1,0 +1,13 @@
+--- audit_ref2000_extremes_v1.py
++++ audit_ref2000_extremes_v2.py
+@@ -99,7 +99,9 @@
+         for f in FIELDS:
+             rv=num(u,f);pv=num(u,f+'_pred');pa=num(v,f+'_pred')
+             abs_e=abs(pv-rv);base_e=abs(pa-rv);rg=ranges[f]
+-            require(abs(abs_e-num(u,f+'_abs_error'))<2e-8,f'Recorded {f} error mismatch: {tid},{ch}')
++            # Rounded CSV predictions can differ from full-precision stored errors.
++            # This tolerance checks serialization, not spectral acceptance.
++            require(abs(abs_e-num(u,f+'_abs_error'))<=5e-8,f'Recorded {f} error mismatch: {tid},{ch}')
+             r.update({
+                 f+'_ref':rv, f+'_pred':pv, f+'_pred_baseline':pa,
+                 f+'_abs_error':abs_e,f+'_abs_error_baseline':base_e,

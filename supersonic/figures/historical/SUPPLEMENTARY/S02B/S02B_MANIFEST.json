@@ -1,0 +1,40 @@
+{
+  "asset_id": "S02B",
+  "title": "Direct results by expert and atlas",
+  "status": "GENERATED_FROM_FROZEN_RESULTS_REQUIRES_EDITORIAL_REVIEW",
+  "generation_kind": "TABULAR_POSTPROCESSING_ONLY",
+  "generator": "09_ARTICLE_ASSETS/GENERATION_SCRIPTS/generate_section4_supplementary_tables.py",
+  "sources": [
+    {
+      "path": "04_RESULTS/REFERENCE/POINTWISE_FIX1_2000.csv",
+      "sha256": "25a7b5fb566e2d3132cf62d287da76d39011f4582de90f0b6a5bc804a306c5a0"
+    },
+    {
+      "path": "04_RESULTS/SEED_2345/POINTWISE_FIX1_2000.csv",
+      "sha256": "82388931f21c2a02178825e078c98b1f14e8fd6fe0fb0c11627fae3af732f5d4"
+    },
+    {
+      "path": "04_RESULTS/SEED_3456/POINTWISE_FIX1_2000.csv",
+      "sha256": "8aa5033a7dad54328f13403510ccb2ca8082de43b3a62a30a5a664e04ea767f0"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S02B/S02B_DATA.csv",
+      "sha256": "31cec9852f33200e93499d0a46168c46e9af54d0f0cf5c81c088a45b07eec4e5",
+      "format": "CSV"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S02B/S02B_DATA.tex",
+      "sha256": "b8465254dc49c2a9330be0fb02e720c0e9cb19fa90921d3e19a1e10a6f4ae4ce",
+      "format": "LATEX"
+    }
+  ],
+  "caption_path": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S02B/S02B_CAPTION.md",
+  "limitations": [
+    "REFERENCE was selected during development.",
+    "The three atlases are not IID.",
+    "Percentages have unequal expert-specific denominators."
+  ],
+  "scientific_computation_run": false
+}

@@ -1,0 +1,140 @@
+{
+  "Mach": 1.125,
+  "alpha": 0.081159927,
+  "blumen_graphical_contour": "NOT_USED_AS_NUMERICAL_VETO",
+  "cross_route": {},
+  "input_sha256": {
+    "fixed56": "de68d91ad73ab1fca5cfbd1dba7236434c1993856218b61ba01f64aa0ca3c01d",
+    "fixedmetrics": "4e2ecec6551d723eb5e092ead1ced06b519c92de7c22c6c59ac9fee94449c241",
+    "id195_receipt": "6ab6e5230798dfa38bf1163905956d75fe798a8583c5ba45f0c8d33e8996427e",
+    "references2000": "6416310026857048601eb17a12f0eee4919be87ad76737dbf3c081b9e4473ead",
+    "screen42": "728930a34a9f6cd38cd72faf0b24c70e0a92d3a02b7420abb5b08cec338031ed",
+    "screen_summary": "32de0bfc7d6d4b4bec245d1d10a553a02d0dcad15ca127f068979efe0c07088e",
+    "v2code": "818b18f933632787bbec53b3c9d811313ee5b91dbd31970e27446ffb85f15241",
+    "v2summary": "62955618b01683e8e2e9857803ace50cff55ebfd22c8190a1289fbcffac1d06d"
+  },
+  "modal_overlap_with_reference": null,
+  "original": {
+    "ci": 0.1456502526566106,
+    "cr": 0.0314334440419216
+  },
+  "pin_error_fixed_scale": {
+    "best_chart": "C00",
+    "ci_pct": 6.604417023595687,
+    "cr_pct": 3.221314968693278,
+    "max_pct": 6.604417023595687
+  },
+  "pinn_retrained": false,
+  "reference_endpoint_qualified": false,
+  "reference_modified": false,
+  "reverse": {
+    "pass": false,
+    "reason": "not attempted"
+  },
+  "routes": {
+    "ALPHA_FIRST": {
+      "distance_to_mirror": 0.06286688737499016,
+      "distance_to_original": 7.851096646498463e-10,
+      "end": {
+        "ci": 0.14565025299413772,
+        "cr": 0.031433443333068564
+      },
+      "endpoint_spectral_modal_validated": true,
+      "max_abs_complex_step": 0.014854578256205144,
+      "min_step_modal_overlap": 0.9998189365947535,
+      "n_steps": 12,
+      "trajectory": [
+        {
+          "M": 1.1,
+          "alpha": 0.09,
+          "ci": 0.10920687643133357,
+          "cr": 2.2681724722186216e-08
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.08778998175,
+          "ci": 0.10119797763273355,
+          "cr": 5.069836994322255e-11
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.0855799635,
+          "ci": 0.09469347698158617,
+          "cr": -1.631639960674499e-11
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.08336994525000001,
+          "ci": 0.08911760651912293,
+          "cr": 4.279924419846834e-12
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.081159927,
+          "ci": 0.08418624302069064,
+          "cr": 8.10475038193769e-12
+        },
+        {
+          "M": 1.1062500000000002,
+          "alpha": 0.081159927,
+          "ci": 0.09369944029343459,
+          "cr": 2.966362900727151e-12
+        },
+        {
+          "M": 1.1125,
+          "alpha": 0.081159927,
+          "ci": 0.10608122564541908,
+          "cr": -1.1454728026848097e-11
+        },
+        {
+          "M": 1.115625,
+          "alpha": 0.081159927,
+          "ci": 0.11442952375212682,
+          "cr": -3.356593511295452e-11
+        },
+        {
+          "M": 1.11875,
+          "alpha": 0.081159927,
+          "ci": 0.12653482902023874,
+          "cr": 1.7393597303305132e-09
+        },
+        {
+          "M": 1.1203124999999998,
+          "alpha": 0.081159927,
+          "ci": 0.1380190629360936,
+          "cr": -1.2860169811186144e-09
+        },
+        {
+          "M": 1.12109375,
+          "alpha": 0.081159927,
+          "ci": 0.14674973731301494,
+          "cr": 0.009888281937510889
+        },
+        {
+          "M": 1.121875,
+          "alpha": 0.081159927,
+          "ci": 0.14652985760560183,
+          "cr": 0.01660493056552462
+        },
+        {
+          "M": 1.125,
+          "alpha": 0.081159927,
+          "ci": 0.14565025299413772,
+          "cr": 0.031433443333068564
+        }
+      ]
+    },
+    "M_FIRST": {
+      "error": "RuntimeError: STOP: endpoint spectral strict grids failed ['strict_L50_refined:spectral_nonconvergence', 'box_L60:spectral_nonconvergence']"
+    }
+  },
+  "seed_from_validated_v1": {
+    "M": 1.1,
+    "alpha": 0.09,
+    "ci": 0.10920687643133357,
+    "cr": 2.2681724722186216e-08,
+    "residual": 0.0
+  },
+  "status": "UNRESOLVED_CONTINUATION",
+  "target_id": 246
+}

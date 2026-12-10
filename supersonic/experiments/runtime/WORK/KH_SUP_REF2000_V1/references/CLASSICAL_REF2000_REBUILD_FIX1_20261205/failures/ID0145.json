@@ -1,0 +1,9 @@
+{
+  "Mach": 1.05,
+  "alpha": 0.355,
+  "error": "STOP: modal matching failed modal_coarse",
+  "error_type": "RuntimeError",
+  "protocol": "KH_SUP_REF2000_CLASSICAL_REBUILD_V1",
+  "target_id": 145,
+  "traceback": "Traceback (most recent call last):\n  File \"/linkhome/rech/gencph01/usv13rn/KH_SUP_REF2000_CLASSICAL_REBUILD_FIX1/ref2000_classical_rebuild_v1.py\", line 369, in worker\n    cert,mode=numerical_one(r,env)\n              ^^^^^^^^^^^^^^^^^^^^\n  File \"/linkhome/rech/gencph01/usv13rn/KH_SUP_REF2000_CLASSICAL_REBUILD_FIX1/ref2000_classical_rebuild_v1.py\", line 287, in numerical_one\n    require(data['gamma_mismatch_at_match']<=MODE_GAMMA_TOL,\n  File \"/linkhome/rech/gencph01/usv13rn/KH_SUP_REF2000_CLASSICAL_REBUILD_FIX1/ref2000_classical_rebuild_v1.py\", line 49, in require\n    if not c:raise RuntimeError('STOP: '+str(msg))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: STOP: modal matching failed modal_coarse\n"
+}

@@ -1,0 +1,38 @@
+{
+  "asset_id": "T03",
+  "caption": {
+    "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/TABLES/T03/T03_CAPTION.md",
+    "sha256": "9e3f249d68d7fb8f4446f6e262b21a3492324752ae92bcd9e7313fad5272bb2b"
+  },
+  "caption_separate": true,
+  "generator": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/GENERATION_SCRIPTS/generate_nearest_anchor_assets.py",
+  "limitations": [
+    "Direct PINN timing is warm and excludes checkpoint loading and reference scoring.",
+    "Shooting total time combines separately recorded pipeline components.",
+    "Uncertified modal reconstructions are not counted as modal failures."
+  ],
+  "outputs": [
+    {
+      "format": "CSV",
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/TABLES/T03/T03.csv",
+      "sha256": "72f89887e4c96a68168d6060809f450ad7b4b134d964cf2c97c19729088e1ddf"
+    },
+    {
+      "format": "LATEX",
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/TABLES/T03/T03.tex",
+      "sha256": "b413acbcd2e9179288c9a0aaec8d16e9238e1183eaa518832caeba9717affb1f"
+    }
+  ],
+  "rows": 3,
+  "sources": [
+    {
+      "path": "07_SHOOTING_BENCHMARK/NEAREST_ANCHOR_V1/DIRECT_TIMING_V1/ALL_POINTWISE_6000.csv",
+      "sha256": "2d0c3963624ccb5cd17ea6ca1a8a9eb033653b45ab8070bac87820c6538ea7fa"
+    },
+    {
+      "path": "07_SHOOTING_BENCHMARK/NEAREST_ANCHOR_V1/MODAL_RESULTS_FIX1_V1/full/ALL_POINTWISE.csv",
+      "sha256": "e92b80bc2ff3454d76703426ecbcf14151299fa1829e4416790b0b52b3aea59d"
+    }
+  ],
+  "status": "PRODUCED_REQUIRES_EDITORIAL_REVIEW"
+}

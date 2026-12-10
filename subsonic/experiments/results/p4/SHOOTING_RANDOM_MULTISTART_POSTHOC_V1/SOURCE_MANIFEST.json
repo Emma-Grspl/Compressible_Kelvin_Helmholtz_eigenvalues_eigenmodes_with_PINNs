@@ -1,0 +1,427 @@
+{
+  "schema": "KH_SUBSONIC_RANDOM_MULTISTART_POSTHOC_SOURCES_V1",
+  "analysis_type": "retrospective; no shooting or neural inference executed",
+  "raw_campaign_id": "RANDOM_SHOOT_TEST2000_V1_20261111",
+  "posthoc_campaign_id": "MODAL_COVERAGE_RESCORING_V3_20261113",
+  "final_authority": "results/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_ORIGINAL_VS_RESCORED_JOINT_SUCCESS_21.csv",
+  "seeds": [
+    1234,
+    2345,
+    3456
+  ],
+  "n_test_points": 2000,
+  "n_raw_attempts": 6000,
+  "selection_policy": "first archived numerical_success=True in the requested seed order and budget",
+  "reference_used_for_selection": false,
+  "posthoc_rescoring_used_for_selection": false,
+  "certification_definition": {
+    "stage1": "finite mismatch < 1e-4 and ci in [0.001, 1.0]",
+    "stage2": "successful finite amplitude mismatch < 1e-2",
+    "reconstruction": "modal reconstruction completed",
+    "archived_equivalence": "stage1_certified equals numerical_success for all 6000 source rows"
+  },
+  "sources": [
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk00.csv",
+      "size_bytes": 70720,
+      "sha256": "e81ad3c2d81b7185c3fd3641e04583f2440a7c11eb971462c989d688aba410e4"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk01.csv",
+      "size_bytes": 69894,
+      "sha256": "e939013c071a27f4bb1ba19f593939631bc1c1c1aa318e6c339c02bc4686ef03"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk02.csv",
+      "size_bytes": 69700,
+      "sha256": "bf5dd594a51f95e78c1440236eb950f450376b30c7423e8ec99772e4d3908fb1"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk03.csv",
+      "size_bytes": 71284,
+      "sha256": "e1208bc110d5e5f7a2bf3c059d735172c5415ce52f892581b7b4df5260ead75f"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk04.csv",
+      "size_bytes": 69871,
+      "sha256": "36f65addd79f7f97a5e9299f93f4f07fc4b727a8bd40ea5c032d4d7764e65a5f"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk05.csv",
+      "size_bytes": 69666,
+      "sha256": "f67e504ddab820dd5143831de2aff15eeff678170428bb0032bf7819f0509dff"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk06.csv",
+      "size_bytes": 70246,
+      "sha256": "61a7bcbcb118020e259e4917b6ecacc562f8059b8e6fadb80ae4d74e300adc9b"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk07.csv",
+      "size_bytes": 70612,
+      "sha256": "8fb4c2683c03b73b210837eec295adc5bc61441b809f3a45732791abde5a119f"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk08.csv",
+      "size_bytes": 70535,
+      "sha256": "8228e94d99cc51345748cc6fd2d8ff7aed14d94bcc334a00ae8084e2e9a9d100"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk09.csv",
+      "size_bytes": 69571,
+      "sha256": "088ff2c0fb763ab4cd10761aceeefe78ae9e1b2b99a2fd5afb2f73d043efcaea"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk10.csv",
+      "size_bytes": 71402,
+      "sha256": "6082ea89c67c99c1ff6ff5514c6c80e24e165f66a5bb254a72e01788ad794a0c"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk11.csv",
+      "size_bytes": 68430,
+      "sha256": "7334107c0ef0d4c62e8172798716f6d4ac25819f7eace3fe336b5ced16eefadd"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk12.csv",
+      "size_bytes": 70813,
+      "sha256": "30fca7c4daad4f40819f951a41a9c576c340dda2b1d17645dbacf506e19673c3"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk13.csv",
+      "size_bytes": 69525,
+      "sha256": "c73140045b42d93fbc0708fdf4dac38ed11820f703a6620351f3aaebbccce5e3"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk14.csv",
+      "size_bytes": 70848,
+      "sha256": "13a2b1a80dc823d97feb3996c378130ed7546409f34d833eb5d8bb359442218e"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk15.csv",
+      "size_bytes": 69229,
+      "sha256": "140c363edd10204bdb632b142c752376c91e28dc8ce85cd490a53275dcd5e02a"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk16.csv",
+      "size_bytes": 69470,
+      "sha256": "34c5fd82bdd9ad8d5c22fbf7ff5dbb40db6fc2a5ce2a626ad35f533771c19965"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk17.csv",
+      "size_bytes": 68499,
+      "sha256": "da529bd54f4568cc6cb6dd9808266092fff5275364a7dc6037557ab1248610fe"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk18.csv",
+      "size_bytes": 69457,
+      "sha256": "f06211b4e33c9fa535bacabf064cc4ce6fa442a7a827f59b60dcbd307809a993"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed1234_chunk19.csv",
+      "size_bytes": 70225,
+      "sha256": "8dc98849761e91dd123cf5c0e0095b77610344151e58f53edf3b9981b8394839"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk00.csv",
+      "size_bytes": 71097,
+      "sha256": "113c6bd4165e368d1d0c1bd97126d901b923f6280e2c02b7b5c35a4ed07dd019"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk01.csv",
+      "size_bytes": 69427,
+      "sha256": "32513b7a548139645b51bd5096fa566b0fa67a948af5f9f924c785bd64009aca"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk02.csv",
+      "size_bytes": 70995,
+      "sha256": "3f894576a4f805187543cd7019496f47a32ece69399a016271fb4387198093d4"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk03.csv",
+      "size_bytes": 69961,
+      "sha256": "3ba6d4ea3dc0834b10ce156c108a4de93c3efd52408c38579a1badddea58f584"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk04.csv",
+      "size_bytes": 69064,
+      "sha256": "3cc945f154d9cfc3da9a3367fabdf22247f1efa1d9cec37a428466baa02ee3d8"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk05.csv",
+      "size_bytes": 70201,
+      "sha256": "32122ca202ef0f797122db29072f09a9acc55ec06d306663d89dcdb96ab3fff4"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk06.csv",
+      "size_bytes": 69536,
+      "sha256": "2a29c19327a0c0476b9d32b8f39d38250e4c21f1e5a8d98b401b37946eb92c32"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk07.csv",
+      "size_bytes": 69486,
+      "sha256": "4884969af4e399fedbc1a2a7189f9fa034685dc25b4a26bf58a1b343c5da42d2"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk08.csv",
+      "size_bytes": 71201,
+      "sha256": "73922a295056abe1477f6e17ca148edc45d7dd1c31bf0ce13f930bcb3fa79480"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk09.csv",
+      "size_bytes": 70369,
+      "sha256": "09cd38ae090b0201e9f6864eb0b3e06e593de3fa6f1fe08a34f108465e1c9f7e"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk10.csv",
+      "size_bytes": 70595,
+      "sha256": "f869706e36421cb83781605ab448b80a9d89d6fde1274ed2e2cbf9344c775fb9"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk11.csv",
+      "size_bytes": 69235,
+      "sha256": "470c8819bb6a7893556b0fe2e84b8f5d3303a026a0a6484ede166ac6e8efb345"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk12.csv",
+      "size_bytes": 70232,
+      "sha256": "7828b19c3c4a9d7e3512fe9f6e7fe8cc282dfa787b5ce30f44c854ca2f4f6543"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk13.csv",
+      "size_bytes": 70415,
+      "sha256": "fcfd81a4d098efb786729ae94c6035d897e0e14c52cf9ffecc2f9b4aba1700ea"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk14.csv",
+      "size_bytes": 69998,
+      "sha256": "b511719f5b05ef08b517d4bdab9d85aa0a6c5e1f88d9626957e1d9e4f7146405"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk15.csv",
+      "size_bytes": 68263,
+      "sha256": "3013a28ad72df346f3b8586b4f839b6465536e7e5572cb43cada62d9bee85e72"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk16.csv",
+      "size_bytes": 68790,
+      "sha256": "fbbab8913717109dd2a3d057cbf16243621ca0d052b22a43e0efa13a1006fa54"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk17.csv",
+      "size_bytes": 68249,
+      "sha256": "7d536375b00fbbb4feeeea1e77bdf1e4b0e6858419ce0cd31f47c8fe02b9da58"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk18.csv",
+      "size_bytes": 68335,
+      "sha256": "646f7c4c9dac3d3e7de8bc010f2d230b5d4db64d89ebeaff011594a6848af841"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed2345_chunk19.csv",
+      "size_bytes": 68018,
+      "sha256": "04e55a869d5e84628c68743e169a97ab1e722d014e2c127b24257e0de7d80ef3"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk00.csv",
+      "size_bytes": 70040,
+      "sha256": "7e26c74b67fe447d5dba53c2f728e5f354133c978375cdd1aa57555843b1901e"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk01.csv",
+      "size_bytes": 69447,
+      "sha256": "2071e9b3789f65cab6644790d161c8b2887036f75031cdd018115d23763da206"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk02.csv",
+      "size_bytes": 70540,
+      "sha256": "b269a62f1622a32d59d7c22a0c25aa0c82f7cbbcbc132ccef6eef06f2c75a509"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk03.csv",
+      "size_bytes": 71218,
+      "sha256": "9830a981837dada82b4a4cc5c3fbeeb700baa22745e04c5c9d31dca66962c6e0"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk04.csv",
+      "size_bytes": 70474,
+      "sha256": "9b376e4d93d290a8a43e89b4f95bd03c98d4ef21d189e628d10a9d4e4a09e4f3"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk05.csv",
+      "size_bytes": 69798,
+      "sha256": "b8330ce0da94e073148bf2cd74e66ea6c88b7d336e727c0eddd865b05dfe34cc"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk06.csv",
+      "size_bytes": 69602,
+      "sha256": "438f2f624433179be34572aa0e9d63eab795e29c2b42a7ceae78cee4ccd124fb"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk07.csv",
+      "size_bytes": 69694,
+      "sha256": "fde1d6b9233cb782a85efbe6cd96b48b382496e005eeec372b6f4cd6f7cc1304"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk08.csv",
+      "size_bytes": 69372,
+      "sha256": "5dc0349c72b722dfe72401e3079363aac3bc107200164d7be0163f270b1da042"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk09.csv",
+      "size_bytes": 70903,
+      "sha256": "c6bff72577d579c054a8cb6450d108b4ca21d5d7cbb5b501deefa47bda4294e9"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk10.csv",
+      "size_bytes": 70825,
+      "sha256": "f6c127daf84e79408159e7f0c532e5afe3edbc2b7a7e5e58f49e688f08fabcb8"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk11.csv",
+      "size_bytes": 69769,
+      "sha256": "534f709a709e141372a1096b555d04648d891a1b54fe8126bfe4aea5bc2a29f5"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk12.csv",
+      "size_bytes": 70066,
+      "sha256": "8723ee464e1da5acb5948c68d5630b67fa6af7af8b4c326a4aeeb951c7475173"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk13.csv",
+      "size_bytes": 69624,
+      "sha256": "bb01ca73a0ffcd02b5b96df1f2161b8674807684edc976fca672634855e04067"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk14.csv",
+      "size_bytes": 70067,
+      "sha256": "b54cbf519863769f2f3c768c201246d805a0d7a0c2d76b39c63c9d8a16ac90cb"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk15.csv",
+      "size_bytes": 68871,
+      "sha256": "3c5aab9b2a9645e5eb65dc28099682cbc4a707b5e344c3af3ac318734736383c"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk16.csv",
+      "size_bytes": 68965,
+      "sha256": "bbdfa50a3163c047f6e8c7915e14f2119e981aa0c666f5bb6de4afe2a97c3104"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk17.csv",
+      "size_bytes": 68680,
+      "sha256": "af57eea4be17b6276a7e090a351c4142a47c87e49907e331b0bfc8fc5a04af0f"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk18.csv",
+      "size_bytes": 69321,
+      "sha256": "f02971eb988e4bcaebe66bd08483d556884b14d48a366d0aed52f26f93621f87"
+    },
+    {
+      "role": "raw random-shooting chunk",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/random_seed3456_chunk19.csv",
+      "size_bytes": 69358,
+      "sha256": "557e3c66d5a101c4b863d9d38ce87372c79feeb0f8687c641151783d48f22d70"
+    },
+    {
+      "role": "modal rescoring",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/MODAL_COVERAGE_RESCORING_V3_20261113/rescored_random_seed1234.csv",
+      "size_bytes": 29988,
+      "sha256": "dea0f49520da248f973e42b07294bf92a63b368882ef659613314acc632ab0d6"
+    },
+    {
+      "role": "modal rescoring",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/MODAL_COVERAGE_RESCORING_V3_20261113/rescored_random_seed2345.csv",
+      "size_bytes": 30867,
+      "sha256": "bf0de15600b142c41d329d770181c6b5f2d31beec7e50e4655db5a318acde946"
+    },
+    {
+      "role": "modal rescoring",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/MODAL_COVERAGE_RESCORING_V3_20261113/rescored_random_seed3456.csv",
+      "size_bytes": 32231,
+      "sha256": "c8c3fa4954138dd1bfaae903c98ac2c4681b83eb3b1a61057cf47055b5e83508"
+    },
+    {
+      "role": "protocol or frozen audit",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_V1_20261111/run_test.py",
+      "size_bytes": 13844,
+      "sha256": "cf0db3296c916d4f7069dead8e4d6a41c3485356f4a5f907c4e92a4c15a79efa"
+    },
+    {
+      "role": "protocol or frozen audit",
+      "path": "results/p4/method_comparison_snapshot/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/RANDOM_SHOOT_TEST2000_AUDIT_V1_20261111/AUDIT.json",
+      "size_bytes": 14082,
+      "sha256": "2056a1ea0d98c4cb79ce7f62fa1a99336e3f9a0ceb2d2a32b84ddf15a64c04c6"
+    },
+    {
+      "role": "protocol or frozen audit",
+      "path": "results/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_ORIGINAL_VS_RESCORED_JOINT_SUCCESS_21.csv",
+      "size_bytes": 1189,
+      "sha256": "0fa178a9d1d9522e76e877b0616d02a980008e33a504973eb0212e133b9008bf"
+    },
+    {
+      "role": "supersonic methodological comparison only",
+      "path": "/Users/emma.grospellier/Documents/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/COMPARATIVE_RESULTS/FINAL_ANALYSIS_V1/RANDOM_MULTISTART_SUMMARY.csv",
+      "size_bytes": 2194,
+      "sha256": "7c73752fd33fb76cce30f3edae2f2bb23fe4a7c54053ae1aa41ff0ed39bc949a"
+    }
+  ]
+}

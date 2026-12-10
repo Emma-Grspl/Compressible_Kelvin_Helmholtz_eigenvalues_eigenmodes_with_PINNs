@@ -1,0 +1,70 @@
+{
+  "config": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/tasks/P02_MODAL_KQ_X3/config.json",
+    "sha256": "cbe4377deeff225a76372e27eae43cacc9dc3f97f9ef930afeaa0658492e955b"
+  },
+  "config_changes": {
+    "loss_weights.modal_kappa": {
+      "new": 3.0,
+      "old": 1.0
+    },
+    "loss_weights.modal_q": {
+      "new": 3.0,
+      "old": 1.0
+    }
+  },
+  "control": "L02_H2A_A",
+  "control_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L02_H2A_A/best_joint_checkpoint.pt",
+    "sha256": "950684b52b4b21fca0db5f92ba016425de76e106ee0eb965ee825016081dc8f7"
+  },
+  "control_task": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L02_H2A_A/TASK.json",
+    "sha256": "8bc3a7768432af78a05009d41e0a0cf3b31b3e5916df95885b64508177114161"
+  },
+  "dataset_source": "candidate",
+  "distinct_Mach": 8,
+  "inputs": {
+    "config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L02_H2A_A/config.json",
+      "sha256": "9930671a847b88cde60a3174955d2940d5b27752dc290f6d98cb06854d7dfea6"
+    },
+    "dataset": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/datasets/H2_CHILD_A.csv",
+      "sha256": "bf28e1fd3f9528d8f2d3891b2e66784a25fe5f7a648271d3d8c611412f38c1a0"
+    },
+    "index": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C00_TARGETED23_FULL_V1_e00095da/inputs/MODAL_REFERENCE_INDEX_115.csv",
+      "sha256": "d523390096021b31ce65c21fd12da9d6f4535605605c963cd95c6139792616a9"
+    },
+    "trainer": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c00_abl_v1.py",
+      "sha256": "cb543818234a23aceba4b8939d8a656618cd661aac7fa70f0492b1c89ba9ce25"
+    }
+  },
+  "intervention": "modal_kappa_q_x3",
+  "learning_rate_changes": {},
+  "learning_rates": [
+    0.0002,
+    0.0001,
+    5e-05,
+    5e-05
+  ],
+  "n_full_anchors": 12,
+  "name": "P02_MODAL_KQ_X3",
+  "note": "same seed/source as control (PINN05 has paired control); full classical triplets only; provisional S8 development; no promotion",
+  "parent": "PINN_02",
+  "seed": 261201,
+  "source_megacampaign": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129",
+  "status": "UNTRAINED",
+  "steps_full": [
+    2000,
+    4000,
+    4000
+  ],
+  "steps_pilot": [
+    3,
+    3,
+    3
+  ]
+}

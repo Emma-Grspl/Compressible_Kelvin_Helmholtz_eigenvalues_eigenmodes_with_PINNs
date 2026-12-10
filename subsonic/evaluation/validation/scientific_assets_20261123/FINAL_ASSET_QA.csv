@@ -1,0 +1,10 @@
+check,status,detail
+manifest:GENERATED_CORE_ASSET_MANIFEST.csv,PASS,34 entries; 0 mismatches
+manifest:GENERATED_FINAL_SCIENTIFIC_ASSET_MANIFEST.csv,PASS,58 entries; 0 mismatches
+manifest:GENERATED_SHOWCASE_ASSET_MANIFEST.csv,PASS,14 entries; 0 mismatches
+final scientific PDFs,PASS,16 single-page PDFs parsed by pdfinfo
+final scientific SVGs,PASS,16 SVGs; 0 invalid viewBoxes
+final scientific PNGs,PASS,16 PNGs; minimum short dimension 1797px
+frozen cardinalities,PASS,"{""classical_test_npz"": 2000, ""classical_train_npz"": 720, ""p1_checkpoints"": 5, ""p2_checkpoints"": 10, ""p3_joint_checkpoints"": 50}"
+frozen scientific controls,PASS,"{""p3_joint_pass"": 1984, ""p3_rows"": 2000, ""p4_configurations"": 21, ""p4_rescoring_promoted"": 834, ""p4_rows"": 42000}"
+asset catalogue,PASS,"50 rows expected; {'GENERATED': 37, 'READY': 5, 'BLOCKED': 2, 'NEEDS_REVIEW': 6}"

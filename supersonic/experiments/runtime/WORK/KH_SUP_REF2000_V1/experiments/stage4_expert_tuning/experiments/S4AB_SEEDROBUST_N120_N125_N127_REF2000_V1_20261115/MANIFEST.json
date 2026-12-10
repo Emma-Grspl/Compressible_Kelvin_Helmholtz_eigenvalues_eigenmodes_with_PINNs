@@ -1,0 +1,1267 @@
+{
+  "status": "PREPARED",
+  "protocol": "9 seeds x 2000; 3 exact-weight repeats certified",
+  "n_atlases_evaluated": 9,
+  "original_training_atlases": 27,
+  "training_root": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113",
+  "frozen_n130_evaluator_root": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_ABLATION_N130_JOINT_REF2000_V1_20261113",
+  "source_sha256": {
+    "s4ab_ablation_eval_n130_v1.py": "75f7d88334cfd39fe3cd275196cd9d17ee3ae6c723de7297defd7082253f7524",
+    "n130_s4ab_joint_ref2000_v2.py": "d725aeaae8d5576d7ca2a8619e2257e41bc542d923b9e90509712eeeda9f55e9",
+    "n130_router_s4ab_k3_plus5_v1.py": "196ebe693b47c5bf3d24361de6d2cf295d831a1b978e0db54c983921c49b8478"
+  },
+  "script_sha256": "66143ba47ce65e0b58bdd4bfa775360da2953eac575b804e9883653cb98abeac",
+  "checkpoint_policy": "BEST_JOINT PINN_02/04/05; FINAL other 14",
+  "budget_seed_to_atlas": {
+    "N120_S1": "N120_S1_R1",
+    "N120_S2": "N120_S2_R1",
+    "N120_S3": "N120_S3_R1",
+    "N125_S1": "N125_S1_R1",
+    "N125_S2": "N125_S2_R1",
+    "N125_S3": "N125_S3_R1",
+    "N127_S1": "N127_S1_R1",
+    "N127_S2": "N127_S2_R1",
+    "N127_S3": "N127_S3_R1"
+  },
+  "checkpoints": {
+    "N120_S1/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12345,
+      "task_id": 0,
+      "final_sha256": "c7ee2de6b68d2504d79476f5aa0841b2973fb486c89146a591be0acb8b07df75",
+      "sha256": "c7ee2de6b68d2504d79476f5aa0841b2973fb486c89146a591be0acb8b07df75"
+    },
+    "N120_S1/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12345,
+      "task_id": 1,
+      "final_sha256": "63b12f8625ec5e242193dbafb16dbc760d7e532ebf3bdb9a3d8a52b93b2f0827",
+      "sha256": "eb3e810c9fcbdb348b94f0ee08088174976c7969fbe8fd1c4577ed6039523eda"
+    },
+    "N120_S1/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12346,
+      "task_id": 2,
+      "final_sha256": "aec2a868a85ec12b75ffd39980e630807fe5575172f7caae6112e98752671d04",
+      "sha256": "aec2a868a85ec12b75ffd39980e630807fe5575172f7caae6112e98752671d04"
+    },
+    "N120_S1/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12346,
+      "task_id": 3,
+      "final_sha256": "e88c2259da8b5a1677a45a50d8b36a1c85dfa3379d2c0bc4d08eb0f157ec9ff4",
+      "sha256": "fd46cc53c27a0989a89a7c47578ab10175f52dd8e99a78ebe4ccc767f6b6956d"
+    },
+    "N120_S1/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12346,
+      "task_id": 4,
+      "final_sha256": "2459f2a121b9eeec0e79af5cc75913369df25150fc3e62152f84747b788ffc3b",
+      "sha256": "4195ea2c95b2950ce7dc9c49779e062af340508c54fe6410aa361bd3a0ddb628"
+    },
+    "N120_S1/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12347,
+      "task_id": 5,
+      "final_sha256": "4579f44ebba60eac8caea57ff625ff1ea9408318d65367f41e55f1d23fd22afd",
+      "sha256": "4579f44ebba60eac8caea57ff625ff1ea9408318d65367f41e55f1d23fd22afd"
+    },
+    "N120_S1/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12348,
+      "task_id": 6,
+      "final_sha256": "0bb753239d1f9553d99a0268038df3f08127b2563902ece9bd5bd20841f60dc9",
+      "sha256": "0bb753239d1f9553d99a0268038df3f08127b2563902ece9bd5bd20841f60dc9"
+    },
+    "N120_S1/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12349,
+      "task_id": 7,
+      "final_sha256": "fdf728c2ddb69d01ce701850f2410e210f9dfd5a78c31b4a5ac4097804ffbfc1",
+      "sha256": "fdf728c2ddb69d01ce701850f2410e210f9dfd5a78c31b4a5ac4097804ffbfc1"
+    },
+    "N120_S1/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12350,
+      "task_id": 8,
+      "final_sha256": "079dade6e6de1a5056257fbbeb141ea2a6095883e11cc847a928fef70d5fb229",
+      "sha256": "079dade6e6de1a5056257fbbeb141ea2a6095883e11cc847a928fef70d5fb229"
+    },
+    "N120_S1/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12351,
+      "task_id": 9,
+      "final_sha256": "e9f242f82559a01b9871409f6bb74f584ec589a93e8f4f41642c13d69848ce78",
+      "sha256": "e9f242f82559a01b9871409f6bb74f584ec589a93e8f4f41642c13d69848ce78"
+    },
+    "N120_S1/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12352,
+      "task_id": 10,
+      "final_sha256": "4c95c7be42b5a22fc6e68314e88b7a2e97cbae4d5a8e9c2e1b9dbd9b2bd59442",
+      "sha256": "4c95c7be42b5a22fc6e68314e88b7a2e97cbae4d5a8e9c2e1b9dbd9b2bd59442"
+    },
+    "N120_S1/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12353,
+      "task_id": 11,
+      "final_sha256": "46592d6a1696fd23834997f546ddeacc65ecb8cc816bb30b4a1b39a85f5223cd",
+      "sha256": "46592d6a1696fd23834997f546ddeacc65ecb8cc816bb30b4a1b39a85f5223cd"
+    },
+    "N120_S1/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12354,
+      "task_id": 12,
+      "final_sha256": "dfa57bffe79c3f62964d58a197ee64df32421d175da39aa8a73be0fa2d88c879",
+      "sha256": "dfa57bffe79c3f62964d58a197ee64df32421d175da39aa8a73be0fa2d88c879"
+    },
+    "N120_S1/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12355,
+      "task_id": 13,
+      "final_sha256": "f9c247d4f4422440d7c66ef5d8a3bd97944be9e53da5a4e535006cb17fb5888f",
+      "sha256": "f9c247d4f4422440d7c66ef5d8a3bd97944be9e53da5a4e535006cb17fb5888f"
+    },
+    "N120_S1/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12356,
+      "task_id": 14,
+      "final_sha256": "ea6c97fed73a63b32f804e004cabbeb2d51463ca2cf886c01781e12907d584c4",
+      "sha256": "ea6c97fed73a63b32f804e004cabbeb2d51463ca2cf886c01781e12907d584c4"
+    },
+    "N120_S1/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12354,
+      "task_id": 15,
+      "final_sha256": "3eff17a064ef1f0c756ac923795702f0e1b536816ec0db9f6417189f76004f5b",
+      "sha256": "3eff17a064ef1f0c756ac923795702f0e1b536816ec0db9f6417189f76004f5b"
+    },
+    "N120_S1/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/runs/N120/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12356,
+      "task_id": 16,
+      "final_sha256": "d52b0f1c935f2c7b6ff9a738438132a3fcf6294f5c8a51bbfa6e17ca06ebe33c",
+      "sha256": "d52b0f1c935f2c7b6ff9a738438132a3fcf6294f5c8a51bbfa6e17ca06ebe33c"
+    },
+    "N120_S2/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112345,
+      "task_id": 0,
+      "final_sha256": "67a0191be41dd05e4535701197eee933e89fd5b691dc39c6ab9a5697ecb0a801",
+      "sha256": "67a0191be41dd05e4535701197eee933e89fd5b691dc39c6ab9a5697ecb0a801"
+    },
+    "N120_S2/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112345,
+      "task_id": 1,
+      "final_sha256": "e3cc1ac70141de72732c0d67dd03ac77361f25c2a17c888996cfbddb638c43f7",
+      "sha256": "b091b7d2ebfa910dd39d744cf586a3f73c6e2277ec9d25e9d22944a1566dc71b"
+    },
+    "N120_S2/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112346,
+      "task_id": 2,
+      "final_sha256": "759965bedc34039d52f99868ac6688df7b3b30972dcf3a12486a8f074037a62f",
+      "sha256": "759965bedc34039d52f99868ac6688df7b3b30972dcf3a12486a8f074037a62f"
+    },
+    "N120_S2/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112346,
+      "task_id": 3,
+      "final_sha256": "50f396de6585826dbacd61635c67f7af43988c5587ebe4a512455354dc2be8b0",
+      "sha256": "eb86023ed7d01d2c33a7a17dbcdb918daf4913ffec00776222c3d8b00121905b"
+    },
+    "N120_S2/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112346,
+      "task_id": 4,
+      "final_sha256": "c8f76c4370095b915583ffb909cfefd70bc34cbd5702733bd12bc8c7c304bc52",
+      "sha256": "f79305c237ab74bcbb7c27e0c401bdb5cb6dcc29e92a228637b04b19a79ba832"
+    },
+    "N120_S2/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112347,
+      "task_id": 5,
+      "final_sha256": "c73a9be6e6bcc360d4a1617781ec7dbc5a984559730233c294e9905916e4cc2b",
+      "sha256": "c73a9be6e6bcc360d4a1617781ec7dbc5a984559730233c294e9905916e4cc2b"
+    },
+    "N120_S2/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112348,
+      "task_id": 6,
+      "final_sha256": "23d4e7fa753d552bc40dc056b0e8dd77ad95c177edb9be0d16e3f9d5f13265a2",
+      "sha256": "23d4e7fa753d552bc40dc056b0e8dd77ad95c177edb9be0d16e3f9d5f13265a2"
+    },
+    "N120_S2/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112349,
+      "task_id": 7,
+      "final_sha256": "869359d4a1a58ad6c11415c0afa6a6b9eaf0828d141892c41739733d1799f6af",
+      "sha256": "869359d4a1a58ad6c11415c0afa6a6b9eaf0828d141892c41739733d1799f6af"
+    },
+    "N120_S2/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112350,
+      "task_id": 8,
+      "final_sha256": "7270052727363a94423171f86bf92061bfebdb145f4ff991c48d7474906dbc18",
+      "sha256": "7270052727363a94423171f86bf92061bfebdb145f4ff991c48d7474906dbc18"
+    },
+    "N120_S2/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112351,
+      "task_id": 9,
+      "final_sha256": "5d0e0c13151eaba05ee0e8c6e729433b496a180996f358524062c7e9d9359c56",
+      "sha256": "5d0e0c13151eaba05ee0e8c6e729433b496a180996f358524062c7e9d9359c56"
+    },
+    "N120_S2/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112352,
+      "task_id": 10,
+      "final_sha256": "e42d15e5a68e732d3ad29465418fe759b94ec855d05602e57c3077723c1b495b",
+      "sha256": "e42d15e5a68e732d3ad29465418fe759b94ec855d05602e57c3077723c1b495b"
+    },
+    "N120_S2/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112353,
+      "task_id": 11,
+      "final_sha256": "62d16771c439b27f0800f6846593f640558c86a5f4ce05dbc0d4309de64b2641",
+      "sha256": "62d16771c439b27f0800f6846593f640558c86a5f4ce05dbc0d4309de64b2641"
+    },
+    "N120_S2/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112354,
+      "task_id": 12,
+      "final_sha256": "298d79412e0ecc4c5a6492956340be151cd1321b03ee5e9f0c3cd0a6322b4839",
+      "sha256": "298d79412e0ecc4c5a6492956340be151cd1321b03ee5e9f0c3cd0a6322b4839"
+    },
+    "N120_S2/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112355,
+      "task_id": 13,
+      "final_sha256": "7f9fb8ec893fb8991f803a09c2a9c3f89ac057e75cb88d3d73d44e60867c25c9",
+      "sha256": "7f9fb8ec893fb8991f803a09c2a9c3f89ac057e75cb88d3d73d44e60867c25c9"
+    },
+    "N120_S2/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112356,
+      "task_id": 14,
+      "final_sha256": "4d8d2774887cbab018bc0a9ba07222112b4ac4a37fb1c368564be0194cfca579",
+      "sha256": "4d8d2774887cbab018bc0a9ba07222112b4ac4a37fb1c368564be0194cfca579"
+    },
+    "N120_S2/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112354,
+      "task_id": 15,
+      "final_sha256": "3c721f18d090d22985a003602b9193989bf8bfc74153aa3c1873293def894f65",
+      "sha256": "3c721f18d090d22985a003602b9193989bf8bfc74153aa3c1873293def894f65"
+    },
+    "N120_S2/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S2_R1/runs/N120/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112356,
+      "task_id": 16,
+      "final_sha256": "68cb5ce5ae1a0fa31529391bdfae4175edaefb2bbd5b1121c5db4814f88d21ed",
+      "sha256": "68cb5ce5ae1a0fa31529391bdfae4175edaefb2bbd5b1121c5db4814f88d21ed"
+    },
+    "N120_S3/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212345,
+      "task_id": 0,
+      "final_sha256": "53c08b6ef79462ee30205d44ea9c2fdcea4ed069fca88294a787239749f5d48c",
+      "sha256": "53c08b6ef79462ee30205d44ea9c2fdcea4ed069fca88294a787239749f5d48c"
+    },
+    "N120_S3/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212345,
+      "task_id": 1,
+      "final_sha256": "4fcda74b8bf718cbfd31b9a8cced6bdfecd9ea6b152d129186e4f447757d4ce4",
+      "sha256": "74c58b8ff0993d2a2424b2a3ae129d93ab0f59bdcf11e3883ac146ecaddcd1ab"
+    },
+    "N120_S3/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212346,
+      "task_id": 2,
+      "final_sha256": "ffef1a1429ad283109b58b37deede1e6d9d36d48211a91db5732de3c452fbe1b",
+      "sha256": "ffef1a1429ad283109b58b37deede1e6d9d36d48211a91db5732de3c452fbe1b"
+    },
+    "N120_S3/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212346,
+      "task_id": 3,
+      "final_sha256": "ae80f104c3568508ce01cca6253f2c21c3df9d4851ebd0a84ec575dbedbb7d65",
+      "sha256": "094f31928fb321cdd702326e37a8ffbaeeb909d7b87bf59085a9a0c6334f2423"
+    },
+    "N120_S3/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212346,
+      "task_id": 4,
+      "final_sha256": "3ae9204af8e4ba6d3d26fa9583f0f90201515903e0e808e4bf0251375afc31ba",
+      "sha256": "0d0acc27f9b1a5b7ee6af68d0c3dc5e393eb36dfbe154f30724a92c46c85db39"
+    },
+    "N120_S3/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212347,
+      "task_id": 5,
+      "final_sha256": "9a390f2d5e2dc5ac55043bea4ff2078d3e10b38266e4672495ed4c6bd9ebca1b",
+      "sha256": "9a390f2d5e2dc5ac55043bea4ff2078d3e10b38266e4672495ed4c6bd9ebca1b"
+    },
+    "N120_S3/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212348,
+      "task_id": 6,
+      "final_sha256": "1d178b61db5fd6611079dfa6729b582069b7c90d30974e4cc4c679aabd766add",
+      "sha256": "1d178b61db5fd6611079dfa6729b582069b7c90d30974e4cc4c679aabd766add"
+    },
+    "N120_S3/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212349,
+      "task_id": 7,
+      "final_sha256": "e0de600dec9b7f1c1a8d9eccea277df945bf642786ed7a467a94f375c2bef02b",
+      "sha256": "e0de600dec9b7f1c1a8d9eccea277df945bf642786ed7a467a94f375c2bef02b"
+    },
+    "N120_S3/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212350,
+      "task_id": 8,
+      "final_sha256": "c9fc4f155cb8b4d4c627b932734bd35cbd9baa580b06a254ff94a911e9fe93c5",
+      "sha256": "c9fc4f155cb8b4d4c627b932734bd35cbd9baa580b06a254ff94a911e9fe93c5"
+    },
+    "N120_S3/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212351,
+      "task_id": 9,
+      "final_sha256": "f261571533cc49f75df70a11741b9125ff036b3983c1a948f0f04589ddb122db",
+      "sha256": "f261571533cc49f75df70a11741b9125ff036b3983c1a948f0f04589ddb122db"
+    },
+    "N120_S3/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212352,
+      "task_id": 10,
+      "final_sha256": "d42d589abdb97006da0aaf120c0d82ad7d250b9b08cc642eebb05f98160edb4c",
+      "sha256": "d42d589abdb97006da0aaf120c0d82ad7d250b9b08cc642eebb05f98160edb4c"
+    },
+    "N120_S3/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212353,
+      "task_id": 11,
+      "final_sha256": "71c4ea940e046d45397eb558249b603c2979b4ab75bdd7d22671615ddb3340dd",
+      "sha256": "71c4ea940e046d45397eb558249b603c2979b4ab75bdd7d22671615ddb3340dd"
+    },
+    "N120_S3/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212354,
+      "task_id": 12,
+      "final_sha256": "11ffdf0c798d6aac62b5d831536116e9df67a87a429a0421c7fe8238ba12f57a",
+      "sha256": "11ffdf0c798d6aac62b5d831536116e9df67a87a429a0421c7fe8238ba12f57a"
+    },
+    "N120_S3/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212355,
+      "task_id": 13,
+      "final_sha256": "a2d92083862467570b754ab546f9744a5c8e32edcade9ffb9283b4683a322ea2",
+      "sha256": "a2d92083862467570b754ab546f9744a5c8e32edcade9ffb9283b4683a322ea2"
+    },
+    "N120_S3/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212356,
+      "task_id": 14,
+      "final_sha256": "102037f5e34cae234edf3abe46c6a61f8dedff11e9b5bf9c82f633ada03f8e21",
+      "sha256": "102037f5e34cae234edf3abe46c6a61f8dedff11e9b5bf9c82f633ada03f8e21"
+    },
+    "N120_S3/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212354,
+      "task_id": 15,
+      "final_sha256": "8dc1fc45adb566cd23978fd50d21252716579934d698dd7e2412fef7904102e2",
+      "sha256": "8dc1fc45adb566cd23978fd50d21252716579934d698dd7e2412fef7904102e2"
+    },
+    "N120_S3/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S3_R1/runs/N120/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212356,
+      "task_id": 16,
+      "final_sha256": "d4c9b1bc0f3984339d467c085aa455feacbffbd7f3760d2b12c8e234f6f0138a",
+      "sha256": "d4c9b1bc0f3984339d467c085aa455feacbffbd7f3760d2b12c8e234f6f0138a"
+    },
+    "N125_S1/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12345,
+      "task_id": 0,
+      "final_sha256": "07f38d915358568c14657e7d5aa9f80db01a9d06ade68bfcb366d7cfa487939f",
+      "sha256": "07f38d915358568c14657e7d5aa9f80db01a9d06ade68bfcb366d7cfa487939f"
+    },
+    "N125_S1/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12345,
+      "task_id": 1,
+      "final_sha256": "b192a286724faa241d6b34730372a14a6370dab9c4dd2bcd232da4098729b1df",
+      "sha256": "337bf3618350738c464b9b3fb58b7bbfb2051d5fc268fde25da9de2bfaed7766"
+    },
+    "N125_S1/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12346,
+      "task_id": 2,
+      "final_sha256": "202b7349d0c60f32498e057fab1edfe7a111161c171722db78325d5863c965b3",
+      "sha256": "202b7349d0c60f32498e057fab1edfe7a111161c171722db78325d5863c965b3"
+    },
+    "N125_S1/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12346,
+      "task_id": 3,
+      "final_sha256": "78458ecb4a01a9c73676c52bb0c0edc6bc11da95861a0d8fe6025166f8d127ea",
+      "sha256": "4b819b37491f96ff56fd3d3ce532d562a800251e55c099ff7b14cd31ede918ec"
+    },
+    "N125_S1/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12346,
+      "task_id": 4,
+      "final_sha256": "74b5d890c2eaec4e048a384ee2e7cf27dc95e46bf96dab1c317c7cae17ebb373",
+      "sha256": "8ce41feca6c1de3f33bd09f6155155ba74dcf600362cd05f33f850d1d5b21cb1"
+    },
+    "N125_S1/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12347,
+      "task_id": 5,
+      "final_sha256": "ffafd868fdc32d7602888f0351328d7181a55a6a18405bf7b193fd51c825e11e",
+      "sha256": "ffafd868fdc32d7602888f0351328d7181a55a6a18405bf7b193fd51c825e11e"
+    },
+    "N125_S1/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12348,
+      "task_id": 6,
+      "final_sha256": "6e7dcd60cab9d7ba327819f045069157eb9eaf6dcfcb6c8e4fce6b3cb2046423",
+      "sha256": "6e7dcd60cab9d7ba327819f045069157eb9eaf6dcfcb6c8e4fce6b3cb2046423"
+    },
+    "N125_S1/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12349,
+      "task_id": 7,
+      "final_sha256": "be6a947af97ef6c694336830b23ada700fed7082c5b5ed699b5fe230179efd10",
+      "sha256": "be6a947af97ef6c694336830b23ada700fed7082c5b5ed699b5fe230179efd10"
+    },
+    "N125_S1/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12350,
+      "task_id": 8,
+      "final_sha256": "620a83c22db09e323649da7731d0399b911b8f2c64e29937089e5dc43acace3f",
+      "sha256": "620a83c22db09e323649da7731d0399b911b8f2c64e29937089e5dc43acace3f"
+    },
+    "N125_S1/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12351,
+      "task_id": 9,
+      "final_sha256": "509d03ab81f5dcdaf3d7605cf6a61b3a80f477b829ded704a66c057e5628887a",
+      "sha256": "509d03ab81f5dcdaf3d7605cf6a61b3a80f477b829ded704a66c057e5628887a"
+    },
+    "N125_S1/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12352,
+      "task_id": 10,
+      "final_sha256": "adab57aab091a3c176ffde222bbc7a21cbc46ed07dbdbaf07882ea4d7b8be753",
+      "sha256": "adab57aab091a3c176ffde222bbc7a21cbc46ed07dbdbaf07882ea4d7b8be753"
+    },
+    "N125_S1/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12353,
+      "task_id": 11,
+      "final_sha256": "5ce8c56cc8c64b52b3d49611b42c1839d2bd33f69af0308bfbc3f330d57fdb1b",
+      "sha256": "5ce8c56cc8c64b52b3d49611b42c1839d2bd33f69af0308bfbc3f330d57fdb1b"
+    },
+    "N125_S1/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12354,
+      "task_id": 12,
+      "final_sha256": "c809f41e68b073283da1c8979626c06274f9d67038afd17a4f4676ac8757e947",
+      "sha256": "c809f41e68b073283da1c8979626c06274f9d67038afd17a4f4676ac8757e947"
+    },
+    "N125_S1/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12355,
+      "task_id": 13,
+      "final_sha256": "455b5d1f6c50a340f89059051e09da545b1aeb30d05b42be21cadc0ecc54f189",
+      "sha256": "455b5d1f6c50a340f89059051e09da545b1aeb30d05b42be21cadc0ecc54f189"
+    },
+    "N125_S1/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12356,
+      "task_id": 14,
+      "final_sha256": "ee64ba25972d0967186c41a10fcf319f05374afac6b0ecc04234800827dd77b7",
+      "sha256": "ee64ba25972d0967186c41a10fcf319f05374afac6b0ecc04234800827dd77b7"
+    },
+    "N125_S1/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12354,
+      "task_id": 15,
+      "final_sha256": "1359a583528d63ab8ed53c42f1e57ebdfb70e658c09507066d98631cbe8c41ab",
+      "sha256": "1359a583528d63ab8ed53c42f1e57ebdfb70e658c09507066d98631cbe8c41ab"
+    },
+    "N125_S1/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S1_R1/runs/N125/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12356,
+      "task_id": 16,
+      "final_sha256": "3a935704466232c05b1a3ae6db414f9bb124f795c8fb78d9e410e8cdedb3e98f",
+      "sha256": "3a935704466232c05b1a3ae6db414f9bb124f795c8fb78d9e410e8cdedb3e98f"
+    },
+    "N125_S2/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112345,
+      "task_id": 0,
+      "final_sha256": "014bc09f1f0a8169ec37972bc6f20f910dd40c7391ddded98b37696dcbef8961",
+      "sha256": "014bc09f1f0a8169ec37972bc6f20f910dd40c7391ddded98b37696dcbef8961"
+    },
+    "N125_S2/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112345,
+      "task_id": 1,
+      "final_sha256": "9d5d4f8f2b6d68855cd66c61252f74dae62521fd7fe787793c469d83b4746e05",
+      "sha256": "47bd1d27821fa453fc9923a83d338c4e2c86388dc58a2f9cd59ae95daa30eb6b"
+    },
+    "N125_S2/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112346,
+      "task_id": 2,
+      "final_sha256": "a1a2a3da651ff5d6d2b15ad1606086d3a35dc248b0a7ab3f0525c0c7cb8e1d66",
+      "sha256": "a1a2a3da651ff5d6d2b15ad1606086d3a35dc248b0a7ab3f0525c0c7cb8e1d66"
+    },
+    "N125_S2/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112346,
+      "task_id": 3,
+      "final_sha256": "f0239b427fe503c92501bc61850ab42c04b60be90a1b91245f2f50b7fb293fd3",
+      "sha256": "5e71273f5ce0b6d7eb041cc8c076bf8c1ab40eaf79ba38ae62aadc0194a18574"
+    },
+    "N125_S2/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112346,
+      "task_id": 4,
+      "final_sha256": "d2dde92d97b111f322cf261955e94d2d4702a3e87e24a69550e8057b83388a69",
+      "sha256": "c370f7fcf10140104d235fb8f1d57cd8a83bad59f9b1c11a8e31bff91bc14081"
+    },
+    "N125_S2/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112347,
+      "task_id": 5,
+      "final_sha256": "31f50ec0810dec2f5519bf37994286f53b97956cbe45c08d3633e1ca4e28727d",
+      "sha256": "31f50ec0810dec2f5519bf37994286f53b97956cbe45c08d3633e1ca4e28727d"
+    },
+    "N125_S2/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112348,
+      "task_id": 6,
+      "final_sha256": "cd402afacc0ac2ab5db0ffd30e569c72857cf9ad5f67c3204cefe1d10f324372",
+      "sha256": "cd402afacc0ac2ab5db0ffd30e569c72857cf9ad5f67c3204cefe1d10f324372"
+    },
+    "N125_S2/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112349,
+      "task_id": 7,
+      "final_sha256": "1f6c26494382b29b773fe33c44b7ba9da047a69b29cb8590fdd0508d84f6996a",
+      "sha256": "1f6c26494382b29b773fe33c44b7ba9da047a69b29cb8590fdd0508d84f6996a"
+    },
+    "N125_S2/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112350,
+      "task_id": 8,
+      "final_sha256": "a342df75d0a34993abaae18d770bcaaa57843a00ca8666a1eb3428c47f91253f",
+      "sha256": "a342df75d0a34993abaae18d770bcaaa57843a00ca8666a1eb3428c47f91253f"
+    },
+    "N125_S2/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112351,
+      "task_id": 9,
+      "final_sha256": "b8f9506d2ab6a68e4a8328c82dd7b1fe627dab332470f10e01fe214fe2f6f05c",
+      "sha256": "b8f9506d2ab6a68e4a8328c82dd7b1fe627dab332470f10e01fe214fe2f6f05c"
+    },
+    "N125_S2/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112352,
+      "task_id": 10,
+      "final_sha256": "e5955e323c39b9fa66dcdb4647cd0e2c008ba4c6e106b8111af6c5990988bdac",
+      "sha256": "e5955e323c39b9fa66dcdb4647cd0e2c008ba4c6e106b8111af6c5990988bdac"
+    },
+    "N125_S2/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112353,
+      "task_id": 11,
+      "final_sha256": "a13bbcd0550e03dc12f50ff782fe361cb4939579247bd5eca6511f73ac012a6b",
+      "sha256": "a13bbcd0550e03dc12f50ff782fe361cb4939579247bd5eca6511f73ac012a6b"
+    },
+    "N125_S2/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112354,
+      "task_id": 12,
+      "final_sha256": "a6089bd88239c4ae37b78d683ca6eb740d60036c891dcccba6ba6727ffa6cc35",
+      "sha256": "a6089bd88239c4ae37b78d683ca6eb740d60036c891dcccba6ba6727ffa6cc35"
+    },
+    "N125_S2/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112355,
+      "task_id": 13,
+      "final_sha256": "d8b773776c91a5db669eb6c399cfa2a333c15297db6d314f67d4616b94ebc47d",
+      "sha256": "d8b773776c91a5db669eb6c399cfa2a333c15297db6d314f67d4616b94ebc47d"
+    },
+    "N125_S2/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112356,
+      "task_id": 14,
+      "final_sha256": "5508e1aa8e12aee33a8b0ce254b8d41095e3cb307b0c0aa3aff4609785ff33c6",
+      "sha256": "5508e1aa8e12aee33a8b0ce254b8d41095e3cb307b0c0aa3aff4609785ff33c6"
+    },
+    "N125_S2/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112354,
+      "task_id": 15,
+      "final_sha256": "7416c7a0ba58489624ec9b0e3117a1d759f5a350f6ca5dd89d9599c6e4fcb77e",
+      "sha256": "7416c7a0ba58489624ec9b0e3117a1d759f5a350f6ca5dd89d9599c6e4fcb77e"
+    },
+    "N125_S2/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R1/runs/N125/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112356,
+      "task_id": 16,
+      "final_sha256": "16ea9abb88efa557173bff5cc7d97614efe6b9848347eff9292e31d9c87b8d1d",
+      "sha256": "16ea9abb88efa557173bff5cc7d97614efe6b9848347eff9292e31d9c87b8d1d"
+    },
+    "N125_S3/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212345,
+      "task_id": 0,
+      "final_sha256": "cc9a2be8bb6ee834894ec9125d5034307e858f3ac464cf128b67cfcf04cf6257",
+      "sha256": "cc9a2be8bb6ee834894ec9125d5034307e858f3ac464cf128b67cfcf04cf6257"
+    },
+    "N125_S3/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212345,
+      "task_id": 1,
+      "final_sha256": "5398ae09fdca7f3c71f973fd0b94cca86d3080e7e5d4e4d7fabcd8f68f57107a",
+      "sha256": "847d1b87908e99e0eda6a037265ba7ecea8130e4393b39918dd1b251f71395f8"
+    },
+    "N125_S3/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212346,
+      "task_id": 2,
+      "final_sha256": "fa892c42abedeeb9c319442fb8a6cc37ea419115f091f53618747a9cb48a5d0f",
+      "sha256": "fa892c42abedeeb9c319442fb8a6cc37ea419115f091f53618747a9cb48a5d0f"
+    },
+    "N125_S3/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212346,
+      "task_id": 3,
+      "final_sha256": "a27403a4618bf95edfd36d6e4af5df7cdde46c2c313952c0d5b2ceb4dca9f47b",
+      "sha256": "4c048f6734ae5cf5bc1a5d5de05b284d775573fd131cde91434bb8d00e9469d1"
+    },
+    "N125_S3/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212346,
+      "task_id": 4,
+      "final_sha256": "75a907eb25073ccfc5b3152a44405ca28da0e9d8ea72bc2e8bfc785a29373f98",
+      "sha256": "0a71fd5359ee3f7d06f5957d4f1a4cba81789110137da89b2931b1387a0ec9e1"
+    },
+    "N125_S3/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212347,
+      "task_id": 5,
+      "final_sha256": "69f769bdc0063d6d6d5daeef1011529fbefafdaf2c8284df891cc215007403db",
+      "sha256": "69f769bdc0063d6d6d5daeef1011529fbefafdaf2c8284df891cc215007403db"
+    },
+    "N125_S3/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212348,
+      "task_id": 6,
+      "final_sha256": "e0da967fbb8928d83ea8344ef3359db5e13b7e895a2393d5f28d17c6beb1bf53",
+      "sha256": "e0da967fbb8928d83ea8344ef3359db5e13b7e895a2393d5f28d17c6beb1bf53"
+    },
+    "N125_S3/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212349,
+      "task_id": 7,
+      "final_sha256": "96556b3b04ec7934a0f6e24ac222e85cfd2a9e437b4bc6999df7200fab01e762",
+      "sha256": "96556b3b04ec7934a0f6e24ac222e85cfd2a9e437b4bc6999df7200fab01e762"
+    },
+    "N125_S3/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212350,
+      "task_id": 8,
+      "final_sha256": "e3a77986b3470549510f5fc7c3bb8ed3611c49b3f9c3911c342af11528e0a5f3",
+      "sha256": "e3a77986b3470549510f5fc7c3bb8ed3611c49b3f9c3911c342af11528e0a5f3"
+    },
+    "N125_S3/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212351,
+      "task_id": 9,
+      "final_sha256": "bc327555263d610ea1b833b518bf31718f8ee502955c5b9b6a408c8a119e7f60",
+      "sha256": "bc327555263d610ea1b833b518bf31718f8ee502955c5b9b6a408c8a119e7f60"
+    },
+    "N125_S3/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212352,
+      "task_id": 10,
+      "final_sha256": "777683570a5e730718a55cf18bc936276acc29802e00dd32eaaecd0eab10b483",
+      "sha256": "777683570a5e730718a55cf18bc936276acc29802e00dd32eaaecd0eab10b483"
+    },
+    "N125_S3/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212353,
+      "task_id": 11,
+      "final_sha256": "ac9bb49db5dfd9b0a4481ecbef39e2838be257179bc5ab4562fce4e1b25efcbf",
+      "sha256": "ac9bb49db5dfd9b0a4481ecbef39e2838be257179bc5ab4562fce4e1b25efcbf"
+    },
+    "N125_S3/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212354,
+      "task_id": 12,
+      "final_sha256": "11f108c25706efb9f6d865cd6ed6bc6e699a3751fd5f1bad92f5c363ed0c25cf",
+      "sha256": "11f108c25706efb9f6d865cd6ed6bc6e699a3751fd5f1bad92f5c363ed0c25cf"
+    },
+    "N125_S3/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212355,
+      "task_id": 13,
+      "final_sha256": "977b5ef176569faec70947b242a221ef94e0859acc59ebc4bed9e39c81cb23c2",
+      "sha256": "977b5ef176569faec70947b242a221ef94e0859acc59ebc4bed9e39c81cb23c2"
+    },
+    "N125_S3/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212356,
+      "task_id": 14,
+      "final_sha256": "2b9db1c4a06de8e2e66b08652744de98760a0c407055831ecfc0f02cdbd468ae",
+      "sha256": "2b9db1c4a06de8e2e66b08652744de98760a0c407055831ecfc0f02cdbd468ae"
+    },
+    "N125_S3/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212354,
+      "task_id": 15,
+      "final_sha256": "251de94f6e4facc432773358c99e86feaafe44167beae26948d3fc9cc07573c4",
+      "sha256": "251de94f6e4facc432773358c99e86feaafe44167beae26948d3fc9cc07573c4"
+    },
+    "N125_S3/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S3_R1/runs/N125/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212356,
+      "task_id": 16,
+      "final_sha256": "8b26035bc422aa546b2babdee594e6496532f438dfc6e08568645b30fab3894e",
+      "sha256": "8b26035bc422aa546b2babdee594e6496532f438dfc6e08568645b30fab3894e"
+    },
+    "N127_S1/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12345,
+      "task_id": 0,
+      "final_sha256": "df28876528e1407e8cdf47ea57677e4886398d74808938e5314b546cd2f492b9",
+      "sha256": "df28876528e1407e8cdf47ea57677e4886398d74808938e5314b546cd2f492b9"
+    },
+    "N127_S1/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12345,
+      "task_id": 1,
+      "final_sha256": "cfdbf496c5801f37513962e8bf9c522a67f3423864a3d24e1c53d5a4f204acb1",
+      "sha256": "4d6a052689f74a4d7ab4bf5cace3493e3a0d01baea03b625e2913b4c9f8c01af"
+    },
+    "N127_S1/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12346,
+      "task_id": 2,
+      "final_sha256": "4155d02e6fdf4f44b76e524eb9c80307110e1df67d952237159b9a504a8c6ab2",
+      "sha256": "4155d02e6fdf4f44b76e524eb9c80307110e1df67d952237159b9a504a8c6ab2"
+    },
+    "N127_S1/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12346,
+      "task_id": 3,
+      "final_sha256": "5958e174a744c2e944a96bf961d221d5ca44376c215a7d2a7e9bb4332bf95592",
+      "sha256": "91723f4f810916cd0ebec8b8f93d796e36c9abc8823348f66c424bf8a8e71be8"
+    },
+    "N127_S1/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 12346,
+      "task_id": 4,
+      "final_sha256": "b462af9b11b3f4690443e7b3f174f94eecc0fc1d4c8ead1a1ce21db7d06e3695",
+      "sha256": "ff1b1dfa7ac49b85610affcba14c293f6e19b21109818ed679f06a36ad40c4ad"
+    },
+    "N127_S1/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12347,
+      "task_id": 5,
+      "final_sha256": "0ff31bb95013e94fb9eb73dec4ebe44d336dc272c3af032f577ea1da616b3ba0",
+      "sha256": "0ff31bb95013e94fb9eb73dec4ebe44d336dc272c3af032f577ea1da616b3ba0"
+    },
+    "N127_S1/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12348,
+      "task_id": 6,
+      "final_sha256": "ed1d1b3558a2ff9db28ae5ae2225b6b557e0aed909015b4306d4437d3c1cdf40",
+      "sha256": "ed1d1b3558a2ff9db28ae5ae2225b6b557e0aed909015b4306d4437d3c1cdf40"
+    },
+    "N127_S1/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12349,
+      "task_id": 7,
+      "final_sha256": "48f2ba91a4b25c440a6a7ac9b0dc31dd9b32b48a321d00ac2752867278cf5000",
+      "sha256": "48f2ba91a4b25c440a6a7ac9b0dc31dd9b32b48a321d00ac2752867278cf5000"
+    },
+    "N127_S1/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12350,
+      "task_id": 8,
+      "final_sha256": "1db432e20a6899b29e147ace7113603f20915d594d64f6f5fcaf9beef21f801a",
+      "sha256": "1db432e20a6899b29e147ace7113603f20915d594d64f6f5fcaf9beef21f801a"
+    },
+    "N127_S1/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12351,
+      "task_id": 9,
+      "final_sha256": "dbd7e43b709026d195e84af9413db0a8cf66616511a02fe3bf79c738e36a93c0",
+      "sha256": "dbd7e43b709026d195e84af9413db0a8cf66616511a02fe3bf79c738e36a93c0"
+    },
+    "N127_S1/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12352,
+      "task_id": 10,
+      "final_sha256": "6706ee05847158bf390bff374bbb24d1c440f1ff96fe6578fb73e93a714b8d20",
+      "sha256": "6706ee05847158bf390bff374bbb24d1c440f1ff96fe6578fb73e93a714b8d20"
+    },
+    "N127_S1/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12353,
+      "task_id": 11,
+      "final_sha256": "77adfb6387864e1dcc50979023b16bb181bce37073809f0e7199bd041ef366df",
+      "sha256": "77adfb6387864e1dcc50979023b16bb181bce37073809f0e7199bd041ef366df"
+    },
+    "N127_S1/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12354,
+      "task_id": 12,
+      "final_sha256": "617991246f95e1144d0ff87441d06c232b2dcde9655c3f0357f5fdba3f235667",
+      "sha256": "617991246f95e1144d0ff87441d06c232b2dcde9655c3f0357f5fdba3f235667"
+    },
+    "N127_S1/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12355,
+      "task_id": 13,
+      "final_sha256": "5c04f3b23d8687dc1e8953a9ccb36e10b14b7b69f6d973d8c86ae7bdcef2641a",
+      "sha256": "5c04f3b23d8687dc1e8953a9ccb36e10b14b7b69f6d973d8c86ae7bdcef2641a"
+    },
+    "N127_S1/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12356,
+      "task_id": 14,
+      "final_sha256": "ba26f96afa5aa5e314c398a413be22d09aff53d26a46fd396bfbcb28badfba7e",
+      "sha256": "ba26f96afa5aa5e314c398a413be22d09aff53d26a46fd396bfbcb28badfba7e"
+    },
+    "N127_S1/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12354,
+      "task_id": 15,
+      "final_sha256": "c40d04ea0fee403bb8907b617f2b31d5e22aa347cf0cfae4620a233b820d2a35",
+      "sha256": "c40d04ea0fee403bb8907b617f2b31d5e22aa347cf0cfae4620a233b820d2a35"
+    },
+    "N127_S1/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S1_R1/runs/N127/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 12356,
+      "task_id": 16,
+      "final_sha256": "14ab41c55e8a472b9291144fb20b93429b894b9e517bbe1371c0e947a579524a",
+      "sha256": "14ab41c55e8a472b9291144fb20b93429b894b9e517bbe1371c0e947a579524a"
+    },
+    "N127_S2/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112345,
+      "task_id": 0,
+      "final_sha256": "90a3fd221ed18ebe02bc9a250f15aba8dd55debc4f8866abdbcae066ef21058c",
+      "sha256": "90a3fd221ed18ebe02bc9a250f15aba8dd55debc4f8866abdbcae066ef21058c"
+    },
+    "N127_S2/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112345,
+      "task_id": 1,
+      "final_sha256": "735230320bef423a3232c5c1b862be4fcd0ea58a724a4073417c140b7632feac",
+      "sha256": "888ec062e9bd13d787a436a60e2aee684c01845542632612e713eb2f083a524f"
+    },
+    "N127_S2/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112346,
+      "task_id": 2,
+      "final_sha256": "c11a2e88031adc5ceb5b19c89a69e6c8f56fd1fd73b7fa414900633df5b53274",
+      "sha256": "c11a2e88031adc5ceb5b19c89a69e6c8f56fd1fd73b7fa414900633df5b53274"
+    },
+    "N127_S2/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112346,
+      "task_id": 3,
+      "final_sha256": "8fbe82bbbfffdce2dfd9eb513eb15ac3c670c25a6cf99e79d46acba4f96a70da",
+      "sha256": "72ebe00ba114f8df522151ad94a985adf0ea2afdd8609e99b5a7628a532a580e"
+    },
+    "N127_S2/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 112346,
+      "task_id": 4,
+      "final_sha256": "2543d3fbf69b9450037ec6f0bb6ea50a17af9fb6e01d799e2828bcf867b53001",
+      "sha256": "8b0227fd36828db5a71891cfac3fd7a952be086c80a2cbb79bd39715b9942d61"
+    },
+    "N127_S2/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112347,
+      "task_id": 5,
+      "final_sha256": "eb524cf6e282bd51bd3535623266bbf0a234d8e07034dd31da0c920911130b29",
+      "sha256": "eb524cf6e282bd51bd3535623266bbf0a234d8e07034dd31da0c920911130b29"
+    },
+    "N127_S2/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112348,
+      "task_id": 6,
+      "final_sha256": "62e58e11be240bfee095f59af57c4cfee16ab5a30ee7aa2f4fc868c584d357ff",
+      "sha256": "62e58e11be240bfee095f59af57c4cfee16ab5a30ee7aa2f4fc868c584d357ff"
+    },
+    "N127_S2/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112349,
+      "task_id": 7,
+      "final_sha256": "82fbc8e01522c223cbe72cb928c61decfd5090bea9f7ab60a0d43273efd4c213",
+      "sha256": "82fbc8e01522c223cbe72cb928c61decfd5090bea9f7ab60a0d43273efd4c213"
+    },
+    "N127_S2/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112350,
+      "task_id": 8,
+      "final_sha256": "ba058d9ddb700258204e38a805ac355ae3c32e8da903d150ad95b5add26ad132",
+      "sha256": "ba058d9ddb700258204e38a805ac355ae3c32e8da903d150ad95b5add26ad132"
+    },
+    "N127_S2/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112351,
+      "task_id": 9,
+      "final_sha256": "0e52bf759ccb2065f066e15f508c3210d7c6bd2ec2b9baee1596e23ffdb46788",
+      "sha256": "0e52bf759ccb2065f066e15f508c3210d7c6bd2ec2b9baee1596e23ffdb46788"
+    },
+    "N127_S2/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112352,
+      "task_id": 10,
+      "final_sha256": "03a0b9e68aad6e3ae625d72fb028b5aab80be90a6ab779fe73756a75df01920d",
+      "sha256": "03a0b9e68aad6e3ae625d72fb028b5aab80be90a6ab779fe73756a75df01920d"
+    },
+    "N127_S2/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112353,
+      "task_id": 11,
+      "final_sha256": "36c1c6e97a2229808967859b5fb87aea8aa2db29ee3f4a7d72f420c27ad9c4bb",
+      "sha256": "36c1c6e97a2229808967859b5fb87aea8aa2db29ee3f4a7d72f420c27ad9c4bb"
+    },
+    "N127_S2/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112354,
+      "task_id": 12,
+      "final_sha256": "c8293145caf74aa3ad0d369f2689395b3625a852726b508274aab9d747c782c8",
+      "sha256": "c8293145caf74aa3ad0d369f2689395b3625a852726b508274aab9d747c782c8"
+    },
+    "N127_S2/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112355,
+      "task_id": 13,
+      "final_sha256": "233d5ef2b1b5f2b3133e05b301fa67f4415024b1a13c136de58ccda8418e07c9",
+      "sha256": "233d5ef2b1b5f2b3133e05b301fa67f4415024b1a13c136de58ccda8418e07c9"
+    },
+    "N127_S2/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112356,
+      "task_id": 14,
+      "final_sha256": "87ae953b326b02cd948f932351266ffe36d0fdfd3e0f9b6140a0bf32c2e82af8",
+      "sha256": "87ae953b326b02cd948f932351266ffe36d0fdfd3e0f9b6140a0bf32c2e82af8"
+    },
+    "N127_S2/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112354,
+      "task_id": 15,
+      "final_sha256": "b7cb8cf85a6de23fbe434ccf10c1656a7056fc3cc68e6ab52cbe35ab20830aa9",
+      "sha256": "b7cb8cf85a6de23fbe434ccf10c1656a7056fc3cc68e6ab52cbe35ab20830aa9"
+    },
+    "N127_S2/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S2_R1/runs/N127/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 112356,
+      "task_id": 16,
+      "final_sha256": "f88ef8a62529b287c1a3c11e0bfb41a2ef7677b894e20360b927885870bfb323",
+      "sha256": "f88ef8a62529b287c1a3c11e0bfb41a2ef7677b894e20360b927885870bfb323"
+    },
+    "N127_S3/PINN_01": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_01/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212345,
+      "task_id": 0,
+      "final_sha256": "b1a7185df0c37563bea48ef6ef709d43ec79a9e5aa7a8ba85e5e7701f924e9bf",
+      "sha256": "b1a7185df0c37563bea48ef6ef709d43ec79a9e5aa7a8ba85e5e7701f924e9bf"
+    },
+    "N127_S3/PINN_02": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_02/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212345,
+      "task_id": 1,
+      "final_sha256": "5e61b5b744cb1d2e3e85dbe0cc2e232e584f9e765d7390d920c7a57b702aa00a",
+      "sha256": "72694725fef172a1269d0be083c8eb96487ae6a86b7edb8ea3779d941827bc41"
+    },
+    "N127_S3/PINN_03": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_03/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212346,
+      "task_id": 2,
+      "final_sha256": "71c44359070d9144bf5c82c964be66fdee5cee93cd485b48abcdd5982814a0df",
+      "sha256": "71c44359070d9144bf5c82c964be66fdee5cee93cd485b48abcdd5982814a0df"
+    },
+    "N127_S3/PINN_04": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_04/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212346,
+      "task_id": 3,
+      "final_sha256": "a3f71e835949e15bf1d5c569f07dc94d2cb946bd780fe8cd77c15cb7199f2f66",
+      "sha256": "69fbe481bec3d14730900222e910d2efbaf9fc0a9629e804616c7a054610310c"
+    },
+    "N127_S3/PINN_05": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_05/best_joint_checkpoint.pt",
+      "policy": "BEST_JOINT",
+      "seed": 212346,
+      "task_id": 4,
+      "final_sha256": "9e615cf0e34f7aa48ff57617871a37c48e0bef81d4d7a254e1570b600473a200",
+      "sha256": "b3b37ca7e877082e6c941040f6899da811a0608b274384e074e99109f13e5662"
+    },
+    "N127_S3/PINN_06": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_06/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212347,
+      "task_id": 5,
+      "final_sha256": "4123e47a161903aac5adfddf462d2a76652b997cc2a2fdb12a0e0c2ba72807e7",
+      "sha256": "4123e47a161903aac5adfddf462d2a76652b997cc2a2fdb12a0e0c2ba72807e7"
+    },
+    "N127_S3/PINN_07": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_07/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212348,
+      "task_id": 6,
+      "final_sha256": "bb14ed7cbac5682c1d580193bf52aea9d14b0611ae8f6a56c1309570f9975f4c",
+      "sha256": "bb14ed7cbac5682c1d580193bf52aea9d14b0611ae8f6a56c1309570f9975f4c"
+    },
+    "N127_S3/PINN_08": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_08/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212349,
+      "task_id": 7,
+      "final_sha256": "07d620374800328563b0cbb426159f8d0e012d92a3c39e3ca038fb73ebe7b6ae",
+      "sha256": "07d620374800328563b0cbb426159f8d0e012d92a3c39e3ca038fb73ebe7b6ae"
+    },
+    "N127_S3/PINN_09": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_09/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212350,
+      "task_id": 8,
+      "final_sha256": "0f7ed7013f631c57f7fdefe7e54554b21e12c7a1e73425a82c0a6e0cb4212bf8",
+      "sha256": "0f7ed7013f631c57f7fdefe7e54554b21e12c7a1e73425a82c0a6e0cb4212bf8"
+    },
+    "N127_S3/PINN_10": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_10/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212351,
+      "task_id": 9,
+      "final_sha256": "d9c65e882a57521f024026647459495540395d590122ec64f023b0ed162311a6",
+      "sha256": "d9c65e882a57521f024026647459495540395d590122ec64f023b0ed162311a6"
+    },
+    "N127_S3/PINN_11": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_11/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212352,
+      "task_id": 10,
+      "final_sha256": "b937a7f245e36ae75e633599da2be2356badd81f2b4c8c84182323f112394b09",
+      "sha256": "b937a7f245e36ae75e633599da2be2356badd81f2b4c8c84182323f112394b09"
+    },
+    "N127_S3/PINN_12": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_12/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212353,
+      "task_id": 11,
+      "final_sha256": "81d6c10b59ed769ccdda194b64be182e217fc6ad74061e1496c20df12c9afd94",
+      "sha256": "81d6c10b59ed769ccdda194b64be182e217fc6ad74061e1496c20df12c9afd94"
+    },
+    "N127_S3/PINN_13": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_13/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212354,
+      "task_id": 12,
+      "final_sha256": "e33317ae1b392b391c1920119a34b629759239ac894fdd902f84a91d01fc3f6b",
+      "sha256": "e33317ae1b392b391c1920119a34b629759239ac894fdd902f84a91d01fc3f6b"
+    },
+    "N127_S3/PINN_14": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_14/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212355,
+      "task_id": 13,
+      "final_sha256": "0db87feb5f475e7a7baf54f2f8acdf6f9d244a1cd4c31976df6ccb1568c9c6ae",
+      "sha256": "0db87feb5f475e7a7baf54f2f8acdf6f9d244a1cd4c31976df6ccb1568c9c6ae"
+    },
+    "N127_S3/PINN_15": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_15/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212356,
+      "task_id": 14,
+      "final_sha256": "d05d21e72d4dbc27d9810e224b2722b60225776b04656a34d6921ba09572ba0c",
+      "sha256": "d05d21e72d4dbc27d9810e224b2722b60225776b04656a34d6921ba09572ba0c"
+    },
+    "N127_S3/PINN_16": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_16/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212354,
+      "task_id": 15,
+      "final_sha256": "630b888a972eadfb40560ae3028d5972e39c9045cf2f9d0e80794d4fb5bec779",
+      "sha256": "630b888a972eadfb40560ae3028d5972e39c9045cf2f9d0e80794d4fb5bec779"
+    },
+    "N127_S3/PINN_17": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N127_S3_R1/runs/N127/PINN_17/final_checkpoint.pt",
+      "policy": "FINAL",
+      "seed": 212356,
+      "task_id": 16,
+      "final_sha256": "3e1f530f8bd6578f8909c4e7a67451086536b5591d3ab07843afe11d359540f1",
+      "sha256": "3e1f530f8bd6578f8909c4e7a67451086536b5591d3ab07843afe11d359540f1"
+    }
+  },
+  "selected_repeat_weights_equal": true,
+  "reproducibility_check_count": 153,
+  "thresholds_point_pct": {
+    "cr": 5,
+    "ci": 5,
+    "modal": 7
+  },
+  "thresholds_mean_pct": {
+    "cr": 2,
+    "ci": 2,
+    "modal": 5
+  },
+  "min_joint_accepted_n": 1980,
+  "routing": "frozen K3+5; no TEST-aware selection of seed/checkpoints",
+  "statistical_limitation": "router corrections previously selected with REF2000; in-sample router ablation, not external validation"
+}

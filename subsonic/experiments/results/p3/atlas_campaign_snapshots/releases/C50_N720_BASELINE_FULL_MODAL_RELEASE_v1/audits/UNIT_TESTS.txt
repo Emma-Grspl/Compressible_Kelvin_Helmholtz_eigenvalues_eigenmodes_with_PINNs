@@ -1,0 +1,31 @@
+test_bad_hash_coordinates_missing_npz_and_failed_label (test_adapter_v2.AdapterTests.test_bad_hash_coordinates_missing_npz_and_failed_label) ... ok
+test_duplicate_id_never_arbitrarily_selected (test_adapter_v2.AdapterTests.test_duplicate_id_never_arbitrarily_selected) ... ok
+test_explicit_hash_bound_acceptance_keeps_original_status (test_adapter_v2.AdapterTests.test_explicit_hash_bound_acceptance_keeps_original_status) ... ok
+test_five_producer_serialized_fixtures_preserve_status_arrays_and_originals (test_adapter_v2.AdapterTests.test_five_producer_serialized_fixtures_preserve_status_arrays_and_originals) ... ok
+test_partial_or_pilot_bundle_cannot_be_accepted (test_adapter_v2.AdapterTests.test_partial_or_pilot_bundle_cannot_be_accepted) ... ok
+test_spectral_review_never_promoted (test_adapter_v2.AdapterTests.test_spectral_review_never_promoted) ... ok
+test_only_four_training_hyperparameters_changed (test_adapter_v2.VersionAndLineageTests.test_only_four_training_hyperparameters_changed) ... ok
+test_receipt_lineage_and_mutation_guards_without_tensor_loading (test_adapter_v2.VersionAndLineageTests.test_receipt_lineage_and_mutation_guards_without_tensor_loading) ... ok
+test_transitive_training_graph_has_no_sealed_adapter_imports (test_adapter_v2.VersionAndLineageTests.test_transitive_training_graph_has_no_sealed_adapter_imports) ... ok
+test_all_source_symbols_byte_identical (test_guards.GuardTests.test_all_source_symbols_byte_identical) ... ok
+test_atomic_report_no_overwrite (test_guards.GuardTests.test_atomic_report_no_overwrite) ... ok
+test_coordinate_mutation_refused (test_guards.GuardTests.test_coordinate_mutation_refused) ... ok
+test_existing_result_refused_without_changes (test_guards.GuardTests.test_existing_result_refused_without_changes) ... ok
+test_geometry_all_fifty_and_n3 (test_guards.GuardTests.test_geometry_all_fifty_and_n3) ... ok
+test_label_acceptance_and_adversarial_failures (test_guards.GuardTests.test_label_acceptance_and_adversarial_failures) ... ok
+test_modal_metrics_phase_invariance_and_errors (test_guards.GuardTests.test_modal_metrics_phase_invariance_and_errors) ... /Users/emma.grospellier/Downloads/KH_C50_N340_CODEX/C50_N720_BASELINE_v2/source/runtime/metrics.py:6: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  return np.trapz(values, x)
+ok
+test_no_sealed_reader_in_training_import_graph (test_guards.GuardTests.test_no_sealed_reader_in_training_import_graph) ... ok
+test_no_train_stage_when_preflight_blocked (test_guards.GuardTests.test_no_train_stage_when_preflight_blocked) ... ok
+test_only_guarded_campaign_checkpoint_load (test_guards.GuardTests.test_only_guarded_campaign_checkpoint_load) ... ok
+test_path_traversal_absolute_and_symlink_escape (test_guards.GuardTests.test_path_traversal_absolute_and_symlink_escape) ... ok
+test_route_area_then_center_then_id (test_guards.GuardTests.test_route_area_then_center_then_id) ... ok
+test_v2_n3_budgets_are_explicit_decisions (test_guards.GuardTests.test_v2_n3_budgets_are_explicit_decisions) ... ok
+test_physics_gradient_reaches_ci_three_families (test_tensor_contracts.TensorContracts.test_physics_gradient_reaches_ci_three_families) ... skipped 'PyTorch unavailable: forward/autograd unverified locally'
+test_shapes_and_roundtrip_all_fifty (test_tensor_contracts.TensorContracts.test_shapes_and_roundtrip_all_fifty) ... skipped 'PyTorch unavailable: forward/autograd unverified locally'
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.641s
+
+OK (skipped=2)

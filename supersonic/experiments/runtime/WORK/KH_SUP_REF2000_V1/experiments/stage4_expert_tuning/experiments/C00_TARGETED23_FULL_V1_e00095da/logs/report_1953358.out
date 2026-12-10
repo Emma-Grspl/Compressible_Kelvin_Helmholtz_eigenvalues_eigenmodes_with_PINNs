@@ -1,0 +1,17 @@
+=== C00 FULL: train fit comparison ===
+       arm  train_n  train_mae_cr_pct  train_mae_ci_pct  train_max_pct  train_n_gt5  historical15_n  historical15_mae_cr_pct  historical15_mae_ci_pct  historical15_max_pct  historical15_n_gt5  modal_loss_mach_mean_train
+    BASE15       15           0.10627           0.43415        1.60521            0              15                  0.10627                  0.43415               1.60521                   0                     0.01153
+TARGETED23       23           1.13867           2.75971       12.56521            4              15                  0.60855                  1.26058               3.65404                   0                     0.03023
+=== Original frozen C00 ===
+{
+  "historical15": {
+    "n": 15,
+    "mae_cr_pct": 0.1062724643768252,
+    "mae_ci_pct": 0.4341549216609476,
+    "max_pct": 1.6052074955915054,
+    "n_gt5": 0
+  }
+}
+BASE15 by origin: {"HISTORICAL_N99": {"n": 15, "mae_cr_pct": 0.10627246437683896, "mae_ci_pct": 0.4341549216608961, "max_pct": 1.6052074955915054, "n_gt5": 0}}
+TARGETED23 by origin: {"HISTORICAL_N99": {"n": 15, "mae_cr_pct": 0.6085507624475217, "mae_ci_pct": 1.2605758474669657, "max_pct": 3.6540439744566213, "n_gt5": 0}, "NEW_QUALIFIED_V2": {"n": 8, "mae_cr_pct": 2.132631106983068, "mae_ci_pct": 5.570594632998361, "max_pct": 12.565207867716438, "n_gt5": 4}}
+C00_FULL_FIT_REPORT=PASS; no REF2000 TEST evaluation

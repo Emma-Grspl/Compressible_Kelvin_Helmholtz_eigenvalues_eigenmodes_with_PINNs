@@ -1,0 +1,46 @@
+{
+  "asset_id": "T02",
+  "exports": {
+    "caption": {
+      "path": "09_ARTICLE_ASSETS/TABLES/T02/T02_CAPTION.md",
+      "sha256": "7dea54b856afa606e5a392417d0bd07d453e03a8d96a7130189b0cb0c9567c05"
+    },
+    "csv": {
+      "path": "09_ARTICLE_ASSETS/TABLES/T02/T02.csv",
+      "sha256": "45337acd21726dfc638c054cb65b7523cebaef01b6e2c927f75abdbd5f67da32"
+    },
+    "latex": {
+      "path": "09_ARTICLE_ASSETS/TABLES/T02/T02.tex",
+      "sha256": "d847426ce2e42717c3df544969d55f1d15c3bff823de64915439c4a910d10fdc"
+    }
+  },
+  "generator": "09_ARTICLE_ASSETS/GENERATION_SCRIPTS/generate_section3_assets.py",
+  "limits": [
+    "The three atlases are not independent population samples.",
+    "REFERENCE was selected during development."
+  ],
+  "rows": 4,
+  "sources": [
+    {
+      "path": "04_RESULTS/SUMMARY.json",
+      "sha256": "013713fdf291d4ba91f6225df31a047d19b3f8b833a5f39c962fd5f60762dfcc"
+    },
+    {
+      "path": "04_RESULTS/REFERENCE/POINTWISE_FIX1_2000.csv",
+      "sha256": "25a7b5fb566e2d3132cf62d287da76d39011f4582de90f0b6a5bc804a306c5a0"
+    },
+    {
+      "path": "04_RESULTS/SEED_2345/POINTWISE_FIX1_2000.csv",
+      "sha256": "82388931f21c2a02178825e078c98b1f14e8fd6fe0fb0c11627fae3af732f5d4"
+    },
+    {
+      "path": "04_RESULTS/SEED_3456/POINTWISE_FIX1_2000.csv",
+      "sha256": "8aa5033a7dad54328f13403510ccb2ca8082de43b3a62a30a5a664e04ea767f0"
+    }
+  ],
+  "status": "PRODUCED_REQUIRES_EDITORIAL_REVIEW",
+  "validation": {
+    "booktabs": true,
+    "caption_separate": true
+  }
+}

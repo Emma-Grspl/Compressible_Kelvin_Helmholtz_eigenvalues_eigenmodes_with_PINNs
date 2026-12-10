@@ -1,0 +1,733 @@
+{
+  "additional_root_search": false,
+  "method_summary": {
+    "PINN_SEEDED_SHOOTING": {
+      "joint_mean_pct": 80.0,
+      "joint_sample_std_pp": 0.0,
+      "joint_values_pct": [
+        80.0,
+        80.0,
+        80.0
+      ]
+    },
+    "RANDOM_SHOOTING": {
+      "joint_mean_pct": 80.0,
+      "joint_sample_std_pp": 0.0,
+      "joint_values_pct": [
+        80.0,
+        80.0,
+        80.0
+      ]
+    }
+  },
+  "n": 30,
+  "per_parent": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/MODAL_RESULTS_FIX1_V1/pilot/SUMMARY_PER_PINN.csv",
+    "sha256": "8b5f420f38ff4b1c7afdbc9f2a46ab9f0f82f2ceeb1bfca17fea5fea32898cc1"
+  },
+  "phase": "pilot",
+  "pointwise": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/MODAL_RESULTS_FIX1_V1/pilot/ALL_POINTWISE.csv",
+    "sha256": "7b934bfb01aec7bf3c46539b83aaaf2c20c6f62d7a9f7ae92a748c9cc7671945"
+  },
+  "root_values_modified": false,
+  "summaries": {
+    "PINN_SEEDED_REFERENCE": {
+      "categories": {
+        "RECONSTRUCTION_NOT_CERTIFIED": 1,
+        "S5_1_S8_1": 4
+      },
+      "joint_confirmed": 4,
+      "joint_confirmed_pct": 80.0,
+      "joint_upper_bound_pct": 100.0,
+      "modal_cpu_models": {
+        "Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz": 5
+      },
+      "modal_metrics": {
+        "dp_overlap": {
+          "max": 1.0,
+          "mean": 0.9999999999999982,
+          "median": 0.9999999999999999,
+          "min": 0.9999999999999927,
+          "n": 4,
+          "p95": 1.0
+        },
+        "p_overlap": {
+          "max": 1.0,
+          "mean": 0.9999999999999998,
+          "median": 0.9999999999999998,
+          "min": 0.9999999999999997,
+          "n": 4,
+          "p95": 1.0
+        },
+        "p_rel_l2": {
+          "max": 3.0307587605741014e-08,
+          "mean": 7.956782014634494e-09,
+          "median": 6.088627467041046e-10,
+          "min": 3.0181495938875513e-10,
+          "n": 4,
+          "p95": 2.5865612904948044e-08
+        }
+      },
+      "n": 5,
+      "n_modal_evaluated": 4,
+      "n_modal_uncertified": 1,
+      "n_no_root": 0,
+      "s5_pass": 5,
+      "s5_pct": 100.0,
+      "s8_confirmed": 4,
+      "s8_confirmed_pct": 80.0,
+      "timing": {
+        "all_attempts": {
+          "modal_seconds": {
+            "max": 0.46047377260401845,
+            "mean": 0.3869989656843245,
+            "median": 0.4381776568479836,
+            "min": 0.16351600969210267,
+            "n": 5,
+            "p95": 0.4578696820884943
+          },
+          "n_objective_calls": {
+            "max": 43.0,
+            "mean": 25.4,
+            "median": 21.0,
+            "min": 16.0,
+            "n": 5,
+            "p95": 39.599999999999994
+          },
+          "spectral_pipeline_seconds": {
+            "max": 1.753855595830828,
+            "mean": 0.9366349930875003,
+            "median": 0.834037993568927,
+            "min": 0.5067886151373386,
+            "n": 5,
+            "p95": 1.5733232978731393
+          },
+          "total_pipeline_seconds": {
+            "max": 1.9173716055229306,
+            "mean": 1.3236339587718249,
+            "median": 1.2765681752935052,
+            "min": 0.9449662719853222,
+            "n": 5,
+            "p95": 1.7901955471374094
+          }
+        },
+        "joint_successful": {
+          "modal_seconds": {
+            "max": 0.46047377260401845,
+            "mean": 0.44286970468237996,
+            "median": 0.44281548843719065,
+            "min": 0.4253740692511201,
+            "n": 4,
+            "p95": 0.4585207047173753
+          },
+          "n_objective_calls": {
+            "max": 26.0,
+            "mean": 21.0,
+            "median": 21.0,
+            "min": 16.0,
+            "n": 4,
+            "p95": 25.25
+          },
+          "spectral_pipeline_seconds": {
+            "max": 0.8511941060423851,
+            "mean": 0.7323298424016684,
+            "median": 0.785668324213475,
+            "min": 0.5067886151373386,
+            "n": 4,
+            "p95": 0.8486206891713663
+          },
+          "total_pipeline_seconds": {
+            "max": 1.2814913135953248,
+            "mean": 1.1751995470840484,
+            "median": 1.2371703013777733,
+            "min": 0.9449662719853222,
+            "n": 4,
+            "p95": 1.2807528428500519
+          }
+        }
+      }
+    },
+    "PINN_SEEDED_SEED_2345": {
+      "categories": {
+        "RECONSTRUCTION_NOT_CERTIFIED": 1,
+        "S5_1_S8_1": 4
+      },
+      "joint_confirmed": 4,
+      "joint_confirmed_pct": 80.0,
+      "joint_upper_bound_pct": 100.0,
+      "modal_cpu_models": {
+        "Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz": 5
+      },
+      "modal_metrics": {
+        "dp_overlap": {
+          "max": 1.0000000000000002,
+          "mean": 0.9999999999999984,
+          "median": 0.9999999999999998,
+          "min": 0.9999999999999938,
+          "n": 4,
+          "p95": 1.0000000000000002
+        },
+        "p_overlap": {
+          "max": 1.0000000000000004,
+          "mean": 1.0000000000000002,
+          "median": 1.0,
+          "min": 0.9999999999999997,
+          "n": 4,
+          "p95": 1.0000000000000004
+        },
+        "p_rel_l2": {
+          "max": 2.836774569345527e-08,
+          "mean": 9.569610118662171e-09,
+          "median": 4.852187032126084e-09,
+          "min": 2.063207169412453e-10,
+          "n": 4,
+          "p95": 2.5516743862681435e-08
+        }
+      },
+      "n": 5,
+      "n_modal_evaluated": 4,
+      "n_modal_uncertified": 1,
+      "n_no_root": 0,
+      "s5_pass": 5,
+      "s5_pct": 100.0,
+      "s8_confirmed": 4,
+      "s8_confirmed_pct": 80.0,
+      "timing": {
+        "all_attempts": {
+          "modal_seconds": {
+            "max": 0.4591403459198773,
+            "mean": 0.40916529651731254,
+            "median": 0.4445131872780621,
+            "min": 0.2620812370441854,
+            "n": 5,
+            "p95": 0.4572437717579305
+          },
+          "n_objective_calls": {
+            "max": 43.0,
+            "mean": 26.4,
+            "median": 21.0,
+            "min": 21.0,
+            "n": 5,
+            "p95": 39.599999999999994
+          },
+          "spectral_pipeline_seconds": {
+            "max": 1.7919080634601414,
+            "mean": 0.9845502714626491,
+            "median": 0.7490877187810838,
+            "min": 0.6648506242781878,
+            "n": 5,
+            "p95": 1.6317783698439596
+          },
+          "total_pipeline_seconds": {
+            "max": 2.053989300504327,
+            "mean": 1.3937155679799615,
+            "median": 1.1987451938912272,
+            "min": 1.1093638115562499,
+            "n": 5,
+            "p95": 1.9332714286632835
+          }
+        },
+        "joint_successful": {
+          "modal_seconds": {
+            "max": 0.4591403459198773,
+            "mean": 0.4459363113855943,
+            "median": 0.44708533119410276,
+            "min": 0.4304342372342944,
+            "n": 4,
+            "p95": 0.4577179152984172
+          },
+          "n_objective_calls": {
+            "max": 26.0,
+            "mean": 22.25,
+            "median": 21.0,
+            "min": 21.0,
+            "n": 4,
+            "p95": 25.25
+          },
+          "spectral_pipeline_seconds": {
+            "max": 0.9912595953792334,
+            "mean": 0.782710823463276,
+            "median": 0.7373665370978415,
+            "min": 0.6648506242781878,
+            "n": 4,
+            "p95": 0.9549338138895108
+          },
+          "total_pipeline_seconds": {
+            "max": 1.4503999412991107,
+            "mean": 1.2286471348488703,
+            "median": 1.1774123932700604,
+            "min": 1.1093638115562499,
+            "n": 4,
+            "p95": 1.4126517291879281
+          }
+        }
+      }
+    },
+    "PINN_SEEDED_SEED_3456": {
+      "categories": {
+        "RECONSTRUCTION_NOT_CERTIFIED": 1,
+        "S5_1_S8_1": 4
+      },
+      "joint_confirmed": 4,
+      "joint_confirmed_pct": 80.0,
+      "joint_upper_bound_pct": 100.0,
+      "modal_cpu_models": {
+        "Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz": 5
+      },
+      "modal_metrics": {
+        "dp_overlap": {
+          "max": 1.0000000000000002,
+          "mean": 0.9999999999999991,
+          "median": 1.0,
+          "min": 0.9999999999999963,
+          "n": 4,
+          "p95": 1.0000000000000002
+        },
+        "p_overlap": {
+          "max": 1.0,
+          "mean": 0.9999999999999999,
+          "median": 1.0,
+          "min": 0.9999999999999997,
+          "n": 4,
+          "p95": 1.0
+        },
+        "p_rel_l2": {
+          "max": 2.2026795382157648e-08,
+          "mean": 6.444648440373686e-09,
+          "median": 1.7853798333624507e-09,
+          "min": 1.8103871261219382e-10,
+          "n": 4,
+          "p95": 1.913947110474599e-08
+        }
+      },
+      "n": 5,
+      "n_modal_evaluated": 4,
+      "n_modal_uncertified": 1,
+      "n_no_root": 0,
+      "s5_pass": 5,
+      "s5_pct": 100.0,
+      "s8_confirmed": 4,
+      "s8_confirmed_pct": 80.0,
+      "timing": {
+        "all_attempts": {
+          "modal_seconds": {
+            "max": 0.4589233170263469,
+            "mean": 0.4121241794899106,
+            "median": 0.4419433162547648,
+            "min": 0.2828970458358526,
+            "n": 5,
+            "p95": 0.45673612514510753
+          },
+          "n_objective_calls": {
+            "max": 36.0,
+            "mean": 27.0,
+            "median": 26.0,
+            "min": 21.0,
+            "n": 5,
+            "p95": 35.0
+          },
+          "spectral_pipeline_seconds": {
+            "max": 1.580871112179011,
+            "mean": 1.016135492362082,
+            "median": 0.9816871820949018,
+            "min": 0.7071113237179816,
+            "n": 5,
+            "p95": 1.4642991739325224
+          },
+          "total_pipeline_seconds": {
+            "max": 1.8637681580148637,
+            "mean": 1.4282596718519927,
+            "median": 1.426881281659007,
+            "min": 1.1490546399727464,
+            "n": 5,
+            "p95": 1.7769494343549013
+          }
+        },
+        "joint_successful": {
+          "modal_seconds": {
+            "max": 0.4589233170263469,
+            "mean": 0.4444309629034251,
+            "median": 0.4449653369374573,
+            "min": 0.4288698607124388,
+            "n": 4,
+            "p95": 0.45728292311541735
+          },
+          "n_objective_calls": {
+            "max": 31.0,
+            "mean": 24.75,
+            "median": 23.5,
+            "min": 21.0,
+            "n": 4,
+            "p95": 30.25
+          },
+          "spectral_pipeline_seconds": {
+            "max": 0.9980114209465683,
+            "mean": 0.8749515874078497,
+            "median": 0.8973418024834245,
+            "min": 0.7071113237179816,
+            "n": 4,
+            "p95": 0.9955627851188182
+          },
+          "total_pipeline_seconds": {
+            "max": 1.4296745397150517,
+            "mean": 1.3193825503112748,
+            "median": 1.3494005107786506,
+            "min": 1.1490546399727464,
+            "n": 4,
+            "p95": 1.429255551006645
+          }
+        }
+      }
+    },
+    "RANDOM_11939": {
+      "categories": {
+        "S5_0_S8_0": 1,
+        "S5_1_S8_1": 4
+      },
+      "joint_confirmed": 4,
+      "joint_confirmed_pct": 80.0,
+      "joint_upper_bound_pct": 80.0,
+      "modal_cpu_models": {
+        "Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz": 5
+      },
+      "modal_metrics": {
+        "dp_overlap": {
+          "max": 1.0000000000000002,
+          "mean": 0.9754466919915454,
+          "median": 1.0000000000000002,
+          "min": 0.8772334599577273,
+          "n": 5,
+          "p95": 1.0000000000000002
+        },
+        "p_overlap": {
+          "max": 1.0000000000000002,
+          "mean": 0.9628636714201354,
+          "median": 1.0,
+          "min": 0.8143183571006767,
+          "n": 5,
+          "p95": 1.0000000000000002
+        },
+        "p_rel_l2": {
+          "max": 0.5804184811744496,
+          "mean": 0.11608369740460363,
+          "median": 1.265228607098521e-09,
+          "min": 2.2811163906134593e-10,
+          "n": 5,
+          "p95": 0.464334785762587
+        }
+      },
+      "n": 5,
+      "n_modal_evaluated": 5,
+      "n_modal_uncertified": 0,
+      "n_no_root": 0,
+      "s5_pass": 4,
+      "s5_pct": 80.0,
+      "s8_confirmed": 4,
+      "s8_confirmed_pct": 80.0,
+      "timing": {
+        "all_attempts": {
+          "modal_seconds": {
+            "max": 0.7015669662505388,
+            "mean": 0.5092615220695734,
+            "median": 0.4638883196748793,
+            "min": 0.4466748498380184,
+            "n": 5,
+            "p95": 0.6558020361699164
+          },
+          "n_objective_calls": {
+            "max": 61.0,
+            "mean": 43.0,
+            "median": 41.0,
+            "min": 26.0,
+            "n": 5,
+            "p95": 58.0
+          },
+          "spectral_pipeline_seconds": {
+            "max": 2.642245094291866,
+            "mean": 1.5744562298990785,
+            "median": 1.3789675519801676,
+            "min": 0.8430820684880018,
+            "n": 5,
+            "p95": 2.4526835014112294
+          },
+          "total_pipeline_seconds": {
+            "max": 3.3438120605424047,
+            "mean": 2.083717751968652,
+            "median": 1.842855871655047,
+            "min": 1.3045172272250056,
+            "n": 5,
+            "p95": 3.1084855375811458
+          }
+        },
+        "joint_successful": {
+          "modal_seconds": {
+            "max": 0.47274231584742665,
+            "mean": 0.46118516102433205,
+            "median": 0.46266173920594156,
+            "min": 0.4466748498380184,
+            "n": 4,
+            "p95": 0.4714142164215446
+          },
+          "n_objective_calls": {
+            "max": 46.0,
+            "mean": 38.5,
+            "median": 41.0,
+            "min": 26.0,
+            "n": 4,
+            "p95": 45.25
+          },
+          "spectral_pipeline_seconds": {
+            "max": 1.6944371298886836,
+            "mean": 1.3075090138008818,
+            "median": 1.346258428413421,
+            "min": 0.8430820684880018,
+            "n": 4,
+            "p95": 1.6471166932024062
+          },
+          "total_pipeline_seconds": {
+            "max": 2.16717944573611,
+            "mean": 1.7686941748252138,
+            "median": 1.8015400131698698,
+            "min": 1.3045172272250056,
+            "n": 4,
+            "p95": 2.1185309096239506
+          }
+        }
+      }
+    },
+    "RANDOM_24471": {
+      "categories": {
+        "RECONSTRUCTION_NOT_CERTIFIED": 1,
+        "S5_1_S8_1": 4
+      },
+      "joint_confirmed": 4,
+      "joint_confirmed_pct": 80.0,
+      "joint_upper_bound_pct": 80.0,
+      "modal_cpu_models": {
+        "Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz": 5
+      },
+      "modal_metrics": {
+        "dp_overlap": {
+          "max": 1.0000000000000002,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 0.9999999999999998,
+          "n": 4,
+          "p95": 1.0000000000000002
+        },
+        "p_overlap": {
+          "max": 1.0000000000000002,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 0.9999999999999999,
+          "n": 4,
+          "p95": 1.0000000000000002
+        },
+        "p_rel_l2": {
+          "max": 8.815979184531332e-10,
+          "mean": 4.780338084782317e-10,
+          "median": 4.0211106360056277e-10,
+          "min": 2.2631518825866772e-10,
+          "n": 4,
+          "p95": 8.220226012652297e-10
+        }
+      },
+      "n": 5,
+      "n_modal_evaluated": 4,
+      "n_modal_uncertified": 1,
+      "n_no_root": 0,
+      "s5_pass": 4,
+      "s5_pct": 80.0,
+      "s8_confirmed": 4,
+      "s8_confirmed_pct": 80.0,
+      "timing": {
+        "all_attempts": {
+          "modal_seconds": {
+            "max": 0.5433236309327185,
+            "mean": 0.48302931524813175,
+            "median": 0.46915971813723445,
+            "min": 0.44545920426025987,
+            "n": 5,
+            "p95": 0.5341197617352009
+          },
+          "n_objective_calls": {
+            "max": 140.0,
+            "mean": 53.8,
+            "median": 36.0,
+            "min": 26.0,
+            "n": 5,
+            "p95": 120.19999999999999
+          },
+          "spectral_pipeline_seconds": {
+            "max": 5.871889285277575,
+            "mean": 2.10720087075606,
+            "median": 1.1344435354694724,
+            "min": 0.9723840216174722,
+            "n": 5,
+            "p95": 5.011698614433407
+          },
+          "total_pipeline_seconds": {
+            "max": 6.415212916210294,
+            "mean": 2.5902301860041916,
+            "median": 1.5799027397297323,
+            "min": 1.4322837595827878,
+            "n": 5,
+            "p95": 5.545818376168608
+          }
+        },
+        "joint_successful": {
+          "modal_seconds": {
+            "max": 0.49730428494513035,
+            "mean": 0.46795573632698506,
+            "median": 0.464529728051275,
+            "min": 0.44545920426025987,
+            "n": 4,
+            "p95": 0.49308259992394593
+          },
+          "n_objective_calls": {
+            "max": 41.0,
+            "mean": 32.25,
+            "median": 31.0,
+            "min": 26.0,
+            "n": 4,
+            "p95": 40.25
+          },
+          "spectral_pipeline_seconds": {
+            "max": 1.570935931056738,
+            "mean": 1.166028767125681,
+            "median": 1.060397557914257,
+            "min": 0.9723840216174722,
+            "n": 4,
+            "p95": 1.505462071718648
+          },
+          "total_pipeline_seconds": {
+            "max": 2.0682402160018682,
+            "mean": 1.633984503452666,
+            "median": 1.5177070191130042,
+            "min": 1.4322837595827878,
+            "n": 4,
+            "p95": 1.9949895945610476
+          }
+        }
+      }
+    },
+    "RANDOM_39077": {
+      "categories": {
+        "RECONSTRUCTION_NOT_CERTIFIED": 1,
+        "S5_1_S8_1": 4
+      },
+      "joint_confirmed": 4,
+      "joint_confirmed_pct": 80.0,
+      "joint_upper_bound_pct": 80.0,
+      "modal_cpu_models": {
+        "Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz": 5
+      },
+      "modal_metrics": {
+        "dp_overlap": {
+          "max": 1.0000000000000002,
+          "mean": 0.9999999999999998,
+          "median": 0.9999999999999997,
+          "min": 0.9999999999999994,
+          "n": 4,
+          "p95": 1.0000000000000002
+        },
+        "p_overlap": {
+          "max": 1.0000000000000002,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "n": 4,
+          "p95": 1.0000000000000002
+        },
+        "p_rel_l2": {
+          "max": 1.4126191968645939e-08,
+          "mean": 3.874056061671748e-09,
+          "median": 6.106641525333898e-10,
+          "min": 1.48703972974272e-10,
+          "n": 4,
+          "p95": 1.2108793654089702e-08
+        }
+      },
+      "n": 5,
+      "n_modal_evaluated": 4,
+      "n_modal_uncertified": 1,
+      "n_no_root": 0,
+      "s5_pass": 4,
+      "s5_pct": 80.0,
+      "s8_confirmed": 4,
+      "s8_confirmed_pct": 80.0,
+      "timing": {
+        "all_attempts": {
+          "modal_seconds": {
+            "max": 0.4689764161594212,
+            "mean": 0.40132310781627895,
+            "median": 0.45488502783700824,
+            "min": 0.18279600189998746,
+            "n": 5,
+            "p95": 0.4665796527639031
+          },
+          "n_objective_calls": {
+            "max": 78.0,
+            "mean": 49.6,
+            "median": 46.0,
+            "min": 31.0,
+            "n": 5,
+            "p95": 72.8
+          },
+          "spectral_pipeline_seconds": {
+            "max": 3.385697724763304,
+            "mean": 2.3691153501160445,
+            "median": 2.2613293854519725,
+            "min": 1.7392465430311859,
+            "n": 5,
+            "p95": 3.2249687580391764
+          },
+          "total_pipeline_seconds": {
+            "max": 3.5684937266632915,
+            "mean": 2.770438457932323,
+            "median": 2.7042948794551194,
+            "min": 2.1962391422130167,
+            "n": 5,
+            "p95": 3.462182565126568
+          }
+        },
+        "joint_successful": {
+          "modal_seconds": {
+            "max": 0.4689764161594212,
+            "mean": 0.4559548842953518,
+            "median": 0.45593881350941956,
+            "min": 0.4429654940031469,
+            "n": 4,
+            "p95": 0.46717884361278267
+          },
+          "n_objective_calls": {
+            "max": 52.0,
+            "mean": 42.5,
+            "median": 43.5,
+            "min": 31.0,
+            "n": 4,
+            "p95": 51.099999999999994
+          },
+          "spectral_pipeline_seconds": {
+            "max": 2.5820528911426663,
+            "mean": 2.1149697564542294,
+            "median": 2.0692897958215326,
+            "min": 1.7392465430311859,
+            "n": 4,
+            "p95": 2.533944365289062
+          },
+          "total_pipeline_seconds": {
+            "max": 3.0369379189796746,
+            "mean": 2.570924640749581,
+            "median": 2.5252607509028167,
+            "min": 2.1962391422130167,
+            "n": 4,
+            "p95": 2.9870414630509914
+          }
+        }
+      }
+    }
+  },
+  "unknown_modal_results_retained": true
+}

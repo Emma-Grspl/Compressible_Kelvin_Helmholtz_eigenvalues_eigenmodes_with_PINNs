@@ -1,0 +1,14 @@
+PRECHECK_PASS 17 N130 TRAINED, SEALED 1985, ROUTER_SHA OK, REF2000 SHA OK
+CHECKPOINT_POLICY {'FINAL': 14, 'BEST_JOINT': 3}
+ROUTER_REPRODUCTION_2000_PASS; no reference eigenvalue solves
+TRAINED_N130_CHECKPOINT_POLICY_FINAL_14_BEST_JOINT_3 {'FINAL': 14, 'BEST_JOINT': 3}
+RESULTS_DIR /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_ABLATION_N130_JOINT_REF2000_V1_20261113
+COMPARISON_N120_N125_N127_N130
+ budget  joint_n  joint_pct                       source
+    120     1980      99.00  historical_N120_N125_report
+    125     1984      99.20  historical_N120_N125_report
+    127     1985      99.25       sealed_router_baseline
+    130     1975      98.75 fresh_N130_REF2000_inference
+ budget  joint_n  joint_pct  mean_cr_pct  mean_ci_pct  mean_modal_pct  pointwise_99_ok  means_ok
+    130     1975      98.75     0.669104     0.871643        1.541669            False      True
+JOINT_ABLATION_REPORT_COMPLETE: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_ABLATION_N130_JOINT_REF2000_V1_20261113/results/03_REPORT.json

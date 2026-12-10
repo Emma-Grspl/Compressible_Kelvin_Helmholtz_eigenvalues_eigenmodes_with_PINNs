@@ -1,0 +1,103 @@
+{
+  "scope": "Integrity and structural reproducibility only; no numerical retraining or HPC reproduction",
+  "transfer": {
+    "files": 2963,
+    "status": "PASS",
+    "failures": []
+  },
+  "p12_models": {
+    "models": 15,
+    "status": "PASS",
+    "failures": []
+  },
+  "p3_atlas": {
+    "atlas": "results/p3/atlas_campaign_snapshots/releases/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/atlas/ATLAS.json",
+    "models": 50,
+    "canonical_weights_root": "models/p3_atlas/checkpoints",
+    "status": "PASS",
+    "failures": []
+  },
+  "classical_npz": {
+    "opened_profiles": 2720,
+    "train_profiles": 720,
+    "test_profiles": 2000,
+    "schema_counts": {
+      "p|q|rho|u|v|y": 2720
+    },
+    "status": "PASS",
+    "failures": [],
+    "p3_equivalence": "See validation/scientific/p0_p3_reference_comparison/SUMMARY.json"
+  },
+  "p3_sealed_test": {
+    "destination": "data/p3/sealed_test2000_v1",
+    "checks": {
+      "manifest_records": true,
+      "listed_equals_actual": true,
+      "cardinalities": true,
+      "sha256": true,
+      "p0_p3_comparison": true
+    },
+    "cardinalities": {
+      "npz": 2000,
+      "individual_json": 2000,
+      "global_metadata": 5,
+      "total_files": 4005,
+      "total_bytes": 800125878
+    },
+    "sha256_checked": 4005,
+    "comparison": {
+      "mapped_points": 2000,
+      "field_comparisons": 12000,
+      "classifications": {
+        "EXACT_REPRESENTATION_EQUALITY": 12000
+      }
+    },
+    "status": "PASS",
+    "failures": []
+  },
+  "text_formats_and_python_syntax": {
+    "opened": {
+      "csv": 1528,
+      "json": 13233,
+      "python": 10708,
+      "tsv": 225
+    },
+    "status": "PASS",
+    "failures": []
+  },
+  "scientific_counts": {
+    "checks": {
+      "p12_modal_evaluations": true,
+      "p3_joint_success": true,
+      "p4_pointwise_evaluations": true,
+      "p4_rescored_points": true,
+      "p4_configurations": true,
+      "p4_method_totals": true
+    },
+    "p12_modal_evaluations": 115,
+    "p3": {
+      "attempted": 2000,
+      "joint_pass": 1984
+    },
+    "p4_pointwise_evaluations": 42000,
+    "p4_rescored_points": 834,
+    "p4_configurations": 21,
+    "p4_method_totals": {
+      "PINN_direct_GPU": {
+        "attempted": 18000,
+        "joint_pass": 17878
+      },
+      "PINN_seeded_shooting": {
+        "attempted": 18000,
+        "joint_pass": 17978
+      },
+      "random_seeded_shooting": {
+        "attempted": 6000,
+        "joint_pass": 5363
+      }
+    },
+    "modal_uncertainty": "NOT_APPLIED_TO_P4: domains and scoring conventions differ",
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

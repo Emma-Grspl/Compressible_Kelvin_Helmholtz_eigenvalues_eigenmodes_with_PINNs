@@ -1,0 +1,93 @@
+{
+  "status": "JOURNAL_TEMPLATE_PENDING",
+  "selected_profile": "two-column",
+  "profiles": {
+    "one-column": {
+      "width_in": 3.5,
+      "status": "JOURNAL_TEMPLATE_PENDING",
+      "intended_use": "Simple single-panel figures only; none of the ten selected figures is exported with this profile by default."
+    },
+    "two-column": {
+      "width_in": 7.2,
+      "status": "JOURNAL_TEMPLATE_PENDING",
+      "intended_use": "Provisional full-width manuscript figures pending the journal template."
+    }
+  },
+  "with_title": false,
+  "png_dpi": 360,
+  "font_targets_pt": {
+    "legend": 12.0,
+    "axis_labels": 13.0,
+    "ticks": 11.0,
+    "annotations": 11.0,
+    "panel_titles": 12.0
+  },
+  "scientific_colors": {
+    "classical": "#111111",
+    "pinn": "#D45A9E",
+    "pinn_seeded_shooting": "#009E73",
+    "random_shooting": "#0072B2"
+  },
+  "figures": {
+    "GEN-01": {
+      "builder_module": "core",
+      "builder": "training_schematics",
+      "stem": "training_schematics_p1_p2_p3",
+      "height_in": 8.7
+    },
+    "P0-01": {
+      "builder_module": "core",
+      "builder": "p0_spectral_landscape",
+      "stem": "p0_classical_spectral_landscape",
+      "height_in": 3.75
+    },
+    "P0-05": {
+      "builder_module": "corrected_p0_p4",
+      "builder": "p0_refinement_ecdf",
+      "stem": "p0_refinement_ecdf",
+      "height_in": 9.2
+    },
+    "P1-01": {
+      "builder_module": "final",
+      "builder": "p1_seed_sensitivity",
+      "stem": "p1_seed_sensitivity",
+      "height_in": 3.85
+    },
+    "P2-01": {
+      "builder_module": "core",
+      "builder": "p2_spectral_branches",
+      "stem": "p2_best_spectral_branches",
+      "height_in": 4.8
+    },
+    "P3-04": {
+      "builder_module": "final",
+      "builder": "p3_routing",
+      "stem": "p3_routing",
+      "height_in": 4.15
+    },
+    "P3-01": {
+      "builder_module": "core",
+      "builder": "p3_atlas_and_errors",
+      "stem": "p3_atlas_coverage_and_test_errors",
+      "height_in": 4.0
+    },
+    "P3-02": {
+      "builder_module": "core",
+      "builder": "p3_mode_comparisons",
+      "stem": "p3_three_family_mode_comparisons",
+      "height_in": 7.0
+    },
+    "P4-01": {
+      "builder_module": "corrected_p0_p4",
+      "builder": "p4_method_success_and_spectral_error",
+      "stem": "p4_method_success_and_spectral_error",
+      "height_in": 8.5
+    },
+    "P4-04": {
+      "builder_module": "corrected_p0_p4",
+      "builder": "p4_rescoring_transitions",
+      "stem": "p4_rescoring_transitions",
+      "height_in": 5.8
+    }
+  }
+}

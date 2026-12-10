@@ -1,0 +1,37 @@
+{
+  "scope": "Six common arrays compared after point mapping established by each P3 JSON adapter source filename and SHA256",
+  "p0_profiles": 2000,
+  "p3_profiles": 2000,
+  "mapped_points": 2000,
+  "field_comparisons": 12000,
+  "schemas": {
+    "P0:p|q|rho|u|v|y": 2000,
+    "P3:Mach|alpha|ci|eta|p|q|rho|test_id|u|v|y": 2000
+  },
+  "classification_counts": {
+    "EXACT_REPRESENTATION_EQUALITY": 12000
+  },
+  "per_field": {
+    "p": {
+      "EXACT_REPRESENTATION_EQUALITY": 2000
+    },
+    "q": {
+      "EXACT_REPRESENTATION_EQUALITY": 2000
+    },
+    "rho": {
+      "EXACT_REPRESENTATION_EQUALITY": 2000
+    },
+    "u": {
+      "EXACT_REPRESENTATION_EQUALITY": 2000
+    },
+    "v": {
+      "EXACT_REPRESENTATION_EQUALITY": 2000
+    },
+    "y": {
+      "EXACT_REPRESENTATION_EQUALITY": 2000
+    }
+  },
+  "mapping_failures": [],
+  "interpretation": "Exact NPY member equality proves that the six common arrays are byte-for-byte identical for every explicitly mapped point. The datasets remain non-interchangeable by default because P3 adds Mach, alpha, ci, eta, and test_id and has a distinct sealed-evaluation role.",
+  "status": "PASS"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "C00_TARGETED23_FULL_V1",
+  "base": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4_AB_ANCHOR_DENSITY_V1/payload",
+  "v2": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C00_TARGET8_ID4_LOCAL_REVERIFY_V2_f9zAdT3F",
+  "modal107": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_NEW8_ID4_LOCAL_REVERIFY_V2_2nBVW5MM",
+  "test_points": 2000,
+  "test_file_sha256": "646ae76959b1601f359f320e88f824ac75106125534442e37be833283a8763f8",
+  "test_values_read": false,
+  "test2000_evaluated": false,
+  "same_training_recipe": true,
+  "training_parameters": {
+    "seed": 12345,
+    "prefit_steps": 2000,
+    "modal_steps": 4000,
+    "joint_steps": 4000,
+    "spectral_lr": 0.0002,
+    "modal_lr": 0.0001,
+    "joint_spectral_lr": 5e-05,
+    "joint_modal_lr": 5e-05,
+    "n_interior": 1024,
+    "n_boundary": 96
+  },
+  "source_hashes": {
+    "configs/S4_A1_C00.json": "6bf2d21f1694e9a13a7c5a033b2831f63e7f199d61c4bdcd40adb6402b5413b9",
+    "datasets/S4_A1_C00_anchors.csv": "46698ab23d5eb4e7cbf73516ae3aa83014c3c0bfa0cce33f3a8276a615084c8d",
+    "assets/MODAL_REFERENCE_INDEX_99.csv": "82056bd36b4512caf28da249c992db971927497dcec19e278c93bba8e5530b15",
+    "code/scripts/pinn_supersonic/modal_n76_supervision_v1.py": "418fd8119499b69247c7a10e2100a6cc339da7a27da488d0ccf538dba6e9549b",
+    "code/scripts/pinn_supersonic/train_global_supersonic_kappa_q_logamp_continuousM.py": "a7dbc4147e42ab6fc3f4ae9c48117cee8a57317b7e728ae00f2c943d8343bb62"
+  },
+  "new_ids": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+  ],
+  "variants": {
+    "BASE15": {
+      "n": 15,
+      "n_historical": 15,
+      "n_new": 0,
+      "dataset_sha256": "63884b5b93e153bf47f33619872e5c0f7905b4993bfa0f7e622d12e037a367bb",
+      "config_sha256": "930eef827def7538e805f936cc38d93e2cd7383c4c1363740766d56228938f21"
+    },
+    "TARGETED23": {
+      "n": 23,
+      "n_historical": 15,
+      "n_new": 8,
+      "dataset_sha256": "f9c8d01a3a06cb5ca826d3d57f8c3430ac81c62f9431865304f36a478e7f2314",
+      "config_sha256": "a7b32bb796b3722d7ca212381c83db0f7cf80d29313a759624415017c994f985"
+    }
+  },
+  "modal_115_index_sha256": "d523390096021b31ce65c21fd12da9d6f4535605605c963cd95c6139792616a9",
+  "copied_code_hashes": {
+    "trainer": "3c92dd115e4282191dc7291de3debafc890b2f1c07220805b9e760060a36c0b2",
+    "loader": "47262aec6961a179be64da2f973225f771bf337f76755962eb816ed87d3903b5"
+  },
+  "no_frozen_files_modified": true,
+  "warning": "Training-anchor fit, not TEST2000 spectral/modal success."
+}

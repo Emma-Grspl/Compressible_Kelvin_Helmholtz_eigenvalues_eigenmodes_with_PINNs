@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "note": "Required canonical acceptance interface; actual producer schema absent from handoff. No automatic approval or status translation. Schema mapping requires independent review.",
+  "status": "SCIENTIFICALLY_ACCEPTED",
+  "mode_convention": "p_complex_q_equals_dpdy_same_eigenpair",
+  "metadata_required": [
+    "anchor_id",
+    "Mach",
+    "eta",
+    "alpha",
+    "ci",
+    "status",
+    "mode_convention"
+  ],
+  "npz_required": [
+    "anchor_id",
+    "Mach",
+    "eta",
+    "alpha",
+    "ci",
+    "y",
+    "p",
+    "q"
+  ],
+  "manifest_required": [
+    "coordinate_sha256",
+    "mode_convention",
+    "accepted_by",
+    "scientific_evidence",
+    "labels"
+  ],
+  "label_entry_required": [
+    "anchor_id",
+    "json",
+    "npz",
+    "json_sha256",
+    "npz_sha256"
+  ],
+  "coordinate_atol": 1e-10,
+  "source_for_atol": "Historical coordinate audit tolerance; integrity check, not physical acceptance threshold"
+}

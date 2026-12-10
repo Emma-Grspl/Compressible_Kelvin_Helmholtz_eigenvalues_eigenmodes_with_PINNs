@@ -1,0 +1,142 @@
+{
+  "Mach": 1.075,
+  "alpha": 0.1455,
+  "anchor_id": 122,
+  "ci": 0.11858144461712643,
+  "cr": 0.0990933558623285,
+  "cross_route": {
+    "abs_delta_c": 4.170350118949283e-10,
+    "modal_overlap": 1.0
+  },
+  "endpoint_checks": "multi_grid_spectral + nominal_strict_modal + 2_paths + reverse + original_Bluemen_V1_origin",
+  "frozen_modified": false,
+  "index": 7,
+  "modal_npz": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_CLASSICAL_V1_AbPaFylz/modes/new_c01_local_anchor_122.npz",
+  "modal_npz_sha256": "8573ec9c6a4d492d35ee367700aa2270bda25f89dac3a8c2f3c60c0335171aa8",
+  "nominal_metrics": {
+    "gamma_mismatch_at_match": 4.259213077766757e-11,
+    "left_far_amplitude": 1.0000000000000004e-06,
+    "mu_left": 0.03333275903052105,
+    "mu_right": 0.059755988705134724,
+    "right_far_amplitude": 1.0000000000000004e-06
+  },
+  "reverse_M_first": {
+    "max_trajectory_eigenvalue_difference": 8.052438327089668e-09,
+    "min_modal_overlap": 0.9998065348677893,
+    "pass": true,
+    "return_abs_complex_error": 2.3000954349935314e-09
+  },
+  "routes": {
+    "ALPHA_FIRST": {
+      "end": {
+        "M": 1.075,
+        "alpha": 0.1455,
+        "ci": 0.11858144491690153,
+        "cr": 0.0990933561522476
+      },
+      "max_eigenvalue_jump": 0.007841805986508127,
+      "min_modal_overlap": 0.9998063095302863,
+      "n_steps": 5,
+      "strict_spectral_modal_pass": true,
+      "trajectory": [
+        {
+          "M": 1.1,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11341772642695132,
+          "cr": 0.1267631462338207
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.1455,
+          "ci": 0.11315716881343225,
+          "cr": 0.12724412764962828
+        },
+        {
+          "M": 1.09375,
+          "alpha": 0.1455,
+          "ci": 0.11452716709568554,
+          "cr": 0.12081163192857372
+        },
+        {
+          "M": 1.0875,
+          "alpha": 0.1455,
+          "ci": 0.11588957883520414,
+          "cr": 0.11402710652385914
+        },
+        {
+          "M": 1.08125,
+          "alpha": 0.1455,
+          "ci": 0.1172419598570905,
+          "cr": 0.10681991430608154
+        },
+        {
+          "M": 1.075,
+          "alpha": 0.1455,
+          "ci": 0.11858144491690153,
+          "cr": 0.0990933561522476
+        }
+      ]
+    },
+    "M_FIRST": {
+      "end": {
+        "M": 1.075,
+        "alpha": 0.1455,
+        "ci": 0.11858144461712643,
+        "cr": 0.0990933558623285
+      },
+      "max_eigenvalue_jump": 0.007881096313677494,
+      "min_modal_overlap": 0.9998065347803358,
+      "n_steps": 5,
+      "strict_spectral_modal_pass": true,
+      "trajectory": [
+        {
+          "M": 1.1,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11341772642695132,
+          "cr": 0.1267631462338207
+        },
+        {
+          "M": 1.09375,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11478996595454165,
+          "cr": 0.12030872855500005
+        },
+        {
+          "M": 1.0875,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11615462154661074,
+          "cr": 0.11349812889305091
+        },
+        {
+          "M": 1.08125,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11750925379978015,
+          "cr": 0.10625927452231508
+        },
+        {
+          "M": 1.075,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11885100082514814,
+          "cr": 0.09849323344430261
+        },
+        {
+          "M": 1.075,
+          "alpha": 0.1455,
+          "ci": 0.11858144461712643,
+          "cr": 0.0990933558623285
+        }
+      ]
+    }
+  },
+  "seed": {
+    "M": 1.1,
+    "alpha": 0.14506402780699998,
+    "ci": 0.11341772642695132,
+    "cr": 0.1267631462338207,
+    "residual": 0.0
+  },
+  "seed_source": "certified Blumen V1 M=1.1 35-point trajectory",
+  "status": "QUALIFIED_BLUMEN_ANCHOR_AND_MODAL",
+  "trained": false,
+  "uses_test2000_as_solver_seed": false
+}

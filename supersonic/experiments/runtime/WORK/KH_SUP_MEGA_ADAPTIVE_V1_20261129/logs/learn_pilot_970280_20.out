@@ -1,0 +1,37 @@
+GPU_EXEC L04_N120_A pilot /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L04_N120_A/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L04_N120_A --device cuda --prefit-steps 3 --modal-steps 3 --joint-steps 3 --spectral-lr 2e-4 --modal-lr 1e-4 --joint-spectral-lr 5e-5 --joint-modal-lr 5e-5 --n-interior 1024 --n-boundary 96 --print-every 1
+train Mach: 1.00 1.01 1.02 1.05 1.06 1.07
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.01 loss=3.619917e+01
+[spectral_prefit] 2/3 M=1.06 loss=1.742901e+01
+[spectral_prefit] 3/3 M=1.02 loss=5.568596e+00
+[modal_frozen] 1/3 M=1.01 loss=7.930935e+01 rk=8.527e-02 rq=7.850e-02
+[modal_frozen] 2/3 M=1.05 loss=5.309180e+01 rk=9.731e-02 rq=8.156e-02
+[modal_frozen] 3/3 M=1.01 loss=3.600565e+01 rk=8.932e-02 rq=7.287e-02
+[joint] 1/3 Mphys=1.014 Manchor=1.01 loss=1.598848e+03 spec=3.135e+01
+[joint] 2/3 Mphys=1.016 Manchor=1.01 loss=1.559181e+03 spec=3.078e+01
+[joint] 3/3 Mphys=1.080 Manchor=1.07 loss=1.795831e+02 spec=3.172e+00
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L04_N120_A/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 16,
+    "n_mach": 6,
+    "cr_mae": 0.18471448150558775,
+    "cr_max_abs": 0.22857645154837494,
+    "ci_mae": 0.05373351191605198,
+    "ci_max_abs": 0.12066830965774171,
+    "omega_i_mae": 0.007766747726961175,
+    "spectral_error_mean": 0.19738199180880825,
+    "spectral_error_max": 0.2319459405581422
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L04_N120_A
+MEGA_GPU_TRAIN_PASS L04_N120_A pilot SHA_PASS

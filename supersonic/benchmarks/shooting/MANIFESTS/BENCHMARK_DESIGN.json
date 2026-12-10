@@ -1,0 +1,89 @@
+{
+  "attempt_matrix": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/INPUTS/ATTEMPT_MATRIX_12000.csv",
+    "sha256": "ee78c4c29cdaa6b7c81107f072903719bb076fd416b4f2afeebeb26fe1d81286"
+  },
+  "checkpoint_manifest": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/MANIFESTS/CHECKPOINTS_51.json",
+    "sha256": "f61c0e9beecb4c710655d8d21f5277ae4ca96b686e0f8e988712da38076e5641"
+  },
+  "configurations": [
+    {
+      "atlas": null,
+      "method": "RANDOM_SHOOTING",
+      "n_starts_per_target": 1,
+      "n_targets": 2000,
+      "name": "RANDOM_11939",
+      "random_seed": 11939
+    },
+    {
+      "atlas": null,
+      "method": "RANDOM_SHOOTING",
+      "n_starts_per_target": 1,
+      "n_targets": 2000,
+      "name": "RANDOM_24471",
+      "random_seed": 24471
+    },
+    {
+      "atlas": null,
+      "method": "RANDOM_SHOOTING",
+      "n_starts_per_target": 1,
+      "n_targets": 2000,
+      "name": "RANDOM_39077",
+      "random_seed": 39077
+    },
+    {
+      "atlas": "REFERENCE",
+      "method": "PINN_SEEDED_SHOOTING",
+      "n_starts_per_target": 1,
+      "n_targets": 2000,
+      "name": "PINN_SEEDED_REFERENCE",
+      "random_seed": null
+    },
+    {
+      "atlas": "SEED_2345",
+      "method": "PINN_SEEDED_SHOOTING",
+      "n_starts_per_target": 1,
+      "n_targets": 2000,
+      "name": "PINN_SEEDED_SEED_2345",
+      "random_seed": null
+    },
+    {
+      "atlas": "SEED_3456",
+      "method": "PINN_SEEDED_SHOOTING",
+      "n_starts_per_target": 1,
+      "n_targets": 2000,
+      "name": "PINN_SEEDED_SEED_3456",
+      "random_seed": null
+    }
+  ],
+  "fixed_routing": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/03_REFERENCES/FIXED_ROUTING_2000.csv",
+    "sha256": "a139284d63a132cb42fdf628bac3ee7a4dc82e9331dff4e951f411d43e69832c"
+  },
+  "n_configurations": 6,
+  "n_single_start_attempts": 12000,
+  "n_targets": 2000,
+  "new_classical_anchors": 0,
+  "new_training": false,
+  "physical_constraints": {
+    "ci_positive": true,
+    "cr_nonnegative": true
+  },
+  "pinn_initialization_perturbed": false,
+  "protocol": "KH_SUP_FINAL_SHOOTING_FIX1_V1",
+  "random_distribution": "PENDING_HISTORICAL_SOURCE_RECOVERY",
+  "reference_for_scoring": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/03_REFERENCES/REF2000_CLASSICAL_2000.csv",
+    "sha256": "c582927eadcf6c66dac6bcfb4c6476aa18683a656a9ec1578a7ace3f0f65fdcf"
+  },
+  "reference_used_for_initialization": false,
+  "reference_used_for_root_selection": false,
+  "reference_used_for_scoring_only": true,
+  "solver_parameters": "PENDING_HISTORICAL_SOURCE_RECOVERY",
+  "targets": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/INPUTS/TARGETS_COORDINATES_ONLY.csv",
+    "sha256": "88de9e7db2bd6491e16948485fa802c8840ac96e677a75716ce615eb826df8f6"
+  },
+  "timing_device": "CPU"
+}

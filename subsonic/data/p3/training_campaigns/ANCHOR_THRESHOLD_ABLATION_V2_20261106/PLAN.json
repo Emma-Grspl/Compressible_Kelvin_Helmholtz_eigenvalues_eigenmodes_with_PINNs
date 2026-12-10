@@ -1,0 +1,64 @@
+{
+  "schema": "C50_N720_THRESHOLD_NESTED_PATH_V2",
+  "status": "READY_FOR_PACKAGE_BUILD",
+  "budget_order": [
+    660,
+    670,
+    680,
+    690,
+    700,
+    710
+  ],
+  "budgets": {
+    "660": {
+      "coordinate_sha256": "8a07e74b60d472124dc14b820546299c2ced6c0575220031d60d76b31717fca6",
+      "index_sha256": "e0495838621e50a33c37b19755a3db9e92cae51aabaf5982a016b4ad48ca912d",
+      "anchors": 660,
+      "local_occurrences": 803,
+      "min_chart_anchors": 10
+    },
+    "670": {
+      "coordinate_sha256": "8623b80a6dda8194beaf0c856466da359221a54394d39a69630f1c55d3171ed0",
+      "index_sha256": "6b3be21356aef1bfef5cbda79220a89cef7a53ee8c3d8480810663e715c7da36",
+      "anchors": 670,
+      "local_occurrences": 813,
+      "min_chart_anchors": 10
+    },
+    "680": {
+      "coordinate_sha256": "b0fe26006fbfa34e45028c0a2829e963eca1fc65ad9d524acdabe0e89770e963",
+      "index_sha256": "c441e86ce47b24185434504cf78ef17483614669c2c26af8f38c2b5a708baaad",
+      "anchors": 680,
+      "local_occurrences": 823,
+      "min_chart_anchors": 10
+    },
+    "690": {
+      "coordinate_sha256": "a49d612bf9a1fa2bdc45d76b97b7c27bf302daa9d0558c710dd5ddc2c33ceecd",
+      "index_sha256": "db3a50a38821199809af261d04b99bc1af6bbb392b32d43c9df9e590c90bf278",
+      "anchors": 690,
+      "local_occurrences": 833,
+      "min_chart_anchors": 10
+    },
+    "700": {
+      "coordinate_sha256": "b17faf352957fb96ea028ef20594812a51a7c9146eb7da55d5d45b6d68617b0a",
+      "index_sha256": "f64e5a8901900d593a9ea659b2062fe8ed254e2112d8e99489b124532ce627f3",
+      "anchors": 700,
+      "local_occurrences": 843,
+      "min_chart_anchors": 10
+    },
+    "710": {
+      "coordinate_sha256": "9dfaccdda55bcaebf9e144f5b2f915949cac5214858fedf3f6022fdfe6396cce",
+      "index_sha256": "33e18dc7982df40add1a09533928cca8d648a0540dd1006ff8db9615035d782f",
+      "anchors": 710,
+      "local_occurrences": 854,
+      "min_chart_anchors": 10
+    }
+  },
+  "previous_n650_coordinates_sha256": "b10a23f6c05ed1340bc9a2c2a2c5c5911b32af5b1c97baacabc9a33a3f60b983",
+  "frozen_n720_train_coordinates_sha256": "f457bbceba8f908a4676d365423db3e82aee89d18c9cad93efd4ff742b32b787",
+  "frozen_n720_accepted_labels_sha256": "199c1115ce9ee036cb7bce894e13907ff4c7e603a41e63bc6cd8c555776f4c09",
+  "sealed_test_coordinates_sha256": "2d9d334d9a166ba4bc4ca1d1320e054ee5d2123bf1350a8525969bddb347c2f5",
+  "frozen_n720_source_lock_sha256": "5b4194cfaae13700a7de28abc1d6713beab2315063ff7ecefd11ab2c548adfcc",
+  "predecessor_n650_source_lock_sha256": "b4193507f47a2f3742fe552ee86f62835f38b2661037a14007b3e287d352ea4f",
+  "selection": "Replayed original greedy TRAIN-only 720->650 elimination; snapshots at 710,700,690,680,670,660.",
+  "interpretation": "Observed threshold along one fixed nested anchor-removal path and fixed training seed; NOT universal minimal budget."
+}

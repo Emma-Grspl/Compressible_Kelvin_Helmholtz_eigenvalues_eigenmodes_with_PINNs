@@ -1,0 +1,529 @@
+=== V1 V2 V3: SOURCE INTERFACES ===
+
+### blumen_continuation_v1.py
+Lines: 393
+IMPORT from __future__ import annotations
+IMPORT import argparse
+IMPORT import hashlib
+IMPORT import importlib.util
+IMPORT import json
+IMPORT import math
+IMPORT import sys
+IMPORT from pathlib import Path
+TOP 31 def insist(ok, msg):
+TOP 34 def digest(p):
+TOP 40 def readj(p):return json.loads(Path(p).read_text())
+TOP 42 def writej(path,data):
+TOP 47 def xy_contours(path):
+TOP 60 def crossings(pts,mach):
+TOP 69 def anchor(s4):
+TOP 96 def sources(s4):
+TOP 108 def manifest(s4):
+TOP 120 def verify(args):
+TOP 129 def load_science(base):
+TOP 142 def root_from(helper,campaign,settings,prod,alpha,predictor):
+TOP 154 def qualify(helper,campaign,settings,prod,alpha,root):
+TOP 173 def modal_check(config,modal,audit,prod,alpha,root):
+TOP 205 def initial_root(helper,campaign,settings,prod,a0,cr_guess):
+TOP 222 def is_modal_landmark(alpha,a0):
+TOP 226 def run(args):
+TOP 330 def summarize(args):
+TOP 368 def main():
+MAIN_GUARD 393 __name__=='__main__'
+ARG 370 ap.add_argument('--s4',required=True,type=Path)
+ARG 371 ap.add_argument('--out',required=True,type=Path)
+ARG 373 actions.add_argument('--prepare',action='store_true')
+ARG 374 actions.add_argument('--preflight',action='store_true')
+ARG 375 actions.add_argument('--run',action='store_true')
+ARG 376 actions.add_argument('--summarize',action='store_true')
+
+### blumen_modal_continuity_v3.py
+Lines: 250
+IMPORT from __future__ import annotations
+IMPORT import argparse
+IMPORT import hashlib
+IMPORT import importlib.util
+IMPORT import json
+IMPORT import math
+IMPORT import sys
+IMPORT from pathlib import Path
+IMPORT import numpy as np
+TOP 23 def require(ok,msg):
+TOP 26 def sha(p):
+TOP 32 def readj(p):return json.loads(Path(p).read_text())
+TOP 34 def write_new(p,obj):
+TOP 39 def load_historical(s4):
+TOP 48 def inputs(s4):
+TOP 74 def verify(s4,out):
+TOP 81 def get_mode_arrays(a):
+TOP 99 def integrate_overlap(p,q,x):
+TOP 108 def interp_complex(y,p,x):
+TOP 111 def pair_metrics(m1,m2,extent):
+TOP 123 def reconstruct(s4,v1,forward,cr=None,ci=None):
+TOP 147 def run(s4,out):
+TOP 204 def summarize(s4,out):
+TOP 230 def main():
+MAIN_GUARD 250 __name__=='__main__'
+ARG 232 parser.add_argument('--s4',type=Path,required=True)
+ARG 233 parser.add_argument('--out',type=Path,required=True)
+ARG 236 g.add_argument('--'+mode,action='store_true')
+
+### blumen_reverse_sym_v2.py
+Lines: 221
+IMPORT from __future__ import annotations
+IMPORT import argparse, hashlib, importlib.util, json, math, sys
+IMPORT from pathlib import Path
+IMPORT from types import SimpleNamespace
+TOP 17 def insist(cond, text):
+TOP 20 def sha(path):
+TOP 26 def readj(path):return json.loads(Path(path).read_text())
+TOP 28 def write_new(path,obj):
+TOP 33 def root(p):return complex(float(p['cr']),float(p['ci']))
+TOP 35 def mirror(z):return -z.conjugate()
+TOP 37 def quotient(z,w):return min(abs(z-w),abs(mirror(z)-w))
+TOP 39 def load_v1(s4):
+TOP 48 def inputs(s4):
+TOP 77 def verify(s4,out):
+TOP 84 def audit_old_reverse(d):
+TOP 99 def solve_reverse(s4,out):
+TOP 171 def summarize(s4,out):
+TOP 202 def main():
+MAIN_GUARD 221 __name__=='__main__'
+ARG 204 p.add_argument('--s4',required=True,type=Path)
+ARG 205 p.add_argument('--out',required=True,type=Path)
+ARG 208 g.add_argument('--'+name,action='store_true')
+
+=== JSON STRUCTURE (bounded preview) ===
+
+### classical_A2_Blumen_continuation_v1__01_CONTINUATION.json
+{
+  "attempts": {
+    "type": "list",
+    "len": 37,
+    "first": {
+      "alpha": 0.157564027807,
+      "reason": null,
+      "solves": {
+        "n_accepted": "<int>",
+        "n_trials": "<int>"
+      },
+      "step": 0.0025
+    },
+    "last": {
+      "alpha": 0.09,
+      "reason": null,
+      "solves": {
+        "n_accepted": "<int>",
+        "n_trials": "<int>"
+      },
+      "step": 0.0013436928
+    }
+  },
+  "blumen_anchor": {
+    "Mach": 1.1,
+    "alpha_end": 0.09,
+    "alpha_start": 0.160064027807,
+    "blumen_ci_csv_sha256": "2f5288e308675c94f90a763b73978d7b142f8c2d083b24978012a0a0a2e1604c",
+    "blumen_cr_csv_sha256": "7b446b393ccabe8a5351c7de969b41f5feb78b7b5371e2490946f3bf0db94cd5",
+    "blumen_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/KH_RT_Blumen/supersonic",
+    "ci_Blumen": 0.1,
+    "ci_contour_010_alpha": 0.160064027807,
+    "cr_contour_010_alpha": 0.129502389734,
+    "cr_contour_015_alpha": 0.173630136986,
+    "cr_interpolated_guess_NOT_Benchmark": 0.13462859535800897
+  },
+  "forward": {
+    "type": "list",
+    "len": 35,
+    "first": {
+      "alpha": 0.160064027807,
+      "ci": 0.1045022299460002,
+      "cr": 0.14193583844170718,
+      "modal": {
+        "details": "<dict>",
+        "issues": "<list>",
+        "pass": "<bool>"
+      },
+      "spectral": {
+        "issues": "<list>",
+        "pass": "<bool>",
+        "settings": "<dict>"
+      },
+      "step": 0
+    },
+    "last": {
+      "alpha": 0.09,
+      "ci": 0.10920687643133357,
+      "cr": 2.2681724722186216e-08,
+      "modal": {
+        "details": "<dict>",
+        "issues": "<list>",
+        "pass": "<bool>"
+      },
+      "spectral": {
+        "issues": "<list>",
+        "pass": "<bool>",
+        "settings": "<dict>"
+      },
+      "step": 0.0013436928
+    }
+  },
+  "initial_candidates": {
+    "type": "list",
+    "len": 1,
+    "first": {
+      "modal": {
+        "details": "<dict>",
+        "issues": "<list>",
+        "pass": "<bool>"
+      },
+      "root": {
+        "ci": "<float>",
+        "cr": "<float>",
+        "residual": "<float>",
+        "seed_id": "<int>"
+      },
+      "spectral": {
+        "issues": "<list>",
+        "pass": "<bool>",
+        "settings": "<dict>"
+      }
+    },
+    "last": null
+  },
+  "limitations": {
+    "type": "list",
+    "len": 3,
+    "first": "Blumen contour error/digitization",
+    "last": "Modal quality is numerical, not global mode-identity certificate"
+  },
+  "n_accepted": 35,
+  "no_REF2000_eigenvalue_solver_seeds": true,
+  "reverse": {
+    "type": "list",
+    "len": 7,
+    "first": {
+      "alpha": 0.09,
+      "ci": 0.10920687643133357,
+      "cr": 2.2681724722186216e-08
+    },
+    "last": {
+      "alpha": 0.09436402780699993,
+      "ci": 0.14436892863703682,
+      "cr": -0.010947175124060866,
+      "distance_from_forward": 0.021894391629266458
+    }
+  },
+  "reverse_max_delta_complex": 0.021894391629266458,
+  "status": "REVERSE_BRANCH_MISMATCH",
+  "training_authorized": false,
+  "version": "KH_SUP_S4_A2_BLUMEN_CONTINUATION_V1"
+}
+
+### classical_A2_Blumen_continuation_v1__02_BRANCH_COMPARISON.json
+{
+  "blumen_anchor": {
+    "Mach": 1.1,
+    "alpha_end": 0.09,
+    "alpha_start": 0.160064027807,
+    "blumen_ci_csv_sha256": "2f5288e308675c94f90a763b73978d7b142f8c2d083b24978012a0a0a2e1604c",
+    "blumen_cr_csv_sha256": "7b446b393ccabe8a5351c7de969b41f5feb78b7b5371e2490946f3bf0db94cd5",
+    "blumen_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/KH_RT_Blumen/supersonic",
+    "ci_Blumen": 0.1,
+    "ci_contour_010_alpha": 0.160064027807,
+    "cr_contour_010_alpha": 0.129502389734,
+    "cr_contour_015_alpha": 0.173630136986,
+    "cr_interpolated_guess_NOT_Benchmark": 0.13462859535800897
+  },
+  "branch_interpretation": "UNRESOLVED",
+  "continued_endpoint": null,
+  "n_accepted": 35,
+  "note": "REF2000 compared after solver runs; no REF2000 eigenvalue used as a seed.",
+  "other_P1P3_root_validation_only": {
+    "ci": 0.10920693828283352,
+    "cr": -2.9494656978789964e-11
+  },
+  "ref2000_195_validation_only": {
+    "ci": 0.18499195281023195,
+    "cr": -7.343201072510351e-11
+  },
+  "status": "REVERSE_BRANCH_MISMATCH",
+  "training_authorized": false,
+  "version": "KH_SUP_S4_A2_BLUMEN_CONTINUATION_V1"
+}
+
+### classical_A2_Blumen_modal_continuity_v3__01_MODAL_CONTINUITY.json
+{
+  "endpoint_high_root_modal_comparison": {
+    "gamma_mismatch": 4.015112412707172e-12,
+    "high_ci": 0.18499195281023195,
+    "high_cr": -7.343201072510351e-11,
+    "per_core": {
+      "10": {
+        "best_possible_if_symmetry_proved": "<float>",
+        "direct": "<dict>",
+        "reflected_conjugate_diagnostic": "<dict>"
+      },
+      "20": {
+        "best_possible_if_symmetry_proved": "<float>",
+        "direct": "<dict>",
+        "reflected_conjugate_diagnostic": "<dict>"
+      },
+      "40": {
+        "best_possible_if_symmetry_proved": "<float>",
+        "direct": "<dict>",
+        "reflected_conjugate_diagnostic": "<dict>"
+      }
+    },
+    "reconstruction_status": "RECONSTRUCTED_DIAGNOSTIC_ONLY"
+  },
+  "min_direct_overlap_core20": 0.9998299906473422,
+  "n_flagged_core20": 0,
+  "n_modes": 35,
+  "n_pairs": 34,
+  "notes": {
+    "type": "list",
+    "len": 5,
+    "first": "Pairwise overlaps invariant to global complex phase and scaling.",
+    "last": "No REF2000 targets used as continuation seeds or training labels."
+  },
+  "pairs": {
+    "type": "list",
+    "len": 34,
+    "first": {
+      "abs_delta_c": 0.002777481091827497,
+      "alpha_from": 0.160064027807,
+      "alpha_to": 0.157564027807,
+      "ci_from": 0.1045022299460002,
+      "ci_to": 0.10598122113525751,
+      "core20_direct_overlap": 0.9998920610389508,
+      "cr_from": 0.14193583844170718,
+      "cr_to": 0.13958488410834413,
+      "index_from": 0,
+      "index_to": 1,
+      "needs_manual_review": false,
+      "per_core": {
+        "10": "<dict>",
+        "20": "<dict>",
+        "40": "<dict>"
+      }
+    },
+    "last": {
+      "abs_delta_c": 0.0014618026283202258,
+      "alpha_from": 0.09034556380699993,
+      "alpha_to": 0.09,
+      "ci_from": 0.11066867905947643,
+      "ci_to": 0.10920687643133357,
+      "core20_direct_overlap": 0.9999948155832659,
+      "cr_from": -9.021685722951549e-11,
+      "cr_to": 2.2681724722186216e-08,
+      "index_from": 33,
+      "index_to": 34,
+      "needs_manual_review": false,
+      "per_core": {
+        "10": "<dict>",
+        "20": "<dict>",
+        "40": "<dict>"
+      }
+    }
+  },
+  "status": "NUMERIC_MODE_CONTINUITY_DIAGNOSTIC_ONLY",
+  "training_authorized": false,
+  "version": "KH_SUP_S4_BLUMEN_MODAL_CONTINUITY_V3"
+}
+
+### classical_A2_Blumen_reverse_sym_v2__01_REVERSE_CHECK.json
+{
+  "failures": {
+    "type": "list",
+    "len": 0,
+    "first": null,
+    "last": null
+  },
+  "historical_v1_reverse_symmetry_check": {
+    "type": "list",
+    "len": 7,
+    "first": {
+      "alpha": 0.09,
+      "ci": 0.10920687643133357,
+      "cr": 2.2681724722186216e-08,
+      "literal_distance": 0.0,
+      "reverse_index": 0,
+      "symmetry_quotient_distance": 0.0
+    },
+    "last": {
+      "alpha": 0.09436402780699993,
+      "ci": 0.14436892863703682,
+      "cr": -0.010947175124060866,
+      "literal_distance": 0.021894391629266458,
+      "reverse_index": 6,
+      "symmetry_quotient_distance": 4.470276753797309e-08
+    }
+  },
+  "max_literal_distance": 0.2838716768859295,
+  "max_quotient_distance": 2.254665413548206e-07,
+  "n_forward": 35,
+  "n_reverse": 35,
+  "notes": {
+    "type": "list",
+    "len": 3,
+    "first": "Spectral root identities compared modulo c -> -conj(c).",
+    "last": "REF2000 eigenvalues never used to initialize this reverse path."
+  },
+  "original_endpoint": {
+    "alpha": 0.09,
+    "ci": 0.10920687643133357,
+    "cr": 2.2681724722186216e-08
+  },
+  "reverse": {
+    "type": "list",
+    "len": 35,
+    "first": {
+      "alpha": 0.09,
+      "ci": 0.10920687643133357,
+      "cr": 2.2681724722186216e-08,
+      "literal_distance": 0.0,
+      "modal": {
+        "details": "<dict>",
+        "issues": "<list>",
+        "pass": "<bool>"
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": "<list>",
+        "pass": "<bool>",
+        "settings": "<dict>"
+      },
+      "symmetry_quotient_distance": 0.0
+    },
+    "last": {
+      "alpha": 0.160064027807,
+      "ci": 0.10450222994497291,
+      "cr": -0.1419358384442223,
+      "literal_distance": 0.2838716768859295,
+      "modal": {
+        "details": "<dict>",
+        "issues": "<list>",
+        "pass": "<bool>"
+      },
+      "orientation": "mirror",
+      "spectral": {
+        "issues": "<list>",
+        "pass": "<bool>",
+        "settings": "<dict>"
+      },
+      "step_quotient_distance": 0.0027774810942379925,
+      "symmetry_quotient_distance": 2.716834047673542e-12
+    }
+  },
+  "status": "FULL_REVERSE_SYMMETRY_CONSISTENT",
+  "training_authorized": false,
+  "version": "KH_SUP_S4_A2_BLUMEN_REVERSE_SYM_V2"
+}
+
+### classical_A2_Blumen_reverse_sym_v2__02_VERDICT.json
+{
+  "Blumen_contour_anchor": {
+    "Mach": 1.1,
+    "alpha": 0.160064027807,
+    "ci_isoline": 0.1,
+    "computed_ci": 0.1045022299460002
+  },
+  "alpha_0p09": {
+    "ci": 0.10920687643133357,
+    "cr": 2.2681724722186216e-08
+  },
+  "certification": "NUMERIC_SYMMETRY_QUOTIENT_ONLY_NOT_GLOBAL_BLUMEN_BRANCH",
+  "distances_to_REF2000": {
+    "abs_ci": 0.07578507637889838,
+    "abs_cr": 2.275515673291132e-08
+  },
+  "distances_to_independent_low_root": {
+    "abs_ci": 6.185149994952788e-08,
+    "abs_cr": 2.2711219379165006e-08
+  },
+  "favored_candidate_by_numeric_continuation": "LOW_ROOT",
+  "limitations": {
+    "type": "list",
+    "len": 3,
+    "first": "Blumen anchor digitization error",
+    "last": "No numerical relabelling of REF2000 authorized"
+  },
+  "max_literal_distance": 0.2838716768859295,
+  "max_quotient_distance": 2.254665413548206e-07,
+  "n_forward": 35,
+  "n_reverse": 35,
+  "reverse_full_grid_pass": true,
+  "reverse_path_status": "FULL_REVERSE_SYMMETRY_CONSISTENT",
+  "training_authorized": false,
+  "version": "KH_SUP_S4_A2_BLUMEN_REVERSE_SYM_V2"
+}
+
+### classical_A2_criticalC00_v1__03_REPORT.json
+{
+  "all_9_numerically_ready": true,
+  "branch_certified_globally": false,
+  "counts": {
+    "MISSING": 0,
+    "NUMERIC_READY_BRANCH_NOT_GLOBALLY_CERTIFIED": 9,
+    "REVIEW": 0
+  },
+  "n_offgrid_candidates": 8,
+  "n_validation_only": 1,
+  "points": {
+    "type": "list",
+    "len": 9,
+    "first": {
+      "Mach": 1.1,
+      "alpha": 0.0875,
+      "anchor_id": "S4_A2_C00_P01",
+      "branch_review_flags": {
+        "type": "list",
+        "len": 0,
+        "first": null,
+        "last": null
+      },
+      "ci": 0.10027597332685163,
+      "cr": 5.186602765797264e-10,
+      "errors": {
+        "type": "list",
+        "len": 0,
+        "first": null,
+        "last": null
+      },
+      "index": 0,
+      "mode_sha256": "2796615b9d443370bcc0a9fef017243a152b68bd6de699ea5f05afd0bc3bd1fc",
+      "result_sha256": "a34397acbee5e1bc0abbf02a4f08d029e43883dddaf8fe6f5aff072b5f594209",
+      "role": "OFFGRID_PROBE",
+      "status": "NUMERIC_READY_BRANCH_NOT_GLOBALLY_CERTIFIED",
+      "training_allowed": false
+    },
+    "last": {
+      "Mach": 1.1,
+      "alpha": 0.09,
+      "anchor_id": "REF2000_195_VALIDATION_ONLY",
+      "branch_review_flags": {
+        "type": "list",
+        "len": 0,
+        "first": null,
+        "last": null
+      },
+      "ci": 0.10920693828283352,
+      "cr": -2.9494656978789964e-11,
+      "errors": {
+        "type": "list",
+        "len": 0,
+        "first": null,
+        "last": null
+      },
+      "index": 8,
+      "mode_sha256": "ff55e1e8c3a029b2e1708ea1a2c5ce1bcfcca0c1c3a88cc02dda90ae3722dc3f",
+      "result_sha256": "61b2327895d144a4b7c26136066e8493d77d0c255c958e5deedcd78b1826c49f",
+      "role": "REF2000_ID195_VALIDATION_ONLY",
+      "status": "NUMERIC_READY_BRANCH_NOT_GLOBALLY_CERTIFIED",
+      "training_allowed": false
+    }
+  },
+  "training_authorized": false,
+  "version": "KH_SUP_STAGE4_A2_LOCAL_BRANCH_PROBE_V1"
+}

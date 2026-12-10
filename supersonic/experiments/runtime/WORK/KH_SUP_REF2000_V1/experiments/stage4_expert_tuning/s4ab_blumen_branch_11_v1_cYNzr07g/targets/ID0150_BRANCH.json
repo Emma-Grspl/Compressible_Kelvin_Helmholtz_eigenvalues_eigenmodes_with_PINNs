@@ -1,0 +1,20 @@
+{
+  "Mach": 1.075,
+  "alpha": 0.074770384,
+  "certified_seed": {
+    "M": 1.1,
+    "alpha": 0.09,
+    "ci": 0.10920687643133357,
+    "cr": 2.2681724722186216e-08,
+    "residual": 0.0
+  },
+  "exception": "RuntimeError: adaptive step failed depth=6 M=1.09990234 a=0.09: KeyError: 'p'",
+  "original_reference": {
+    "ci": 0.0511636217395047,
+    "cr": -1.7460362422177996e-13
+  },
+  "original_reference_modified": false,
+  "status": "UNRESOLVED_CONTINUATION",
+  "target_id": 150,
+  "traceback_tail": "Traceback (most recent call last):\n  File \"/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/s4ab_blumen_branch_11_v1_cYNzr07g/code/s4ab_blumen_branch_11_v1.py\", line 336, in target\n    a_path,a_quality=engine.route(seed,M,a,'M_FIRST')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/s4ab_blumen_branch_11_v1_cYNzr07g/code/s4ab_blumen_branch_11_v1.py\", line 270, in route\n    path+=self.leg(path[-1],*mid)\n          ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: adaptive step failed depth=6 M=1.09990234 a=0.09: KeyError: 'p'\n"
+}

@@ -1,0 +1,101 @@
+{
+  "baseline_plan": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_COMPOSITE17_FIX1_EVAL_V3_20261207/PLAN.json",
+    "sha256": "9bf714402ab9c303d951b0c60fe92682fcbbf88fbf1f9e7ee301db79aab288f3"
+  },
+  "baseline_pointwise": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_COMPOSITE17_FIX1_EVAL_V3_20261207/POINTWISE_FIX1_2000.csv",
+    "sha256": "0b962993edf74c8f13fc652697fb14771dad75ad0c914860347970407091c446"
+  },
+  "criteria_unchanged": true,
+  "n_evaluations": 135,
+  "protocol": "TARGETED_FIX1_COMPARISON_V1",
+  "routing_unchanged": true,
+  "scientific_scope": "POSTHOC_DEVELOPMENT_ONLY",
+  "script": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/EVAL_FIX1_V1/evaluate_targeted.py",
+    "sha256": "7a3d747e721e612173321761cf161e0b00f77440aeab05778313d72e59d002ca"
+  },
+  "tasks": [
+    {
+      "certificate": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P01_SPEC/COMPLETE_TARGETED.json",
+        "sha256": "dce2bbbb5481b528b1b7fd062e149ba235379a70c285019474415e2732a86ded"
+      },
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P01_SPEC/best_joint_checkpoint.pt",
+        "sha256": "99816dffba65225dfed947e9ffb70fb9363fd04b8dbbff6429d978a8317ec21a"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/configs/P01_SPEC_full.json",
+        "sha256": "cff36fca22f1b6ea97f66ce9d96e46bd7ae5ef177be9911fec7f3380fb5d1c99"
+      },
+      "index": 0,
+      "n": 38,
+      "name": "P01_SPEC",
+      "parent": "PINN_01",
+      "representation": "riccati"
+    },
+    {
+      "certificate": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P01_SPEC_PSCALED/COMPLETE_TARGETED.json",
+        "sha256": "c7ba019914a3ba5b75d01943092753579303f8203d96a139ae382dce5288dc43"
+      },
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P01_SPEC_PSCALED/best_joint_checkpoint.pt",
+        "sha256": "f07055a82b971e9fb09c74427e4849008417d04a70a2e44e793984a9d7a57b2b"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/configs/P01_SPEC_PSCALED_full.json",
+        "sha256": "3a0993e470984362ca76fa7e724d15ec9f1053110b8cf646e87711197ee3803d"
+      },
+      "index": 0,
+      "n": 38,
+      "name": "P01_SPEC_PSCALED",
+      "parent": "PINN_01",
+      "representation": "direct"
+    },
+    {
+      "certificate": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P02_SPEC/COMPLETE_TARGETED.json",
+        "sha256": "4a556d26e2963e28bc5ffda706dbe7cc3cba82c8d5a6f90c2e1fc0b4d4e94e86"
+      },
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P02_SPEC/best_joint_checkpoint.pt",
+        "sha256": "36037911cff609d79b7ac84f91fe25496211f6321731b3aad1773a244a359033"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/configs/P02_SPEC_full.json",
+        "sha256": "1d389c0b2c181165458b0ec8e359cbe0baaa9509be4a9b7ebfac8424c35cc08b"
+      },
+      "index": 1,
+      "n": 32,
+      "name": "P02_SPEC",
+      "parent": "PINN_02",
+      "representation": "direct"
+    },
+    {
+      "certificate": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P04_SPEC/COMPLETE_TARGETED.json",
+        "sha256": "5994226f9a23c9bf46084933f8ccde965227a5af79fd67c7ff5d165dca62167d"
+      },
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P04_SPEC/best_joint_checkpoint.pt",
+        "sha256": "d330aed7030d925731874faed42b9305de59a76aa421b9971f57f98f42cb986a"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/configs/P04_SPEC_full.json",
+        "sha256": "be97ffb10fb684a3b7cc41ba76dca73228f43aee63c4b2b43c21eb1d1558eded"
+      },
+      "index": 3,
+      "n": 27,
+      "name": "P04_SPEC",
+      "parent": "PINN_04",
+      "representation": "riccati"
+    }
+  ],
+  "training_plan": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/PLAN.json",
+    "sha256": "7bda02ea30cc131da78c170500713d3e2cf9a39ededb080c1b8e435dc2e2e1ed"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "F01",
+  "caption": {
+    "language": "English",
+    "path": "09_ARTICLE_ASSETS/FIGURES/F01/F01_CAPTION.md",
+    "sha256": "b050fc275a950b6a62f8257e833e9ac20b6f744f93a320c1eaff8002bee2a640"
+  },
+  "exports": {
+    "publication": {
+      "pdf": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F01/publication/F01_classical_supersonic_kelvin_helmholtz_PUBLICATION.pdf",
+        "sha256": "8fcdca73833e23e69baf635fdd6bb25cff11670cc9f0cd99d1598f0cc8823876"
+      },
+      "png": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F01/publication/F01_classical_supersonic_kelvin_helmholtz_PUBLICATION.png",
+        "sha256": "5687239c728e3332d0fd36efe45e7333814c5598d2110623a906499a19cb6272"
+      },
+      "svg": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F01/publication/F01_classical_supersonic_kelvin_helmholtz_PUBLICATION.svg",
+        "sha256": "cc3f243300e76d395d7fe5dcdd35413979c6d82123e129903c44792f0982cc70"
+      }
+    },
+    "repository": {
+      "pdf": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F01/repository/F01_classical_supersonic_kelvin_helmholtz_REPOSITORY.pdf",
+        "sha256": "7c9afc85096bfd4d5172aade47a2de9b112da73736145dd126fd3d75d734c024"
+      },
+      "png": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F01/repository/F01_classical_supersonic_kelvin_helmholtz_REPOSITORY.png",
+        "sha256": "b971f9127daa06122b8b8a0d2eb18e8e9ffe4103415d8c5d767042d516715182"
+      },
+      "svg": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F01/repository/F01_classical_supersonic_kelvin_helmholtz_REPOSITORY.svg",
+        "sha256": "e1e545c28f4dd213d016b3d31b029a5dbb71a787377b06bfb5f24e7ab32882e9"
+      }
+    }
+  },
+  "font_resource": {
+    "bold_file": "/Users/emma.grospellier/Library/Python/3.9/lib/python/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans-Bold.ttf",
+    "bold_sha256": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167",
+    "family": "DejaVu Sans",
+    "regular_file": "/Users/emma.grospellier/Library/Python/3.9/lib/python/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf",
+    "regular_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+  },
+  "generated_utc": "2026-12-09T13:53:05.518374+00:00",
+  "generator": {
+    "path": "09_ARTICLE_ASSETS/GENERATION_SCRIPTS/generate_f01_classical_fix1.py",
+    "sha256": "421d6b6d1092ffcdb13ccd40e3a1b2bcd340543b45d85beddc1957c57c07ad3b"
+  },
+  "historical_results_modified": false,
+  "intermediate_data": [
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F01/data/F01_FIX1_PLOTTED_DATA.csv",
+      "sha256": "78e5f41eec27ab81bd3285191ed7d0b902de32d037f2851ab273a094370cb30d",
+      "used_by": [
+        "repository",
+        "publication"
+      ]
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F01/data/F01_SCALE_STATISTICS.json",
+      "sha256": "6023e7f799ee7af47f72c44df171c7558f3e403e6d5edac251561a89fb476140"
+    }
+  ],
+  "interpretation_limits": [
+    "All FIX1 rows have ci > 0; the input package contains unstable references only.",
+    "White regions indicate unsampled coordinates, not certified stability.",
+    "No values between sampled coordinates are asserted.",
+    "No global neutral-stability boundary is available in the certified package."
+  ],
+  "preview": {
+    "png": {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F01/preview/F01_dual_version_preview.png",
+      "sha256": "118406fe3f810f1d45cd4a0c52f3d0093ed23a41a741a877ef9e2df8a5fe0815"
+    },
+    "svg": {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F01/preview/F01_dual_version_preview.svg",
+      "sha256": "61a10a6ce1fbff7e743717fed6c2321dd21bca24f16b12c7370f94d9a0bbca15"
+    }
+  },
+  "rendering": {
+    "color_limits": {
+      "alpha_ci": [
+        6.545221884472612e-05,
+        0.01920485631199238
+      ],
+      "ci": [
+        0.0002529554351487,
+        0.1463538662596386
+      ],
+      "cr": [
+        -5.88253742726871e-10,
+        0.5303116312068453
+      ]
+    },
+    "coordinate_system": {
+      "both_linear": true,
+      "x": "Mach",
+      "y": "alpha"
+    },
+    "extrapolation": "none",
+    "interpolation": "none",
+    "normalizations": {
+      "alpha_ci": "log10",
+      "ci": "log10",
+      "cr": "linear"
+    },
+    "pdf_creation": "native Matplotlib vector export with pdf.fonttype=42; no rasterized artists",
+    "png_dpi": 320,
+    "representation": "point-sampled scatter at exact source coordinates",
+    "stability_boundary": "omitted: not certified",
+    "versions_differ_only_by": [
+      "general title presence",
+      "canvas height and top margin used to reclaim title space"
+    ]
+  },
+  "schema_version": "1.0",
+  "scientific_transformations": [
+    "alpha_ci = alpha * ci, row by row"
+  ],
+  "sources": [
+    {
+      "path": "03_REFERENCES/REF2000_CLASSICAL_2000.csv",
+      "role": "only plotted classical FIX1 data",
+      "sha256": "c582927eadcf6c66dac6bcfb4c6476aa18683a656a9ec1578a7ace3f0f65fdcf"
+    },
+    {
+      "path": "03_REFERENCES/CLASSICAL_FINAL_REPORT.json",
+      "role": "interpretation guardrail: no certified global neutral boundary",
+      "sha256": "23c47b14849ce355c3104633a43bc2fd44cb3ef0c447dc1b57c12d1990295eaf"
+    }
+  ],
+  "style": {
+    "path": "09_ARTICLE_ASSETS/FIGURE_STYLE.json",
+    "sha256": "0af4c8823ce6eecc9f64f8a25d1ca9116e591d030e84fd46beb174f0f0e29de7"
+  },
+  "validation": {
+    "automatic": {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F01/F01_VALIDATION.json",
+      "sha256": "730223562be19d927836dca0fe6aa52a2cff36cfa1e8bc3751ccfb99ff5a7f97",
+      "status": "PASS"
+    },
+    "manual_visual": {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F01/F01_VISUAL_QA.md",
+      "sha256": "3e5391b38f2ca0347f760d89d4fbb80abbf09a1ccea4d3efeb037c90edf9d895",
+      "status": "PASS"
+    }
+  }
+}

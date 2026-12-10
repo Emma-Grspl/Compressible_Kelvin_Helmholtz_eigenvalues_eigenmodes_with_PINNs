@@ -1,0 +1,45 @@
+{
+  "class": "LEARNING",
+  "full_triplets": [],
+  "inputs": {
+    "config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L04_N120_A/config.json",
+      "sha256": "fc6b94cd6e9b740e329e105a8ce8e04a06dbccd4bee15a58aebcb6555a5e9d9b"
+    },
+    "dataset": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_04.csv",
+      "sha256": "2ee6a42e45620be95720098533a2d881626b2c8c2486caeb812bbb65900a621b"
+    },
+    "index": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/inputs/MODAL_REFERENCE_INDEX_127.csv",
+      "sha256": "101bfa644c064702283cb9e4564ca8090c4858e71b03f1589ff2ed24c00b2b0c"
+    },
+    "trainer": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py",
+      "sha256": "019e9ba85aaaf7b2201f43e9e7481b6fdf56a8368e41b611b8970a8ffad925b7"
+    }
+  },
+  "n_added_full": 0,
+  "n_anchors": 16,
+  "name": "L04_N120_A",
+  "parent": "PINN_04",
+  "plan_sha256": "af8ea0c9544a91050db4a10046c23629bb240b3e72055abce101de65392e2fbb",
+  "schedule": "base",
+  "seed": 261401,
+  "source": {
+    "config": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/configs/N120_PINN_04.json",
+    "dataset": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_04.csv",
+    "hashes": {
+      "config": "aa73f9c21bc7dfc7cb94523f5c011ac9029699c260dcd43826346e97eed5b31d",
+      "dataset": "2ee6a42e45620be95720098533a2d881626b2c8c2486caeb812bbb65900a621b",
+      "index": "101bfa644c064702283cb9e4564ca8090c4858e71b03f1589ff2ed24c00b2b0c",
+      "trainer": "019e9ba85aaaf7b2201f43e9e7481b6fdf56a8368e41b611b8970a8ffad925b7"
+    },
+    "index": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/inputs/MODAL_REFERENCE_INDEX_127.csv",
+    "origin_trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py",
+    "parent": "PINN_04",
+    "source": "N120",
+    "trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py"
+  },
+  "variant": "N120"
+}

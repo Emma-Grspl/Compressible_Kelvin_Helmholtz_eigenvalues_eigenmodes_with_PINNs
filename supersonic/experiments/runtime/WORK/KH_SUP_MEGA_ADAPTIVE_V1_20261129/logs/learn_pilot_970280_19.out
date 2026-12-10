@@ -1,0 +1,37 @@
+GPU_EXEC L02_H2B_CONTROL pilot /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c00_abl_v1.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L02_H2B_CONTROL/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L02_H2B_CONTROL --device cuda --prefit-steps 3 --modal-steps 3 --joint-steps 3 --spectral-lr 2e-4 --modal-lr 1e-4 --joint-spectral-lr 5e-5 --joint-modal-lr 5e-5 --n-interior 1024 --n-boundary 96 --print-every 1
+train Mach: 1.07 1.10 1.11 1.12 1.13 1.15 1.20 1.25
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.13 loss=1.345560e+01
+[spectral_prefit] 2/3 M=1.20 loss=1.349797e+01
+[spectral_prefit] 3/3 M=1.12 loss=2.575086e+01
+[modal_frozen] 1/3 M=1.12 loss=9.817590e+01 rk=8.563e-02 rq=9.344e-02
+[modal_frozen] 2/3 M=1.11 loss=5.968344e+01 rk=8.494e-02 rq=8.722e-02
+[modal_frozen] 3/3 M=1.08 loss=5.802354e+01 rk=8.811e-02 rq=8.375e-02
+[joint] 1/3 Mphys=1.085 Manchor=1.12 loss=1.283494e+03 spec=2.465e+01
+[joint] 2/3 Mphys=1.091 Manchor=1.20 loss=5.702928e+02 spec=1.103e+01
+[joint] 3/3 Mphys=1.153 Manchor=1.20 loss=5.535538e+02 spec=1.077e+01
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L02_H2B_CONTROL/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 14,
+    "n_mach": 8,
+    "cr_mae": 0.23235885140828424,
+    "cr_max_abs": 0.38824066520231915,
+    "ci_mae": 0.02824010847990293,
+    "ci_max_abs": 0.06824914761470627,
+    "omega_i_mae": 0.0025919670041557766,
+    "spectral_error_mean": 0.2343479551366062,
+    "spectral_error_max": 0.3941938105385132
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L02_H2B_CONTROL
+MEGA_GPU_TRAIN_PASS L02_H2B_CONTROL pilot SHA_PASS

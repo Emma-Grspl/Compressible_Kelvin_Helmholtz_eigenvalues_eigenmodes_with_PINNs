@@ -1,0 +1,74 @@
+{
+  "kind": "read_only_direct_s5",
+  "input_sha256": "22230ab6c753ec137d02e03cd63ab3c1a8907922ca0a35481960854c3fce3dd6",
+  "source_historical_trainer_sha256": "cb543818234a23aceba4b8939d8a656618cd661aac7fa70f0492b1c89ba9ce25",
+  "model_checks": {
+    "H1_CONTROL": {
+      "checkpoint_sha256": "fac436a4d18140d22025df34f5897baedb7362812e875c6fa5c6f82c18851e2b",
+      "training_forward_reproduction_max_abs": 4.349643706325068e-08,
+      "training_anchors": 20
+    },
+    "H2_CHILD_A": {
+      "checkpoint_sha256": "b5a6c874af4f179f055be8ed36f220caed76d4323d701db6ca335012518457ca",
+      "training_forward_reproduction_max_abs": 4.8265571594985346e-08,
+      "training_anchors": 12
+    },
+    "H2_CHILD_B": {
+      "checkpoint_sha256": "059b14e87ab265077015c8f392ec6540f7d7e3b5b20db01c9e35cef37f933a1a",
+      "training_forward_reproduction_max_abs": 4.6970252992606376e-08,
+      "training_anchors": 14
+    }
+  },
+  "split_route": "Mach <= 1.10 A else B",
+  "metrics": {
+    "ORIGINAL": {
+      "routed_targets": 32,
+      "s5_pass": 9,
+      "s5_fail": 23,
+      "s5_percent": 28.125,
+      "inferred_global_s5_pass_if_others_unchanged": 1745,
+      "inferred_global_s5_percent_if_others_unchanged": 87.25,
+      "persistent_shooting_fail_targets": 13,
+      "direct_s5_pass_among_persistent_shooting_fail_targets": 2,
+      "negative_cr_count": 3
+    },
+    "H1": {
+      "routed_targets": 32,
+      "s5_pass": 5,
+      "s5_fail": 27,
+      "s5_percent": 15.625,
+      "inferred_global_s5_pass_if_others_unchanged": 1741,
+      "inferred_global_s5_percent_if_others_unchanged": 87.05,
+      "persistent_shooting_fail_targets": 13,
+      "direct_s5_pass_among_persistent_shooting_fail_targets": 0,
+      "negative_cr_count": 7
+    },
+    "H2": {
+      "routed_targets": 32,
+      "s5_pass": 19,
+      "s5_fail": 13,
+      "s5_percent": 59.375,
+      "inferred_global_s5_pass_if_others_unchanged": 1755,
+      "inferred_global_s5_percent_if_others_unchanged": 87.75,
+      "persistent_shooting_fail_targets": 13,
+      "direct_s5_pass_among_persistent_shooting_fail_targets": 7,
+      "negative_cr_count": 9
+    }
+  },
+  "changes": {
+    "H1": {
+      "recovered_vs_original": 0,
+      "regressed_vs_original": 4,
+      "recovered_among_13_persistent_shooting_fail": 0
+    },
+    "H2": {
+      "recovered_vs_original": 10,
+      "regressed_vs_original": 0,
+      "recovered_among_13_persistent_shooting_fail": 5
+    }
+  },
+  "outputs": {
+    "PINN02_32_S5_POINTWISE.csv": "8490194019d3d69c9cd064fa3be376c80e9d86362e827db7ac520e3ae6389f4b"
+  },
+  "provenance": "32 rows extracted verbatim from original verified N120_N127_PAIRED_2000.csv plus 13 common shooting failures; no reference labels generated"
+}

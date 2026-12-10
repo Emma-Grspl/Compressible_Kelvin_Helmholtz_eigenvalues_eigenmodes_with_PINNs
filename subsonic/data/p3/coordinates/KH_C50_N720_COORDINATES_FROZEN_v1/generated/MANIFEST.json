@@ -1,0 +1,49 @@
+{
+  "schema": "C50_FIXED_SUPERVISION_DESIGN_V1",
+  "note": "COORDINATES ONLY; SPECTRAL AND MODAL TRUTH NOT YET COMPUTED",
+  "full_domain": {
+    "Mach": [
+      0.02,
+      0.98
+    ],
+    "eta": [
+      0.02,
+      0.98
+    ]
+  },
+  "chart_source_sha256": "b0adc62729b673229f0158cbcb10ae97e3479553d6a870f1beac99ff89803727",
+  "old_2048_holdout_sha256": "3e0e092a042f59c807358b437415fe8ae4a1c29d0c03cca24ff97543feefe3e0",
+  "count_anchors": 720,
+  "count_test": 2000,
+  "all_720_coords_are_SHARED_for_spectral_and_modal": true,
+  "anchor_rule": {
+    "global_uniform_sobol": 320,
+    "quota_per_chart": 8,
+    "chart_count": 50,
+    "global_min_distance": 0.0015,
+    "notes": "Small charts receive higher spatial sampling density via equal local quotas; this is a geometric difficulty proxy, NOT physical-error-derived adaptation"
+  },
+  "test_rule": {
+    "uniform_global": 1500,
+    "quota_per_chart": 10,
+    "out_of_anchor_min_euclidean_distance": 0.002,
+    "notes": "TEST is a mixture: report global-stratum and chart-stratum separately, never treat raw unweighted total as uniform-area performance"
+  },
+  "seeds": {
+    "anchor_global": 20261020,
+    "anchor_chart": 20261021,
+    "test_global": 20261022,
+    "test_chart": 20261023
+  },
+  "no_supervised_training_coordinates_outside_global_720": true,
+  "n_training_labels_spectral_ready": 0,
+  "n_training_labels_modal_ready": 0,
+  "test_labels_must_remain_unavailable_to_training": true,
+  "n_coarse_bins_8x8_with_anchor": 64,
+  "min_distance_test_to_train": 0.002074769842863476,
+  "files_sha256": {
+    "ANCHORS_720_SPECTRAL_MODAL_COORDINATES.csv": "f457bbceba8f908a4676d365423db3e82aee89d18c9cad93efd4ff742b32b787",
+    "TEST_2000_SEALED_COORDINATES.csv": "2d9d334d9a166ba4bc4ca1d1320e054ee5d2123bf1350a8525969bddb347c2f5",
+    "CHART_USAGE_50.csv": "259f14997d0432281a27f228876709218819ef410e9907e05295da206f098df0"
+  }
+}

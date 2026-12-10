@@ -1,0 +1,12 @@
+{
+  "stage": "joint",
+  "job_id": "1394497",
+  "argv": [
+    "sbatch",
+    "--parsable",
+    "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/submission/joint_%A_%a.out",
+    "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/submission/joint_%A_%a.err",
+    "--dependency=afterok:1394496",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/slurm/joint.slurm"
+  ]
+}

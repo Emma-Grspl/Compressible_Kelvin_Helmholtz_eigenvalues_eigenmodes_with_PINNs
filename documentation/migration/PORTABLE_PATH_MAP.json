@@ -1,0 +1,22 @@
+{
+  "policy": "Historical files remain byte-identical. These mappings document relocations; they do not rewrite historical manifests or scripts.",
+  "recommended_environment": {
+    "ARTICLE_KH_ROOT": ".",
+    "KH_SUBSONIC_ROOT": "subsonic",
+    "KH_SUPERSONIC_ROOT": "supersonic"
+  },
+  "runtime_path_resolution_status": "PARTIAL; no historical executable was rewritten during migration",
+  "schema_version": 1,
+  "source_roots": {
+    "/Users/emma.grospellier/Documents/KH_ARTICLE_SUBSONIC": "subsonic",
+    "/Users/emma.grospellier/Documents/KH_ARTICLE_SUPERSONIC": "supersonic"
+  },
+  "verified_symlink_rewrites": [
+    {
+      "destination": "supersonic/classical/references/REF2000_FIX1",
+      "rewritten_relative_target": "../../experiments/runtime/WORK/KH_SUP_REF2000_V1/references/CLASSICAL_REF2000_REBUILD_FIX1_20261205",
+      "source": "KH_ARTICLE_SUPERSONIC/03_REFERENCES/REF2000_FIX1",
+      "status": "VERIFIED_INTERNAL_RELATIVE_LINK"
+    }
+  ]
+}

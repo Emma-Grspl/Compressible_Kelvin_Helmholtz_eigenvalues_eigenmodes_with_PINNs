@@ -1,0 +1,75 @@
+{
+  "Mach": 1.00231,
+  "alpha": 0.05137,
+  "attempts": [],
+  "ci": 0.004574923514847717,
+  "continuation": [
+    {
+      "Mach": 1.001155,
+      "alpha": 0.050685,
+      "ci": 0.003673505533090414,
+      "cr": -5.815513577304213e-12,
+      "residual": 3.8221497731470267e-13
+    },
+    {
+      "Mach": 1.00231,
+      "alpha": 0.05137,
+      "ci": 0.004574923514847717,
+      "cr": 3.253585750819018e-10,
+      "residual": 1.6672631798075883e-10
+    }
+  ],
+  "cr": 3.253585750819018e-10,
+  "modal_checks": {
+    "modal_coarse": {
+      "gamma_mismatch_at_match": 3.94027746867185e-08,
+      "left_far_amplitude": 1.0000000000000004e-06,
+      "mu_left": 0.002736755200524203,
+      "mu_right": 0.0027367553732569093,
+      "right_far_amplitude": 1.000000000000002e-06
+    },
+    "modal_nominal": {
+      "gamma_mismatch_at_match": 4.2814280090159874e-10,
+      "left_far_amplitude": 1.0000000000000004e-06,
+      "mu_left": 0.002736755200524203,
+      "mu_right": 0.0027367553732569093,
+      "right_far_amplitude": 1.0000000000000004e-06
+    },
+    "modal_strict": {
+      "gamma_mismatch_at_match": 1.6878237347246169e-10,
+      "left_far_amplitude": 1.0000000000000004e-06,
+      "mu_left": 0.002736755200524203,
+      "mu_right": 0.0027367553732569093,
+      "right_far_amplitude": 1.0000000000000004e-06
+    },
+    "nominal_vs_strict_core_l2": 6.32421698736409e-08
+  },
+  "modal_validated": true,
+  "new_target_id": 2000,
+  "not_global_Blumen_branch_certificate": true,
+  "origin": {
+    "Mach": 1.0,
+    "alpha": 0.05,
+    "anchor_id": 0,
+    "ci": 0.0025765849393021,
+    "cr": -1.2880626668983063e-10
+  },
+  "p3_solver_sha256": "326909d648080a7a2fed41f12f4a4152d1f08ae68571c16dc97f77665e309b6e",
+  "removed_training_anchor_target_id": 0,
+  "residual": 1.6672631798075883e-10,
+  "reverse_to_source_error": 6.735713380929515e-11,
+  "spectral_other_boxes": {
+    "box_L60": {
+      "ci": 0.004574923514847717,
+      "cr": 3.253585750819018e-10,
+      "residual": 1.6672631798075883e-10
+    },
+    "strict_L50_refined": {
+      "ci": 0.004574923514847717,
+      "cr": 3.253585750819018e-10,
+      "residual": 1.6334223084599402e-10
+    }
+  },
+  "training_anchors_used_as_initialization_only": true,
+  "version": "S4AB_NONANCHOR_2000_V1"
+}

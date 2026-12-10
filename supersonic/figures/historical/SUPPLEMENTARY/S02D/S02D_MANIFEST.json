@@ -1,0 +1,32 @@
+{
+  "asset_id": "S02D",
+  "title": "Detailed single-start shooting outcomes",
+  "status": "GENERATED_FROM_FROZEN_RESULTS_REQUIRES_EDITORIAL_REVIEW",
+  "generation_kind": "TABULAR_POSTPROCESSING_ONLY",
+  "generator": "09_ARTICLE_ASSETS/GENERATION_SCRIPTS/generate_section4_supplementary_tables.py",
+  "sources": [
+    {
+      "path": "07_SHOOTING_BENCHMARK/MODAL_RESULTS_FIX1_V1/full/ALL_POINTWISE.csv",
+      "sha256": "29ce4a6ff336dc5b46cc300bd62782442614c82f4f94e71bb2eda58914e335c9"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S02D/S02D_DATA.csv",
+      "sha256": "2962fe8238859d27f75931498e29f0a9a901827fddaaa6425670504041f76e1c",
+      "format": "CSV"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S02D/S02D_DATA.tex",
+      "sha256": "47e67a892566a7939e9122b4dba21edbf17fc90a553670b90caf789097b01692",
+      "format": "LATEX"
+    }
+  ],
+  "caption_path": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S02D/S02D_CAPTION.md",
+  "limitations": [
+    "The 38 uncertified reconstructions are not classified as physically incorrect.",
+    "Reference values were used only for scoring, not root selection.",
+    "All-attempt timing includes failures; total time adds stored spectral and modal components."
+  ],
+  "scientific_computation_run": false
+}

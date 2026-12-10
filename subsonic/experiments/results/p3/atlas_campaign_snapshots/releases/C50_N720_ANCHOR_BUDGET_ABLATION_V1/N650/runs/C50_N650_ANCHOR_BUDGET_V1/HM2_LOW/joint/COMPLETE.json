@@ -1,0 +1,59 @@
+{
+  "campaign": "C50_N650_ANCHOR_BUDGET_V1",
+  "chart": "HM2_LOW",
+  "stage": "joint",
+  "checkpoint_sha256": "e26914a3ed3ff6b6c2bc010c7f29c71ca074a5bd59701bcef14d29068d8be7a8",
+  "config_sha256": "d9428357089ad6c5dc76767a8dc580b33d46895f908671adbb5488b5237121e6",
+  "campaign_manifest_sha256": "11f397aa545cd9b44bffcec830257bcace487270d57fc181197bb9cfa07fd0fe",
+  "package_lock_sha256": "b4193507f47a2f3742fe552ee86f62835f38b2661037a14007b3e287d352ea4f",
+  "predecessor": {
+    "stage": "prefit",
+    "sha256": "651678c90eecc4b409efda4a04817e5b7aa9bf98c863317206a0b6a2ff2a8f7e"
+  },
+  "outputs": {
+    "model_state.pt": "e26914a3ed3ff6b6c2bc010c7f29c71ca074a5bd59701bcef14d29068d8be7a8",
+    "history.csv": "85e35231d22642282c458bbae9184e7d0597e4a982afc5811073755b12b3b464",
+    "model_terminal.pt": "7d94cd605a4978a4a0c3ad7db2d785613ce64fc8d0fdfad5aad1d17f8e197042",
+    "model_best.pt": "e26914a3ed3ff6b6c2bc010c7f29c71ca074a5bd59701bcef14d29068d8be7a8",
+    "START.json": "1ccfd4ad625656abec4f25ee35b868ab9098ce7196c004ff2eac145571247a4a",
+    "training_anchors.csv": "13821672c97b0f5d9f2f51066d4ca1f6acd8b9f4a312e19f0166947c26e764f6"
+  },
+  "best_epoch": 24024,
+  "epochs": 25000,
+  "selection": "minimum pre-update loss, post-update weights",
+  "pde_collocation_samples": 102400000,
+  "classically_supervised_ids": [
+    "A720_0003",
+    "A720_0147",
+    "A720_0275",
+    "A720_0664",
+    "A720_0666",
+    "A720_0668",
+    "A720_0669",
+    "A720_0671",
+    "A720_0674",
+    "A720_0676"
+  ],
+  "coupling_gradient_norm": 0.00012837780638151944,
+  "modal_supervision": true,
+  "modal_configuration": {
+    "version": "C50_N720_FULL_MODAL_v1",
+    "scope": "720 fixed global TRAIN coordinate pairs; 864 local uses across 50 charts",
+    "active_stages": [
+      "primary",
+      "joint"
+    ],
+    "prefit": "c_i only, modal field frozen by not stepping field optimizer",
+    "mode_labels": "complex p(y), q(y) from accepted per-anchor NPZ; no solver; no TEST",
+    "gauge": "one shared complex normalisation p_classic(0); q uses same factor",
+    "scaled_family": "for pQscaled, q_prediction=alpha*Q_prediction",
+    "w_p": 1.0,
+    "w_q": 1.0,
+    "profiles_per_step": 2,
+    "y_per_profile": 128,
+    "central_ymax": 12.0,
+    "sampling": "64 y samples |y|<=12 and 64 from full classical y grid per mode per step; sampled from fixed profiles only",
+    "new_experimental_choices": true,
+    "note": "New explicit modal loss and sampling hyperparameters. Not falsely attributed to historical C50/N340."
+  }
+}

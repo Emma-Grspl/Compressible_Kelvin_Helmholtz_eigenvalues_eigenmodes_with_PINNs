@@ -1,0 +1,28 @@
+{
+  "experiment": "classical_A2_Blumen_extension_v4",
+  "mach": 1.1,
+  "start_alpha_nominal": 0.160064027807,
+  "start_complex_eigenvalue": "READ EXACT FULL PRECISION FROM 01_CONTINUATION.json; DO NOT USE ROUNDED HANDOFF VALUES",
+  "start_source": "classical_A2_Blumen_continuation_v1/01_CONTINUATION.json",
+  "direction": "strictly increasing alpha",
+  "required_contour_checks": [
+    {"alpha": 0.17363014, "component": "cr", "contour_value": 0.15},
+    {"alpha": 0.21760771, "component": "ci", "contour_value": 0.07},
+    {"alpha": 0.25334445, "component": "ci", "contour_value": 0.05}
+  ],
+  "optional_contour_check": {"alpha": 0.28808859, "component": "ci", "contour_value": 0.03},
+  "contour_absolute_tolerance": 0.01,
+  "requirements": [
+    "Use exact V1 eigenvalue as starting value",
+    "Never initialize from REF2000",
+    "Preserve strict historical spectral and modal tolerances",
+    "Adaptive continuation and independent resolution convergence",
+    "Reconstruct modes and compare consecutive phase-invariant overlaps",
+    "Validate reverse continuation; apply c -> -conj(c) symmetry only if justified",
+    "Stop and report unresolved branch changes",
+    "SHA256 original scripts, copies, inputs and outputs",
+    "Never mutate frozen baselines, original REF2000, or sealed test",
+    "No new PINN GPU training before branch qualification"
+  ],
+  "status": "PREPARATION ONLY; NOT A NUMERICAL CONTINUATION OR BRANCH CERTIFICATION"
+}

@@ -1,0 +1,57 @@
+JOB 863491 / H2_CHILD_A / train
+PYTHON=/gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3
+PYTORCH: 2.1.1
+CUDA_AVAILABLE: True
+RUN_EXPERIMENT H2_CHILD_A FULL steps (2000, 4000, 4000)
+PYTHON /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 HISTORICAL_TRAINER_SHA cb543818234a23aceba4b8939d8a656618cd661aac7fa70f0492b1c89ba9ce25
+CMD: /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c00_abl_v1.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/configs/H2_CHILD_A.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/runs/H2_CHILD_A --device cuda --prefit-steps 2000 --modal-steps 4000 --joint-steps 4000 --spectral-lr 2e-4 --modal-lr 1e-4 --joint-spectral-lr 5e-5 --joint-modal-lr 5e-5 --n-interior 1024 --n-boundary 96 --print-every 500
+train Mach: 1.00 1.03 1.05 1.06 1.07 1.10 1.11 1.12
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/2000 M=1.06 loss=4.866162e+01
+[spectral_prefit] 500/2000 M=1.10 loss=7.980359e-02
+[spectral_prefit] 1000/2000 M=1.05 loss=6.382353e-02
+[spectral_prefit] 1500/2000 M=1.00 loss=4.481367e-01
+[spectral_prefit] 2000/2000 M=1.06 loss=1.807995e-02
+[modal_frozen] 1/4000 M=1.06 loss=1.471313e+02 rk=8.908e-02 rq=6.725e-02
+[modal_frozen] 500/4000 M=1.04 loss=4.782815e-01 rk=3.373e-02 rq=3.473e-02
+[modal_frozen] 1000/4000 M=1.04 loss=7.369084e-01 rk=1.826e-02 rq=1.562e-02
+[modal_frozen] 1500/4000 M=1.02 loss=2.265914e-01 rk=1.387e-02 rq=1.180e-02
+[modal_frozen] 2000/4000 M=1.12 loss=1.069568e-01 rk=1.294e-02 rq=1.422e-02
+[modal_frozen] 2500/4000 M=1.12 loss=1.537394e-01 rk=9.795e-03 rq=1.003e-02
+[modal_frozen] 3000/4000 M=1.09 loss=1.590271e-01 rk=3.861e-03 rq=3.970e-03
+[modal_frozen] 3500/4000 M=1.03 loss=2.689320e-01 rk=3.394e-03 rq=2.742e-03
+[modal_frozen] 4000/4000 M=1.08 loss=5.468067e-02 rk=2.442e-03 rq=2.361e-03
+[joint] 1/4000 Mphys=1.036 Manchor=1.03 loss=1.285221e+00 spec=2.460e-02
+[joint] 500/4000 Mphys=1.112 Manchor=1.07 loss=5.690238e+00 spec=1.115e-01
+[joint] 1000/4000 Mphys=1.116 Manchor=1.00 loss=1.355111e+01 spec=2.702e-01
+[joint] 1500/4000 Mphys=1.096 Manchor=1.03 loss=7.876533e-01 spec=1.142e-02
+[joint] 2000/4000 Mphys=1.113 Manchor=1.10 loss=2.410298e+00 spec=4.696e-02
+[joint] 2500/4000 Mphys=1.002 Manchor=1.12 loss=5.712444e-02 spec=1.687e-04
+[joint] 3000/4000 Mphys=1.037 Manchor=1.05 loss=1.154044e+00 spec=2.191e-02
+[joint] 3500/4000 Mphys=1.075 Manchor=1.00 loss=6.203283e+00 spec=1.179e-01
+[joint] 4000/4000 Mphys=1.107 Manchor=1.05 loss=1.964223e+00 spec=3.446e-02
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/runs/H2_CHILD_A/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 12,
+    "n_mach": 8,
+    "cr_mae": 0.0006791049716519843,
+    "cr_max_abs": 0.001689940562187996,
+    "ci_mae": 0.002514273653527919,
+    "ci_max_abs": 0.006183244233612384,
+    "omega_i_mae": 0.0002205980353451242,
+    "spectral_error_mean": 0.002693152939595773,
+    "spectral_error_max": 0.006189597716687069
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/runs/H2_CHILD_A
+TRAIN_PASS H2_CHILD_A FULL

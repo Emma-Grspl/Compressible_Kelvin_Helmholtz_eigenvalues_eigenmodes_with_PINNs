@@ -1,0 +1,382 @@
+{
+  "campaign": "C50_N600_ANCHOR_BUDGET_V1",
+  "chart": "N3_HIGH",
+  "stage": "joint",
+  "predecessor": {
+    "stage": "prefit",
+    "sha256": "93126db87c503e1a6092ef349e7aed72f19da8e4f7ed389a17bf9439cab814a7"
+  },
+  "device": "cuda",
+  "gpu": "Tesla V100-SXM2-32GB",
+  "package_lock_sha256": "6dd8c6fa8251a79051794bc69dc2a2217b6979f5ac1ac52808e6df391e01d10a",
+  "config": {
+    "index": 30,
+    "chart": "N3_HIGH",
+    "family": "pQscaled",
+    "domain": {
+      "mach_min": 0.5,
+      "mach_max": 0.7,
+      "eta_min": 0.92,
+      "eta_max": 0.98
+    },
+    "primary": {
+      "epochs": 30000,
+      "n_train": 8192,
+      "n_sym": 1024,
+      "n_y": 7001,
+      "ymax": 28.0,
+      "central_ymax": 8.0,
+      "sym_ymax": 8.0,
+      "lr": 0.0002,
+      "width": 384,
+      "depth": 8,
+      "n_freq": 16,
+      "w_compat": 60.0,
+      "w_ode": 1.0,
+      "w_bc": 80.0,
+      "w_gauge": 150.0,
+      "w_q_center": 2.0,
+      "w_parity": 0.6,
+      "amp_mask_frac": 0.05,
+      "ci_idw_eta_scale": 0.25,
+      "ci_idw_mach_scale": 0.25,
+      "ci_idw_power": 4.0,
+      "seed": 1234
+    },
+    "joint": {
+      "epochs": 30000,
+      "n_train": 8192,
+      "n_sym": 1024,
+      "n_y": 7001,
+      "ymax": 28.0,
+      "central_ymax": 8.0,
+      "sym_ymax": 8.0,
+      "width": 384,
+      "depth": 8,
+      "n_freq": 16,
+      "w_compat": 60.0,
+      "w_ode": 1.0,
+      "w_bc": 80.0,
+      "w_gauge": 150.0,
+      "w_q_center": 2.0,
+      "w_parity": 0.6,
+      "amp_mask_frac": 0.05,
+      "field_lr": 5e-05,
+      "ci_lr": 0.0002,
+      "ci_prefit_steps": 3000,
+      "ci_width": 96,
+      "ci_depth": 3,
+      "w_ci": 1000.0,
+      "seed": 1234
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "primary_weight_decay": 1e-08,
+      "prefit_weight_decay": 1e-10,
+      "joint_weight_decay": 1e-08,
+      "foreach": false,
+      "betas": "PYTORCH_DEFAULT_UNSPECIFIED_IN_SOURCE",
+      "eps": "PYTORCH_DEFAULT_UNSPECIFIED_IN_SOURCE"
+    },
+    "scheduler": {
+      "primary": "CosineAnnealingLR",
+      "joint": "LambdaLR cosine",
+      "minimum_fraction": 0.05,
+      "prefit": null
+    },
+    "clip_norm": 10.0,
+    "dtype": "float64",
+    "selection": "minimum observed pre-update training loss; save post-update weights",
+    "modal_labels_role": "post-training diagnostics only; no Gamma term",
+    "blockers": [],
+    "parameter_provenance": {
+      "primary.epochs": {
+        "source": "reports/N3_BUDGET_DECISION.md; user v2 request; analogy NEUTRAL3_LOWM eta .92-.98, n_train8192",
+        "status": "NEW_BASELINE_SCIENTIFIC_DECISION_NOT_CERTIFIED_HISTORY"
+      },
+      "primary.n_train": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.n_sym": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.n_y": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.ymax": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.central_ymax": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.sym_ymax": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.lr": {
+        "source": "source/originals/train_subsonic_seedGEP_pQscaled2d_continuous_M_alpha.py:432",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.width": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.depth": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.n_freq": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.w_compat": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.w_ode": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.w_bc": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.w_gauge": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.w_q_center": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.w_parity": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.amp_mask_frac": {
+        "source": "Own N3 final args; local field adaptation transferred to new standard PRIMARY by mission",
+        "status": "DOCUMENTED_LOCAL_ADAPTATION_TRANSFER"
+      },
+      "primary.ci_idw_eta_scale": {
+        "source": "source/originals/train_subsonic_seedGEP_pQscaled2d_continuous_M_alpha.py:447",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.ci_idw_mach_scale": {
+        "source": "source/originals/train_subsonic_seedGEP_pQscaled2d_continuous_M_alpha.py:448",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.ci_idw_power": {
+        "source": "source/originals/train_subsonic_seedGEP_pQscaled2d_continuous_M_alpha.py:449",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.seed": {
+        "source": "source/originals/train_subsonic_seedGEP_pQscaled2d_continuous_M_alpha.py main torch.manual_seed(1234)",
+        "status": "SOURCE_LITERAL"
+      },
+      "joint.epochs": {
+        "source": "reports/N3_BUDGET_DECISION.md; user v2 request; analogy NEUTRAL3_LOWM eta .92-.98, n_train8192",
+        "status": "NEW_BASELINE_SCIENTIFIC_DECISION_NOT_CERTIFIED_HISTORY"
+      },
+      "joint.n_train": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.n_train",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_sym": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.n_sym",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_y": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.n_y",
+        "status": "DOCUMENTED"
+      },
+      "joint.ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.central_ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.central_ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.sym_ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.sym_ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.width": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.width",
+        "status": "DOCUMENTED"
+      },
+      "joint.depth": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.depth",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_freq": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.n_freq",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_compat": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.w_compat",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_ode": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.w_ode",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_bc": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.w_bc",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_gauge": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.w_gauge",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_q_center": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.w_q_center",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_parity": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.w_parity",
+        "status": "DOCUMENTED"
+      },
+      "joint.amp_mask_frac": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:N3_HIGH.args.amp_mask_frac",
+        "status": "DOCUMENTED"
+      },
+      "joint.field_lr": {
+        "source": "Standard 48 common args + explicit mission N3 normalization",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_lr": {
+        "source": "Standard 48 common args + explicit mission N3 normalization",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_prefit_steps": {
+        "source": "Standard 48 common args + explicit mission N3 normalization",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_width": {
+        "source": "Standard 48 common args + explicit mission N3 normalization",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_depth": {
+        "source": "Standard 48 common args + explicit mission N3 normalization",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_ci": {
+        "source": "Standard 48 common args + explicit mission N3 normalization",
+        "status": "DOCUMENTED"
+      },
+      "joint.seed": {
+        "source": "Standard 48 common args + explicit mission N3 normalization",
+        "status": "DOCUMENTED"
+      },
+      "domain.mach_min": {
+        "source": "data/CHART_USAGE_50.csv:N3_HIGH",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.mach_max": {
+        "source": "data/CHART_USAGE_50.csv:N3_HIGH",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.eta_min": {
+        "source": "data/CHART_USAGE_50.csv:N3_HIGH",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.eta_max": {
+        "source": "data/CHART_USAGE_50.csv:N3_HIGH",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "family": {
+        "source": "data/CHART_USAGE_50.csv and historical checkpoint args",
+        "status": "DOCUMENTED"
+      },
+      "optimizer.name": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.primary_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.prefit_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.joint_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.foreach": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.betas": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "PYTORCH_IMPLICIT_DEFAULT_PIN_RUNTIME"
+      },
+      "optimizer.eps": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "PYTORCH_IMPLICIT_DEFAULT_PIN_RUNTIME"
+      },
+      "scheduler.primary": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.joint": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.minimum_fraction": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.prefit": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "clip_norm": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "dtype": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "selection": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "modal_labels_role": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      }
+    },
+    "common_source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main"
+  },
+  "labels_manifest_sha256": "bc4d955cc91920af25b907a674df0616d2160a0de089a12c97241bc6e11d970d",
+  "modal_supervision": true,
+  "modal_config": {
+    "version": "C50_N720_FULL_MODAL_v1",
+    "scope": "720 fixed global TRAIN coordinate pairs; 864 local uses across 50 charts",
+    "active_stages": [
+      "primary",
+      "joint"
+    ],
+    "prefit": "c_i only, modal field frozen by not stepping field optimizer",
+    "mode_labels": "complex p(y), q(y) from accepted per-anchor NPZ; no solver; no TEST",
+    "gauge": "one shared complex normalisation p_classic(0); q uses same factor",
+    "scaled_family": "for pQscaled, q_prediction=alpha*Q_prediction",
+    "w_p": 1.0,
+    "w_q": 1.0,
+    "profiles_per_step": 2,
+    "y_per_profile": 128,
+    "central_ymax": 12.0,
+    "sampling": "64 y samples |y|<=12 and 64 from full classical y grid per mode per step; sampled from fixed profiles only",
+    "new_experimental_choices": true,
+    "note": "New explicit modal loss and sampling hyperparameters. Not falsely attributed to historical C50/N340."
+  }
+}

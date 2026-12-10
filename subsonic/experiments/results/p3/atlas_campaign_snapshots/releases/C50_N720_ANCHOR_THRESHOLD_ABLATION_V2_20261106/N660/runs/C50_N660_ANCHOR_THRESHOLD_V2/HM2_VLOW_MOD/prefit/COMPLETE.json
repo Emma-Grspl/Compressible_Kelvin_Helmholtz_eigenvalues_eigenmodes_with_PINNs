@@ -1,0 +1,40 @@
+{
+  "campaign": "C50_N660_ANCHOR_THRESHOLD_V2",
+  "chart": "HM2_VLOW_MOD",
+  "stage": "prefit",
+  "checkpoint_sha256": "1bc20222233f410d0e8d0569b0b28e88647063366e4498272beb839bd4605d96",
+  "config_sha256": "e598702d46b05574e699375d6582c3b91572fdbee0e226605a9837138518e366",
+  "campaign_manifest_sha256": "5c63bce146e202bec865eb57d22da96089e1f7f092c89f92f30c0592f687ee09",
+  "package_lock_sha256": "3612c89b870615019789faa5d84831e800c193f98f279fcbab0c5ff1f5ac3851",
+  "predecessor": {
+    "stage": "primary",
+    "sha256": "f6f5923876cd36c99d30864372a8c22372449549484e3d176e38be905df8a8f1"
+  },
+  "outputs": {
+    "model_state.pt": "1bc20222233f410d0e8d0569b0b28e88647063366e4498272beb839bd4605d96",
+    "history.csv": "cfc87eca13bda07c92aa78e99287a053f25fd130e39ebb1eb65f3ff3c7049caa",
+    "model_terminal.pt": "1bc20222233f410d0e8d0569b0b28e88647063366e4498272beb839bd4605d96",
+    "model_best.pt": "9a53c97879bff07135754d794cc8e789ca8d40d6f1070bb5408166fcea7c4c97",
+    "START.json": "336849582ad45eefb0b12c803d4a251aff96460d2ac1e667bb3ead8da28e84d9",
+    "training_anchors.csv": "f35682b9b079905651fe5323cc696252b30db6820d226608388a91da42a8fe9c"
+  },
+  "best_epoch": 3000,
+  "epochs": 3000,
+  "selection": "terminal prefit",
+  "pde_collocation_samples": 0,
+  "classically_supervised_ids": [
+    "A720_0067",
+    "A720_0107",
+    "A720_0179",
+    "A720_0227",
+    "A720_0259",
+    "A720_0656",
+    "A720_0657",
+    "A720_0661",
+    "A720_0662",
+    "A720_0663"
+  ],
+  "coupling_gradient_norm": null,
+  "modal_supervision": false,
+  "modal_configuration": null
+}

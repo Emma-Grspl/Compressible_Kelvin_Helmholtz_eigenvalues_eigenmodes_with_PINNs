@@ -1,0 +1,137 @@
+{
+  "Mach": 1.1,
+  "alpha": 0.090272987,
+  "historical_v4_source_sha256": "8a46f29fffb3f0aef279b6b8c5a01dbcd6c051e4b38ab4a34e95a007195e6ffd",
+  "method": "Existing classical P1/P3 shooting from certified Blumen V1, local alpha continuation",
+  "mode_npz": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/blumen_ref2000_196_198_S4AB_v1_3fxI3pAI/classical/ID196_MODE_STRICT.npz",
+  "mode_npz_sha256": "b8eddc8cb6ff7fa75acf9716a23491f280ea424d50eac1ecde06d02539cfc7e8",
+  "new": {
+    "ci": 0.11035552128298876,
+    "cr": 6.225844145658415e-10
+  },
+  "numerical": {
+    "modal": {
+      "details": {
+        "modal_coarse": {
+          "gamma_mismatch_at_match": 6.828397989002937e-11,
+          "left_far_amplitude": 1.0000000000000004e-06,
+          "mu_left": 0.02350281874782645,
+          "mu_right": 0.023502818831592824,
+          "right_far_amplitude": 1.0000000000000004e-06
+        },
+        "modal_nominal": {
+          "gamma_mismatch_at_match": 1.6228465871947298e-10,
+          "left_far_amplitude": 1.0000000000000004e-06,
+          "mu_left": 0.02350281874782645,
+          "mu_right": 0.023502818831592824,
+          "right_far_amplitude": 9.999999999999987e-07
+        },
+        "modal_strict": {
+          "gamma_mismatch_at_match": 1.6623292295691006e-10,
+          "left_far_amplitude": 1.0000000000000004e-06,
+          "mu_left": 0.02350281874782645,
+          "mu_right": 0.023502818831592824,
+          "right_far_amplitude": 1.0000000000000004e-06
+        },
+        "nominal_vs_strict_core_l2": 7.781210680662238e-07
+      },
+      "issues": [],
+      "pass": true
+    },
+    "modal_pair": {
+      "core20_direct_overlap": 0.9999997664896006,
+      "needs_manual_review": false,
+      "per_core": {
+        "10": {
+          "best_possible_if_symmetry_proved": 0.9999999435688891,
+          "direct": {
+            "defect": 5.643111111730548e-08,
+            "overlap": 0.9999999435688889,
+            "phase_aligned_normalized_l2": 0.00033594973170790145
+          },
+          "reflected_conjugate_diagnostic": {
+            "defect": 5.643111089526087e-08,
+            "overlap": 0.9999999435688891,
+            "phase_aligned_normalized_l2": 0.0003359497310469555
+          }
+        },
+        "20": {
+          "best_possible_if_symmetry_proved": 0.9999997664896006,
+          "direct": {
+            "defect": 2.3351039935004536e-07,
+            "overlap": 0.9999997664896006,
+            "phase_aligned_normalized_l2": 0.0006833892000171576
+          },
+          "reflected_conjugate_diagnostic": {
+            "defect": 2.3351039935004536e-07,
+            "overlap": 0.9999997664896006,
+            "phase_aligned_normalized_l2": 0.0006833892000171576
+          }
+        },
+        "40": {
+          "best_possible_if_symmetry_proved": 0.9999992094762103,
+          "direct": {
+            "defect": 7.905237896510542e-07,
+            "overlap": 0.9999992094762103,
+            "phase_aligned_normalized_l2": 0.0012573971446214233
+          },
+          "reflected_conjugate_diagnostic": {
+            "defect": 7.905237896510542e-07,
+            "overlap": 0.9999992094762103,
+            "phase_aligned_normalized_l2": 0.0012573971446214233
+          }
+        }
+      }
+    },
+    "original_box": {
+      "ci": 0.11035552128298876,
+      "cr": 6.225844145658415e-10,
+      "residual": 1.6630238610634604e-10
+    },
+    "reverse_quotient_error": 4.8155925711259406e-08,
+    "solve_counts": {
+      "n_accepted": 5,
+      "n_trials": 5
+    },
+    "spectral": {
+      "issues": [],
+      "pass": true,
+      "settings": {
+        "box_L50": {
+          "ci": 0.11035552128298876,
+          "cr": 6.225844145658415e-10,
+          "residual": 1.6630238610634604e-10
+        },
+        "box_L60": {
+          "ci": 0.11035552128298876,
+          "cr": 6.225844145658415e-10,
+          "residual": 1.6630238610634604e-10
+        },
+        "strict_L50_refined": {
+          "ci": 0.11035552128298876,
+          "cr": 6.225844145658415e-10,
+          "residual": 1.6640566272452456e-10
+        }
+      }
+    },
+    "strict_modal_metrics": {
+      "gamma_mismatch_at_match": 1.6623292295691006e-10,
+      "left_far_amplitude": 1.0000000000000004e-06,
+      "mu_left": 0.02350281874782645,
+      "mu_right": 0.023502818831592824,
+      "right_far_amplitude": 1.0000000000000004e-06
+    }
+  },
+  "old": {
+    "ci": 0.1835010712858402,
+    "cr": -9.74012783252546e-09
+  },
+  "scientific_decision": "numerically_qualified_Blumen_local_branch",
+  "seed": {
+    "alpha": 0.09034556380699993,
+    "ci": 0.11066867905947643,
+    "cr": -9.021685722951549e-11,
+    "delta_alpha": 7.257680699992997e-05
+  },
+  "target_id": 196
+}

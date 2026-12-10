@@ -1,0 +1,49 @@
+{
+  "status": "TRAINING_COMPLETE_NEEDS_REF2000_JOINT_EVALUATION",
+  "arms": {
+    "LOW": {
+      "n": 19,
+      "mean_cr_train_pct": 0.56438936916755,
+      "mean_ci_train_pct": 2.3974087358174994,
+      "max_cr_train_pct": 3.2029290638872663,
+      "max_ci_train_pct": 9.502775174978801,
+      "max_worst_spectral_train_pct": 9.502775174978801,
+      "modal_training_loss_by_mach_NOT_TEST_ERROR": {
+        "1.0": 0.02807656303048134,
+        "1.00625": 0.008122502826154232,
+        "1.025": 0.033576175570487976,
+        "1.05": 0.010238992981612682,
+        "1.05625": 0.004098392091691494,
+        "1.075": 0.014157865196466446
+      },
+      "checkpoint": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/runs/LOW/final_checkpoint.pt",
+      "checkpoint_sha256": "55ec34ed3ac0d8390406fedb5eac69530e7294cc7ed5116609e874cca3a30bb4",
+      "warning": "TRAIN-anchor metrics only. No REF2000, no modal relative-L2 PASS, no joint 99% claim."
+    },
+    "HIGH": {
+      "n": 20,
+      "mean_cr_train_pct": 0.4656717938784284,
+      "mean_ci_train_pct": 1.9223215296135447,
+      "max_cr_train_pct": 3.6321450473894004,
+      "max_ci_train_pct": 6.798181507364889,
+      "max_worst_spectral_train_pct": 6.798181507364889,
+      "modal_training_loss_by_mach_NOT_TEST_ERROR": {
+        "1.05": 0.010940102860331535,
+        "1.05625": 0.007880052551627159,
+        "1.075": 0.013166937977075577,
+        "1.1": 0.00900929793715477,
+        "1.10625": 0.0043375431559979916,
+        "1.125": 0.003153273370116949,
+        "1.13125": 0.0022026984952390194,
+        "1.15": 0.002668829634785652
+      },
+      "checkpoint": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/runs/HIGH/final_checkpoint.pt",
+      "checkpoint_sha256": "ccf77e2504f1db64f396ad1f6d77b865922d37ad6a2e47eb7d71778bb955f786",
+      "warning": "TRAIN-anchor metrics only. No REF2000, no modal relative-L2 PASS, no joint 99% claim."
+    }
+  },
+  "frozen_modified": false,
+  "test_values_read": false,
+  "joint_ref2000_coverage_assessed": false
+}
+TRAIN_FIT_REPORT_PASS__NOT_JOINT_TEST_VALIDATION

@@ -1,0 +1,3 @@
+# N76 anchor 06 independent coarse-mode recheck
+
+At (M,alpha)=(1.0,0.36), original V2 spectral roots and modal_nominal/strict PASS but `modal_coarse.gamma_mismatch_at_match` = 1.0062783249469705e-6 (threshold 1e-6). This isolated numerical check restarts the **same frozen solver and modal settings** from already accepted, more accurately converged spectral roots saved in V2, and retests all three spectral configurations and all three modal settings without loosening any threshold. Results are written only in `atlas_n76_anchor06_recheck_v3`; the V2 results and trainer are never edited. Passing is not guaranteed; if coarse continues to fail, the result is recorded as `COARSE_STILL_REVIEW`. It does not certify a Blumen branch nor authorize changes to training flags.

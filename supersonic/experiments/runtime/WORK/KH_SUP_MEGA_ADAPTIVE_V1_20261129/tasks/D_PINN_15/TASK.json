@@ -1,0 +1,86 @@
+{
+  "class": "DENSITY",
+  "full_triplets": [
+    {
+      "id": "MEGA_032",
+      "modal_sha256": "c4a6ea34f06c3c902a6e71c34f0d4152ac29f4b84e588cf8db9457b1c121cc69",
+      "result_sha256": "28eeb99f5b3589339d780aec74d9610e89a23218a3bed2f93ba5fbd1f544044b"
+    },
+    {
+      "id": "MEGA_033",
+      "modal_sha256": "992a0818fa59269950ee49a750aa1363638ccc6063fd898ee8564cd8fcaaf203",
+      "result_sha256": "151ad32a47e6f3a397b2abac6a58ae332a085622333e4d37d2ebee6fa442632c"
+    },
+    {
+      "id": "MEGA_034",
+      "modal_sha256": "224b4d65276ec53bd24de3559dfbf074c9a78166949a4f4ae21ce97cd775b385",
+      "result_sha256": "b16478df9fbb029af6c9c75506a1d48fe2d46929fede763e7690e54909433b93"
+    },
+    {
+      "id": "MEGA_035",
+      "modal_sha256": "5383895f9e95f011bd173c277b5ef0c81f5c57f1d092ddffa2a6dc08305a8258",
+      "result_sha256": "e23b60305f13df94053c231c675c06570f9abd0a5afcadd68d6c9d1021267b21"
+    },
+    {
+      "id": "MEGA_036",
+      "modal_sha256": "f2f5b47e1257f9406ee85c5edd8996242dcd87957df5f5d9ca999702ae9f7008",
+      "result_sha256": "35171e574040cb1d9da306cd5392902a02f509d1d053055f4915f019a81d7d65"
+    },
+    {
+      "id": "MEGA_037",
+      "modal_sha256": "faf4890914819b9ededaa4313f1dc69aa57d98cc962efb1c3e4c708bdc024b2f",
+      "result_sha256": "0bf21ae50e940006302e02e138ee53ce431993e4a17e0a2a6b25b3614547f01a"
+    },
+    {
+      "id": "MEGA_038",
+      "modal_sha256": "3de975fcaf5f5b0fac24b2a3d1f84fb945b9fb76d880a00f24b3b4ead4266e7a",
+      "result_sha256": "122fb33c69581cfdce955a89c236788cc76596aa610345c32f3ec843b4325972"
+    },
+    {
+      "id": "MEGA_039",
+      "modal_sha256": "07e32b8fe9dc2f1fa5680699451e07471fba650ac310a88b3f5e82e145ab5817",
+      "result_sha256": "324c1c41923cb1797b0e598a3bd645ea8d8f7c545c57b596f2a2ccbfb3d415d9"
+    }
+  ],
+  "inputs": {
+    "config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_15/config.json",
+      "sha256": "e500c4422360d73a052b2b3d00b669ce44fa204fc19ed3813a7306753d807d65"
+    },
+    "dataset": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_15/dataset.csv",
+      "sha256": "6c2a695707600fbe407018dcfd7821a2128b53a6b51ab2837640a1b420c13bed"
+    },
+    "index": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_15/modal_index.csv",
+      "sha256": "6cc279dd59ab21cd139751ea741c87391e339a049114822a251866a1edb3a79f"
+    },
+    "trainer": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_15/trainer.py",
+      "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+    }
+  },
+  "n_added_full": 8,
+  "n_anchors": 15,
+  "name": "D_PINN_15",
+  "parent": "PINN_15",
+  "plan_sha256": "af8ea0c9544a91050db4a10046c23629bb240b3e72055abce101de65392e2fbb",
+  "schedule": "base",
+  "seed": 266015,
+  "source": {
+    "config": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/configs/N120_PINN_15.json",
+    "dataset": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_15.csv",
+    "hashes": {
+      "config": "6e96e11af10e40af728ea9b26495e66d663692c130dca265f4b27a951be65ddd",
+      "dataset": "0488b185af6ede940ed0d8257304fbfb5d0e452c6b709a5ed5ba02fdac956c03",
+      "index": "194ccfdf7bde75b00b2e85c9c11e0e1fc4d37119069b77a305eec33d72d0aa5b",
+      "trainer": "0974887c6033738db4494225fd0aa841536c08ce75ec4c214a13f5a079bcff45"
+    },
+    "index": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline_plus_modale/payload/assets/MODAL_REFERENCE_INDEX_76.csv",
+    "origin_trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_base_abl_v1.py",
+    "parent": "PINN_15",
+    "source": "N120",
+    "trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_base_abl_v1.py"
+  },
+  "variant": "DENSITY"
+}

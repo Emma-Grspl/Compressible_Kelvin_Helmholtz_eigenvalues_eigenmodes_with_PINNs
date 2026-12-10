@@ -1,0 +1,41 @@
+{
+  "status": "PASS_WITHOUT_DIGITIZATION_ERROR_BARS",
+  "digitized_points": 351,
+  "levels_omega_i": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.175
+  ],
+  "coordinate_convention": {
+    "x": "Mach number M",
+    "y": "wavenumber alpha",
+    "units": "dimensionless"
+  },
+  "classical_source": {
+    "path": "results/p0/blumen_overlay_validation/subsonic_hybrid_growth_map.csv",
+    "sha256": "6be3e3f0905b4dc7d0d815eac554c62305dab01e9e42e1e4b2543f0e8b495f2e",
+    "grid": "15 Mach x 15 alpha points",
+    "contour_interpolation": "Matplotlib linear interpolation on the rectangular grid",
+    "neutral_reference": "analytical boundary M^2 + alpha^2 = 1"
+  },
+  "comparison_metric": "one-sided Euclidean distance from each digitized Blumen point to the same-level classical contour in the raw dimensionless (M, alpha) plane",
+  "all_levels_point_weighted_mean_contour_distance_M_alpha": 0.0031554954298747204,
+  "all_levels_point_weighted_median_contour_distance_M_alpha": 0.0025177431090448892,
+  "all_levels_point_weighted_p95_contour_distance_M_alpha": 0.008166017136077173,
+  "all_levels_max_contour_distance_M_alpha": 0.016557051732249896,
+  "positive_levels_point_weighted_mean_contour_distance_M_alpha": 0.0033057255512993536,
+  "positive_levels_mean_absolute_growth_rate_residual": 0.0012746455165239376,
+  "digitization_uncertainty": {
+    "status": "NOT_QUANTIFIED",
+    "reason": "No source publication raster/page, pixel-coordinate export, axis-calibration record, curve-width measurement, or independent repeat-picking record was found locally.",
+    "legacy_constant_plus_minus_0p01": "REJECTED_UNDOCUMENTED_ASSUMPTION",
+    "bars_drawn": false
+  },
+  "shooting_numerical_uncertainty": {
+    "status": "REPORTED_SEPARATELY_NOT_PROPAGATED_AS_POINT_BARS",
+    "note": "The imported grid is an existing validated historical result. Frozen P0 refinement diagnostics remain separate; no solver uncertainty is added to digitization uncertainty."
+  },
+  "sensitivity_note": "Hybrid15-vs-primary25 distances combine solver-formulation and grid effects. Primary13-vs-primary25 distances isolate grid-coarsening sensitivity on the independent primary map; neither is a digitization error bar."
+}

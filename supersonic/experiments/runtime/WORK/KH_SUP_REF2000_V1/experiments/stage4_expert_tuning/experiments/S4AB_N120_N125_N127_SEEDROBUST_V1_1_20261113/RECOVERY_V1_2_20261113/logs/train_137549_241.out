@@ -1,0 +1,55 @@
+RUNTIME_FINGERPRINT {'torch': '2.1.1', 'cuda': '11.8', 'cudnn': 8700, 'device': 'Tesla V100-SXM2-16GB', 'cublas_workspace_config': 'UNSET', 'pythonhashseed': '112346'}
+RUN_V1_2 train N125_S2_R3 budget 125 seed_group 2 repeat 3 expert_index 3 PYTHONHASHSEED 112346
+START_ABLATION_TASK 3 N 125 PINN_04 from scratch
+train Mach: 1.00 1.01 1.02 1.05 1.06 1.07
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/2000 M=1.07 loss=5.685182e+00
+[spectral_prefit] 500/2000 M=1.00 loss=2.255216e-01
+[spectral_prefit] 1000/2000 M=1.07 loss=1.364289e-03
+[spectral_prefit] 1500/2000 M=1.05 loss=4.423450e-02
+[spectral_prefit] 2000/2000 M=1.02 loss=9.232478e-02
+[modal_frozen] 1/4000 M=1.06 loss=1.115602e+02 rk=8.969e-02 rq=9.348e-02
+[modal_frozen] 500/4000 M=1.01 loss=2.193924e+00 rk=3.456e-02 rq=3.449e-02
+[modal_frozen] 1000/4000 M=1.07 loss=1.791617e-01 rk=1.429e-02 rq=1.145e-02
+[modal_frozen] 1500/4000 M=1.07 loss=1.101099e-01 rk=8.913e-03 rq=7.912e-03
+[modal_frozen] 2000/4000 M=1.03 loss=2.923504e-01 rk=5.107e-03 rq=5.369e-03
+[modal_frozen] 2500/4000 M=1.02 loss=1.260231e-01 rk=4.284e-03 rq=4.533e-03
+[modal_frozen] 3000/4000 M=1.08 loss=9.037467e-02 rk=6.321e-03 rq=5.970e-03
+[modal_frozen] 3500/4000 M=1.01 loss=3.839978e-01 rk=3.363e-03 rq=4.019e-03
+[modal_frozen] 4000/4000 M=1.06 loss=2.611267e-02 rk=2.121e-03 rq=1.758e-03
+[joint] 1/4000 Mphys=1.073 Manchor=1.07 loss=1.216956e-01 spec=1.811e-03
+[joint] 500/4000 Mphys=1.019 Manchor=1.06 loss=1.794966e-01 spec=5.054e-06
+[joint] 1000/4000 Mphys=1.043 Manchor=1.02 loss=3.192967e+00 spec=6.205e-02
+[joint] 1500/4000 Mphys=1.049 Manchor=1.02 loss=2.757763e+00 spec=5.324e-02
+[joint] 2000/4000 Mphys=1.076 Manchor=1.02 loss=2.674955e+00 spec=5.162e-02
+[joint] 2500/4000 Mphys=1.008 Manchor=1.06 loss=1.170046e-01 spec=1.567e-03
+[joint] 3000/4000 Mphys=1.051 Manchor=1.07 loss=6.775914e-02 spec=4.907e-04
+[joint] 3500/4000 Mphys=1.037 Manchor=1.01 loss=1.272724e-01 spec=7.694e-04
+[joint] 4000/4000 Mphys=1.026 Manchor=1.01 loss=1.055439e-01 spec=4.722e-04
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R3/runs/N125/PINN_04/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 17,
+    "n_mach": 6,
+    "cr_mae": 0.00276374564520048,
+    "cr_max_abs": 0.01633116588672385,
+    "ci_mae": 0.0033904700244351445,
+    "ci_max_abs": 0.015868383694132113,
+    "omega_i_mae": 0.0005216104916359926,
+    "spectral_error_mean": 0.004542127886034492,
+    "spectral_error_max": 0.021442535753936516
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R3/runs/N125/PINN_04
+TRAIN_TASK_COMPLETE 3 PINN_04
+
+SEEDROBUST_V1_2_TRAIN_PASS N125_S2_R3

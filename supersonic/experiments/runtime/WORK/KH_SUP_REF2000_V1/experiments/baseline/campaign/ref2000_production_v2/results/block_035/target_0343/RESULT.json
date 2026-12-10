@@ -1,0 +1,131 @@
+{
+  "Mach": 1.175,
+  "alpha": 0.061154944,
+  "branch_policy": "Accept only roots near historical/P2 Blumen-branch predictor; no automatic max-ci selection",
+  "modal": {},
+  "reasons": [
+    "strict_L50_refined: strict 2-component tolerance failure",
+    "box_L60: strict 2-component tolerance failure"
+  ],
+  "refinement": {
+    "box_L60": {
+      "delta_ci": 1.526026172093964e-08,
+      "delta_cr": 1.4867253372852218e-07,
+      "rel_ci": 1.0697831297183162e-07
+    },
+    "strict_L50_refined": {
+      "delta_ci": 1.5264101094203397e-08,
+      "delta_cr": 1.486834138239579e-07,
+      "rel_ci": 1.0700522795416528e-07
+    }
+  },
+  "root": {
+    "ci": 0.1426481807107746,
+    "cr": 0.05997616527988031
+  },
+  "seed_alpha_gap": 0.0038450559999999995,
+  "seed_ci": 0.16283283682113225,
+  "seed_cr": 0.04776004813611119,
+  "seed_method": "two_M_lines_interp",
+  "spectral": {
+    "box_L50": {
+      "attempts": [
+        {
+          "accepted": true,
+          "ci": 0.1426481807107746,
+          "cr": 0.05997616527988031,
+          "distance_from_seed": 0.023593513099233205,
+          "fd_step": 0.02,
+          "name": "pred",
+          "near_blumen_predictor": true,
+          "nfev": 4,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "residual": 4.366665178363609e-09,
+          "seed_ci": 0.16283283682113225,
+          "seed_cr": 0.04776004813611119
+        }
+      ],
+      "solution": {
+        "accepted": true,
+        "ci": 0.1426481807107746,
+        "cr": 0.05997616527988031,
+        "distance_from_seed": 0.023593513099233205,
+        "fd_step": 0.02,
+        "name": "pred",
+        "near_blumen_predictor": true,
+        "nfev": 4,
+        "optimizer_message": "`gtol` termination condition is satisfied.",
+        "residual": 4.366665178363609e-09,
+        "seed_ci": 0.16283283682113225,
+        "seed_cr": 0.04776004813611119
+      }
+    },
+    "box_L60": {
+      "attempts": [
+        {
+          "accepted": true,
+          "ci": 0.1426481959710363,
+          "cr": 0.05997631395241404,
+          "distance_from_seed": 1.49453664635733e-07,
+          "fd_step": 0.02,
+          "name": "pred",
+          "near_blumen_predictor": true,
+          "nfev": 2,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "residual": 6.888410224901184e-13,
+          "seed_ci": 0.1426481807107746,
+          "seed_cr": 0.05997616527988031
+        }
+      ],
+      "solution": {
+        "accepted": true,
+        "ci": 0.1426481959710363,
+        "cr": 0.05997631395241404,
+        "distance_from_seed": 1.49453664635733e-07,
+        "fd_step": 0.02,
+        "name": "pred",
+        "near_blumen_predictor": true,
+        "nfev": 2,
+        "optimizer_message": "`gtol` termination condition is satisfied.",
+        "residual": 6.888410224901184e-13,
+        "seed_ci": 0.1426481807107746,
+        "seed_cr": 0.05997616527988031
+      }
+    },
+    "strict_L50_refined": {
+      "attempts": [
+        {
+          "accepted": true,
+          "ci": 0.14264819597487569,
+          "cr": 0.059976313963294135,
+          "distance_from_seed": 1.4946487991685663e-07,
+          "fd_step": 0.02,
+          "name": "pred",
+          "near_blumen_predictor": true,
+          "nfev": 2,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "residual": 6.891721489664587e-13,
+          "seed_ci": 0.1426481807107746,
+          "seed_cr": 0.05997616527988031
+        }
+      ],
+      "solution": {
+        "accepted": true,
+        "ci": 0.14264819597487569,
+        "cr": 0.059976313963294135,
+        "distance_from_seed": 1.4946487991685663e-07,
+        "fd_step": 0.02,
+        "name": "pred",
+        "near_blumen_predictor": true,
+        "nfev": 2,
+        "optimizer_message": "`gtol` termination condition is satisfied.",
+        "residual": 6.891721489664587e-13,
+        "seed_ci": 0.1426481807107746,
+        "seed_cr": 0.05997616527988031
+      }
+    }
+  },
+  "status": "REVIEW_SPECTRAL",
+  "target_id": 343,
+  "version": "KH_SUP_REF2000_PRODUCTION_V2"
+}

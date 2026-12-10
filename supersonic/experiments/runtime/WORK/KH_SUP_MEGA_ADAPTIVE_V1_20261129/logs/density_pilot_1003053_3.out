@@ -1,0 +1,37 @@
+GPU_EXEC D_PINN_15 pilot /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_15/trainer.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_15/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/D_PINN_15 --device cuda --prefit-steps 3 --modal-steps 3 --joint-steps 3 --spectral-lr 2e-4 --modal-lr 1e-4 --joint-spectral-lr 5e-5 --joint-modal-lr 5e-5 --n-interior 1024 --n-boundary 96 --print-every 1
+train Mach: 1.55 1.57 1.58 1.58 1.59 1.60 1.60 1.60 1.61 1.62 1.65 1.70 1.75 1.85 1.90
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.60 loss=4.434223e+01
+[spectral_prefit] 2/3 M=1.58 loss=4.047528e+01
+[spectral_prefit] 3/3 M=1.61 loss=4.277036e+01
+[modal_frozen] 1/3 M=1.80 loss=2.698424e+01 rk=9.191e-02 rq=7.105e-02
+[modal_frozen] 2/3 M=1.58 loss=1.680516e+01 rk=7.989e-02 rq=7.160e-02
+[modal_frozen] 3/3 M=1.80 loss=2.058597e+01 rk=1.003e-01 rq=6.315e-02
+[joint] 1/3 Mphys=1.811 Manchor=1.57 loss=1.622296e+03 spec=3.227e+01
+[joint] 2/3 Mphys=1.869 Manchor=1.65 loss=2.581151e+03 spec=5.149e+01
+[joint] 3/3 Mphys=1.620 Manchor=1.58 loss=1.600275e+03 spec=3.181e+01
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/D_PINN_15/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 15,
+    "n_mach": 15,
+    "cr_mae": 0.16099560447165667,
+    "cr_max_abs": 0.3172119479883565,
+    "ci_mae": 0.1037975778427227,
+    "ci_max_abs": 0.11606753118219533,
+    "omega_i_mae": 0.0232143311132451,
+    "spectral_error_mean": 0.1934520229535876,
+    "spectral_error_max": 0.33393144553930626
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/D_PINN_15
+MEGA_GPU_TRAIN_PASS D_PINN_15 pilot SHA_PASS

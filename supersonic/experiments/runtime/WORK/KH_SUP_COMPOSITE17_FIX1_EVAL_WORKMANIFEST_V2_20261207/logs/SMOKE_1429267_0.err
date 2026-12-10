@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_COMPOSITE17_FIX1_EVAL_WORKMANIFEST_V2_20261207/smoke.py", line 44, in <module>
+    model, scorer, fn, loader = ev.build_model(parent, plan)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_COMPOSITE17_FIX1_EVAL_V1/evaluate.py", line 282, in build_model
+    model.load_state_dict(ck['model_state_dict'],strict=True)
+  File "/gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/lib/python3.11/site-packages/torch/nn/modules/module.py", line 2152, in load_state_dict
+    raise RuntimeError('Error(s) in loading state_dict for {}:\n\t{}'.format(
+RuntimeError: Error(s) in loading state_dict for KHSupersonicGlobalPINN:
+	size mismatch for spectral_net.net.0.weight: copying a param with shape torch.Size([144, 6]) from checkpoint, the shape in current model is torch.Size([96, 6]).
+	size mismatch for spectral_net.net.0.bias: copying a param with shape torch.Size([144]) from checkpoint, the shape in current model is torch.Size([96]).
+	size mismatch for spectral_net.net.2.weight: copying a param with shape torch.Size([144, 144]) from checkpoint, the shape in current model is torch.Size([96, 96]).
+	size mismatch for spectral_net.net.2.bias: copying a param with shape torch.Size([144]) from checkpoint, the shape in current model is torch.Size([96]).
+	size mismatch for spectral_net.net.4.weight: copying a param with shape torch.Size([144, 144]) from checkpoint, the shape in current model is torch.Size([96, 96]).
+	size mismatch for spectral_net.net.4.bias: copying a param with shape torch.Size([144]) from checkpoint, the shape in current model is torch.Size([96]).
+	size mismatch for spectral_net.net.6.weight: copying a param with shape torch.Size([2, 144]) from checkpoint, the shape in current model is torch.Size([2, 96]).

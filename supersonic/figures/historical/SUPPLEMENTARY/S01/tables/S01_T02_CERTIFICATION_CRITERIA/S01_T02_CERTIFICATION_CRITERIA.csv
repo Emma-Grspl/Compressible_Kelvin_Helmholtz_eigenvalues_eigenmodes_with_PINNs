@@ -1,0 +1,7 @@
+Metric,Definition,Threshold
+Spectral residual,Euclidean norm of complex match residual,1e-8
+Refinement component difference,"max(|Δc_r|, |Δc_i|) between spectral settings",1e-7
+Modal match,|γ_left−γ_right| at matching point,1e-6
+Nominal/strict core L2,relative L2 difference of normalized complex pressure,1e-3
+Far amplitude,stored analytic tail amplitude at each end,≤1e-5
+Decay exponents,μ_left=Re γ_left; μ_right=−Re γ_right,strictly positive

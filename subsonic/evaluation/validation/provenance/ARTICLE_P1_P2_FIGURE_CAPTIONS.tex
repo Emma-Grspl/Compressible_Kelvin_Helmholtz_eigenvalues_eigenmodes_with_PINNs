@@ -1,0 +1,24 @@
+% Publication-ready captions for the certified article variants.
+
+\newcommand{\PoneSeedSensitivityCaption}{%
+Seed sensitivity of the physics-only single-point experiment at $M=0.5$ and
+$\alpha=0.5$. (a) Growth-rate predictions from the five retained models are
+compared with the classical shooting reference. (b) For each seed, the minimum
+absolute spectral error recorded along the archived training trajectory is
+compared with the error of the retained model; connecting segments identify
+the same seed and do not represent additional evaluations. The transient
+trajectory minima and the retained models follow different selection criteria.
+All retained-model values correspond to the selected best states rather than
+the terminal training epoch.}
+
+\newcommand{\PtwoSpectralBranchesCaption}{%
+Spectral predictions at $M=0.5$ for the paired physics-only and hybrid P2
+protocols. Each panel shows the same five random seeds evaluated at eleven
+archived wavenumbers; the black curve is the classical shooting reference and
+the pink curves are the retained PINN predictions. Diamonds mark the four
+hybrid supervision wavenumbers, $\alpha=0.1$, $0.287$, $0.52$, and $0.8$;
+$\alpha=0.287$ is shown as an anchor but is not one of the eleven evaluation
+wavenumbers. Lines connecting the evaluated points are guides to the eye and
+do not represent a dense spectral sweep. The hybrid protocol combines
+eigenvalue and Riccati-field supervision, whereas the physics-only protocol
+uses neither classical quantity in its parameter updates.}

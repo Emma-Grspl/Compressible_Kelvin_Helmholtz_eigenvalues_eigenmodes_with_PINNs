@@ -1,0 +1,24 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Expert & M range & α range & Candidate & Modal representation & Spectral MLP & Modal MLP & Modal experts & Frequencies & Local allocations & Checkpoint SHA \\
+\midrule
+PINN\_01 & 1–1.25 & 0.05–0.13 & P01\_WIDTH\_X1P5 & κ, q, centered log|p| & 3×144 & 7×256 & 2 & 12 & 23 & 2b49eebeb8 \\
+PINN\_02 & 1–1.12 & 0.05–0.13 & P02\_DIRECT\_P\_SCALED & direct p, scaled physical p′ & 3×96 & 7×256 & 2 & 12 & 12 & 05553d4514 \\
+PINN\_03 & 1–1.25 & 0.1–0.22 & D\_PINN\_03 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 24 & 4def8656a6 \\
+PINN\_04 & 1–1.09 & 0.1–0.22 & P04\_SPEC & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 16 & d330aed703 \\
+PINN\_05 & 1.04–1.16 & 0.1–0.22 & P05\_LR\_HALF & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 19 & 9cbc094bfc \\
+PINN\_06 & 1–1.25 & 0.19–0.36 & D\_PINN\_06 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 35 & 937d83b4f6 \\
+PINN\_07 & 1.15–1.45 & 0.05–0.13 & P07\_LR\_075 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 40 & d8fd7f7cb6 \\
+PINN\_08 & 1.15–1.45 & 0.1–0.22 & D\_PINN\_08 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 25 & 540a5a6c04 \\
+PINN\_09 & 1.15–1.45 & 0.19–0.36 & D\_PINN\_09 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 22 & 6ffb47513d \\
+PINN\_10 & 1.35–1.65 & 0.05–0.13 & D\_PINN\_10 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 24 & bf06640b46 \\
+PINN\_11 & 1.35–1.65 & 0.1–0.22 & D\_PINN\_11 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 20 & 9778c42319 \\
+PINN\_12 & 1.35–1.65 & 0.19–0.36 & D\_PINN\_12 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 17 & a112ed9929 \\
+PINN\_13 & 1.55–1.9 & 0.05–0.13 & D\_PINN\_13 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 21 & 5a17ed503c \\
+PINN\_14 & 1.55–1.9 & 0.1–0.22 & D\_PINN\_14 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 20 & 51a618d1f9 \\
+PINN\_15 & 1.55–1.9 & 0.19–0.36 & D\_PINN\_15 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 15 & 2091516040 \\
+PINN\_16 & 1.85–2 & 0.047–0.133 & BASELINE & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 13 & 3eff17a064 \\
+PINN\_17 & 1.85–2 & 0.11–0.206 & D\_PINN\_17 & κ, q, centered log|p| & 3×96 & 7×256 & 2 & 12 & 12 & e890f7955e \\
+TOTAL / UNIQUE & 1.0–2.0 & 0.04695–0.36 & 17 local models & complete paired supervision & varies & 7×256 & 2 each & 12 each & 358 / 246 unique & 51 checkpoints across 3 atlases \\
+\bottomrule
+\end{tabular}

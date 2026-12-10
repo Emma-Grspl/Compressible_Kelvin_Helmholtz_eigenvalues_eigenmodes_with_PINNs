@@ -1,0 +1,50 @@
+{
+  "best_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_03/best_joint_checkpoint.pt",
+    "sha256": "6aa8c7ed7432abab7c0e0ff7d58bdbcfc4b33a81ed7a12f5405a9e65838aeda2"
+  },
+  "candidate": "D_PINN_03",
+  "config": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/configs/full/SEED_2345/PINN_03.json",
+    "sha256": "9e92a93881b292409667304e57597d15e00bb1e7bace3881350a7f6d0189c9e8"
+  },
+  "final_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_03/final_checkpoint.pt",
+    "sha256": "42d9c169a6e6a90230358e86f38fb475117a831c3b937ce0d04596c7f0e987f9"
+  },
+  "history": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_03/training_history.csv",
+    "sha256": "0fcecb6f405075a252ccb7d65ad71cbfc9ffe6a508076c171bcbb4d2250bf5ba"
+  },
+  "index": 2,
+  "initial_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_03/initial_checkpoint.pt",
+    "sha256": "ab62565ec63489d8a7082273a3ebbd168cfbf467174242b72c2a1acb4e9b2b20"
+  },
+  "learning_rates": [
+    0.0002,
+    0.0001,
+    5e-05,
+    5e-05
+  ],
+  "n_anchors": 24,
+  "parent": "PINN_03",
+  "phase": "full",
+  "plan_sha256": "d151c3e841a52c8dbf8997cadf624d1749890181e66c0e5f2ba02a7f134ce992",
+  "seed": 2345,
+  "selected_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_03/best_joint_checkpoint.pt",
+    "sha256": "6aa8c7ed7432abab7c0e0ff7d58bdbcfc4b33a81ed7a12f5405a9e65838aeda2"
+  },
+  "selection_policy": "best_joint_checkpoint.pt",
+  "steps": [
+    2000,
+    4000,
+    4000
+  ],
+  "test_audited": false,
+  "trainer": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_03/trainer.py",
+    "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+  }
+}

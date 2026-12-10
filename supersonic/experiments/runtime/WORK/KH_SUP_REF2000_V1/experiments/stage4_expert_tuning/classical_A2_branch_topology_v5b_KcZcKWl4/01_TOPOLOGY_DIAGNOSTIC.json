@@ -1,0 +1,84 @@
+{
+  "M": 1.1,
+  "above": [
+    {
+      "alpha": 0.09436402780699993,
+      "cr": 0.010947216505199062,
+      "four_cr_squared": 0.0004793661968468111
+    },
+    {
+      "alpha": 0.09481402780699993,
+      "cr": 0.016685986870603704,
+      "four_cr_squared": 0.0011136886313838368
+    },
+    {
+      "alpha": 0.09631402780699994,
+      "cr": 0.028364549644227077,
+      "four_cr_squared": 0.0032181907060792898
+    },
+    {
+      "alpha": 0.09756402780699994,
+      "cr": 0.03521538386984339,
+      "four_cr_squared": 0.0049604930444017035
+    }
+  ],
+  "above_fit": {
+    "alpha_extrapolated_zero": 0.09401961442546038,
+    "intercept": -0.1316682019238485,
+    "n_points": 4,
+    "slope": 1.40043333221959
+  },
+  "below": [
+    {
+      "alpha": 0.09,
+      "gap_ci": 0.07578507637889838,
+      "gap_ci_squared": 0.005743377801755461,
+      "high_ci_REF2000": 0.18499195281023195,
+      "id": 195,
+      "low_ci_V1_interpolated": 0.10920687643133357
+    },
+    {
+      "alpha": 0.090272987,
+      "gap_ci": 0.0731394063437732,
+      "gap_ci_squared": 0.005349372760319571,
+      "high_ci_REF2000": 0.18350107128584023,
+      "id": 196,
+      "low_ci_V1_interpolated": 0.11036166494206703
+    },
+    {
+      "alpha": 0.09109078,
+      "gap_ci": 0.06449743925063035,
+      "gap_ci_squared": 0.004159919669888753,
+      "high_ci_REF2000": 0.1787259387111999,
+      "id": 197,
+      "low_ci_V1_interpolated": 0.11422849946056955
+    },
+    {
+      "alpha": 0.092449877,
+      "gap_ci": 0.04720758091792572,
+      "gap_ci_squared": 0.002228555696122505,
+      "high_ci_REF2000": 0.1691978636877515,
+      "id": 198,
+      "low_ci_V1_interpolated": 0.12199028276982578
+    }
+  ],
+  "below_fit": {
+    "alpha_extrapolated_zero": 0.09399901985255396,
+    "intercept": 0.13488420399776768,
+    "n_points": 4,
+    "slope": -1.4349533028040704
+  },
+  "limitations": [
+    "V1 interpolation, not direct low-root solves at the same REF coordinates",
+    "A square-root fit does not prove an exceptional point or branch identity",
+    "No reference values used as solver seeds",
+    "No changes to frozen data",
+    "Not authorized for training"
+  ],
+  "source_sha256": {
+    "01_ALL_2000_NUMERIC_CANDIDATES.csv": "8efa61138623e57a4ae649262486e5653a44ccd54d1e4cc7dfb029c6856a3ae7",
+    "01_CONTINUATION.json": "1462c299d6db695480ac8768dbbcd3481357d9e5ac8fe240dfdc2c6857ef8273",
+    "03_FINAL_AUDIT.json": "f9c8efde78b69cce8f916ca6e58581fb98f19ac44f53fa211b7370c4c62ca600"
+  },
+  "status": "EXPLORATORY_BRANCH_TOPOLOGY_ONLY"
+}

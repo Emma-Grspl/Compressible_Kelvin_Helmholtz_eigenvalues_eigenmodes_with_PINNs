@@ -1,0 +1,12 @@
+{
+  "stage": "joint",
+  "job_id": "2048141",
+  "argv": [
+    "sbatch",
+    "--parsable",
+    "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N670/runs/C50_N670_ANCHOR_THRESHOLD_V2/submission/joint_%A_%a.out",
+    "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N670/runs/C50_N670_ANCHOR_THRESHOLD_V2/submission/joint_%A_%a.err",
+    "--dependency=afterok:2048140",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N670/slurm/joint.slurm"
+  ]
+}

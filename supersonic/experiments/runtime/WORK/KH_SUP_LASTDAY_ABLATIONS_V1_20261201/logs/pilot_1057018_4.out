@@ -1,0 +1,37 @@
+FOCUS_ABLATION_GPU_COMMAND P04_LR_HALF pilot /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P04_LR_HALF/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/pilot_runs/P04_LR_HALF --device cuda --prefit-steps 3 --modal-steps 3 --joint-steps 3 --spectral-lr 0.0002 --modal-lr 0.0001 --joint-spectral-lr 2.5e-05 --joint-modal-lr 2.5e-05 --n-interior 1024 --n-boundary 96 --print-every 1
+train Mach: 1.00 1.01 1.02 1.05 1.06 1.07
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.01 loss=3.619917e+01
+[spectral_prefit] 2/3 M=1.06 loss=1.742901e+01
+[spectral_prefit] 3/3 M=1.02 loss=5.568596e+00
+[modal_frozen] 1/3 M=1.01 loss=7.930935e+01 rk=8.527e-02 rq=7.850e-02
+[modal_frozen] 2/3 M=1.05 loss=5.309180e+01 rk=9.731e-02 rq=8.156e-02
+[modal_frozen] 3/3 M=1.01 loss=3.600565e+01 rk=8.932e-02 rq=7.287e-02
+[joint] 1/3 Mphys=1.014 Manchor=1.01 loss=1.598848e+03 spec=3.135e+01
+[joint] 2/3 Mphys=1.016 Manchor=1.01 loss=1.577056e+03 spec=3.106e+01
+[joint] 3/3 Mphys=1.080 Manchor=1.07 loss=1.782312e+02 spec=3.154e+00
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/pilot_runs/P04_LR_HALF/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 16,
+    "n_mach": 6,
+    "cr_mae": 0.1865536973728091,
+    "cr_max_abs": 0.2281677126968277,
+    "ci_mae": 0.053946925415347693,
+    "ci_max_abs": 0.12099449607627503,
+    "omega_i_mae": 0.007800369862274101,
+    "spectral_error_mean": 0.19910310278909216,
+    "spectral_error_max": 0.2363345243754117
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/pilot_runs/P04_LR_HALF
+LASTDAY_ABLATION_GPU_PASS P04_LR_HALF pilot BEST_SHA a56c15e3aac26e37c3527432f73344a14f5ff81c1123180457a69cbcce46c37d

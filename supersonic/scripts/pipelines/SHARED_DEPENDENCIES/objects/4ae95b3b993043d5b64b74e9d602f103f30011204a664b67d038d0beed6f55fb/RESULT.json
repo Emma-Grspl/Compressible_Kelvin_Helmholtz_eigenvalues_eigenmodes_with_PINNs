@@ -1,0 +1,108 @@
+{
+  "Mach": 1.1654472626,
+  "alpha": 0.3166446403,
+  "certification_scope": "independent numerics + two classical-branch continuations; NOT external Blumen qualification",
+  "ci": 0.008797683545626673,
+  "continuation": [
+    {
+      "history": [
+        [
+          1.1551490875333332,
+          0.3055482134333333,
+          0.25633014632107365,
+          0.01568047229498225
+        ],
+        [
+          1.1602981750666668,
+          0.31109642686666666,
+          0.2610055299715667,
+          0.012220967230044759
+        ],
+        [
+          1.1654472626,
+          0.3166446403,
+          0.2655894043738631,
+          0.008797683545677877
+        ]
+      ],
+      "path_succeeded": true,
+      "same_root": true,
+      "starting_anchor": [
+        1.15,
+        0.3
+      ]
+    },
+    {
+      "history": [
+        [
+          1.2218157542,
+          0.3122148801,
+          0.2942834929456753,
+          0.00489840965064315
+        ],
+        [
+          1.1936315084,
+          0.3144297602,
+          0.2802408374918592,
+          0.006797651087189206
+        ],
+        [
+          1.1654472626,
+          0.3166446403,
+          0.2655894043740118,
+          0.008797683545055984
+        ]
+      ],
+      "path_succeeded": true,
+      "same_root": true,
+      "starting_anchor": [
+        1.25,
+        0.31
+      ]
+    }
+  ],
+  "cr": 0.26558940437395573,
+  "id": "MEGA_052",
+  "modal_stats": {
+    "amplitude_scale_right": 0.002019096393716138,
+    "complex_gamma_mismatch_at_match": 3.206260128743039e-11,
+    "delta_kappa_at_match": 7.241110488998004e-12,
+    "delta_q_at_match": -3.123422354089911e-11,
+    "global_modulus_normalization": 1.203344865324907
+  },
+  "mode_npz": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/classical/MEGA_052/mode_full.npz",
+  "mode_npz_sha256": "7bd59e0b885d2580336e0d70ddf9f7b2e09faeaf4724cf2327193616cea08dfe",
+  "omega_i": 0.0027857393417781867,
+  "parent": "PINN_09",
+  "solver": {
+    "Mach": 1.1654472626,
+    "accepted": true,
+    "active_lower_ci": false,
+    "active_upper_ci": false,
+    "alpha": 0.3166446403,
+    "atol": 3e-13,
+    "ci": 0.008797683545626673,
+    "ci_lower": 4.398841772813337e-05,
+    "ci_upper": 0.25,
+    "cr": 0.26558940437395573,
+    "delta_kappa": -1.5271645059655725e-11,
+    "delta_q": -1.752402389865182e-11,
+    "integration_failures": 0,
+    "matching_y": 1.0,
+    "max_step": 0.15,
+    "objective_calls": 6,
+    "omega_i": 0.0027857393417781867,
+    "optimizer_message": "`gtol` termination condition is satisfied.",
+    "optimizer_nfev": 1,
+    "optimizer_status": 1,
+    "optimizer_success": true,
+    "parameterization": "log_ci",
+    "residual_norm": 2.324466726861512e-11,
+    "rtol": 3e-11,
+    "seed_ci": 0.008797683545626673,
+    "seed_cr": 0.26558940437395573,
+    "settings_name": "mega_strict_L40",
+    "spectral_extent": 40.0
+  },
+  "status": "NUMERIC_AND_SEED_CONSISTENT"
+}

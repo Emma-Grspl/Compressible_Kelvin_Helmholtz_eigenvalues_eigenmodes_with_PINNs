@@ -1,0 +1,66 @@
+{
+  "class": "DENSITY",
+  "full_triplets": [
+    {
+      "id": "MEGA_094",
+      "modal_sha256": "f5e45cc5ae6644592dd954df6fbf39e4fd3f8553ede00db0a0cfd5547798bdcb",
+      "result_sha256": "5d17f6c6f9772666bea0c46681bfb46859eb3d32adb63d1eaebf0a6bce53575d"
+    },
+    {
+      "id": "MEGA_095",
+      "modal_sha256": "5470c8f6df593bf26b13f62ebc01c5f53fa0e15a26925b5f113e0ac708f4b979",
+      "result_sha256": "5acbcab8ada15b17c879aa70160d14d2a227d35a471023ee64bcfe3b3a933330"
+    },
+    {
+      "id": "MEGA_096",
+      "modal_sha256": "13e6fefb521b3d5e8d2ebfd3e8170ea5f354f7d439b715d95cc5d6a01d326edf",
+      "result_sha256": "626b8f4197804c9d163ab85bba7291da2efd47f7e008193c14ad224b71d0f8af"
+    },
+    {
+      "id": "MEGA_097",
+      "modal_sha256": "31004d36df083e888736d234f20044fab4a227d8a5a3bd998f0a0f822e989aef",
+      "result_sha256": "be18f01723970a4dca344ef51360a80f8d37433289abe27e080bfcbdef61d62e"
+    }
+  ],
+  "inputs": {
+    "config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_06/config.json",
+      "sha256": "9acd8845e3c7311d3e2e22730bf575a9a2e036ed51bfefc074a5e243154c0a4c"
+    },
+    "dataset": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_06/dataset.csv",
+      "sha256": "1fc793e44d18e4d8d75df60f8a680e576932cfdc89c97e2dd3a0685a44f7ab43"
+    },
+    "index": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_06/modal_index.csv",
+      "sha256": "b77ec487319321805aea64adfde8974ff2affd77ac656dbeedc959d738603825"
+    },
+    "trainer": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_06/trainer.py",
+      "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+    }
+  },
+  "n_added_full": 4,
+  "n_anchors": 35,
+  "name": "D_PINN_06",
+  "parent": "PINN_06",
+  "plan_sha256": "af8ea0c9544a91050db4a10046c23629bb240b3e72055abce101de65392e2fbb",
+  "schedule": "base",
+  "seed": 266006,
+  "source": {
+    "config": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/configs/PINN_06.json",
+    "dataset": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/datasets/PINN_06_N160.csv",
+    "hashes": {
+      "config": "ed474f951efb791cc8d6271f862224b2bc3b9ee8f89d662e1d669068f638b4bb",
+      "dataset": "bf22801f481e4def8e126056e21d7b692ed5aa31fb3661d6205b460a5ca7f832",
+      "index": "706db0f80a3493695aa71c194de3ec8c82a435bf02207e13ddcb406ad0d71015",
+      "trainer": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+    },
+    "index": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/indexes/PINN_06_MODAL_INDEX_N160.csv",
+    "origin_trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_base_abl_v1.py",
+    "parent": "PINN_06",
+    "source": "N160",
+    "trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_06_trainer.py"
+  },
+  "variant": "DENSITY"
+}

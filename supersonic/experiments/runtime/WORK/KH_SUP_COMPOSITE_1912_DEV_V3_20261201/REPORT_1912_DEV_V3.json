@@ -1,0 +1,130 @@
+{
+  "current_joint": 1912,
+  "lastday_report_upper_without_direct": 1910,
+  "modal_unknown": 16,
+  "n": 2000,
+  "nonfocus_joint": 1658,
+  "output_sha256": {
+    "experts": "4e218fa496ab7f097993058e82610f0a60978d2bf36f1fa4f24f7df08acf6d77",
+    "pointwise": "a139284d63a132cb42fdf628bac3ee7a4dc82e9331dff4e951f411d43e69832c",
+    "selection": "bc7ca38427b74e688a298d2b60b2296460b907bb4fe0f7d55e8c51c1edb74352",
+    "transitions": "0fb33794e2257eafc0f893580b89e91612eba2658c8075ea6ba0632b98217b3c",
+    "unknown": "33c5f8bc3d00d276138f59ac0d5d2438eb57beba449a3f04dcaa8901ef8b6591"
+  },
+  "previous_joint": 1907,
+  "protocol": "KH_SUP_COMPOSITE_1912_AUDIT_V3",
+  "reference_sha_policy": {
+    "EVALUATED": "exact match: worker mode SHA = historic archived SHA = frozen S8 choice SHA",
+    "PRIOR_UNASSESSED": "worker mode SHA empty, frozen S8 mode_file and SHA empty, archived SHA retained unchanged, classification stays MODAL_NOT_EVALUATED"
+  },
+  "replaced_unknowns_verified": 10,
+  "replacements": [
+    {
+      "candidate": "P02_DIRECT_P_SCALED",
+      "n": 32,
+      "new_joint": 12,
+      "parent": "PINN_02",
+      "previous_joint": 10,
+      "recovered": 7,
+      "regressed": 5
+    },
+    {
+      "candidate": "P05_LR_HALF",
+      "n": 49,
+      "new_joint": 43,
+      "parent": "PINN_05",
+      "previous_joint": 42,
+      "recovered": 1,
+      "regressed": 0
+    },
+    {
+      "candidate": "P07_LR_075",
+      "n": 178,
+      "new_joint": 169,
+      "parent": "PINN_07",
+      "previous_joint": 167,
+      "recovered": 2,
+      "regressed": 0
+    }
+  ],
+  "source_files": {
+    "P02_DIRECT_P_SCALED_source_0": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/EVAL_REF2000_S5S8_V1/workers/P02_DIRECT_P_SCALED/RESULT.json",
+      "sha256": "372377b946bb61b8005f2144d7cfc840f06ea65b2a41311dac0f427d9cf39250"
+    },
+    "P02_DIRECT_P_SCALED_source_1": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/EVAL_REF2000_S5S8_V1/workers/P02_DIRECT_P_SCALED/POINTWISE_S5_S8.csv",
+      "sha256": "227419b787aaf23d92ccdd6e88709ce37d2177cc239bc1aecee833fdc495dd1c"
+    },
+    "P02_DIRECT_P_SCALED_source_2": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/EVAL_REF2000_S5S8_V1/EVAL_PLAN.json",
+      "sha256": "7c7045d02a6d1da01192f112a353d03e2a15da8aa3907d780f4992e3e0d35d7f"
+    },
+    "P02_DIRECT_P_SCALED_source_3": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/runs/P02_DIRECT_P_SCALED/full/best_joint_checkpoint.pt",
+      "sha256": "05553d45142741513e4729c474f7c0bb1433a606fcb9a7039baffa760253b3f0"
+    },
+    "P05_LR_HALF_source_0": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/EVAL_REF2000_S5S8_V1/workers/P05_LR_HALF/RESULT.json",
+      "sha256": "9bf8b0d8aa9fe879fceb6db9a13a5c1fcdffb4cc18ac9a04cdfeb4d5e993061b"
+    },
+    "P05_LR_HALF_source_1": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/EVAL_REF2000_S5S8_V1/workers/P05_LR_HALF/S8_POINTWISE.csv",
+      "sha256": "da872f5e050796f4c70170199e9ae4c1fc4f7375ab701a552d8a0a632cc8f2b0"
+    },
+    "P05_LR_HALF_source_2": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/EVAL_REF2000_S5S8_V1/EVAL_PLAN.json",
+      "sha256": "0e9006afcbc1959432ee9003927b14c412c5e102ff033b0afb7fb2c8574d1c83"
+    },
+    "P05_LR_HALF_source_3": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P05_LR_HALF/best_joint_checkpoint.pt",
+      "sha256": "9cbc094bfc6339e2605726b0fef1136da45d6d9aa129d49f1647f0d17fe67b47"
+    },
+    "P07_LR_075_source_0": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/EVAL_REF2000_S5S8_V1/workers/P07_LR_075/RESULT.json",
+      "sha256": "fcbf25166429c5f2bd21fba826538192762f733adecb6549cc3884bf4f1da118"
+    },
+    "P07_LR_075_source_1": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/EVAL_REF2000_S5S8_V1/workers/P07_LR_075/S8_POINTWISE.csv",
+      "sha256": "769b35e0fd01dec608326bf5a78a84eed3237636b69c3302b39064523cb5596f"
+    },
+    "P07_LR_075_source_2": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/EVAL_REF2000_S5S8_V1/EVAL_PLAN.json",
+      "sha256": "0e9006afcbc1959432ee9003927b14c412c5e102ff033b0afb7fb2c8574d1c83"
+    },
+    "P07_LR_075_source_3": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P07_LR_075/best_joint_checkpoint.pt",
+      "sha256": "d8fd7f7cb610f43af134b2c2855f78af0622c381ff61df5f93b653b02eacf02e"
+    },
+    "base_pointwise": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/POSTHOC_95_AND_S5_SMALLNESS_V2/POINTWISE_2000_COMPOSITE_DEV_V2.csv",
+      "sha256": "bb5b738c45e7f13a4aa1460c49aa85cdf75f119f4dcdbd11ce14e334fa656eec"
+    },
+    "base_report": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/POSTHOC_95_AND_S5_SMALLNESS_V2/REPORT_V2.json",
+      "sha256": "220c6d8c50373fa9041d13bd68fe8ef38b1a4e64a651288623405a5e3d03bbc2"
+    },
+    "direct_report": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/EVAL_REF2000_S5S8_V1/REPORT_DIRECT.json",
+      "sha256": "caffd8fee4d1715ccbb60f02cb16cafd3ebe0d375daa062d47fa0567c6fbf431"
+    },
+    "historical_baseline_pointwise": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/results/MODAL_S8_N160_COMPARE_V1/N160_HYBRID_S5_MODAL_POINTWISE_2000.csv",
+      "sha256": "e694e58ee8ef7a5a02ce9da1e2e30681a333e318faf5ec272b53067a185c8684"
+    },
+    "lastday_pointwise": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/EVAL_REF2000_S5S8_V1/POINTWISE_8_S5S8.csv",
+      "sha256": "2e757906c8ef8987be01f254e15c5405b4983ad60b54e34660cfa74e59462b3a"
+    },
+    "lastday_report": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/EVAL_REF2000_S5S8_V1/REPORT_LASTDAY.json",
+      "sha256": "d73d33b747d366a48e2a3c70c3fb2e59a3770786107f1d70e8ea07a2a2b4c448"
+    },
+    "s8_frozen_reference_choices": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S8_24_CHECKPOINTS_V2/REFERENCE_CHOICES.csv",
+      "sha256": "a604f1a7a2928d243e75e9181b8567b13d71918f5368c51cc5dadc9a19626d5f"
+    }
+  },
+  "status": "POSTHOC_REF2000_DEVELOPMENT_ONLY_S8_PROVISIONAL_NOT_VALIDATION",
+  "warning": "Selected on REF2000; no out-of-sample validation; no automatic checkpoint promotion."
+}

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V1.py", line 445, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V1.py", line 444, in main
+    compute(args)
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V1.py", line 351, in compute
+    direct=all_direct(p,test);print('DIRECT_PASS',len(direct),flush=True)
+           ^^^^^^^^^^^^^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V1.py", line 205, in all_direct
+    chk({'test_id','budget','seed','ci_pred'}<=set(cols),'direct columns missing')
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V1.py", line 59, in chk
+    if not cond:raise RuntimeError('STOP: '+str(msg))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: STOP: direct columns missing

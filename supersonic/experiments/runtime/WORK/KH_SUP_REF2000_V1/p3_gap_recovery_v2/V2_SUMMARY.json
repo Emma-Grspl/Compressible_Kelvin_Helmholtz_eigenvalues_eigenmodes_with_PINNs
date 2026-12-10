@@ -1,0 +1,73 @@
+{
+  "P3_V2_combined_branch_pass": 38,
+  "P3_V2_nominal_strict_modal_screen_pass": 40,
+  "P3_original_branch_pass": 25,
+  "P3_original_modal_all_three_levels_pass": 37,
+  "caveats": [
+    "V2 retains all original P3 coarse failures, does not retroactively rewrite historical screen",
+    "Modal phase-aligned self-consistency does not establish independent eigenspace identity",
+    "Branch continuation starts from P2 endpoint seeds and does not enumerate global roots",
+    "Blumen agreement if evaluable at componentwise absolute 1e-2; no comparison is not a failure",
+    "No 2000 eigenpair bank is certified"
+  ],
+  "expected_tasks": 5,
+  "finished_tasks": 5,
+  "missing_tasks": [],
+  "modal_coarse_warnings_retained": [
+    [
+      1.0,
+      0.36
+    ],
+    [
+      1.05,
+      0.355
+    ],
+    [
+      1.6,
+      0.255
+    ]
+  ],
+  "status": "DIAGNOSTIC_ONLY_NOT_REF2000_CERTIFICATE",
+  "tasks": [
+    {
+      "Mach": 1.0,
+      "comparable": 4,
+      "pass": 4,
+      "still_missing": [],
+      "task": 0
+    },
+    {
+      "Mach": 1.05,
+      "comparable": 3,
+      "pass": 3,
+      "still_missing": [
+        0.05
+      ],
+      "task": 1
+    },
+    {
+      "Mach": 1.1,
+      "comparable": 4,
+      "pass": 3,
+      "still_missing": [
+        0.09
+      ],
+      "task": 2
+    },
+    {
+      "Mach": 1.2,
+      "comparable": 4,
+      "pass": 4,
+      "still_missing": [],
+      "task": 3
+    },
+    {
+      "Mach": 1.6,
+      "comparable": 4,
+      "pass": 4,
+      "still_missing": [],
+      "task": 4
+    }
+  ],
+  "version": "KH_SUP_P3_GAP_RECOVERY_V2"
+}

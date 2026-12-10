@@ -1,0 +1,17 @@
+--- audit_baseline_plus_modale_n76_v1.py
++++ audit_baseline_plus_modale_n76_v2.py
+@@ -88,12 +88,12 @@
+         paths=['final_checkpoint.pt','initial_checkpoint.pt','best_joint_checkpoint.pt','resolved_config.json','spectral_metrics.json','training_history.csv']
+         if any(not (run/x).is_file() for x in paths):raise RuntimeError(chart+': incomplete frozen run')
+         conf=loadj(run/'resolved_config.json')
+-        if conf.get('use_modal_supervision') is not True or int(conf.get('n_modal_anchors',-1))!=len(rows):
+-            raise RuntimeError(chart+': historical baseline is not modal-supervision OFF')
+         datafile=Path(conf['dataset_file'])
+         if not datafile.is_file():raise RuntimeError('Training dataset missing: '+str(datafile))
+         rows=readcsv(datafile)
+         if len(rows)<1:raise RuntimeError(chart+': empty chart dataset')
++        if conf.get('use_modal_supervision') is not True or int(conf.get('n_modal_anchors',-1))!=len(rows):
++            raise RuntimeError(chart+': modal supervision configuration mismatch')
+         ids=set()
+         for row in rows:
+             k=coord(row['Mach'],row['alpha']);ids.add(k)

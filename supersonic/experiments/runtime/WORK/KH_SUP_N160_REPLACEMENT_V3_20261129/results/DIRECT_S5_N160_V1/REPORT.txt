@@ -1,0 +1,14 @@
+N160 vs N120 COMPOSITE — DIRECT S5 ON FROZEN REF2000 DEVELOPMENT SUBSET
+No classical solve, shooting, training, modal S8, or checkpoint promotion.
+BASE_GLOBAL_S5 1774/2000
+POINTWISE_SHA 174c93121fefd5ef8f84f70abb5da052b96638853db9348d6bda9cc67a677aff
+Updated models: PINN_07 PINN_06 PINN_01; all other composite experts unchanged.
+
+PINN_07: N160=162/178 N120_COMPOSITE=120/178 DELTA=+42 RECOVERED=51 REGRESSED=9 GLOBAL_IF_ONLY_REPLACED=1816/2000
+PINN_06: N160=170/176 N120_COMPOSITE=130/176 DELTA=+40 RECOVERED=46 REGRESSED=6 GLOBAL_IF_ONLY_REPLACED=1814/2000
+PINN_01: N160=12/38 N120_COMPOSITE=13/38 DELTA=-1 RECOVERED=1 REGRESSED=2 GLOBAL_IF_ONLY_REPLACED=1773/2000
+
+ALL_THREE_N160_REPLACED_GLOBAL_S5 1855/2000
+REF2000 used for model selection: development result, NOT independent validation.
+Modal S8 is NOT evaluated; joint 99% cannot be claimed from this report.
+Do not promote checkpoints based solely on this S5 report.

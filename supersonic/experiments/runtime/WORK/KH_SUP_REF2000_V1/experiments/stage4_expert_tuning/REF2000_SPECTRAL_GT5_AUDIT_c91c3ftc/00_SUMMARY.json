@@ -1,0 +1,37 @@
+{
+  "threshold_percent": 5.0,
+  "definition": "pour chaque (M,alpha), meilleur chart minimisant max(100*|delta_cr|/range_cr, 100*|delta_ci|/range_ci); GT5 si minimum >= 5",
+  "source_reaudit": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/ref2000_ID195_REAUDIT_FINAL_kk7q0gnt",
+  "source_reference": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/ref2000_blumen_patch_ID195_Z5BmROJV/REF2000_BLUMEN_ID195_CORRECTED.csv",
+  "reference_sha256": "1e4099989f547b8d83ff9b5fd0f19162a4e1f19da78ada3ceb5a928af239f2e5",
+  "scales": {
+    "cr": 0.5303116409469695,
+    "ci": 0.18473899737507996
+  },
+  "n_reference": 2000,
+  "n_covered": 1989,
+  "without_predictions": [
+    0,
+    47,
+    213,
+    292,
+    488,
+    683,
+    798,
+    878,
+    1073,
+    1268,
+    1804
+  ],
+  "n_gt5_combined": 114,
+  "n_gt5_any_variant": 114,
+  "n_gt5_chart_predictions": 1136,
+  "n_gt5_by_variant": {
+    "stage3_baseline": 114,
+    "S4_A1": 114,
+    "S4_B1": 114,
+    "S4_AB_combined": 114
+  },
+  "reference_comparison_not_classical_recalculation": true,
+  "important": "Une erreur PINN >5% ne démontre pas une erreur de REF2000. Les métadonnées Blumen V3 sont incomplètes et ID195 est désormais une nouvelle référence."
+}

@@ -1,0 +1,1965 @@
+{
+  "Mach": 1.1,
+  "P3_original_task": 2,
+  "backward": {
+    "Mach": 1.1,
+    "complete": false,
+    "direction": "backward",
+    "endpoints": [
+      {
+        "alpha": 0.345,
+        "ci": 0.0011771302906652807,
+        "cr": 0.23611705198067007,
+        "delta_ci_P2": 0.0,
+        "delta_cr_P2": 0.0,
+        "status": "P2_INITIAL_ENDPOINT"
+      },
+      {
+        "alpha": 0.255,
+        "ci": 0.050119094724273595,
+        "cr": 0.20273260996983333,
+        "delta_ci_P2": 1.1221767959312956e-10,
+        "delta_cr_P2": 2.1142562700582346e-10,
+        "relative_ci_P2": 2.2390204813252638e-09,
+        "status": "REACHED_MATCH_P2"
+      },
+      {
+        "alpha": 0.17,
+        "ci": 0.09865056628346584,
+        "cr": 0.15069873749410284,
+        "delta_ci_P2": 3.8548858549702913e-11,
+        "delta_cr_P2": 3.9628333947661076e-10,
+        "relative_ci_P2": 3.90761654868477e-10,
+        "status": "REACHED_MATCH_P2"
+      },
+      {
+        "alpha": 0.09,
+        "ci": 0.10920693846474797,
+        "cr": -5.182772955176265e-12,
+        "delta_ci_P2": 0.07578497375636153,
+        "delta_cr_P2": 1.8181759594448772e-09,
+        "relative_ci_P2": 0.4096664164743613,
+        "status": "REACHED_OTHER_CANDIDATE"
+      }
+    ],
+    "segments": [
+      {
+        "accepted_steps": 8,
+        "alpha_start": 0.345,
+        "alpha_target": 0.255,
+        "delta_ci_P2": 1.1221767959312956e-10,
+        "delta_cr_P2": 2.1142562700582346e-10,
+        "intermediate_steps": [
+          {
+            "alpha": 0.33249999999999996,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.007846742128174605,
+                "cr": 0.23222284656969186,
+                "distance_to_predictor": 0.007723247881942963,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 5.820828991066649e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.007846742128174605,
+            "cr": 0.23222284656969186,
+            "delta_c_from_prev": 0.007723247881942963,
+            "h": 0.0125,
+            "residual": 5.820828991066649e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.31999999999999995,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.014555259748088306,
+                "cr": 0.22813199200341638,
+                "distance_to_predictor": 0.007857435951957197,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 9.479144259851794e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.014555259748088306,
+            "cr": 0.22813199200341638,
+            "delta_c_from_prev": 0.007857435951957197,
+            "h": 0.0125,
+            "residual": 9.479144259851794e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.30749999999999994,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.021303946468065316,
+                "cr": 0.2238234295489402,
+                "distance_to_predictor": 0.008006777308537811,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 3.3937940709039508e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.021303946468065316,
+            "cr": 0.2238234295489402,
+            "delta_c_from_prev": 0.008006777308537811,
+            "h": 0.0125,
+            "residual": 3.3937940709039508e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.29499999999999993,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.02809414886876696,
+                "cr": 0.2192730605485599,
+                "distance_to_predictor": 0.008173904004948686,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 2.567085880106802e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.02809414886876696,
+            "cr": 0.2192730605485599,
+            "delta_c_from_prev": 0.008173904004948686,
+            "h": 0.0125,
+            "residual": 2.567085880106802e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.2824999999999999,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.034927300312000344,
+                "cr": 0.21445309932577455,
+                "distance_to_predictor": 0.008362056256407091,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 5.99729460405665e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.034927300312000344,
+            "cr": 0.21445309932577455,
+            "delta_c_from_prev": 0.008362056256407091,
+            "h": 0.0125,
+            "residual": 5.99729460405665e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.2699999999999999,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.04180492841955949,
+                "cr": 0.20933123706583553,
+                "distance_to_predictor": 0.008575269173365652,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 7.568020498170389e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.04180492841955949,
+            "cr": 0.20933123706583553,
+            "delta_c_from_prev": 0.008575269173365652,
+            "h": 0.0125,
+            "residual": 7.568020498170389e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.2574999999999999,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.04872866345450844,
+                "cr": 0.20386954473317187,
+                "distance_to_predictor": 0.008818627442570452,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 8.226745722159144e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.04872866345450844,
+            "cr": 0.20386954473317187,
+            "delta_c_from_prev": 0.008818627442570452,
+            "h": 0.0125,
+            "residual": 8.226745722159144e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.255,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.050119094724273595,
+                "cr": 0.20273260996983333,
+                "distance_to_predictor": 0.0017960845670592434,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 1.0561816148379739e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.050119094724273595,
+            "cr": 0.20273260996983333,
+            "delta_c_from_prev": 0.0017960845670592434,
+            "h": 0.002499999999999891,
+            "residual": 1.0561816148379739e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          }
+        ],
+        "relative_ci_P2": 2.2390204813252638e-09,
+        "status": "REACHED_MATCH_P2"
+      },
+      {
+        "accepted_steps": 7,
+        "alpha_start": 0.255,
+        "alpha_target": 0.17,
+        "delta_ci_P2": 3.8548858549702913e-11,
+        "delta_cr_P2": 3.9628333947661076e-10,
+        "intermediate_steps": [
+          {
+            "alpha": 0.2425,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.057100469675093024,
+                "cr": 0.1968029381612396,
+                "distance_to_predictor": 0.009159727286418543,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 9.642358863794774e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.057100469675093024,
+            "cr": 0.1968029381612396,
+            "delta_c_from_prev": 0.009159727286418543,
+            "h": 0.0125,
+            "residual": 9.642358863794774e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.22999999999999998,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.06413195486516376,
+                "cr": 0.19042215015701877,
+                "distance_to_predictor": 0.009495063956234968,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 1.129654255231565e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.06413195486516376,
+            "cr": 0.19042215015701877,
+            "delta_c_from_prev": 0.009495063956234968,
+            "h": 0.0125,
+            "residual": 1.129654255231565e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.21749999999999997,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.0712155933505894,
+                "cr": 0.18352138144077731,
+                "distance_to_predictor": 0.009889314590367723,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 1.3305307314192597e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.0712155933505894,
+            "cr": 0.18352138144077731,
+            "delta_c_from_prev": 0.009889314590367723,
+            "h": 0.0125,
+            "residual": 1.3305307314192597e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.20499999999999996,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.07835359594019799,
+                "cr": 0.17601474190548774,
+                "distance_to_predictor": 0.010358605991253425,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 1.572616611591641e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.07835359594019799,
+            "cr": 0.17601474190548774,
+            "delta_c_from_prev": 0.010358605991253425,
+            "h": 0.0125,
+            "residual": 1.572616611591641e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.19249999999999995,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.0855483667224869,
+                "cr": 0.1677926601812056,
+                "distance_to_predictor": 0.010925536805596917,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 2.029899421624182e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.0855483667224869,
+            "cr": 0.1677926601812056,
+            "delta_c_from_prev": 0.010925536805596917,
+            "h": 0.0125,
+            "residual": 2.029899421624182e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.17999999999999994,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.09280253420834596,
+                "cr": 0.15871136944322847,
+                "distance_to_predictor": 0.011622942285865641,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 3.8205678142339177e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.09280253420834596,
+            "cr": 0.15871136944322847,
+            "delta_c_from_prev": 0.011622942285865641,
+            "h": 0.0125,
+            "residual": 3.8205678142339177e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.17,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.09865056628346584,
+                "cr": 0.15069873749410284,
+                "distance_to_predictor": 0.00991976561738128,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 7.042534383275285e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.09865056628346584,
+            "cr": 0.15069873749410284,
+            "delta_c_from_prev": 0.00991976561738128,
+            "h": 0.009999999999999926,
+            "residual": 7.042534383275285e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          }
+        ],
+        "relative_ci_P2": 3.90761654868477e-10,
+        "status": "REACHED_MATCH_P2"
+      },
+      {
+        "accepted_steps": 18,
+        "alpha_start": 0.17,
+        "alpha_target": 0.09,
+        "delta_ci_P2": 0.07578497375636153,
+        "delta_cr_P2": 1.8181759594448772e-09,
+        "intermediate_steps": [
+          {
+            "alpha": 0.1575,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.10601913549208569,
+                "cr": 0.1395238300703348,
+                "distance_to_predictor": 0.013385603016375707,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 2.5384183811708593e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.10601913549208569,
+            "cr": 0.1395238300703348,
+            "delta_c_from_prev": 0.013385603016375707,
+            "h": 0.0125,
+            "residual": 2.5384183811708593e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.145,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.11345600183086887,
+                "cr": 0.12669227810344363,
+                "distance_to_predictor": 0.014830903776235457,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 9.4832054832068e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.11345600183086887,
+            "cr": 0.12669227810344363,
+            "delta_c_from_prev": 0.014830903776235457,
+            "h": 0.0125,
+            "residual": 9.4832054832068e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.13249999999999998,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1209650550870105,
+                "cr": 0.11156868125519943,
+                "distance_to_predictor": 0.016885172857622543,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 3.348331074181148e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.1209650550870105,
+            "cr": 0.11156868125519943,
+            "delta_c_from_prev": 0.016885172857622543,
+            "h": 0.0125,
+            "residual": 3.348331074181148e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.11999999999999998,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1285506663790282,
+                "cr": 0.09295545899938755,
+                "distance_to_predictor": 0.020099590578363465,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.3570400760477827e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.1285506663790282,
+            "cr": 0.09295545899938755,
+            "delta_c_from_prev": 0.020099590578363465,
+            "h": 0.0125,
+            "residual": 1.3570400760477827e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.10749999999999998,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.13621777442218802,
+                "cr": 0.0679165436502485,
+                "distance_to_predictor": 0.026186481772220507,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 5.470089012718379e-10,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.13621777265354248,
+                "cr": 0.06791653638233845,
+                "distance_to_predictor": 0.02618648820379069,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 6,
+                "residual": 3.4261823750991183e-13,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.1362177734157679,
+                "cr": 0.06791653838807078,
+                "distance_to_predictor": 0.026186486509126174,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.5677713631545595e-10,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.1362177744906333,
+                "cr": 0.06791654330047368,
+                "distance_to_predictor": 0.026186482126707204,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 5.234476478531322e-10,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.13621777433836268,
+                "cr": 0.06791654401808961,
+                "distance_to_predictor": 0.02618648139595613,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 5.718346566866614e-10,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.0125,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.11374999999999998,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.13237369930661028,
+                "cr": 0.08158133131887542,
+                "distance_to_predictor": 0.011999431705625438,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 5.372949285212426e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.13237369930661028,
+            "cr": 0.08158133131887542,
+            "delta_c_from_prev": 0.011999431705625438,
+            "h": 0.00625,
+            "residual": 5.372949285212426e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.10437499999999997,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.13814792387378436,
+                "cr": 0.05973968927384548,
+                "distance_to_predictor": 0.02259201178681032,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 9.777544307818621e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.13814792387378436,
+            "cr": 0.05973968927384548,
+            "delta_c_from_prev": 0.02259201178681032,
+            "h": 0.009375000000000001,
+            "residual": 9.777544307818621e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.09187499999999997,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.17355524105131032,
+                "cr": -8.686800753500513e-08,
+                "distance_to_predictor": 0.06944435875712754,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 15,
+                "residual": 6.598433646818664e-09,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.17355539547992085,
+                "cr": -3.891209239829775e-08,
+                "distance_to_predictor": 0.06944439624094302,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 12,
+                "residual": 2.071236852770737e-09,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.11829426262794829,
+                "cr": -1.074753228298334e-09,
+                "distance_to_predictor": 0.06295235077271435,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 12,
+                "residual": 3.1743322147307604e-10,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.17355545307929832,
+                "cr": -3.095588404340155e-09,
+                "distance_to_predictor": 0.0694443947978087,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 13,
+                "residual": 1.524382894706504e-10,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.11829426490394845,
+                "cr": 6.476956725860343e-10,
+                "distance_to_predictor": 0.06295234842037173,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 11,
+                "residual": 2.474638395333196e-10,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.0125,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.09812499999999996,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1420249278393002,
+                "cr": 0.03787829018591988,
+                "distance_to_predictor": 0.02220252079900343,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 6.291591859108602e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.1420249278393002,
+            "cr": 0.03787829018591988,
+            "delta_c_from_prev": 0.02220252079900343,
+            "h": 0.00625,
+            "residual": 6.291591859108602e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.09,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.10920693838147055,
+                "cr": -1.6158985810030264e-11,
+                "distance_to_predictor": 0.05011771443997742,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 10,
+                "residual": 5.8548398805706576e-12,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.10920693405204163,
+                "cr": -6.002478640864615e-10,
+                "distance_to_predictor": 0.05011771771641266,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 1.8536754966767892e-10,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.10920693877506034,
+                "cr": 4.115682197983383e-11,
+                "distance_to_predictor": 0.05011771413892918,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 8,
+                "residual": 1.0489494908055715e-11,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.10920693847035491,
+                "cr": -4.282353973867205e-12,
+                "distance_to_predictor": 0.05011771437279814,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 10,
+                "residual": 2.1701090516631942e-12,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.10920693841780357,
+                "cr": -1.1349243284320511e-11,
+                "distance_to_predictor": 0.050117714412550765,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 4.348952969944648e-12,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.008124999999999966,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.09406249999999998,
+            "attempts": [
+              {
+                "accepted": false,
+                "ci": 0.14455735301308129,
+                "cr": 0.003662741927956669,
+                "distance_to_predictor": 0.034309137556251826,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 1.0659270958556971e-08,
+                "seed": "previous"
+              },
+              {
+                "accepted": false,
+                "ci": 0.1445576082698169,
+                "cr": 0.00366504704815533,
+                "distance_to_predictor": 0.03430685756764841,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 1.983251640734881e-08,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.1445572289954602,
+                "cr": 0.0036614279407926787,
+                "distance_to_predictor": 0.0343104388058139,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 5.44701811081056e-09,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": false,
+                "ci": 0.14455758054431936,
+                "cr": 0.0036625624706087666,
+                "distance_to_predictor": 0.034309333319266784,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 1.0035941093743625e-08,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": false,
+                "ci": 0.1445571131789182,
+                "cr": 0.0036629163989546232,
+                "distance_to_predictor": 0.0343089458592934,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 1.1346531208806633e-08,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.004062499999999983,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.09609374999999998,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.143289849914995,
+                "cr": 0.0269724827135785,
+                "distance_to_predictor": 0.010978919094398912,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 2.1304861362144243e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.143289849914995,
+            "cr": 0.0269724827135785,
+            "delta_c_from_prev": 0.010978919094398912,
+            "h": 0.0020312499999999914,
+            "residual": 2.1304861362144243e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.09304687499999999,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1265835085215793,
+                "cr": -2.0685118931178293e-10,
+                "distance_to_predictor": 0.031727222974067965,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 10,
+                "residual": 1.578191591535697e-11,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.12658354989377862,
+                "cr": 1.2774655289314346e-08,
+                "distance_to_predictor": 0.03172719015300615,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 8.736730632595124e-10,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.12658351160904732,
+                "cr": 6.929163208094718e-10,
+                "distance_to_predictor": 0.031727220583399975,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 5.018524793419407e-11,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.16380007013640788,
+                "cr": -4.328733608991158e-08,
+                "distance_to_predictor": 0.03388489770385721,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 10,
+                "residual": 2.178634860516461e-09,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.12658350937124,
+                "cr": 2.6686890130352207e-10,
+                "distance_to_predictor": 0.03172722212394223,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 10,
+                "residual": 5.761743611405931e-12,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.003046874999999987,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.09457031249999999,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.14424014919976896,
+                "cr": 0.013877156948329894,
+                "distance_to_predictor": 0.013129761065176545,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 2.3782473707924726e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.14424014919976896,
+            "cr": 0.013877156948329894,
+            "delta_c_from_prev": 0.013129761065176545,
+            "h": 0.0015234374999999935,
+            "residual": 2.3782473707924726e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.09228515625,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.12082530784212782,
+                "cr": 1.2384493618119383e-09,
+                "distance_to_predictor": 0.027218196971874754,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 4.223223593562065e-11,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.12082530654919578,
+                "cr": -8.006250013297735e-11,
+                "distance_to_predictor": 0.027218198756379187,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 10,
+                "residual": 1.0122434732781967e-11,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.12082530804385776,
+                "cr": 2.7798186296996626e-10,
+                "distance_to_predictor": 0.02721819728802659,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 8,
+                "residual": 3.1878288389537275e-11,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.17051110770896621,
+                "cr": -6.249585247368729e-09,
+                "distance_to_predictor": 0.029710922560794602,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 10,
+                "residual": 2.8726952519495043e-10,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.12082512311402074,
+                "cr": -8.25796280962425e-08,
+                "distance_to_predictor": 0.027218398621384567,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 5.50640205652715e-09,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.0022851562499999903,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.09342773437499999,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1304213960736019,
+                "cr": -1.8489422908317472e-10,
+                "distance_to_predictor": 0.01958400949913335,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 1.025030928627351e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.1304213960736019,
+            "cr": -1.8489422908317472e-10,
+            "delta_c_from_prev": 0.01958400949913335,
+            "h": 0.0011425781249999952,
+            "residual": 1.025030928627351e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.09171386718749999,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.11737271169383662,
+                "cr": 2.5005755391267802e-09,
+                "distance_to_predictor": 0.013048684379765557,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 3.114341130268969e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.11737271169383662,
+            "cr": 2.5005755391267802e-09,
+            "delta_c_from_prev": 0.013048684379765557,
+            "h": 0.0017138671874999927,
+            "residual": 3.114341130268969e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.09,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.10920693846474797,
+                "cr": -5.182772955176265e-12,
+                "distance_to_predictor": 0.008165773229089037,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 2.403184702548195e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.10920693846474797,
+            "cr": -5.182772955176265e-12,
+            "delta_c_from_prev": 0.008165773229089037,
+            "h": 0.0017138671874999956,
+            "residual": 2.403184702548195e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          }
+        ],
+        "relative_ci_P2": 0.4096664164743613,
+        "status": "REACHED_OTHER_CANDIDATE"
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "Mach": 1.1,
+      "alpha": 0.09,
+      "comparable": true,
+      "delta_ci": 0.07578497375636153,
+      "delta_cr": 1.8181759594448772e-09,
+      "max_delta_ci_P2": 0.07578497375636153,
+      "max_delta_cr_P2": 1.8181759594448772e-09,
+      "relative_ci": 0.4096664164743613,
+      "screen_pass": false
+    },
+    {
+      "Mach": 1.1,
+      "alpha": 0.17,
+      "comparable": true,
+      "delta_ci": 2.3092491807652493e-10,
+      "delta_cr": 2.1691001772516927e-10,
+      "max_delta_ci_P2": 1.9237605952682202e-10,
+      "max_delta_cr_P2": 3.9628333947661076e-10,
+      "relative_ci": 2.3408372220836514e-09,
+      "screen_pass": true
+    },
+    {
+      "Mach": 1.1,
+      "alpha": 0.255,
+      "comparable": true,
+      "delta_ci": 2.795319531401219e-12,
+      "delta_cr": 2.2949142586270455e-12,
+      "max_delta_ci_P2": 1.1501299912453078e-10,
+      "max_delta_cr_P2": 2.137205412644505e-10,
+      "relative_ci": 5.5773543928188505e-11,
+      "screen_pass": true
+    },
+    {
+      "Mach": 1.1,
+      "alpha": 0.345,
+      "comparable": true,
+      "delta_ci": 2.9010538112397843e-11,
+      "delta_cr": 4.483108329011998e-12,
+      "max_delta_ci_P2": 2.9010538112397843e-11,
+      "max_delta_cr_P2": 4.483108329011998e-12,
+      "relative_ci": 2.4645137099507668e-08,
+      "screen_pass": true
+    }
+  ],
+  "forward": {
+    "Mach": 1.1,
+    "complete": true,
+    "direction": "forward",
+    "endpoints": [
+      {
+        "alpha": 0.09,
+        "ci": 0.1849919122211095,
+        "cr": 1.812993186489701e-09,
+        "delta_ci_P2": 0.0,
+        "delta_cr_P2": 0.0,
+        "status": "P2_INITIAL_ENDPOINT"
+      },
+      {
+        "alpha": 0.17,
+        "ci": 0.09865056651439076,
+        "cr": 0.15069873727719282,
+        "delta_ci_P2": 1.9237605952682202e-10,
+        "delta_cr_P2": 1.793733217514415e-10,
+        "relative_ci_P2": 1.950075567977189e-09,
+        "status": "REACHED_MATCH_P2"
+      },
+      {
+        "alpha": 0.255,
+        "ci": 0.050119094727068915,
+        "cr": 0.20273260997212825,
+        "delta_ci_P2": 1.1501299912453078e-10,
+        "delta_cr_P2": 2.137205412644505e-10,
+        "relative_ci_P2": 2.294794025128574e-09,
+        "status": "REACHED_MATCH_P2"
+      },
+      {
+        "alpha": 0.345,
+        "ci": 0.0011771303196758188,
+        "cr": 0.23611705198515318,
+        "delta_ci_P2": 2.9010538112397843e-11,
+        "delta_cr_P2": 4.483108329011998e-12,
+        "relative_ci_P2": 2.4645137099507668e-08,
+        "status": "REACHED_MATCH_P2"
+      }
+    ],
+    "segments": [
+      {
+        "accepted_steps": 16,
+        "alpha_start": 0.09,
+        "alpha_target": 0.17,
+        "delta_ci_P2": 1.9237605952682202e-10,
+        "delta_cr_P2": 1.793733217514415e-10,
+        "intermediate_steps": [
+          {
+            "alpha": 0.1025,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1393086638695114,
+                "cr": 0.054177327139530544,
+                "distance_to_predictor": 0.0708670710520144,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 3.1985901577218866e-12,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.13930866573735096,
+                "cr": 0.0541772590321388,
+                "distance_to_predictor": 0.07086701778038429,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 6,
+                "residual": 3.892573905129152e-09,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.13930866404749492,
+                "cr": 0.05417732502872107,
+                "distance_to_predictor": 0.07086706932358292,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 1.2394905851277868e-10,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.1393086638487949,
+                "cr": 0.05417732718776477,
+                "distance_to_predictor": 0.07086707110224363,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 2.1163126084002113e-13,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.13930866393109387,
+                "cr": 0.05417732691942511,
+                "distance_to_predictor": 0.0708670708440474,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 1.621659191899769e-11,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.0125,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.09625,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1431924623981402,
+                "cr": 0.027967144212365153,
+                "distance_to_predictor": 0.05029269389771915,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 14,
+                "residual": 6.136007984879983e-11,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14319245688317098,
+                "cr": 0.027967154554137282,
+                "distance_to_predictor": 0.05029270423227211,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 2.8100020067428876e-10,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14319246115336356,
+                "cr": 0.02796714652379926,
+                "distance_to_predictor": 0.050292696217642326,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 19,
+                "residual": 1.5335697554070273e-11,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14319236450742331,
+                "cr": 0.027967239661763933,
+                "distance_to_predictor": 0.050292828335245204,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 3.935063342091584e-09,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.1431924623814896,
+                "cr": 0.027967144085195742,
+                "distance_to_predictor": 0.05029269384084052,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 13,
+                "residual": 6.442031881600152e-11,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.00625,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.093125,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.16299072788560762,
+                "cr": 5.03483284534242e-10,
+                "distance_to_predictor": 0.02200118433550192,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 6,
+                "residual": 1.870338435948556e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.16299072788560762,
+            "cr": 5.03483284534242e-10,
+            "delta_c_from_prev": 0.02200118433550192,
+            "h": 0.003125,
+            "residual": 1.870338435948556e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.0978125,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.14221935031936328,
+                "cr": 0.036419797139142666,
+                "distance_to_predictor": 0.0419267422176141,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 1.3673880012484018e-09,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14221937697651796,
+                "cr": 0.03641974457030928,
+                "distance_to_predictor": 0.04192668334702433,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 8,
+                "residual": 9.030230607065231e-10,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14221937098787757,
+                "cr": 0.03641976737907737,
+                "distance_to_predictor": 0.04192670612682921,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 17,
+                "residual": 8.046980690144223e-12,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14221934805671574,
+                "cr": 0.03641979809719283,
+                "distance_to_predictor": 0.04192674417078994,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 1.447151537964873e-09,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14221935406246805,
+                "cr": 0.0364197939164709,
+                "distance_to_predictor": 0.041926737563818435,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 9,
+                "residual": 1.1867455766160296e-09,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.004687500000000001,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.09546875,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.14367954390804366,
+                "cr": 0.022550445282508658,
+                "distance_to_predictor": 0.029689129093781037,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 16,
+                "residual": 2.613658084268623e-10,
+                "seed": "previous"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14367954954837858,
+                "cr": 0.02255043475075693,
+                "distance_to_predictor": 0.02968911742563049,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 8,
+                "residual": 2.1147066834517868e-11,
+                "seed": "cr_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14367954727346507,
+                "cr": -0.022550541312682283,
+                "distance_to_predictor": 0.02968920060960587,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 19,
+                "residual": 2.8051234948263825e-09,
+                "seed": "cr_minus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14367954475195202,
+                "cr": 0.02255044390669484,
+                "distance_to_predictor": 0.029689127499861495,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 8,
+                "residual": 2.232709318469277e-10,
+                "seed": "ci_plus"
+              },
+              {
+                "accepted": true,
+                "ci": 0.14367952961505207,
+                "cr": 0.022550467742941168,
+                "distance_to_predictor": 0.029689155450476713,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 11,
+                "residual": 8.904049084973934e-10,
+                "seed": "ci_minus"
+              }
+            ],
+            "h": 0.0023437500000000003,
+            "status": "FAILED_RETRY_HALF_STEP"
+          },
+          {
+            "alpha": 0.094296875,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.14441086789339835,
+                "cr": 0.009805512610161451,
+                "distance_to_predictor": 0.02100855218724771,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 17,
+                "residual": 5.536188340271674e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.14441086789339835,
+            "cr": 0.009805512610161451,
+            "delta_c_from_prev": 0.02100855218724771,
+            "h": 0.0011718750000000002,
+            "residual": 5.536188340271674e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.0960546875,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1433141927394429,
+                "cr": 0.02671792435220705,
+                "distance_to_predictor": 0.01694793106328277,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 3.7083468851513946e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.1433141927394429,
+            "cr": 0.02671792435220705,
+            "delta_c_from_prev": 0.01694793106328277,
+            "h": 0.0017578125000000003,
+            "residual": 3.7083468851513946e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.09869140625,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.14167263529232504,
+                "cr": 0.04038274259061975,
+                "distance_to_predictor": 0.013763065368624986,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 3.3041835725932245e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.14167263529232504,
+            "cr": 0.04038274259061975,
+            "delta_c_from_prev": 0.013763065368624986,
+            "h": 0.00263671875,
+            "residual": 3.3041835725932245e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.102646484375,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.13921791031368755,
+                "cr": 0.05463411873110603,
+                "distance_to_predictor": 0.014461237727745458,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 2.000378087692823e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.13921791031368755,
+            "cr": 0.05463411873110603,
+            "delta_c_from_prev": 0.014461237727745458,
+            "h": 0.003955078125000001,
+            "residual": 2.000378087692823e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.1085791015625,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.1355525357939,
+                "cr": 0.07049534087727544,
+                "distance_to_predictor": 0.01627923027481467,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.6231844554309252e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.1355525357939,
+            "cr": 0.07049534087727544,
+            "delta_c_from_prev": 0.01627923027481467,
+            "h": 0.005932617187500001,
+            "residual": 1.6231844554309252e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.11747802734375,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.13009083206840114,
+                "cr": 0.08858013302953126,
+                "distance_to_predictor": 0.018891530239115675,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 3.025028378368846e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.13009083206840114,
+            "cr": 0.08858013302953126,
+            "delta_c_from_prev": 0.018891530239115675,
+            "h": 0.00889892578125,
+            "residual": 3.025028378368846e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.12997802734375,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.12248919605864031,
+                "cr": 0.10815008693069106,
+                "distance_to_predictor": 0.02099447464735453,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.8676908667736567e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.12248919605864031,
+            "cr": 0.10815008693069106,
+            "delta_c_from_prev": 0.02099447464735453,
+            "h": 0.0125,
+            "residual": 1.8676908667736567e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.14247802734375,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.11496506556559484,
+                "cr": 0.12385279202349822,
+                "distance_to_predictor": 0.01741227977342567,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 8.443052019158339e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.11496506556559484,
+            "cr": 0.12385279202349822,
+            "delta_c_from_prev": 0.01741227977342567,
+            "h": 0.0125,
+            "residual": 8.443052019158339e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.15497802734375002,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.10751396257575406,
+                "cr": 0.13708415355840178,
+                "distance_to_predictor": 0.01518511981620625,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 4.40029363583823e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.10751396257575406,
+            "cr": 0.13708415355840178,
+            "delta_c_from_prev": 0.01518511981620625,
+            "h": 0.0125,
+            "residual": 4.40029363583823e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.16747802734375003,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.10013190655848953,
+                "cr": 0.1485564406276028,
+                "distance_to_predictor": 0.01364214505274695,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 2.778012051088054e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.10013190655848953,
+            "cr": 0.1485564406276028,
+            "delta_c_from_prev": 0.01364214505274695,
+            "h": 0.0125,
+            "residual": 2.778012051088054e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.17,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.09865056651439076,
+                "cr": 0.15069873727719282,
+                "distance_to_predictor": 0.002604573527680726,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 4,
+                "residual": 1.4605670879986274e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.09865056651439076,
+            "cr": 0.15069873727719282,
+            "delta_c_from_prev": 0.002604573527680726,
+            "h": 0.0025219726562499822,
+            "residual": 1.4605670879986274e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          }
+        ],
+        "relative_ci_P2": 1.950075567977189e-09,
+        "status": "REACHED_MATCH_P2"
+      },
+      {
+        "accepted_steps": 7,
+        "alpha_start": 0.17,
+        "alpha_target": 0.255,
+        "delta_ci_P2": 1.1501299912453078e-10,
+        "delta_cr_P2": 2.137205412644505e-10,
+        "intermediate_steps": [
+          {
+            "alpha": 0.18250000000000002,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.0913468148471161,
+                "cr": 0.16060480723222167,
+                "distance_to_predictor": 0.012307518448945861,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.9841975274848177e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.0913468148471161,
+            "cr": 0.16060480723222167,
+            "delta_c_from_prev": 0.012307518448945861,
+            "h": 0.0125,
+            "residual": 1.9841975274848177e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.19500000000000003,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.08410474897381934,
+                "cr": 0.16950060659081378,
+                "distance_to_predictor": 0.01147095307032059,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.7944536445597492e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.08410474897381934,
+            "cr": 0.16950060659081378,
+            "delta_c_from_prev": 0.01147095307032059,
+            "h": 0.0125,
+            "residual": 1.7944536445597492e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.20750000000000005,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.0769215343561556,
+                "cr": 0.1775693879623062,
+                "distance_to_predictor": 0.010802953534305375,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.987273900598446e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.0769215343561556,
+            "cr": 0.1775693879623062,
+            "delta_c_from_prev": 0.010802953534305375,
+            "h": 0.0125,
+            "residual": 1.987273900598446e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.22000000000000006,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.06979459022501354,
+                "cr": 0.1849469659334149,
+                "distance_to_predictor": 0.010257777018838368,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 2.6170083908548916e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.06979459022501354,
+            "cr": 0.1849469659334149,
+            "delta_c_from_prev": 0.010257777018838368,
+            "h": 0.0125,
+            "residual": 2.6170083908548916e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.23250000000000007,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.06272155347977271,
+                "cr": 0.1917374903097992,
+                "distance_to_predictor": 0.009805053294388383,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 3.976415816947634e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.06272155347977271,
+            "cr": 0.1917374903097992,
+            "delta_c_from_prev": 0.009805053294388383,
+            "h": 0.0125,
+            "residual": 3.976415816947634e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.24500000000000008,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.055700248735055614,
+                "cr": 0.19802300253710325,
+                "distance_to_predictor": 0.00942371393229737,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 6.692341634302992e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.055700248735055614,
+            "cr": 0.19802300253710325,
+            "delta_c_from_prev": 0.00942371393229737,
+            "h": 0.0125,
+            "residual": 6.692341634302992e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.255,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.050119094727068915,
+                "cr": 0.20273260997212825,
+                "distance_to_predictor": 0.007302717456735451,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 4.263960435380399e-13,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.050119094727068915,
+            "cr": 0.20273260997212825,
+            "delta_c_from_prev": 0.007302717456735451,
+            "h": 0.009999999999999926,
+            "residual": 4.263960435380399e-13,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          }
+        ],
+        "relative_ci_P2": 2.294794025128574e-09,
+        "status": "REACHED_MATCH_P2"
+      },
+      {
+        "accepted_steps": 8,
+        "alpha_start": 0.255,
+        "alpha_target": 0.345,
+        "delta_ci_P2": 2.9010538112397843e-11,
+        "delta_cr_P2": 4.483108329011998e-12,
+        "intermediate_steps": [
+          {
+            "alpha": 0.2675,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.04318593295679269,
+                "cr": 0.20826741259471068,
+                "distance_to_predictor": 0.00887145829070763,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 2.1089485453014297e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.04318593295679269,
+            "cr": 0.20826741259471068,
+            "delta_c_from_prev": 0.00887145829070763,
+            "h": 0.0125,
+            "residual": 2.1089485453014297e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.28,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.036299217243477594,
+                "cr": 0.2134540036038895,
+                "distance_to_predictor": 0.008621344420246507,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 4.493712469778058e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.036299217243477594,
+            "cr": 0.2134540036038895,
+            "delta_c_from_prev": 0.008621344420246507,
+            "h": 0.0125,
+            "residual": 4.493712469778058e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.29250000000000004,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.029457295778662487,
+                "cr": 0.21833159836128074,
+                "distance_to_predictor": 0.00840254841985622,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.1551499523941353e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.029457295778662487,
+            "cr": 0.21833159836128074,
+            "delta_c_from_prev": 0.00840254841985622,
+            "h": 0.0125,
+            "residual": 1.1551499523941353e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.30500000000000005,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.02265862119346038,
+                "cr": 0.22293353169587343,
+                "distance_to_predictor": 0.008209736081720802,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 3.802035784366864e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.02265862119346038,
+            "cr": 0.22293353169587343,
+            "delta_c_from_prev": 0.008209736081720802,
+            "h": 0.0125,
+            "residual": 3.802035784366864e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.31750000000000006,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.015901741895135057,
+                "cr": 0.2272884199465315,
+                "distance_to_predictor": 0.008038685808504838,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 5,
+                "residual": 1.9843107614016114e-10,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.015901741895135057,
+            "cr": 0.2272884199465315,
+            "delta_c_from_prev": 0.008038685808504838,
+            "h": 0.0125,
+            "residual": 1.9843107614016114e-10,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.33000000000000007,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.009185293875763507,
+                "cr": 0.23142104212616943,
+                "distance_to_predictor": 0.007886015475292657,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 6,
+                "residual": 3.819156702755443e-12,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.009185293875763507,
+            "cr": 0.23142104212616943,
+            "delta_c_from_prev": 0.007886015475292657,
+            "h": 0.0125,
+            "residual": 3.819156702755443e-12,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.3425000000000001,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.0025079982711834915,
+                "cr": 0.2353530205612234,
+                "distance_to_predictor": 0.0077489825786791556,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 7,
+                "residual": 1.720187945631871e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.0025079982711834915,
+            "cr": 0.2353530205612234,
+            "delta_c_from_prev": 0.0077489825786791556,
+            "h": 0.0125,
+            "residual": 1.720187945631871e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          },
+          {
+            "alpha": 0.345,
+            "attempts": [
+              {
+                "accepted": true,
+                "ci": 0.0011771303196758188,
+                "cr": 0.23611705198515318,
+                "distance_to_predictor": 0.001534585781604402,
+                "optimizer_message": "`gtol` termination condition is satisfied.",
+                "optimizer_nfev": 6,
+                "residual": 1.616514782162161e-11,
+                "seed": "previous"
+              }
+            ],
+            "ci": 0.0011771303196758188,
+            "cr": 0.23611705198515318,
+            "delta_c_from_prev": 0.001534585781604402,
+            "h": 0.002499999999999891,
+            "residual": 1.616514782162161e-11,
+            "selected_seed": "previous",
+            "status": "SOLVED"
+          }
+        ],
+        "relative_ci_P2": 2.4645137099507668e-08,
+        "status": "REACHED_MATCH_P2"
+      }
+    ]
+  },
+  "status": "DIAGNOSTIC_ONLY_NOT_INDEPENDENT_BRANCH_CERTIFICATION",
+  "task": 2,
+  "version": "KH_SUP_P3_GAP_RECOVERY_V2"
+}

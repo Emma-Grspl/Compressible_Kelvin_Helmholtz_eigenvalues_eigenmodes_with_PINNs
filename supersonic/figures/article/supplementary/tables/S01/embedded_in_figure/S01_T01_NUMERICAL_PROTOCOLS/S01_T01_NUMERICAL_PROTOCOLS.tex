@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Protocol & Purpose & Integrator & Root search & Domain / match & Acceptance & Modal levels \\
+\midrule
+Historical REF2000 production & coordinate and root catalogue & DOP853 & bounded TRF, multiseed & campaign settings; match y=1 & residual ≤ 1e-8; branch proximity ≤ 0.025 & coarse, nominal, strict \\
+FIX1 rebuild & recompute 2,000 frozen coordinates & inherited P3 implementation & old corrected c used only as seed & spectral L50, L60; refined L50 & residual ≤ 1e-8; component Δ ≤ 1e-7 & coarse, nominal, strict \\
+Training anchors & 246 unique coordinates / 358 allocations & inherited certified classical products & not rerun by atlas training & same stored mode as spectral anchor & complete c\_r, c\_i and complex mode & full paired supervision \\
+Shooting benchmark & PINN seeded and random initializations & DOP853 & TRF, 3 point Jacobian, five fallbacks & L20–40; match y=0.5, 1, 1.5 & residual ≤ 1e-8; c\_i>1e-12; c\_r≥0 & nominal and strict certification \\
+\bottomrule
+\end{tabular}

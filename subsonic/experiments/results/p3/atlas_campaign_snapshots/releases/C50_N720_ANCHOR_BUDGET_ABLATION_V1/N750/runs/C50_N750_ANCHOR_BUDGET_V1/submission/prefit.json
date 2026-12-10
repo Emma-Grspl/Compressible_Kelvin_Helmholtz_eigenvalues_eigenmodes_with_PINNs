@@ -1,0 +1,12 @@
+{
+  "stage": "prefit",
+  "job_id": "1946835",
+  "argv": [
+    "sbatch",
+    "--parsable",
+    "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1/submission/prefit_%A_%a.out",
+    "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1/submission/prefit_%A_%a.err",
+    "--dependency=afterok:1946834",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/slurm/prefit.slurm"
+  ]
+}

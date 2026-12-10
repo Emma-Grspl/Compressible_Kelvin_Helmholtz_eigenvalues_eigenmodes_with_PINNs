@@ -1,0 +1,77 @@
+{
+  "scope": "P1 pilot only; not 2000-point certification",
+  "n": 4,
+  "pass_count": 1,
+  "failed_count": 3,
+  "pending_count": 0,
+  "points": [
+    {
+      "task_index": 0,
+      "Mach": 1.5,
+      "alpha": 0.27,
+      "status": "FAIL",
+      "failures": [
+        "matching_y0p5: accepted=false",
+        "matching_y0p5: residual>1e-08"
+      ],
+      "metrics": {
+        "box_L40_vs_L50": 4.240546684685543e-11,
+        "nominal_vs_strict": 3.7323520326310704e-08,
+        "matching_y0p5": 1.911322854973349e-06,
+        "matching_y1p5": 5.949807868466883e-12,
+        "modal_nominal_p_rel_l2_core": 8.331853362265831e-06
+      }
+    },
+    {
+      "task_index": 1,
+      "Mach": 1.6,
+      "alpha": 0.255,
+      "status": "FAIL",
+      "failures": [
+        "matching_y0p5: accepted=false",
+        "matching_y0p5: residual>1e-08"
+      ],
+      "metrics": {
+        "box_L40_vs_L50": 2.6350413026390914e-10,
+        "nominal_vs_strict": 1.5463803785356673e-07,
+        "matching_y0p5": 7.085470657590833e-06,
+        "matching_y1p5": 3.0834384692808765e-10,
+        "modal_nominal_p_rel_l2_core": 9.028883175239119e-06
+      }
+    },
+    {
+      "task_index": 2,
+      "Mach": 1.75,
+      "alpha": 0.235,
+      "status": "FAIL",
+      "failures": [
+        "accuracy_nominal: accepted=false",
+        "accuracy_nominal: residual>1e-08",
+        "matching_y0p5: accepted=false",
+        "matching_y0p5: residual>1e-08",
+        "matching_y0p5=1.26375e-05 > 1e-05"
+      ],
+      "metrics": {
+        "box_L40_vs_L50": 1.584452163718464e-09,
+        "nominal_vs_strict": 8.609015267408314e-07,
+        "matching_y0p5": 1.2637451371302237e-05,
+        "matching_y1p5": 2.755886043483321e-10,
+        "modal_nominal_p_rel_l2_core": 9.93544311203185e-06
+      }
+    },
+    {
+      "task_index": 3,
+      "Mach": 1.4,
+      "alpha": 0.18,
+      "status": "PASS_HISTORICAL_GATES",
+      "failures": [],
+      "metrics": {
+        "box_L40_vs_L50": 0.0,
+        "nominal_vs_strict": 0.0,
+        "matching_y0p5": 0.0,
+        "matching_y1p5": 0.0,
+        "modal_nominal_p_rel_l2_core": 3.7878501057981243e-06
+      }
+    }
+  ]
+}

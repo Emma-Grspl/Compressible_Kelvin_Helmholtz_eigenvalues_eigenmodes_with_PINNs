@@ -1,0 +1,65 @@
+{
+  "alpha_max": 0.22,
+  "alpha_min": 0.1,
+  "coordinate_policy": {
+    "network_inputs": [
+      "Mach",
+      "alpha"
+    ],
+    "s_used_as_network_input": false,
+    "s_used_for_anchor_selection": false
+  },
+  "dataset_file": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R2/datasets/N125_PINN_14.csv",
+  "experiment": "S4AB_SEEDROBUST_N125_N125_S2_R2_PINN_14",
+  "loss_weights": {
+    "boundary_kappa": 10.0,
+    "boundary_q": 10.0,
+    "log_amp_compatibility": 5.0,
+    "modal_kappa": 1.0,
+    "modal_log_amp": 1.0,
+    "modal_q": 1.0,
+    "riccati_kappa": 1.0,
+    "riccati_q": 1.0,
+    "spectral": 50.0
+  },
+  "mach_max": 1.9,
+  "mach_min": 1.55,
+  "modal_reference_index": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline_plus_modale/payload/assets/MODAL_REFERENCE_INDEX_76.csv",
+  "model": {
+    "alpha_gate_width": 0.02,
+    "alpha_split": 0.16,
+    "ci_floor": 1e-06,
+    "ci_max": 0.25,
+    "cr_max": 0.65,
+    "cr_min": -0.1,
+    "mapping_scale": 3.0,
+    "modal_depth": 7,
+    "modal_width": 256,
+    "mode_experts": 2,
+    "n_frequencies": 12,
+    "spectral_depth": 3,
+    "spectral_width": 96,
+    "xi_max": 0.985
+  },
+  "n_modal_anchors": 14,
+  "n_spectral_anchors": 14,
+  "output_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N125_S2_R2/runs/N125/PINN_14",
+  "seed": 112355,
+  "split_policy": {
+    "train": [
+      1.55,
+      1.6,
+      1.65,
+      1.7,
+      1.75,
+      1.8,
+      1.85,
+      1.9
+    ],
+    "validation": [],
+    "test": [],
+    "validation_kind": "NONE_TRAIN_ANCHORS_ONLY"
+  },
+  "use_modal_supervision": true,
+  "use_spectral_supervision": true
+}

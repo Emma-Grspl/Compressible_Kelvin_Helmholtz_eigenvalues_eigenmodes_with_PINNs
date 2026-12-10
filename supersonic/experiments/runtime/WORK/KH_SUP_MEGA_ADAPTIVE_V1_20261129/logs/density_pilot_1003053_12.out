@@ -1,0 +1,37 @@
+GPU_EXEC D_PINN_06 pilot /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_06/trainer.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_06/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/D_PINN_06 --device cuda --prefit-steps 3 --modal-steps 3 --joint-steps 3 --spectral-lr 2e-4 --modal-lr 1e-4 --joint-spectral-lr 5e-5 --joint-modal-lr 5e-5 --n-interior 1024 --n-boundary 96 --print-every 1
+train Mach: 1.00 1.00 1.00 1.01 1.03 1.03 1.04 1.05 1.05 1.05 1.05 1.09 1.10 1.10 1.12 1.13 1.15 1.15 1.15 1.20 1.20 1.20 1.22 1.22 1.24 1.25
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.20 loss=1.921115e+01
+[spectral_prefit] 2/3 M=1.03 loss=1.648662e+01
+[spectral_prefit] 3/3 M=1.24 loss=3.417469e+01
+[modal_frozen] 1/3 M=1.25 loss=1.549956e+01 rk=8.949e-02 rq=9.775e-02
+[modal_frozen] 2/3 M=1.05 loss=1.553551e+01 rk=9.270e-02 rq=9.625e-02
+[modal_frozen] 3/3 M=1.18 loss=7.266163e+00 rk=9.735e-02 rq=9.378e-02
+[joint] 1/3 Mphys=1.232 Manchor=1.12 loss=4.058640e+02 spec=7.930e+00
+[joint] 2/3 Mphys=1.046 Manchor=1.05 loss=1.687501e+03 spec=3.360e+01
+[joint] 3/3 Mphys=1.129 Manchor=1.15 loss=5.640937e+02 spec=1.118e+01
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/D_PINN_06/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 35,
+    "n_mach": 26,
+    "cr_mae": 0.09468839970119573,
+    "cr_max_abs": 0.18212985885561384,
+    "ci_mae": 0.08112273884687951,
+    "ci_max_abs": 0.13911215070899374,
+    "omega_i_mae": 0.0227040125935693,
+    "spectral_error_mean": 0.13313097207794522,
+    "spectral_error_max": 0.18900000140361406
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/D_PINN_06
+MEGA_GPU_TRAIN_PASS D_PINN_06 pilot SHA_PASS

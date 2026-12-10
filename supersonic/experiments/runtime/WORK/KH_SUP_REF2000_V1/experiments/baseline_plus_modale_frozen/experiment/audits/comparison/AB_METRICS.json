@@ -1,0 +1,164 @@
+{
+  "caveats": [
+    "Modal comparison on 76 supervised coordinates, not out-of-sample",
+    "REF2000 evaluation informed domain design, not sealed independent test",
+    "No reference-based chart selection or blending used"
+  ],
+  "component_scales_ref2000": {
+    "ci": 0.18473899737508323,
+    "cr": 0.5303116409469731
+  },
+  "modal_in_sample": {
+    "ci_abs_error": {
+      "absolute_mean_reduction": 5.5621975955086605e-05,
+      "baseline_max": 0.004837733781702897,
+      "baseline_mean": 0.0003387689484822098,
+      "improved_point_fraction": 0.5328947368421053,
+      "n": 152,
+      "plus_modale_max": 0.0031609256703332873,
+      "plus_modale_mean": 0.0002831469725271232,
+      "relative_mean_reduction_percent": 16.41885308682816
+    },
+    "cr_abs_error": {
+      "absolute_mean_reduction": 0.0002841481413061224,
+      "baseline_max": 0.006527976054888696,
+      "baseline_mean": 0.0004183708236665786,
+      "improved_point_fraction": 0.6118421052631579,
+      "n": 152,
+      "plus_modale_max": 0.0011131774145278495,
+      "plus_modale_mean": 0.0001342226823604562,
+      "relative_mean_reduction_percent": 67.91777180250381
+    },
+    "kappa_nrmse_core40": {
+      "absolute_mean_reduction": 1.0560446472282718,
+      "baseline_max": 4.111220816491379,
+      "baseline_mean": 1.1505462698335227,
+      "improved_point_fraction": 1.0,
+      "n": 152,
+      "plus_modale_max": 1.704346759157012,
+      "plus_modale_mean": 0.09450162260525077,
+      "relative_mean_reduction_percent": 91.78636921582262
+    },
+    "logamp_rmse_support40": {
+      "absolute_mean_reduction": 1.0364862766555403,
+      "baseline_max": 3.139277922753345,
+      "baseline_mean": 1.062804410201777,
+      "improved_point_fraction": 1.0,
+      "n": 152,
+      "plus_modale_max": 0.26465998537099705,
+      "plus_modale_mean": 0.02631813354623681,
+      "relative_mean_reduction_percent": 97.52370866232667
+    },
+    "pressure_rel_l2_aligned_core20": {
+      "absolute_mean_reduction": 0.5833925877432191,
+      "baseline_max": 0.9793904407666904,
+      "baseline_mean": 0.5991606219630942,
+      "improved_point_fraction": 1.0,
+      "n": 152,
+      "plus_modale_max": 0.09557936444954757,
+      "plus_modale_mean": 0.015768034219875007,
+      "relative_mean_reduction_percent": 97.36831266243557
+    },
+    "pressure_rel_l2_aligned_core40": {
+      "absolute_mean_reduction": 0.7294434399522348,
+      "baseline_max": 0.9912822633143138,
+      "baseline_mean": 0.7485303403505841,
+      "improved_point_fraction": 1.0,
+      "n": 152,
+      "plus_modale_max": 0.11936935770278585,
+      "plus_modale_mean": 0.019086900398349257,
+      "relative_mean_reduction_percent": 97.45008326724476
+    },
+    "pressure_rel_l2_aligned_support40": {
+      "absolute_mean_reduction": 0.7294434399522348,
+      "baseline_max": 0.9912822633143138,
+      "baseline_mean": 0.7485303403505841,
+      "improved_point_fraction": 1.0,
+      "n": 152,
+      "plus_modale_max": 0.11936935770278585,
+      "plus_modale_mean": 0.019086900398349257,
+      "relative_mean_reduction_percent": 97.45008326724476
+    },
+    "q_nrmse_core40": {
+      "absolute_mean_reduction": 0.8247021740166595,
+      "baseline_max": 12.51582268254952,
+      "baseline_mean": 0.8612048550667423,
+      "improved_point_fraction": 1.0,
+      "n": 152,
+      "plus_modale_max": 1.978428585089457,
+      "plus_modale_mean": 0.03650268105008279,
+      "relative_mean_reduction_percent": 95.76144040116287
+    }
+  },
+  "normalized_spectral_per_chart_prediction_diagnostic": {
+    "baseline_ci": {
+      "max_lt_5percent": false,
+      "max_percent": 44.71723525645541,
+      "mean_lt_2percent": true,
+      "mean_percent": 1.4798500817876465
+    },
+    "baseline_cr": {
+      "max_lt_5percent": false,
+      "max_percent": 11.01937897363945,
+      "mean_lt_2percent": true,
+      "mean_percent": 1.0079489320005015
+    },
+    "plus_modale_ci": {
+      "max_lt_5percent": false,
+      "max_percent": 44.727261370934286,
+      "mean_lt_2percent": true,
+      "mean_percent": 1.4790585141291512
+    },
+    "plus_modale_cr": {
+      "max_lt_5percent": false,
+      "max_percent": 11.061799847173699,
+      "mean_lt_2percent": true,
+      "mean_percent": 1.001558584920758
+    }
+  },
+  "ref2000_diagnostic": {
+    "ci_abs_error": {
+      "absolute_mean_reduction": 1.4623341558495095e-06,
+      "baseline_max": 0.08261017206663296,
+      "baseline_mean": 0.0027338602037488475,
+      "improved_point_fraction": 0.5046326935804103,
+      "n": 3022,
+      "plus_modale_max": 0.08262869420999691,
+      "plus_modale_mean": 0.002732397869592998,
+      "relative_mean_reduction_percent": 0.05348971954909258
+    },
+    "cr_abs_error": {
+      "absolute_mean_reduction": 3.38887544607952e-05,
+      "baseline_max": 0.05843704945727309,
+      "baseline_mean": 0.00534527052119935,
+      "improved_point_fraction": 0.49536730641958965,
+      "n": 3022,
+      "plus_modale_max": 0.05866201228781661,
+      "plus_modale_mean": 0.005311381766738555,
+      "relative_mean_reduction_percent": 0.6339951238462553
+    },
+    "omega_i_abs_error": {
+      "absolute_mean_reduction": 1.2741283307890852e-06,
+      "baseline_max": 0.007434915485996966,
+      "baseline_mean": 0.0004110284704968199,
+      "improved_point_fraction": 0.5046326935804103,
+      "n": 3022,
+      "plus_modale_max": 0.007436582478899722,
+      "plus_modale_mean": 0.00040975434216603083,
+      "relative_mean_reduction_percent": 0.30998542004864427
+    },
+    "spectral_error": {
+      "absolute_mean_reduction": 3.7801621121525374e-05,
+      "baseline_max": 0.09465136660907834,
+      "baseline_mean": 0.006613437534199899,
+      "improved_point_fraction": 0.5195234943745863,
+      "n": 3022,
+      "plus_modale_max": 0.09467050731295625,
+      "plus_modale_mean": 0.006575635913078374,
+      "relative_mean_reduction_percent": 0.5715880875269906
+    }
+  },
+  "scientific_comparison": "Paired 12-chart A/B; identical N76 anchors and REF2000 non-anchor coverage",
+  "test_status": "Historical independent test still sealed",
+  "version": "N76_A_B_SPECTRAL_VS_SPECTRAL_PLUS_MODAL_V1"
+}

@@ -1,0 +1,113 @@
+{
+  "Mach": 1.2197756767,
+  "alpha": 0.2621723159,
+  "ci": 0.029533059442029264,
+  "continuation": [
+    {
+      "history": [
+        [
+          1.239925226,
+          0.270724105,
+          0.290786447,
+          0.022897182
+        ],
+        [
+          1.229850451,
+          0.266448211,
+          0.284128876,
+          0.026180063
+        ],
+        [
+          1.219775677,
+          0.262172316,
+          0.277323635,
+          0.029533059
+        ]
+      ],
+      "path_succeeded": true,
+      "same_root": true,
+      "starting_anchor": [
+        1.25,
+        0.275
+      ]
+    },
+    {
+      "history": [
+        [
+          1.206591892,
+          0.247390772,
+          0.264695879,
+          0.038609415
+        ],
+        [
+          1.213183784,
+          0.254781544,
+          0.271103605,
+          0.034037216
+        ],
+        [
+          1.219775677,
+          0.262172316,
+          0.277323635,
+          0.029533059
+        ]
+      ],
+      "path_succeeded": true,
+      "same_root": true,
+      "starting_anchor": [
+        1.2,
+        0.24
+      ]
+    }
+  ],
+  "cr": 0.2773236351281362,
+  "id": "N160_031",
+  "migration_provenance": {
+    "source_mode_sha256": "04c5fa4904610fb550c854b0bfe632abffa2643cd3477a010fa8d7ea9f756d20",
+    "source_result": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V2_20261129/classical/N160_031/RESULT.json",
+    "source_result_sha256": "9b092dbbac9ac6317a537f8fb2216c1bcd02e35ab97f5d860b788100b22eaf09"
+  },
+  "modal_stats": {
+    "amplitude_scale_right": 0.01234354006270653,
+    "complex_gamma_mismatch_at_match": 1.9051637955553418e-12,
+    "delta_kappa_at_match": -6.308564781676296e-13,
+    "delta_q_at_match": -1.7976843971756473e-12,
+    "global_modulus_normalization": 1.6343163797078288
+  },
+  "mode_npz": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/classical/N160_031/mode_full.npz",
+  "mode_npz_sha256": "04c5fa4904610fb550c854b0bfe632abffa2643cd3477a010fa8d7ea9f756d20",
+  "omega_i": 0.007742750589529174,
+  "parent": "PINN_06",
+  "provenance": "source solver, independent numerical seeds, two N120 branch continuation paths",
+  "solver": {
+    "Mach": 1.2197756767,
+    "accepted": true,
+    "active_lower_ci": false,
+    "active_upper_ci": false,
+    "alpha": 0.2621723159,
+    "atol": 3e-13,
+    "ci": 0.029533059442029264,
+    "ci_lower": 0.0001476652972101463,
+    "ci_upper": 0.25,
+    "cr": 0.2773236351281362,
+    "delta_kappa": -6.361119964104489e-12,
+    "delta_q": -7.463251371075952e-12,
+    "integration_failures": 0,
+    "matching_y": 1.0,
+    "max_step": 0.15,
+    "objective_calls": 6,
+    "omega_i": 0.007742750589529174,
+    "optimizer_message": "`gtol` termination condition is satisfied.",
+    "optimizer_nfev": 1,
+    "optimizer_status": 1,
+    "optimizer_success": true,
+    "parameterization": "log_ci",
+    "residual_norm": 9.806322869740512e-12,
+    "rtol": 3e-11,
+    "seed_ci": 0.029533059442029264,
+    "seed_cr": 0.2773236351281362,
+    "settings_name": "strict_L40_2nd",
+    "spectral_extent": 40.0
+  },
+  "status": "NUMERIC_AND_SEED_CONSISTENT"
+}

@@ -1,0 +1,206 @@
+{
+  "status": "COMPLETE",
+  "scope": "TRAIN only; no TEST read; no model selection",
+  "campaign": "C50_N720_SPECTRAL_MODAL_FULL_01",
+  "unique_train_points": 720,
+  "local_expert_predictions": 864,
+  "routing": "minimum area, normalized squared center distance, chart_id; tolerance 5e-10",
+  "atlas_sha256": "a9482f5be19a74237b310721515dd0087a81dfaad06e77f25cea8ebbdb58b325",
+  "package_lock_sha256": "5b4194cfaae13700a7de28abc1d6713beab2315063ff7ecefd11ab2c548adfcc",
+  "accepted_train_manifest_sha256": "199c1115ce9ee036cb7bce894e13907ff4c7e603a41e63bc6cd8c555776f4c09",
+  "metric_protocol": "evaluation_core.metrics: historical six thresholds; modal_mask ymax=12, amplitude_floor=.02",
+  "routed_metrics": {
+    "n": 720,
+    "pass_count": 720,
+    "pass_rate": 1.0,
+    "ci_abs_err": {
+      "mean": 5.966605192554602e-06,
+      "median": 1.125393558967791e-06,
+      "p95": 2.9371594953642166e-05,
+      "max": 8.710922279109301e-05
+    },
+    "ci_rel_err_reg": {
+      "mean": 1.7851453833381244e-05,
+      "median": 4.628805930139914e-06,
+      "p95": 7.942756381410804e-05,
+      "max": 0.00019286208045314423
+    },
+    "omega_abs_err": {
+      "mean": 1.8445286074105105e-06,
+      "median": 3.300724194186807e-07,
+      "p95": 9.210160297331933e-06,
+      "max": 2.5040180941686334e-05
+    },
+    "p_rel": {
+      "mean": 0.00194351859749195,
+      "median": 0.001033191508792997,
+      "p95": 0.0067201582716320705,
+      "max": 0.016277717630785643
+    },
+    "q_rel": {
+      "mean": 0.003622655528645034,
+      "median": 0.002343917499910487,
+      "p95": 0.010487109442033566,
+      "max": 0.025931596682545747
+    },
+    "p_overlap": {
+      "mean": 0.9999952621516087,
+      "median": 0.9999994662570029,
+      "p95": 0.9999999913675889,
+      "max": 0.9999999992476962
+    },
+    "q_overlap": {
+      "mean": 0.9999893361510459,
+      "median": 0.9999976751014246,
+      "p95": 0.99999977883765,
+      "max": 0.9999999542874151
+    },
+    "rho_rel": {
+      "mean": 0.0019435185974919502,
+      "median": 0.0010331915087929975,
+      "p95": 0.006720158271632073,
+      "max": 0.01627771763078565
+    },
+    "u_rel": {
+      "mean": 0.04699296392139019,
+      "median": 0.01740591532071087,
+      "p95": 0.13104208554294836,
+      "max": 1.6731802547469217
+    },
+    "v_rel": {
+      "mean": 0.004923285780018958,
+      "median": 0.0032766598862528995,
+      "p95": 0.014960408890465932,
+      "max": 0.03245123200134606
+    },
+    "gamma_rel": {
+      "mean": 0.007910385352226391,
+      "median": 0.00473547484876615,
+      "p95": 0.02472293454949452,
+      "max": 0.06030301606561249
+    }
+  },
+  "all_local_metrics_for_diagnostic_only": {
+    "n": 864,
+    "pass_count": 864,
+    "pass_rate": 1.0,
+    "ci_abs_err": {
+      "mean": 6.534944595220768e-06,
+      "median": 1.2391291139418614e-06,
+      "p95": 3.252423714728003e-05,
+      "max": 8.710922279109301e-05
+    },
+    "ci_rel_err_reg": {
+      "mean": 1.8953257957149408e-05,
+      "median": 4.9411509038518455e-06,
+      "p95": 8.603632638541636e-05,
+      "max": 0.00019286208045314423
+    },
+    "omega_abs_err": {
+      "mean": 2.012229374097415e-06,
+      "median": 3.635437007268569e-07,
+      "p95": 9.449879650227578e-06,
+      "max": 2.5846970738394754e-05
+    },
+    "p_rel": {
+      "mean": 0.0018993954605492189,
+      "median": 0.001033191508792997,
+      "p95": 0.0064702997116342685,
+      "max": 0.016277717630785643
+    },
+    "q_rel": {
+      "mean": 0.0035511004844398925,
+      "median": 0.002370752745528112,
+      "p95": 0.010082535166906652,
+      "max": 0.025931596682545747
+    },
+    "p_overlap": {
+      "mean": 0.9999955292998133,
+      "median": 0.9999994662570029,
+      "p95": 0.9999999912292217,
+      "max": 0.9999999992476962
+    },
+    "q_overlap": {
+      "mean": 0.9999901176784101,
+      "median": 0.9999976570280663,
+      "p95": 0.9999997466391168,
+      "max": 0.9999999542874151
+    },
+    "rho_rel": {
+      "mean": 0.001899395460549219,
+      "median": 0.0010331915087929975,
+      "p95": 0.006470299711634269,
+      "max": 0.01627771763078565
+    },
+    "u_rel": {
+      "mean": 0.04348223056606818,
+      "median": 0.016464088298612428,
+      "p95": 0.12190221163320568,
+      "max": 1.6731802547469217
+    },
+    "v_rel": {
+      "mean": 0.004766714862771169,
+      "median": 0.003263013717827447,
+      "p95": 0.013943808104634255,
+      "max": 0.03245123200134606
+    },
+    "gamma_rel": {
+      "mean": 0.008067888914951186,
+      "median": 0.004608566810319702,
+      "p95": 0.027243332069018578,
+      "max": 0.06030301606561249
+    }
+  },
+  "train_metric_csv_sha256": {
+    "ULTRALOW_M002_006_eta002_006": "d09b3ff6d00d186168f8734a6d47d764a7a96c5a3ff5532ea9ff0e6c1566c305",
+    "LMEDGE_VLOW": "82f19367499d0fc80f84f74912a3168f7b97b74b26acb4742b0f18dd50776e0d",
+    "LMEDGE_LOW": "16a228a753557d108c7250c62ac4fc6e460a98609bf0717fdd6f3e9fcb192398",
+    "LMEDGE_MID": "b1803833ca910b49190017494376e8724e52275fa32bea68a4d58c2242af4aa6",
+    "LMEDGE_HIGH": "c3e10ba06f506b06038ba6da8224884170cad32a9ec00ba93bfc8e449d6e0544",
+    "LMEDGE_NEUTRAL1": "a6d031b122c146dffb50112163aaf7d5c4f3f6c192968838fdbdf459da788572",
+    "LMEDGE_NEUTRAL2": "d399f56937496d6fa1625091aa72c3a071fe9aa31991d89eac7070d1dd024a0b",
+    "LMEDGE_NEUTRAL3": "2d5767fb27b1e887325b063c035549dd1d5baa070d9caeb85ac27fd28da1809d",
+    "ETAEDGE_LM": "a4fd8f550b64d619d652e04a2d0142de313fee4570fb4e88914c2b9335a5975b",
+    "LOWM_EXT_VLOW_EXTREME": "36441bd93402cdbb8c61e49df660b7325bcc2b86d11722421fef5099bd991b83",
+    "LOWM_EXT_VLOW_MOD": "d5671df9e886337db9877889489710f1b11369465ffe2bd9b6d058e8b2be9384",
+    "LOWM_EXT_LOW": "651bf52d8854f5f7883fdb3d917978c8dcd6dd563acdbc938cdd8f78cb52f199",
+    "LOWM_EXT_MID": "6dadeec6198aef4709c9ab370c217bd469a59c198fec1881d67dd9f789b6f93f",
+    "LOWM_EXT_HIGH": "c206f4409469d6aab4628ae5616c6b96efcb5485c32a2bbb09abf12cfeff4ab8",
+    "LOWM_EXT_NEUTRAL1": "1febbaf49d0dca204b661c0437563221ffa3a04359386007fad91b21fc9d0b99",
+    "LOWM_EXT_NEUTRAL2": "d157c6d0a415764d8f9ac567b221eb60da57015b0acf716f10518417fa81271d",
+    "LOWM_EXT_NEUTRAL3": "ecce9886edde2228f8b47bff33e01cf5613c4bb846109e5ab905f3ac04a661b2",
+    "VLOW_EXTREME_CI_ONLY": "3f6a64f086d29af84390b801b464ef8db9ad606f2bae134b48031c376864b830",
+    "VLOW_MOD_QSCALED": "8301d903b319984151eb14d9f30199b1e541719ee0bfc6fe24afe0ee55cc27d7",
+    "LOW": "32d5e267813fc24e4355ef77d63a0cd7b8759e0a21f1b8af94565fd96c9bdcb7",
+    "MID": "386bcd25fe98c48ba6dec7218f078624595376cefe4dc8f10bc93ff6a04f8e30",
+    "HIGH_LOWM_COMPACTY": "7d907056621b2bcf412b0a77a0b3fd3edd7d39e8ec10f5d31c42cbe15afc3594",
+    "NEUTRAL1_LOWM": "2ca4e322114b2da19026c911c07345f5bd1a93da357a381aab2b49a4717918f7",
+    "NEUTRAL2_LOWM": "4d96350309c95c75d791364f1c6bb02da709e3625f5c70d0bf9de0e7e80963b6",
+    "NEUTRAL3_LOWM": "e8f8212ac1a59e136258fe81f0d0d63fb8fd46caad5ba0515eb07481a45ea3fa",
+    "ETAEDGE_MM": "32e956b0bdfa0a721428f80582dd636c019a778ea98f759de62afd01ffc8681c",
+    "HIGH_HIM": "de62333fadebbd62d988291a032ee9a4e9da55ecbe81a31cf4bdeea8d7920b3d",
+    "NEUTRAL1_HIM": "90f5bc209a3df498fc053db781bc1852172f152bdc8463a8d16d373728a8ed34",
+    "NEUTRAL2_HIM": "56ca4954e93d6d91be5c758afa0673264ba20e6845ea9e3f989e46ae37a94e82",
+    "N3_LOW": "f4e422d1221f16eeee1f8f00192fd9bab66a429228e7d6ca1b4892207a720c8d",
+    "N3_HIGH": "136b93206d7bb676c5e125b8dc73f539a87a9b83b3ee93d67285d7a9a5d93347",
+    "ETAEDGE_HM1": "db502e57c13c7728e77a5dd73e568c8fc646fa0b382d93b7b854e8b0acd8d731",
+    "HM1_VLOW_EXTREME": "34b32362e5a8054ebe072f7966f9d0e7fb222a314185e28d18774a584fbc54dc",
+    "HM1_VLOW_MOD": "65a04833a827c7c038852696d4c30cbc4c346a3695ab55159b4f5c6a8f7a0f38",
+    "HM1_LOW": "c8e74b90c8ad190396e5a5549ea8b257f1ba76c93370a7747a55321024cdaaaa",
+    "HM1_MID": "5fe9121483af212867bd04a588991dbaa3d5ca2d12bfa0ebfb933b5fcb5e24d8",
+    "HM1_HIGH": "99172e0beac3d04e8a44d842d4c7bffea4b631f9b858d38b1097abc063ff4456",
+    "HM1_NEUTRAL1": "efaea106f10ea898b52062ad5e60c9a6e9cdf370b3b970fa2ded431ba9fd1bf0",
+    "HM1_NEUTRAL2": "32a876f67dfbaa1f1fc12d56d34ff2943144fc9ae99465eb369f2791bf94ba24",
+    "HM1_NEUTRAL3": "a512443ce0396165e81fc038e6b229cfb2255d160f8339b1d5cced6186c99212",
+    "ETAEDGE_HM2A": "7b4b65aa5d3be44f9d0b577927ea2e6dc989ca639099c3e4486cd343ff29b2f2",
+    "HM2_VLOW_EXTREME": "d8205bfdb5fc1cea161c8373f7923267d58b7b4f46b2e86c32ca3a6c398e06e4",
+    "HM2_VLOW_MOD": "9dbbe0de271c0465f453a880fb29c479a68a03120090c5210e7370d08d57f1d4",
+    "HM2_LOW": "a4aa1cee42276dd0eb353df4301b622cd571820eb1befed93dca02db3d831d55",
+    "HM2_MID": "64f196bcd7d3f78aadf814ff0c3c8ff07cf3a0c76eb0b08e78369c85d4bc6b76",
+    "HM2_HIGH": "5cab6403d890acb4bf4eea9a48b9534501e7fdb69ea740eaf40f706b292fd223",
+    "HM2_NEUTRAL1": "59dc7b20c35b55351983bff0215154021252a5da8aac6d6501eb10c0fd239e90",
+    "HM2_NEUTRAL2": "a93289bf9c886636db5adf63dbada7a730c47dbbf540ffefcb52a34709eb78c6",
+    "HM2_NEUTRAL3": "6c4e7718d380b9425c2cd4054625fef776170edd1311743fd1292a0944b43176",
+    "ETAEDGE_HM2B": "56e805e9b1be9f10e382c54def88076b749d967ab54634bacc317a52d98c1564"
+  }
+}

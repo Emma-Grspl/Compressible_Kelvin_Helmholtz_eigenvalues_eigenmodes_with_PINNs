@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/PIPELINE/classical_runtime_replay.py", line 150, in <module>
+    replay_test()
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/PIPELINE/classical_runtime_replay.py", line 78, in replay_test
+    v2, science, identity = runtime()
+                            ^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/PIPELINE/classical_runtime_replay.py", line 38, in runtime
+    modal = sm.module(
+            ^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/PIPELINE/shooting_modal_fix1.py", line 97, in module
+    s.loader.exec_module(m)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/p1_calibration_v1/code/scripts/shooting/solve_reconstruct_dense_supersonic_modes.py", line 19, in <module>
+    import scripts.evaluation.run_dense_supersonic_campaign as campaign
+ModuleNotFoundError: No module named 'scripts'

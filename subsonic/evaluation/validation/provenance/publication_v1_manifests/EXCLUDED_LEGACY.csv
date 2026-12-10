@@ -1,0 +1,12 @@
+exclusion_id,source_path_or_pattern,category,reason,verification
+LEGACY_N340_C49,**/*N340*; **/*C49*,legacy_atlas,Explicitly outside publication scope,No copied target path contains N340 or C49
+OLD_ASSETS,These_PINN_KH_RT/assets/**/*.png;/**/*.svg;/**/*.pdf,legacy_figures,New article has no generated figures yet,assets/ is empty and all image/PDF extensions are rejected
+OLD_ARTICLE_BUILDERS,These_PINN_KH_RT/scripts/article; These_PINN_KH_RT/scripts/assets_v2,legacy_figure_code,Not certified against retained C50 publication campaigns,Not selected
+OTHER_PROJECTS,supersonic; CGL; Part_II; Part_III,out_of_scope,Subsonic publication repository only,No selected source root enters these trees
+HISTORICAL_LOGS,**/*.out; **/*.err; **/*.log,logs,No necessary scientific value for final results,Extensions rejected
+BINARY_WEIGHTS,**/*.pt; **/*.pth; **/*.ckpt,remote_hpc,Large checkpoints remain on Jean Zay,Registered in REMOTE_HPC_ASSETS.csv where required
+BINARY_REFERENCE_ARRAYS,**/*.npz; **/*.npy,remote_hpc,Large TRAIN/TEST arrays remain on Jean Zay,TRAIN and TEST patterns registered separately
+DUPLICATED_REFERENCE_LAYOUTS,"**/sealed_references/**; **/adapted_references/**; KH_C50_N720_DATASETS_v1/{TRAIN,TEST}/classical/**",deduplicated_metadata,Thousands of repeated reference objects are represented canonically by manifests and the HPC registry,No symlink/hardlink; historical paths remain in source and registries
+UNSELECTED_THESE_PINN_TREE,These_PINN_KH_RT/** except explicit P0/P1/P2 sources,unselected_historical_or_exploratory,Only code demonstrably required by retained P0-P4 campaigns is copied,Allowlist-based construction
+AUDIT_ARCHIVES,AUDIT_REPOSITORY_V1; AUDIT_REPOSITORY_V2; ARCHIVE_MANIFESTS,governance_source,Used to construct manifests but not embedded wholesale,Derived publication manifests are included
+OLD_FIGURE_MANIFEST,These_PINN_KH_RT/Part_I/article/FIGURE_MANIFEST.csv,legacy_figures,Old figure set must not be restored for the new article,Omitted from missing dependencies

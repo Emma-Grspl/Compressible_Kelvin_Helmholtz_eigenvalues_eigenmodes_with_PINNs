@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "sources_sha256_before_generation": {
+    "results/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_POINTWISE_SPECTRAL_ERROR_BOUNDS_42000.csv": "f6425530ff7d7079c10ebb5d239fa31873cd77093c1d58a16027924bce5feff5",
+    "results/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_ORIGINAL_VS_RESCORED_JOINT_SUCCESS_21.csv": "0fa178a9d1d9522e76e877b0616d02a980008e33a504973eb0212e133b9008bf",
+    "results/uncertainty/jean_zay_final_run/CLASSICAL_CONVERGENCE_TEST_P12_V1/FINAL/CLASSICAL_REFINEMENT_ALL_2012.csv": "f335cbe587a0eb317cf473e594fdd11692bbfddc4d5680d5c0cd3ab9233b450d",
+    "results/uncertainty/jean_zay_final_run/CLASSICAL_CONVERGENCE_TEST_P12_V1/FINAL/CLASSICAL_REFINEMENT_STATUS.json": "8f3221d54dc106fc767cfe8e737f33a97f999a12d674b9a00da564f624fc7274"
+  },
+  "p4": {
+    "rows": 42000,
+    "configurations": 21,
+    "selected_protocol": {
+      "direct_and_pinn_seeded_budget": 720,
+      "seed_all_methods": 2345,
+      "random_budget": "NOT_APPLICABLE",
+      "shared_test_ids": 2000,
+      "rationale": "median frozen anchor budget and a seed shared by all methods; no pooling across seeds or budgets"
+    },
+    "max_ci_ref_spread_across_selected_methods": 0.0,
+    "max_abs_stored_vs_recomputed_ci_error": 3.3306690738754696e-16,
+    "promotions_total": 834,
+    "method_summary": [
+      {
+        "method": "PINN_direct_GPU",
+        "attempted": 18000,
+        "original": 17878,
+        "promoted": 0,
+        "final": 17878
+      },
+      {
+        "method": "PINN_seeded_shooting",
+        "attempted": 18000,
+        "original": 17349,
+        "promoted": 629,
+        "final": 17978
+      },
+      {
+        "method": "random_seeded_shooting",
+        "attempted": 6000,
+        "original": 5158,
+        "promoted": 205,
+        "final": 5363
+      }
+    ]
+  },
+  "p0": {
+    "rows": 2012,
+    "test_rows": 2000,
+    "p1_rows": 1,
+    "p2_rows": 11,
+    "max_abs_delta_ci_R0_R1_recomputation_disagreement": 2.220446049282625e-16,
+    "max_abs_err_ci_reference_est_recomputation_disagreement": 0.0,
+    "pairwise_statistics": {
+      "spectral": {
+        "delta_ci_R0_R1": {
+          "exact_zero_count": 30,
+          "positive_count": 1982,
+          "minimum_positive": 8.104628079763643e-15,
+          "maximum": 9.224553378095467e-10
+        },
+        "delta_ci_R1_R2": {
+          "exact_zero_count": 30,
+          "positive_count": 1982,
+          "minimum_positive": 8.326672684688674e-17,
+          "maximum": 6.275727160165445e-11
+        },
+        "fraction_R1_R2_below_R0_R1": 0.9686878727634195,
+        "equal_pairwise_count": 30
+      },
+      "pressure": {
+        "err_p_R0_R1": {
+          "exact_zero_count": 0,
+          "positive_count": 2012,
+          "minimum_positive": 5.066967242795691e-13,
+          "maximum": 3.5998260851198942e-09
+        },
+        "err_p_R1_R2": {
+          "exact_zero_count": 0,
+          "positive_count": 2012,
+          "minimum_positive": 4.7733542299806116e-14,
+          "maximum": 4.3811075654808227e-10
+        },
+        "fraction_R1_R2_below_R0_R1": 1.0,
+        "equal_pairwise_count": 0
+      },
+      "velocity": {
+        "err_v_R0_R1": {
+          "exact_zero_count": 0,
+          "positive_count": 2012,
+          "minimum_positive": 8.953074703198922e-12,
+          "maximum": 4.3983487877268394e-09
+        },
+        "err_v_R1_R2": {
+          "exact_zero_count": 0,
+          "positive_count": 2012,
+          "minimum_positive": 8.65341723086704e-13,
+          "maximum": 5.348213571868233e-10
+        },
+        "fraction_R1_R2_below_R0_R1": 1.0,
+        "equal_pairwise_count": 0
+      }
+    },
+    "interpretation": "empirical sensitivity to the three frozen tolerance levels, not a formal convergence-order estimate"
+  },
+  "sources_sha256_after_generation": {
+    "results/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_POINTWISE_SPECTRAL_ERROR_BOUNDS_42000.csv": "f6425530ff7d7079c10ebb5d239fa31873cd77093c1d58a16027924bce5feff5",
+    "results/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_ORIGINAL_VS_RESCORED_JOINT_SUCCESS_21.csv": "0fa178a9d1d9522e76e877b0616d02a980008e33a504973eb0212e133b9008bf",
+    "results/uncertainty/jean_zay_final_run/CLASSICAL_CONVERGENCE_TEST_P12_V1/FINAL/CLASSICAL_REFINEMENT_ALL_2012.csv": "f335cbe587a0eb317cf473e594fdd11692bbfddc4d5680d5c0cd3ab9233b450d",
+    "results/uncertainty/jean_zay_final_run/CLASSICAL_CONVERGENCE_TEST_P12_V1/FINAL/CLASSICAL_REFINEMENT_STATUS.json": "8f3221d54dc106fc767cfe8e737f33a97f999a12d674b9a00da564f624fc7274"
+  },
+  "frozen_sources_unchanged": true
+}

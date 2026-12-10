@@ -1,0 +1,231 @@
+{
+  "version": "N76_BASELINE_PLUS_MODALE_AUDIT_V1",
+  "status": "DIAGNOSTIC_ON_TRAINED_COORDINATES_NOT_INDEPENDENT_MODAL_TEST",
+  "chart_uses": 152,
+  "unique_anchors": 76,
+  "chart_use_stats": {
+    "pressure_rel_l2_aligned_core20": {
+      "mean": 0.015768034219875007,
+      "median": 0.012628344577373309,
+      "p95": 0.03292327947951259,
+      "max": 0.09557936444954757
+    },
+    "pressure_rel_l2_aligned_core40": {
+      "mean": 0.019086900398349257,
+      "median": 0.014995732827695119,
+      "p95": 0.04267586297831573,
+      "max": 0.11936935770278585
+    },
+    "pressure_rel_l2_aligned_support40": {
+      "mean": 0.019086900398349257,
+      "median": 0.014995732827695119,
+      "p95": 0.04267586297831573,
+      "max": 0.11936935770278585
+    },
+    "pressure_overlap_core40": {
+      "mean": 0.999718046814249,
+      "median": 0.9998875576166496,
+      "p95": 0.9999726624446623,
+      "max": 0.9999873766102754
+    },
+    "kappa_nrmse_core40": {
+      "mean": 0.09450162260525077,
+      "median": 0.04563880982187557,
+      "p95": 0.3622426060188386,
+      "max": 1.704346759157012
+    },
+    "q_nrmse_core40": {
+      "mean": 0.03650268105008279,
+      "median": 0.015474745940669391,
+      "p95": 0.07016215022227112,
+      "max": 1.978428585089457
+    },
+    "logamp_rmse_support40": {
+      "mean": 0.02631813354623681,
+      "median": 0.013653509285838202,
+      "p95": 0.08803383689366284,
+      "max": 0.26465998537099705
+    },
+    "cr_abs_error": {
+      "mean": 0.0001342226823604562,
+      "median": 6.0837370306515703e-05,
+      "p95": 0.0004966920477929071,
+      "max": 0.0011131774145278495
+    },
+    "ci_abs_error": {
+      "mean": 0.0002831469725271232,
+      "median": 0.00011820341299741626,
+      "p95": 0.001051154536424424,
+      "max": 0.0031609256703332873
+    }
+  },
+  "unique_anchor_mean_across_charts_stats": {
+    "pressure_rel_l2_aligned_core20": {
+      "mean": 0.01675380276919546,
+      "median": 0.01346020307794131,
+      "p95": 0.032197843745051614,
+      "max": 0.09557936444954757
+    },
+    "pressure_rel_l2_aligned_core40": {
+      "mean": 0.020362536262459596,
+      "median": 0.015522200444325856,
+      "p95": 0.04146445358585763,
+      "max": 0.11936935770278585
+    },
+    "pressure_rel_l2_aligned_support40": {
+      "mean": 0.020362536262459596,
+      "median": 0.015522200444325856,
+      "p95": 0.04146445358585763,
+      "max": 0.11936935770278585
+    },
+    "pressure_overlap_core40": {
+      "mean": 0.999659033063139,
+      "median": 0.9998698249656575,
+      "p95": 0.999964180371594,
+      "max": 0.9999873766102754
+    },
+    "kappa_nrmse_core40": {
+      "mean": 0.10951947225707793,
+      "median": 0.04401268605654074,
+      "p95": 0.39496852521583986,
+      "max": 1.704346759157012
+    },
+    "q_nrmse_core40": {
+      "mean": 0.04948308133596657,
+      "median": 0.015106384190559173,
+      "p95": 0.07369835231359571,
+      "max": 1.978428585089457
+    },
+    "logamp_rmse_support40": {
+      "mean": 0.03018703705041617,
+      "median": 0.016048638659259658,
+      "p95": 0.08700549996238195,
+      "max": 0.26465998537099705
+    },
+    "cr_abs_error": {
+      "mean": 0.00013009647973682368,
+      "median": 9.204074740409851e-05,
+      "p95": 0.00044829614118974126,
+      "max": 0.0006173561769637625
+    },
+    "ci_abs_error": {
+      "mean": 0.00032896406118531983,
+      "median": 0.00016603207692639926,
+      "p95": 0.0009687218133509886,
+      "max": 0.0031609256703332873
+    }
+  },
+  "per_chart": {
+    "C00": {
+      "chart": "C00",
+      "n": 10,
+      "checkpoint_sha256": "489a1289c666d347bff6e36e4245766c0db1dd00677e9792de6d2a7d209271af",
+      "data_sha256": "8cf966a785c3c1af0819e61a553e35bc2279e4d402c6d72d1a6d6c10ac3591b1",
+      "mean_p_aligned_core40": 0.02712141664283423,
+      "max_p_aligned_core40": 0.044562662165497875,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C01": {
+      "chart": "C01",
+      "n": 15,
+      "checkpoint_sha256": "8adfcb10941ac7eb9674ae7e1d790154b399b7c338404eab7e5d7f5f4b4c098c",
+      "data_sha256": "dc89f58dd8ad848aea876315573f8b2929820b19e6dcc68fb6ba4df33cf44acc",
+      "mean_p_aligned_core40": 0.03721270378713205,
+      "max_p_aligned_core40": 0.11936935770278585,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C02": {
+      "chart": "C02",
+      "n": 15,
+      "checkpoint_sha256": "cdb67cf62bf36cd06693652e04d4a10118c345a94497f96fd893d0277c34e4fa",
+      "data_sha256": "8aaaff97311ad9fe0dae89aab61390fa91e6a2f33dba14cef43b10be4020220f",
+      "mean_p_aligned_core40": 0.02392296901530429,
+      "max_p_aligned_core40": 0.04928450310715177,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C10": {
+      "chart": "C10",
+      "n": 12,
+      "checkpoint_sha256": "cc20ad389521c28627c98a64fd3bc0b4f703bd4c179ea71fd4306f2968b748c7",
+      "data_sha256": "bf66354998ea0979048d0cdffe589e0a08d27c88924203f88deba63b9db52b75",
+      "mean_p_aligned_core40": 0.013161790849568753,
+      "max_p_aligned_core40": 0.021061568170175012,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C11": {
+      "chart": "C11",
+      "n": 17,
+      "checkpoint_sha256": "c6736f749f5fb4c14d1d4f3484387b69382c34f4e1105487e3af706ed9356966",
+      "data_sha256": "a02fc645e07780294330653530d9edb6022b0d0e0849dc2f2139442d2a9b9c6d",
+      "mean_p_aligned_core40": 0.01737833691639695,
+      "max_p_aligned_core40": 0.03117697447085187,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C12": {
+      "chart": "C12",
+      "n": 14,
+      "checkpoint_sha256": "aa02d8a4b57708b566791579ca2667f7fd951c883b22bc12c18fced37f43f165",
+      "data_sha256": "c2d0d950bef84b032a1a04a78a17f3e96291a692610eb836e9e16f32909efc25",
+      "mean_p_aligned_core40": 0.01305172078484777,
+      "max_p_aligned_core40": 0.025328752325803262,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C20": {
+      "chart": "C20",
+      "n": 12,
+      "checkpoint_sha256": "5cb821e686035ee9cb23b1b088a618e45cd3c00d7552b40ba92b26485072d3d3",
+      "data_sha256": "38403c569fbc36570a7488d55c00c5a6b476c59ba728d2257e2f68c2b1185316",
+      "mean_p_aligned_core40": 0.011344859673376171,
+      "max_p_aligned_core40": 0.01935209869737763,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C21": {
+      "chart": "C21",
+      "n": 14,
+      "checkpoint_sha256": "ccf98d5b8c4ed5f2ffe9afe78544f7209833eeec01c945e980955d5efc346a12",
+      "data_sha256": "18fd03fa75c0b675f7dba35f2377ed2a6984d4297a04390031166cbecd181149",
+      "mean_p_aligned_core40": 0.012124586084704894,
+      "max_p_aligned_core40": 0.031095369650360204,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C22": {
+      "chart": "C22",
+      "n": 9,
+      "checkpoint_sha256": "1af462c24f9fa13c2326b993d30f84f4bffe1cc82ef9cdc6b9f76f0d5950208d",
+      "data_sha256": "5c1b1222ced368d958295d8b1a771fb0590960157bf50478d2c8449e00319f91",
+      "mean_p_aligned_core40": 0.014678659230631278,
+      "max_p_aligned_core40": 0.022081558288499805,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C30": {
+      "chart": "C30",
+      "n": 13,
+      "checkpoint_sha256": "9f1a328f7743782737f6304cb96a81d8c07bd924def16c9fbf9ada7e317fe3d4",
+      "data_sha256": "3e1f1a777abcc10a78164d2beac90dbc9b8ee78876af5040779366e9f50d972b",
+      "mean_p_aligned_core40": 0.012389421510036903,
+      "max_p_aligned_core40": 0.026093586252125548,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C31": {
+      "chart": "C31",
+      "n": 14,
+      "checkpoint_sha256": "a6f6bb22a59ba461adabe7bc3287f3b33eff2b5519b16eef0e27307bb6d4b30d",
+      "data_sha256": "c601914caa21500698db606d3758b4631fd491054730321d5e00a4b5dd5a5c29",
+      "mean_p_aligned_core40": 0.024209262204169524,
+      "max_p_aligned_core40": 0.05619415662016625,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    },
+    "C32": {
+      "chart": "C32",
+      "n": 7,
+      "checkpoint_sha256": "e336030dc5ef3740d53d0ad902f97863235a8021b97ccf8b04567fdec64ea6b2",
+      "data_sha256": "7abcc5ceb274a4392d821c25847191db0e906c616ae82d151e17f15ac89ab3e0",
+      "mean_p_aligned_core40": 0.019839955498834362,
+      "max_p_aligned_core40": 0.03267803178812925,
+      "meaning": "modal scores on TRAINED SPECTRAL+MODAL anchor coordinates; IN-SAMPLE metric"
+    }
+  },
+  "modal_error_definition": "Phase/amplitude-aligned complex p relative L2 on fixed |y|<=40; q integrated via trapezoids; kappa/q NRMSE and logamp support RMSE reported separately.",
+  "important": "This campaign uses direct modal reference supervision. These are in-sample modal diagnostics on supervised coordinates, not held-out.",
+  "test_sealed": true
+}

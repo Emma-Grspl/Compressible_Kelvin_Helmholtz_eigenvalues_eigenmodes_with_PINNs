@@ -1,0 +1,89 @@
+{
+  "blumen_anchor_M": 1.1,
+  "blumen_anchor_alpha": 0.160064027807,
+  "constants": {
+    "M_step": 0.0075,
+    "alpha_step": 0.0025,
+    "blumen_contour_tol": 0.01,
+    "cross_route_tol": 1e-05,
+    "max_complex_step": 0.015,
+    "overlap_min": 0.95,
+    "reference_match_tol": 0.0001,
+    "reverse_tol": 1e-05
+  },
+  "edit_reference": false,
+  "files": {
+    "blumen_ci": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/KH_RT_Blumen/supersonic/ci_datasets.csv",
+      "sha256": "2f5288e308675c94f90a763b73978d7b142f8c2d083b24978012a0a0a2e1604c"
+    },
+    "blumen_cr": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/KH_RT_Blumen/supersonic/cr_datasets.csv",
+      "sha256": "7b446b393ccabe8a5351c7de969b41f5feb78b7b5371e2490946f3bf0db94cd5"
+    },
+    "corrected_reference": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/blumen_ref2000_196_198_S4AB_v1_3fxI3pAI/03_REF2000_CORRECTED_ID196_198.csv",
+      "sha256": "6416310026857048601eb17a12f0eee4919be87ad76737dbf3c081b9e4473ead"
+    },
+    "fixed_failures": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/blumen_ref2000_196_198_S4AB_v1_3fxI3pAI/10_FAILURES_GT5_FIXED_NORMALIZATION.csv",
+      "sha256": "de68d91ad73ab1fca5cfbd1dba7236434c1993856218b61ba01f64aa0ca3c01d"
+    },
+    "inspection": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/s4ab_unconfirmed_11_v1_6fikpgFt/04_UNCONFIRMED_11.csv",
+      "sha256": "967c1ddd3db2be08475243d5a54b214e04f750726481f8f2ddb46163a5c3d558"
+    },
+    "launcher": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/s4ab_blumen_branch_11_v1_cYNzr07g/code/s4ab_blumen_branch_11_v1.py",
+      "sha256": "96dcf9e800942df1bd5711afdecfad59aecce325432f1cc280d479667cd24e8c"
+    },
+    "num_summary": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/s4ab_unconfirmed_11_v1_6fikpgFt/07_NUMERICAL_SUMMARY.json",
+      "sha256": "3f0b19b02f7589f7e74a7a68eb58cd98f74c673b91227046b4acbc98505cac7f"
+    },
+    "numerical_csv": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/s4ab_unconfirmed_11_v1_6fikpgFt/06_NUMERICAL_QUALIFICATION_11.csv",
+      "sha256": "a61e0ea56a01bc20724f5187fa111ce54521291545a672bc80ae95712af349d5"
+    },
+    "p3": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/p3_branch_modal_qual_v1/scripts/kh_sup_p3_branch_modal_qual_v1.py",
+      "sha256": "326909d648080a7a2fed41f12f4a4152d1f08ae68571c16dc97f77665e309b6e"
+    },
+    "production": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/p1_calibration_v1/code/configs/production/classical/dense_supersonic_campaign_config.json",
+      "sha256": "d610c6c85bc65cc6cc73b85131e14724e5b4dbda45c50b110b6f6cfe6bbaf19a"
+    },
+    "v1": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/tools/blumen_continuation_v1.py",
+      "sha256": "935cf4411b36b67cc7e4d92ec46d5ddb97386157264c374aa1cf184373c34cfb"
+    },
+    "v1_result": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_continuation_v1/01_CONTINUATION.json",
+      "sha256": "1462c299d6db695480ac8768dbbcd3481357d9e5ac8fe240dfdc2c6857ef8273"
+    },
+    "v3": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/tools/blumen_modal_continuity_v3.py",
+      "sha256": "1201e6a62b3773746a2d7da5da916fefd43ce0f731c4a953c4f4fca41e96aeb5"
+    },
+    "v4": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/blumen_extension_v4.py",
+      "sha256": "8a46f29fffb3f0aef279b6b8c5a01dbcd6c051e4b38ab4a34e95a007195e6ffd"
+    }
+  },
+  "ids": [
+    66,
+    67,
+    68,
+    69,
+    70,
+    150,
+    151,
+    152,
+    157,
+    158,
+    159
+  ],
+  "method": "Two independent parameter-space routes from certified Blumen V1; modal overlap every step; reverse closure; endpoint spectral/modal qualification; optional independent digitized Blumen contours",
+  "model": "S4_AB_combined/new_baseline_complete",
+  "training": false
+}

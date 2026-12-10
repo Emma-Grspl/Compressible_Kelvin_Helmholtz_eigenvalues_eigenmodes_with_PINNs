@@ -1,0 +1,70 @@
+{
+  "config": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P05_LR_HALF/config.json",
+    "sha256": "d03a59bb15aeaebbd5bd278b23ba88af8778d34d27d47a51d193fb5a54c60a73"
+  },
+  "config_changes": {},
+  "control": "D_PINN_05",
+  "control_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/D_PINN_05/best_joint_checkpoint.pt",
+    "sha256": "a6bcbd5b7fa5da573cdd7ba435b2aef6990fa62ffb1d21cb582050af7c2a53e3"
+  },
+  "control_task": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_05/TASK.json",
+    "sha256": "3cd9719eb2b011a9ff05730849de9e50e4886bbb57e728127bbd8ebc91efa083"
+  },
+  "dataset_source": "source",
+  "distinct_Mach": 8,
+  "inputs": {
+    "config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/configs/N120_PINN_05.json",
+      "sha256": "957a2b28ca3d5b9e4ca5fb2b61cbedff47e4b8c225d010780f9742a57c4836a2"
+    },
+    "dataset": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_05.csv",
+      "sha256": "b15a4799ff6fc9456356a6258deb7d7d133159d883cc6724b3c8ced15b77801c"
+    },
+    "index": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/inputs/MODAL_REFERENCE_INDEX_127.csv",
+      "sha256": "101bfa644c064702283cb9e4564ca8090c4858e71b03f1589ff2ed24c00b2b0c"
+    },
+    "trainer": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py",
+      "sha256": "019e9ba85aaaf7b2201f43e9e7481b6fdf56a8368e41b611b8970a8ffad925b7"
+    }
+  },
+  "intervention": "joint_lr_half",
+  "learning_rate_changes": {
+    "joint_modal_lr": {
+      "new": 2.5e-05,
+      "old": 5e-05
+    },
+    "joint_spectral_lr": {
+      "new": 2.5e-05,
+      "old": 5e-05
+    }
+  },
+  "learning_rates": [
+    0.0002,
+    0.0001,
+    2.5e-05,
+    2.5e-05
+  ],
+  "n_full_anchors": 19,
+  "name": "P05_LR_HALF",
+  "note": "same seed/source as control (PINN05 has paired control); full classical triplets only; provisional S8 development; no promotion",
+  "parent": "PINN_05",
+  "seed": 266005,
+  "source_megacampaign": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129",
+  "status": "UNTRAINED",
+  "steps_full": [
+    2000,
+    4000,
+    4000
+  ],
+  "steps_pilot": [
+    3,
+    3,
+    3
+  ]
+}

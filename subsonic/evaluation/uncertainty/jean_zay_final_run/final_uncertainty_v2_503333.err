@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V2.py", line 505, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V2.py", line 504, in main
+    compute(args)
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V2.py", line 416, in compute
+    master_audit=verify_master(p,allrows)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V2.py", line 398, in verify_master
+    chk(observed == expected,
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_FINAL_UNCERTAINTY_V2.py", line 59, in chk
+    if not cond:raise RuntimeError('STOP: '+str(msg))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: STOP: joint-success mismatch PINN_seeded_shooting N680 seed1234: 1930 != 2000

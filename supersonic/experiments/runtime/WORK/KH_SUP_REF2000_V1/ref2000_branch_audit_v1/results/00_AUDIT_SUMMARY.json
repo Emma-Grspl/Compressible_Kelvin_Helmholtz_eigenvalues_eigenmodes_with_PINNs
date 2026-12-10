@@ -1,0 +1,37 @@
+{
+  "all_numeric_and_modal_screen_pass": 2000,
+  "expected_targets": 2000,
+  "input_sha256": {
+    "V2_BLOCKS_205.json": "b77452af76ae3436715756074ea948fe37c8ba20c24fae541f45f423913d1263",
+    "V2_TARGETS_2000.json": "f461d75aec17466d15a457880a05ff2e2e1e64c829ac3de5bb58481f8d15821c",
+    "V3_RECOVERY_SUMMARY_COMPLETE_22.json": "5e2f2b54997c546ff0bfe127cfba6dee6d6970509db46ef3e2388337f3aeb8ca",
+    "V3_TASKS_22.json": "d718d9dd5c1f1401ab8f78204923618b04a069dc513296a2e3aef04120a40e73"
+  },
+  "limitations": [
+    "Local alpha interpolation is only a branch-continuity diagnostic, not a proof.",
+    "A steep gradient may be physical; a smooth field can still follow the wrong branch.",
+    "Recovered roots remain branch-unconfirmed even when numerically converged.",
+    "The one >1e-2 Blumen comparison warrants physical geometric review; missing comparison is not an error.",
+    "No independent eigensolver, branch topology certificate or eight-setting spectral audit."
+  ],
+  "source_counts": {
+    "V2_SCREEN_PASS": 1978,
+    "V3_NUMERIC_BRANCH_UNCONFIRMED": 22
+  },
+  "status": "DIAGNOSTIC_ONLY_NOT_BRANCH_CERTIFICATE",
+  "v2_original_status_counts": {
+    "REVIEW_SPECTRAL": 1,
+    "SCREEN_PASS": 1978,
+    "UNRESOLVED_SPECTRAL": 21
+  },
+  "v3_blumen_comparison_counts": {
+    "NOT_EVALUABLE": 42,
+    "PASS": 1,
+    "REVIEW_DISCREPANCY": 1
+  },
+  "v3_newly_blumen_branch_certified": 0,
+  "v3_physical_discrepancy_targets": [
+    69
+  ],
+  "version": "REF2000_BRANCH_CONTINUITY_AUDIT_V1"
+}

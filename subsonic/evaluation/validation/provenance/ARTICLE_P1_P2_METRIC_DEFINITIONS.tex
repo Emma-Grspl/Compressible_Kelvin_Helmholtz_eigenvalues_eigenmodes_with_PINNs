@@ -1,0 +1,59 @@
+% Certified metric definitions for Article Section 4.1 (P1/P2).
+% Generated from the archived validator and frozen result tables; no model was re-evaluated.
+
+\subsection*{Evaluation metrics for the P1 and P2 retained models}
+
+Let $c_i^{\mathrm{pred}}$ and $c_i^{\mathrm{ref}}$ denote the predicted and
+classical nondimensional temporal growth-rate parameters. The absolute spectral
+error is
+\begin{equation}
+E_{c_i}=\left|c_i^{\mathrm{pred}}-c_i^{\mathrm{ref}}\right|.
+\end{equation}
+This quantity is an absolute nondimensional difference, not a percentage.
+
+The predicted pressure is reconstructed from the Riccati field
+$\gamma=p_y/p$ by numerical integration and is anchored by $p(0)=1$. Predicted
+and reference profiles are restricted to their common physical domain. Because
+the pressure eigenfunction is defined up to a complex multiplicative constant,
+the alignment coefficient is
+\begin{equation}
+a^\star=\frac{\langle p^{\mathrm{pred}},p^{\mathrm{ref}}\rangle}
+{\langle p^{\mathrm{pred}},p^{\mathrm{pred}}\rangle},
+\end{equation}
+where $\langle x,y\rangle=x^\ast y$. The relative pressure error is
+\begin{equation}
+E_p=\frac{\left\|a^\star p^{\mathrm{pred}}-p^{\mathrm{ref}}\right\|_2}
+{\left\|p^{\mathrm{ref}}\right\|_2}.
+\end{equation}
+
+The headline Riccati-field error is computed directly, without complex scaling,
+over the common domain:
+\begin{equation}
+E_\gamma=\frac{\left\|\gamma^{\mathrm{pred}}-\gamma^{\mathrm{ref}}\right\|_2}
+{\left\|\gamma^{\mathrm{ref}}\right\|_2}.
+\end{equation}
+An auxiliary imaginary-component error is evaluated on the core mask
+\begin{equation}
+\mathcal C=\left\{y:\left|p^{\mathrm{ref}}(y)\right|
+\geq 0.15\max_y\left|p^{\mathrm{ref}}(y)\right|\right\},
+\end{equation}
+but it is not used as a replacement for the headline $E_\gamma$.
+
+For P1, the evaluation population contains the five retained models at
+$M=0.5$ and $\alpha=0.5$. For each P2 protocol, it contains five retained
+models evaluated at
+\begin{equation}
+\alpha\in\{0.10,0.17,0.24,0.31,0.38,0.45,0.52,0.59,0.66,0.73,0.80\},
+\end{equation}
+for a total of 55 evaluations per protocol. The reported means, medians,
+sample standard deviations, and maxima are descriptive summaries of these
+finite archived populations. Paired comparisons use identical $(\mathrm{seed},
+\alpha)$ pairs. No inferential confidence interval or hypothesis test is
+implied.
+
+The four hybrid supervision anchors are
+$\alpha\in\{0.1,0.287,0.52,0.8\}$. Results at the eight evaluated values
+$0.17,0.24,0.31,0.38,0.45,0.59,0.66,$ and $0.73$ are therefore described as
+results at wavenumbers not directly used as supervision anchors. They are not
+described as an independent blind test because they belong to the classical
+spectral audit grid used during training.

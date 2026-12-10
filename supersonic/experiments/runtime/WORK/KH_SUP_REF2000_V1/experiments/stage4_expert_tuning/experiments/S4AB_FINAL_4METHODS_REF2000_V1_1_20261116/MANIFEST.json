@@ -1,0 +1,115 @@
+{
+  "runner_sha256": "54d544d65bc61c64423290e7b6f780db34734a596abbc2c6c0bb2eb3bd3397ef",
+  "status": "PREPARED",
+  "n_ref2000": 2000,
+  "n_scenarios": 12,
+  "n_inferences": 24000,
+  "n_worker_tasks": 480,
+  "n_chunk": 40,
+  "chunk_size": 50,
+  "reference_SHA256": "6416310026857048601eb17a12f0eee4919be87ad76737dbf3c081b9e4473ead",
+  "direct_predictions_SHA256": "114f33ce0a8a500bef00016a6de04e365a713c12651f3f98810135fb808f504c",
+  "production_solver_SHA256": "cb7f88325e24d8bd4991bd41fd9f5872970e12b815610cc5a873ff0ab2a48564",
+  "physical_copy_SHA256": "655695d1fe44b2fd6094292cc587371674a7fc9029751d94943135d93fcad8cf",
+  "physical_cr_constraint": "cr>=0,ci>0 enforced in bounded root solver",
+  "classical_initializations": [
+    [
+      0.1,
+      0.0001
+    ],
+    [
+      0.5,
+      0.0001
+    ],
+    [
+      0.9,
+      0.0001
+    ],
+    [
+      0.1,
+      0.002
+    ],
+    [
+      0.5,
+      0.002
+    ],
+    [
+      0.9,
+      0.002
+    ]
+  ],
+  "shooting_seeds": {
+    "1": 11939,
+    "2": 24471,
+    "3": 39077
+  },
+  "root_config": {
+    "method": "DOP853",
+    "root_tolerance": 1e-08,
+    "ci_floor": 1e-12,
+    "ci_upper": 0.2,
+    "cr_half_width": 0.2,
+    "ci_factor": 100.0,
+    "direct_ci_switch": 0.001,
+    "direct_ci_scale_floor": 0.0001,
+    "log_ci_diff_step": 0.0001,
+    "linear_ci_diff_step": 0.001,
+    "optimizer_xtol": 1e-11,
+    "optimizer_ftol": 1e-11,
+    "optimizer_gtol": 1e-11,
+    "max_nfev": 100
+  },
+  "methods": [
+    [
+      "classical",
+      0
+    ],
+    [
+      "pinn_direct_120",
+      0
+    ],
+    [
+      "pinn_direct_127",
+      0
+    ],
+    [
+      "random_seeded",
+      1
+    ],
+    [
+      "random_seeded",
+      2
+    ],
+    [
+      "random_seeded",
+      3
+    ],
+    [
+      "pinn_seeded_120",
+      1
+    ],
+    [
+      "pinn_seeded_120",
+      2
+    ],
+    [
+      "pinn_seeded_120",
+      3
+    ],
+    [
+      "pinn_seeded_127",
+      1
+    ],
+    [
+      "pinn_seeded_127",
+      2
+    ],
+    [
+      "pinn_seeded_127",
+      3
+    ]
+  ],
+  "no_reference_seed_selection": true,
+  "latencies": "warm CPU per-point, separate root time, mode reconstruction time; excludes dataset/weights loading",
+  "qualification": "Reference already used during router tuning: no independent held-out claim."
+}

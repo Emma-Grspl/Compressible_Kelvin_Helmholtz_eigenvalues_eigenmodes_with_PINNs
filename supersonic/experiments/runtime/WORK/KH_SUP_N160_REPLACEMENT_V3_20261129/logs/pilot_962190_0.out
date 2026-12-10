@@ -1,0 +1,36 @@
+train Mach: 1.15 1.18 1.19 1.20 1.21 1.22 1.25 1.28 1.30 1.30 1.30 1.31 1.33 1.35 1.35 1.36 1.38 1.40 1.40 1.40 1.41 1.45
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.15 loss=7.807805e+00
+[spectral_prefit] 2/3 M=1.30 loss=1.147579e+01
+[spectral_prefit] 3/3 M=1.40 loss=1.133776e+01
+[modal_frozen] 1/3 M=1.44 loss=4.842802e+01 rk=1.067e-01 rq=8.145e-02
+[modal_frozen] 2/3 M=1.21 loss=3.035163e+01 rk=9.680e-02 rq=9.920e-02
+[modal_frozen] 3/3 M=1.17 loss=4.026001e+01 rk=9.326e-02 rq=1.080e-01
+[joint] 1/3 Mphys=1.438 Manchor=1.20 loss=9.456823e+02 spec=1.856e+01
+[joint] 2/3 Mphys=1.337 Manchor=1.18 loss=2.110771e+02 spec=3.722e+00
+[joint] 3/3 Mphys=1.203 Manchor=1.36 loss=3.960701e+02 spec=7.447e+00
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/pilot_runs/PINN_07/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 28,
+    "n_mach": 22,
+    "cr_mae": 0.13362531374382755,
+    "cr_max_abs": 0.24701343160220296,
+    "ci_mae": 0.03287337490389723,
+    "ci_max_abs": 0.07478147065043099,
+    "omega_i_mae": 0.002902431015459385,
+    "spectral_error_mean": 0.14063108554822762,
+    "spectral_error_max": 0.24712329150421214
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/pilot_runs/PINN_07
+N160_JOINT_TRAIN_PASS PINN_07 ANCHORED 28 SHA_PASS

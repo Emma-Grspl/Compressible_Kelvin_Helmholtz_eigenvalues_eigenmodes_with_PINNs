@@ -1,0 +1,336 @@
+% Working draft generated from the local canonical sources on 2026-11-24.
+% This file is not the manuscript and was not inserted into the manuscript.
+% It contains methods only. Quantitative outcomes belong in Results.
+
+\section{Physics-informed spectral atlas}
+\label{sec:physics_informed_atlas}
+
+\subsection{Preliminary PINN formulations: P1 and P2}
+\label{sec:pinn_p1_p2}
+
+We first considered two reduced subsonic problems. They use the parallel base
+flow
+\begin{equation}
+  U(y)=\tanh y
+\end{equation}
+and a purely imaginary temporal phase velocity, (c=\mathrm{i}c_i). The
+modal network represents the complex logarithmic pressure derivative
+\begin{equation}
+  \gamma(y;\alpha)=\frac{p_y}{p}=\kappa+\mathrm{i}q_R .
+  \label{eq:riccati_definition}
+\end{equation}
+The symbol (q_R) is used here to distinguish this Riccati component from the
+physical derivative (q=p_y) used by the P3 atlas below.
+
+The unbounded spatial coordinate is compactified as
+\begin{equation}
+  y(\xi)=\frac{3\xi}{1-\xi^2+10^{-8}} .
+\end{equation}
+The modal residual is evaluated by automatic differentiation:
+\begin{equation}
+  \mathcal{R}_{\gamma} =
+  \gamma_y-
+  \left[
+  -\gamma^2+\frac{2U_y}{U-c}\gamma
+  +\alpha^2\left\{1-M^2(U-c)^2\right\}
+  \right].
+  \label{eq:riccati_residual}
+\end{equation}
+The loss also contains the asymptotic Riccati conditions at the two ends of
+the compact domain. Centre and near-boundary constraints regularise the
+modal field. No shooting term is used during P1 or P2 training.
+
+P1 is a physics-only formulation at (M=0.5) and (alpha=0.5). A spectral
+network predicts the positive growth component (c_i). Two modal experts
+predict ((\kappa,q_R)), with an expert split at (alpha=0.4). Each modal
+expert has four hidden layers of width 160. The spectral branch has two
+hidden layers of width 80. All hidden activations are hyperbolic tangents,
+and no Fourier features are used. The spectral and modal branches are
+optimised jointly from the first epoch. The objective contains no classical
+eigenvalue or eigenmode label. Five independent seeds are trained for
+20,000 epochs with Adam, a learning rate of (10^{-3}), and gradient-norm
+clipping at one. Each epoch uses 512 interior samples and 64 boundary
+samples.
+
+P2 extends the same formulation to (alpha\in[0.1,0.8]) at (M=0.5). It
+compares paired physics-only and hybrid runs for the same five seeds. The
+four classical anchors are located at
+\begin{equation}
+  \alpha\in\{0.1,\;0.287,\;0.52,\;0.8\}.
+\end{equation}
+The physics-only run assigns zero weight to both classical losses. The
+hybrid run adds spectral supervision with weight 5 and direct complex
+Riccati supervision with weight 1. The modal labels are sampled on 97
+compact spatial positions at each anchor during every epoch. All other
+training settings are paired between the two variants. The spectral and
+modal branches are again trained jointly from the first epoch for 20,000
+epochs.
+
+% TODO: VERIFY which P1/P2 checkpoint set supports each manuscript result.
+% The frozen campaign reports identify the epoch-20000 fixed-budget outputs,
+% whereas models/MODEL_REGISTRY.csv registers non-terminal model_best files.
+% The exact historical model/trainer sources are also absent; do not claim a
+% byte-identical local re-execution of P1/P2 modal inference.
+
+\subsection{Spectral and modal neural-network formulation}
+\label{sec:pinn_network_formulation}
+
+The final subsonic P3 atlas is parameterised by
+\begin{equation}
+  \eta=\frac{\alpha}{\sqrt{1-M^2}} .
+  \label{eq:eta_definition}
+\end{equation}
+Each chart contains a spectral network and a modal network. The spectral
+network receives the five features
+\begin{equation}
+  (\widehat{\eta},\widehat{M},\widehat{\eta}^{,2},
+  \widehat{\eta}\widehat{M},\widehat{M}^{,2}) .
+\end{equation}
+It has three hidden layers of width 96 with hyperbolic-tangent activations.
+Its output is constrained to be positive:
+\begin{equation}
+  c_i=\operatorname{softplus}(f_\theta)+10^{-10} .
+\end{equation}
+The supervised spectral loss is
+\begin{equation}
+  \mathcal{L}_{c_i}=\frac{1}{N}\sum_{j=1}^{N}
+  \left[
+  \frac{c_{i,\theta}^{(j)}-c_{i,\mathrm{ref}}^{(j)}}
+  {\max(|c_{i,\mathrm{ref}}^{(j)}|,0.05)}
+  \right]^2 .
+  \label{eq:ci_loss}
+\end{equation}
+
+The modal network uses SiLU activations and Fourier features in the spatial
+coordinate. Its exact width, depth, and number of frequencies are fixed by
+the chart configuration. The final atlas contains three field families. The
+\texttt{pq\_legacy} and \texttt{pq\_etaaware} families predict the complex
+pressure (p) and its physical derivative (q=p_y). The
+\texttt{pQscaled} family predicts (p) and (Q=q/\alpha). All three families
+are supervised and evaluated using the physical derivative (q).
+
+Let (D=U-c), with (c=\mathrm{i}c_i). For the two (p,q) families, the
+physical residuals are
+\begin{align}
+  r_{\mathrm{compat}} &= p_y-q, \\
+  r_{\mathrm{ode}} &= q_y-\frac{2U_y}{D}q
+  -\alpha^2\left(1-M^2D^2\right)p .
+  \label{eq:pq_residuals}
+\end{align}
+For the scaled family they become
+\begin{align}
+  r_{\mathrm{compat}}^{Q} &= \frac{p_y}{\alpha}-Q, \\
+  r_{\mathrm{ode}}^{Q} &= Q_y-\frac{2U_y}{D}Q
+  -\alpha\left(1-M^2D^2\right)p .
+\end{align}
+The far-field conditions are
+\begin{equation}
+  q(-Y)-\lambda_-p(-Y)=0,
+  \qquad
+  q(Y)+\lambda_+p(Y)=0,
+\end{equation}
+where
+\begin{equation}
+  \lambda_\pm=\alpha
+  \sqrt{1-M^2(\pm1-c)^2}
+\end{equation}
+uses the branch fixed in the solver implementation. The central gauge is
+(p(0)=1), and the centre constraint is
+\(\operatorname{Re}q(0)=0). A parity loss favours even
+\(\operatorname{Re}p), odd \(\operatorname{Im}p\), odd
+\(\operatorname{Re}q\), and even \(\operatorname{Im}q\).
+
+The classical modal labels are complex (p(y)) and (q(y)). Both fields are
+divided by the same complex value (p_{\mathrm{classical}}(0)). This fixes a
+common scale and phase. At each supervised modal step, two local anchor
+profiles are selected. For each profile, 64 positions are sampled from
+\(|y|\leq12\), and 64 are sampled from the full stored spatial grid. The
+relative complex losses are
+\begin{align}
+  \mathcal{L}_{p} &=
+  \frac{1}{B}\sum_{b=1}^{B}
+  \frac{\left\langle|p_\theta-p_{\mathrm{ref}}|^2\right\rangle_b}
+  {\max(\left\langle|p_{\mathrm{ref}}|^2\right\rangle_b,10^{-10})}, \\
+  \mathcal{L}_{q} & =
+  \frac{1}{B}\sum_{b=1}^{B}
+  \frac{\left\langle|q_\theta-q_{\mathrm{ref}}|^2\right\rangle_b}
+  {\max(\left\langle|q_{\mathrm{ref}}|^2\right\rangle_b,10^{-10})},
+  \qquad B=2 .
+  \label{eq:modal_supervision}
+\end{align}
+Both modal weights are one. The quantities \(\rho\), (u), (v), and
+\(\Gamma\) can be reconstructed for evaluation. They are not four separate
+supervised losses in the canonical release.
+
+% TODO: VERIFY the definitive supersonic release. No local certified release
+% was found. Its complex spectral parameterisation, modal variables, boundary
+% conditions, losses, and output constraints must not be inferred from the
+% subsonic implementation.
+
+\subsection{Local atlas construction and spectral anchors}
+\label{sec:pinn_atlas_construction}
+
+The canonical subsonic atlas covers
+\begin{equation}
+  (M,\eta)\in[0.02,0.98]\times[0.02,0.98]
+\end{equation}
+with 50 rectangular charts. The training set contains 720 distinct fixed
+classical anchors. Their assignment to overlapping charts produces 864
+local uses. Each accepted anchor contains (M), \(\eta\), \(\alpha\), the
+classical value (c_i), and its associated complex pressure profile. The
+sealed TEST coordinates are not part of the anchor set.
+
+At inference, the router first forms the set of rectangles that contain the
+query point. If several charts contain it, the router selects the smallest
+rectangle. Remaining ties are resolved by the normalised squared distance
+to the chart centre and then by chart identifier. The geometric tolerance
+is (5\times10^{-10}). This rule gives a deterministic expert choice. It
+does not impose equality of neighbouring experts on every chart seam.
+
+% TODO: VERIFY the definitive supersonic domain, chart geometry, anchor set,
+% overlap policy, branch selection, and leakage audit from a separate
+% certified supersonic release.
+
+\subsection{Training strategy and optimization pipeline}
+\label{sec:pinn_training_pipeline}
+
+The P1 and P2 networks use joint spectral and modal optimisation from the
+first epoch. Adam uses a learning rate of (10^{-3}), and gradients are
+clipped at norm one. P1 is physics-only. The paired P2 hybrid runs differ
+from their physics-only counterparts only through the spectral and complex
+Riccati supervision weights and the output path.
+
+Each subsonic P3 chart follows three stages. During \textbf{PRIMARY}, the
+modal field is trainable. The growth rate used by the physical residual is
+provided by inverse-distance interpolation of the chart's local TRAIN
+anchors in \((\eta,M)\). The loss is
+\begin{equation}
+  \mathcal{L}_{\mathrm{primary}}=
+  \mathcal{L}_{\mathrm{physics}}+
+  \mathcal{L}_{p}+\mathcal{L}_{q} .
+\end{equation}
+AdamW is used with a chart learning rate of (2\times10^{-4}), except for
+one chart that uses (1.5\times10^{-4}). The weight decay is (10^{-8}).
+A cosine schedule reduces the learning rate to five per cent of its initial
+value. The chart budgets range from 18,000 to 45,000 steps. The physics
+collocation count is also chart-specific. Gradients are clipped at norm 10.
+
+During \textbf{PREFIT}, the modal field is loaded and not stepped. A new
+spectral branch is trained on \(\mathcal{L}_{c_i}\) for 3,000 steps. AdamW
+uses a learning rate of (2\times10^{-4}) and a weight decay of
+(10^{-10}). The terminal PREFIT checkpoint is passed to the next stage.
+
+During \textbf{JOINT}, both branches are trainable. The executed loss is
+\begin{equation}
+  \mathcal{L}_{\mathrm{joint}}=
+  \mathcal{L}_{\mathrm{physics}}+
+  \mathcal{L}_{p}+\mathcal{L}_{q}
+  +1000\,\mathcal{L}_{c_i} .
+  \label{eq:joint_loss}
+\end{equation}
+The modal-field and spectral learning rates are (5\times10^{-5}) and
+(2\times10^{-4}), respectively. The weight decay is (10^{-8}). The
+chart-specific PRIMARY step count is reused, with cosine decay and gradient
+clipping at norm 10. PRIMARY and JOINT select the minimum pre-update loss
+while storing the corresponding post-update weights. All 50 production
+entries in the atlas registry point to JOINT \texttt{model\_state.pt}
+checkpoints.
+
+% TODO: VERIFY all supersonic training stages, optimisers, losses, budgets,
+% checkpoint-selection rules, and production checkpoint certification from
+% the definitive supersonic release.
+
+\subsection{Inference and shooting-assisted refinement}
+\label{sec:pinn_inference_refinement}
+
+We compare three inference procedures on identical subsonic TEST
+coordinates. Direct PINN inference converts \((M,\alpha)\) to
+\((M,\eta)\), applies the deterministic atlas router, and evaluates the
+selected JOINT expert. It returns the neural estimate of (c_i) and the
+neural modal field. No iterative spectral correction is applied.
+
+PINN-seeded shooting transfers only the neural estimate (c_i^{\mathrm{PINN}})
+to the classical solver. A one-dimensional Nelder--Mead search starts from
+this value with a simplex step of 0.02. The allowed interval is
+\([0.001,1]), the maximum number of function evaluations is 80, and the
+position and function tolerances are (10^{-4}) and (10^{-6}). The
+Riccati matching residual must be below (10^{-4}). A second bounded search
+in logarithmic amplitude reconstructs the classical pressure mode and must
+pass a residual threshold of (10^{-2}). The PINN-predicted mode does not
+initialise or constrain these classical searches.
+
+Random-seeded shooting uses the same solver and numerical certification.
+Its initial (c_i) is sampled from a uniform distribution on
+\([0.001,1]). The pseudo-random state is a deterministic function of the
+campaign seed and TEST-point index. A failed numerical certification is
+retained as a failure.
+
+Direct routing and inference were timed with three repeats on a Tesla
+V100-SXM2-32GB. Shooting used one CPU task and one thread. Spectral search,
+full-grid modal reconstruction, and TEST metric calculation have distinct
+timing scopes. The GPU seed latency is also separate. We therefore do not
+construct an unmeasured end-to-end hybrid time.
+
+% TODO: VERIFY the exact CPU model if hardware-level timing comparisons are
+% retained in the manuscript.
+
+\subsection{Evaluation protocol and success criteria}
+\label{sec:pinn_evaluation}
+
+The subsonic P3 training set contains the 720 fixed classical spectral and
+modal anchors. The sealed TEST set contains 2,000 independent points. An
+exact coordinate audit found no overlap between TRAIN anchors and TEST
+points. Atlas checkpoint selection uses TRAIN losses. TEST data are not
+used in PRIMARY, PREFIT, or JOINT.
+
+For each TEST point, the spectral errors are
+\begin{align}
+  e_{c_i}^{\mathrm{abs}} &=
+  |c_i-c_i^{\mathrm{ref}}|, \\
+  e_{c_i}^{\mathrm{reg}} &=
+  \frac{|c_i-c_i^{\mathrm{ref}}|}
+  {\max(|c_i^{\mathrm{ref}}|,0.05)}, \\
+  e_{\omega_i}^{\mathrm{abs}} &=
+  \alpha|c_i-c_i^{\mathrm{ref}}| .
+\end{align}
+The regularised denominator avoids an ill-conditioned relative error near
+neutrality.
+
+Modal metrics are evaluated on \(|y|\leq12\) and on the documented pressure
+amplitude mask. A single complex scalar aligns the predicted and reference
+pressure fields:
+\begin{equation}
+  a=\frac{\int p_\theta^*p_{\mathrm{ref}}\,\mathrm{d}y}
+  {\int|p_\theta|^2\,\mathrm{d}y} .
+\end{equation}
+Relative integral errors and normalised complex overlaps are then computed
+for (p) and (q). Derived physical variables may also be evaluated, but
+they are distinct from the supervised training variables.
+
+A subsonic point passes the joint spectral--modal test only if
+\begin{equation}
+\begin{split}
+  e_{c_i}^{\mathrm{abs}}&\leq0.01, \qquad
+  e_{c_i}^{\mathrm{reg}}\leq0.10, \qquad
+  e_{\omega_i}^{\mathrm{abs}}\leq0.002,\\
+  e_p^{\mathrm{rel}}&\leq0.35, \qquad
+  O_p\geq0.90, \qquad
+  O_q\geq0.80 .
+\end{split}
+\label{eq:joint_success}
+\end{equation}
+The relative error of (q) is reported but is not an additional acceptance
+threshold. Shooting methods must also pass their numerical certification.
+The primary method comparison pairs identical TEST identifiers and matched
+neural budgets and seeds where these quantities apply. Random shooting has
+random seeds but no neural anchor budget.
+
+A later modal-coverage analysis repeats the classical modal reconstruction
+for selected coverage failures while keeping the accepted (c_i) fixed.
+This procedure was designed after inspection of TEST behaviour. It is
+therefore a post-hoc sensitivity analysis, not an a-priori model-selection
+or acceptance rule.
+
+% TODO: VERIFY the definitive supersonic TRAIN, validation, and TEST sets;
+% the absence of leakage; the spectral and modal metrics; and the joint
+% success criteria from the separate certified supersonic release.

@@ -1,0 +1,42 @@
+{
+  "purpose": "Diagnostic geometric only; NO branch or mode certification",
+  "source_coordinates": "wide *_datasets.csv: X is physical Mach, NEVER add 0.9",
+  "source_sha256": {
+    "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/KH_RT_Blumen/supersonic/ci_datasets.csv": "2f5288e308675c94f90a763b73978d7b142f8c2d083b24978012a0a0a2e1604c",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/KH_RT_Blumen/supersonic/cr_datasets.csv": "7b446b393ccabe8a5351c7de969b41f5feb78b7b5371e2490946f3bf0db94cd5",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p2_domain_scout_v1/P2_SCOUT_TABLE.csv": "5b2a9c7c870789106d24ff4d248e1707a1ee70741886af708b210aa22b6a2732"
+  },
+  "p2_targets": 40,
+  "digitized_curves": 20,
+  "isoline_counts": {
+    "special": 6,
+    "ci": 5,
+    "cr": 9
+  },
+  "coverage": {
+    "ci": {
+      "OUTSIDE_POSITIVE_LEVELS": 14,
+      "INTERPOLATED_GEOMETRIC_DIAGNOSTIC": 9,
+      "NO_MACH_INTERSECTION": 15,
+      "AMBIGUOUS_MULTIPLE_INTERSECTIONS": 2
+    },
+    "cr": {
+      "OUTSIDE_POSITIVE_LEVELS": 12,
+      "INTERPOLATED_GEOMETRIC_DIAGNOSTIC": 11,
+      "NO_MACH_INTERSECTION": 15,
+      "AMBIGUOUS_MULTIPLE_INTERSECTIONS": 2
+    }
+  },
+  "plot_created": {
+    "ci": true,
+    "cr": true
+  },
+  "limitations": [
+    "Contour levels are not pointwise true values; interpolation is a geometric estimate.",
+    "Only positive contour levels are bracketed; zero/neutral/supersonic-neutral curves remain separate.",
+    "No extrapolation outside sampled levels or Mach-support.",
+    "Multiple curve intersections retain ambiguity even when one geometric candidate is closest.",
+    "Digitization uncertainty is not quantified here.",
+    "No branch identity, eigenmode, or REF2000 certification."
+  ]
+}

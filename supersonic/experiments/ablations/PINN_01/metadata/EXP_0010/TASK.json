@@ -1,0 +1,66 @@
+{
+  "config": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/tasks/P01_WIDTH_X1P5/config.json",
+    "sha256": "6d4b4de6945cb9f6b405c54545ccf6dd551253b9e6d950a97605a1f668b11224"
+  },
+  "config_changes": {
+    "model.spectral_width": {
+      "new": 144,
+      "old": 96
+    }
+  },
+  "control": "L01_N160_C",
+  "control_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L01_N160_C/best_joint_checkpoint.pt",
+    "sha256": "f444e0b4c149a5f9e16b46b8b653ffa05df17506db05c6259a97076bcdf6bfe7"
+  },
+  "control_task": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L01_N160_C/TASK.json",
+    "sha256": "27966e68ab1be081c8a451925507d760e33eb1c870908630d396cdba61d227a7"
+  },
+  "dataset_source": "candidate",
+  "distinct_Mach": 18,
+  "inputs": {
+    "config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L01_N160_C/config.json",
+      "sha256": "6f54b579d2bb90b6f5e7585e556873a4342834f212c20ee74504032195848ce2"
+    },
+    "dataset": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/datasets/PINN_01_N160.csv",
+      "sha256": "c1c1dfcfe5ba26157aaeab3ff27013a0e3aeb28f1f5037cd032231bafaefb85c"
+    },
+    "index": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/indexes/PINN_01_MODAL_INDEX_N160.csv",
+      "sha256": "52a2731d98ba5a9ff098542fba0328b53d8202aeb876c8d6d4237d3631fdfce1"
+    },
+    "trainer": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_01_trainer.py",
+      "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+    }
+  },
+  "intervention": "spectral_width_x1p5",
+  "learning_rate_changes": {},
+  "learning_rates": [
+    0.00015,
+    0.00015,
+    4e-05,
+    7e-05
+  ],
+  "n_full_anchors": 23,
+  "name": "P01_WIDTH_X1P5",
+  "note": "same seed/source as control (PINN05 has paired control); full classical triplets only; provisional S8 development; no promotion",
+  "parent": "PINN_01",
+  "seed": 261103,
+  "source_megacampaign": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129",
+  "status": "UNTRAINED",
+  "steps_full": [
+    2000,
+    4000,
+    4000
+  ],
+  "steps_pilot": [
+    3,
+    3,
+    3
+  ]
+}

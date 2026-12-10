@@ -1,0 +1,76 @@
+{
+  "class": "DENSITY",
+  "full_triplets": [
+    {
+      "id": "MEGA_072",
+      "modal_sha256": "dcf2bc28a8371955ee3630388b51c75be94e2279667ea1745f28c473e2a0668d",
+      "result_sha256": "5fd1f881859de9d90cae54a3ed2120300fd6e4562bb1c57649685435006a4067"
+    },
+    {
+      "id": "MEGA_075",
+      "modal_sha256": "9eef5195c6f10d5df69f6436aa83b62f3c6aeaf80bfd2180e1eeba6fc827347b",
+      "result_sha256": "67c7295d566789dc54ba9bce1038a827743d49affca4429d4fa73a36e4dc2330"
+    },
+    {
+      "id": "MEGA_077",
+      "modal_sha256": "497aa140b40007f8a5027c1b9bffcb6735401d372c1e07fcd2406523d38ecea4",
+      "result_sha256": "edee35e444b5effc6434007ca5da69a85bf47499f0ba21a299e7a334d4063680"
+    },
+    {
+      "id": "MEGA_146",
+      "modal_sha256": "85881e9b7d4b2a4a17abe1a3da406dc98483b2ad9c5cde964d991a0176cda092",
+      "result_sha256": "d664f9ce16cf1f72ce4ee97b16a842ae3bb63602ebf8d056c67626c16267b1ed"
+    },
+    {
+      "id": "MEGA_147",
+      "modal_sha256": "25619d86b1ff8d9ec7184ed6b0398ea25d6b00eabe0ea905b1dc8304e55face1",
+      "result_sha256": "c7cd94423f0373032f37e89c8ed1228338db49bc30d60e912b449681e33014eb"
+    },
+    {
+      "id": "ADD04_000",
+      "modal_sha256": "5c9fc504d7646ea044ae3ba5ecaad325fd3638d7175f39a8256560e8e9addf5a",
+      "result_sha256": "73578b047c8614bfe4e5a944636b272c53e0104adabd92ad00c83e9baa7acd48"
+    }
+  ],
+  "inputs": {
+    "config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_PINN04_ADDON_V1_20261130/tasks/D_PINN_04_ADDON_V1/config.json",
+      "sha256": "b5fbfee0263acdd9f50a608e602b4dca90bd5decb53fa1bdca09057a47283007"
+    },
+    "dataset": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_PINN04_ADDON_V1_20261130/tasks/D_PINN_04_ADDON_V1/dataset.csv",
+      "sha256": "4dbf42b88b78425ff765c417f7adf0c0e16f4559282bf80fa09c5169e2b7bdf7"
+    },
+    "index": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_PINN04_ADDON_V1_20261130/tasks/D_PINN_04_ADDON_V1/modal_index.csv",
+      "sha256": "6579124e49cdb35ae72091cf7f300f4f2d91e36f75e7da5c19d563c0ad96fd8c"
+    },
+    "trainer": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_PINN04_ADDON_V1_20261130/tasks/D_PINN_04_ADDON_V1/trainer.py",
+      "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+    }
+  },
+  "n_added_full": 6,
+  "n_anchors": 22,
+  "name": "D_PINN_04_ADDON_V1",
+  "parent": "PINN_04",
+  "plan_sha256": "74fb81be9742655406099fe37507b9ebe12dea3e010a39efa6e0d74b6760a21d",
+  "schedule": "base",
+  "seed": 266404,
+  "source": {
+    "config": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/configs/N120_PINN_04.json",
+    "dataset": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_04.csv",
+    "hashes": {
+      "config": "aa73f9c21bc7dfc7cb94523f5c011ac9029699c260dcd43826346e97eed5b31d",
+      "dataset": "2ee6a42e45620be95720098533a2d881626b2c8c2486caeb812bbb65900a621b",
+      "index": "101bfa644c064702283cb9e4564ca8090c4858e71b03f1589ff2ed24c00b2b0c",
+      "trainer": "019e9ba85aaaf7b2201f43e9e7481b6fdf56a8368e41b611b8970a8ffad925b7"
+    },
+    "index": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/inputs/MODAL_REFERENCE_INDEX_127.csv",
+    "origin_trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py",
+    "parent": "PINN_04",
+    "source": "N120",
+    "trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py"
+  },
+  "variant": "PINN04_ADDON_6_COMPLETE"
+}

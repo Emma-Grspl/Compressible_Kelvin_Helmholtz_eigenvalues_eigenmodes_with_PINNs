@@ -1,0 +1,51 @@
+{
+  "Mach": 1.125,
+  "alpha": 0.08,
+  "blumen_graphical_contour": "NOT_USED_AS_NUMERICAL_VETO",
+  "cross_route": {},
+  "input_sha256": {
+    "fixed56": "de68d91ad73ab1fca5cfbd1dba7236434c1993856218b61ba01f64aa0ca3c01d",
+    "fixedmetrics": "4e2ecec6551d723eb5e092ead1ced06b519c92de7c22c6c59ac9fee94449c241",
+    "id195_receipt": "6ab6e5230798dfa38bf1163905956d75fe798a8583c5ba45f0c8d33e8996427e",
+    "references2000": "6416310026857048601eb17a12f0eee4919be87ad76737dbf3c081b9e4473ead",
+    "screen42": "728930a34a9f6cd38cd72faf0b24c70e0a92d3a02b7420abb5b08cec338031ed",
+    "screen_summary": "32de0bfc7d6d4b4bec245d1d10a553a02d0dcad15ca127f068979efe0c07088e",
+    "v2code": "818b18f933632787bbec53b3c9d811313ee5b91dbd31970e27446ffb85f15241",
+    "v2summary": "62955618b01683e8e2e9857803ace50cff55ebfd22c8190a1289fbcffac1d06d"
+  },
+  "modal_overlap_with_reference": null,
+  "original": {
+    "ci": 0.1463538662596386,
+    "cr": 0.0230851978755346
+  },
+  "pin_error_fixed_scale": {
+    "best_chart": "C00",
+    "ci_pct": 7.126086707481258,
+    "cr_pct": 4.277072127293468,
+    "max_pct": 7.126086707481258
+  },
+  "pinn_retrained": false,
+  "reference_endpoint_qualified": false,
+  "reference_modified": false,
+  "reverse": {
+    "pass": false,
+    "reason": "not attempted"
+  },
+  "routes": {
+    "ALPHA_FIRST": {
+      "error": "RuntimeError: adaptive step failed depth=6 M=1.12265625 a=0.08: RuntimeError: STOP: no L50 numerical root M=1.12265625 alpha=0.08"
+    },
+    "M_FIRST": {
+      "error": "RuntimeError: STOP: endpoint spectral strict grids failed ['strict_L50_refined:spectral_nonconvergence', 'box_L60:spectral_nonconvergence']"
+    }
+  },
+  "seed_from_validated_v1": {
+    "M": 1.1,
+    "alpha": 0.09,
+    "ci": 0.10920687643133357,
+    "cr": 2.2681724722186216e-08,
+    "residual": 0.0
+  },
+  "status": "UNRESOLVED_CONTINUATION",
+  "target_id": 244
+}

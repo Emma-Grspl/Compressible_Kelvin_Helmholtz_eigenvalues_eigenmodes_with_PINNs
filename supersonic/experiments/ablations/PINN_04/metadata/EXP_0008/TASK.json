@@ -1,0 +1,66 @@
+{
+  "config": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/tasks/P04_SPECTRAL_X1P5/config.json",
+    "sha256": "6b60e66f96fdc27f14d64a2f6b596277c13bb34da7d5c6973c677052fffb7ba0"
+  },
+  "config_changes": {
+    "loss_weights.spectral": {
+      "new": 75.0,
+      "old": 50.0
+    }
+  },
+  "control": "L04_N120_A",
+  "control_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L04_N120_A/best_joint_checkpoint.pt",
+    "sha256": "dcdcc395c23d9db7102820260f049d4b46a0724185c8105571715c405e96a579"
+  },
+  "control_task": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L04_N120_A/TASK.json",
+    "sha256": "2e88e98b9592172296802f477d8f7a2150f305dfcb33cdc08cc6d765a3fc44c3"
+  },
+  "dataset_source": "candidate",
+  "distinct_Mach": 6,
+  "inputs": {
+    "config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L04_N120_A/config.json",
+      "sha256": "fc6b94cd6e9b740e329e105a8ce8e04a06dbccd4bee15a58aebcb6555a5e9d9b"
+    },
+    "dataset": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_04.csv",
+      "sha256": "2ee6a42e45620be95720098533a2d881626b2c8c2486caeb812bbb65900a621b"
+    },
+    "index": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/inputs/MODAL_REFERENCE_INDEX_127.csv",
+      "sha256": "101bfa644c064702283cb9e4564ca8090c4858e71b03f1589ff2ed24c00b2b0c"
+    },
+    "trainer": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py",
+      "sha256": "019e9ba85aaaf7b2201f43e9e7481b6fdf56a8368e41b611b8970a8ffad925b7"
+    }
+  },
+  "intervention": "spectral_loss_x1p5",
+  "learning_rate_changes": {},
+  "learning_rates": [
+    0.0002,
+    0.0001,
+    5e-05,
+    5e-05
+  ],
+  "n_full_anchors": 16,
+  "name": "P04_SPECTRAL_X1P5",
+  "note": "same seed/source as control (PINN05 has paired control); full classical triplets only; provisional S8 development; no promotion",
+  "parent": "PINN_04",
+  "seed": 261401,
+  "source_megacampaign": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129",
+  "status": "UNTRAINED",
+  "steps_full": [
+    2000,
+    4000,
+    4000
+  ],
+  "steps_pilot": [
+    3,
+    3,
+    3
+  ]
+}

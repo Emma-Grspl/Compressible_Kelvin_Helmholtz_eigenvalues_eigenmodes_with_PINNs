@@ -1,0 +1,70 @@
+{
+  "campaign": "C50_N700_ANCHOR_THRESHOLD_V2",
+  "chart": "HIGH_LOWM_COMPACTY",
+  "stage": "joint",
+  "checkpoint_sha256": "d8b6a55b677116e291cf09ba839cc2be5c5f6e35db404c09e1f612c6924f44b5",
+  "config_sha256": "2d3daa6a58920c417b325a8974fd94efc873cb483bd743ebe0b97d7438ff9679",
+  "campaign_manifest_sha256": "2f11f9abe25d65b9e08a8e1f1ca17e12c9af723c5a2577e237b8cccb7a075998",
+  "package_lock_sha256": "12fdb4f0c98d0eeab1cebf002ab2d9d8163c67125eec7cba0aa08d41c1ba17b3",
+  "predecessor": {
+    "stage": "prefit",
+    "sha256": "1c79486932203c7afbd3aec1728a4ac7930b2040de2d076e04be45123f719416"
+  },
+  "outputs": {
+    "model_state.pt": "d8b6a55b677116e291cf09ba839cc2be5c5f6e35db404c09e1f612c6924f44b5",
+    "history.csv": "1818bab139e9d63e9735f8003c1cdf6d38ac7931fc76c23a0e2d889c892b75b4",
+    "model_terminal.pt": "4fc68a63820e73f1e61d5946eb20fddb6a5d0672c5ecfb269a1a80152c643327",
+    "model_best.pt": "d8b6a55b677116e291cf09ba839cc2be5c5f6e35db404c09e1f612c6924f44b5",
+    "START.json": "c2b2dd571aefe4c13661cfd6f29a2c4c53c1518dedd307f6ef3945edb40557c8",
+    "training_anchors.csv": "e39c232e820960ae40fedb88b8bf2c32ea68a920f4ffa3ebf01c440db4d573da"
+  },
+  "best_epoch": 21384,
+  "epochs": 22000,
+  "selection": "minimum pre-update loss, post-update weights",
+  "pde_collocation_samples": 135168000,
+  "classically_supervised_ids": [
+    "A720_0010",
+    "A720_0046",
+    "A720_0078",
+    "A720_0106",
+    "A720_0126",
+    "A720_0154",
+    "A720_0166",
+    "A720_0178",
+    "A720_0222",
+    "A720_0282",
+    "A720_0298",
+    "A720_0318",
+    "A720_0488",
+    "A720_0489",
+    "A720_0490",
+    "A720_0491",
+    "A720_0492",
+    "A720_0493",
+    "A720_0494",
+    "A720_0495",
+    "A720_0534"
+  ],
+  "coupling_gradient_norm": 0.001014662041987667,
+  "modal_supervision": true,
+  "modal_configuration": {
+    "version": "C50_N720_FULL_MODAL_v1",
+    "scope": "720 fixed global TRAIN coordinate pairs; 864 local uses across 50 charts",
+    "active_stages": [
+      "primary",
+      "joint"
+    ],
+    "prefit": "c_i only, modal field frozen by not stepping field optimizer",
+    "mode_labels": "complex p(y), q(y) from accepted per-anchor NPZ; no solver; no TEST",
+    "gauge": "one shared complex normalisation p_classic(0); q uses same factor",
+    "scaled_family": "for pQscaled, q_prediction=alpha*Q_prediction",
+    "w_p": 1.0,
+    "w_q": 1.0,
+    "profiles_per_step": 2,
+    "y_per_profile": 128,
+    "central_ymax": 12.0,
+    "sampling": "64 y samples |y|<=12 and 64 from full classical y grid per mode per step; sampled from fixed profiles only",
+    "new_experimental_choices": true,
+    "note": "New explicit modal loss and sampling hyperparameters. Not falsely attributed to historical C50/N340."
+  }
+}

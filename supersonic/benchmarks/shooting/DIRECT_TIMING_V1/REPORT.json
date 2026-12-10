@@ -1,0 +1,252 @@
+{
+  "checkpoint_loading_timed": false,
+  "cpu_models": {
+    "Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz": 6000
+  },
+  "n": 6000,
+  "pointwise": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/DIRECT_TIMING_V1/ALL_POINTWISE_6000.csv",
+    "sha256": "dcb00e1831c253c3c4402ddee657c1433f6121e6291386b60bfcee8ef4aa4f1f"
+  },
+  "protocol": "DIRECT_PINN_WARM_CPU_241_GRID",
+  "reference_scoring_timed": false,
+  "routing_preassigned": true,
+  "summaries": {
+    "POOLED": {
+      "all_attempts": {
+        "modal_seconds": {
+          "max": 0.015913129,
+          "mean": 0.010949829557666668,
+          "median": 0.010920433,
+          "min": 0.009885819,
+          "n": 6000,
+          "p95": 0.01149999695
+        },
+        "spectral_seconds": {
+          "max": 0.000697249,
+          "mean": 0.00040578936483333334,
+          "median": 0.00040072450000000004,
+          "min": 0.000337362,
+          "n": 6000,
+          "p95": 0.0004544309500000001
+        },
+        "total_seconds": {
+          "max": 0.01648382,
+          "mean": 0.0113556189225,
+          "median": 0.0113213185,
+          "min": 0.010246318,
+          "n": 6000,
+          "p95": 0.011942380550000001
+        }
+      },
+      "compute_seconds_per_joint_success": 0.012039885763385787,
+      "frozen_joint_pass": 5659,
+      "joint_successful": {
+        "modal_seconds": {
+          "max": 0.015913129,
+          "mean": 0.010948575991341226,
+          "median": 0.010923091000000001,
+          "min": 0.009885819,
+          "n": 5659,
+          "p95": 0.0114870282
+        },
+        "spectral_seconds": {
+          "max": 0.000697249,
+          "mean": 0.0004055921919066973,
+          "median": 0.000400685,
+          "min": 0.000337362,
+          "n": 5659,
+          "p95": 0.00045410389999999995
+        },
+        "total_seconds": {
+          "max": 0.01648382,
+          "mean": 0.011354168183247922,
+          "median": 0.011323822,
+          "min": 0.010246318,
+          "n": 5659,
+          "p95": 0.0119296648
+        }
+      },
+      "max_modal_metric_difference": 0.0,
+      "modal_status_disagreements": 0,
+      "n": 6000
+    },
+    "REFERENCE": {
+      "all_attempts": {
+        "modal_seconds": {
+          "max": 0.015913129,
+          "mean": 0.0109187153335,
+          "median": 0.0109550505,
+          "min": 0.009885819,
+          "n": 2000,
+          "p95": 0.0114091352
+        },
+        "spectral_seconds": {
+          "max": 0.000697249,
+          "mean": 0.000403527187,
+          "median": 0.00040056550000000003,
+          "min": 0.000337362,
+          "n": 2000,
+          "p95": 0.00045256405
+        },
+        "total_seconds": {
+          "max": 0.01648382,
+          "mean": 0.011322242520500002,
+          "median": 0.0113581585,
+          "min": 0.010246318,
+          "n": 2000,
+          "p95": 0.011869383150000001
+        }
+      },
+      "compute_seconds_per_joint_success": 0.011769482869542635,
+      "frozen_joint_pass": 1924,
+      "joint_successful": {
+        "modal_seconds": {
+          "max": 0.015913129,
+          "mean": 0.010910220944906446,
+          "median": 0.0109521525,
+          "min": 0.009885819,
+          "n": 1924,
+          "p95": 0.011390058000000002
+        },
+        "spectral_seconds": {
+          "max": 0.000697249,
+          "mean": 0.0004028727926195427,
+          "median": 0.00040029150000000006,
+          "min": 0.000337362,
+          "n": 1924,
+          "p95": 0.0004517004
+        },
+        "total_seconds": {
+          "max": 0.01648382,
+          "mean": 0.011313093737525988,
+          "median": 0.0113554095,
+          "min": 0.010246318,
+          "n": 1924,
+          "p95": 0.0118316398
+        }
+      },
+      "max_modal_metric_difference": 0.0,
+      "modal_status_disagreements": 0,
+      "n": 2000
+    },
+    "SEED_2345": {
+      "all_attempts": {
+        "modal_seconds": {
+          "max": 0.012522647000000001,
+          "mean": 0.0110053202635,
+          "median": 0.0109238435,
+          "min": 0.010136516,
+          "n": 2000,
+          "p95": 0.011639879200000001
+        },
+        "spectral_seconds": {
+          "max": 0.0006966380000000001,
+          "mean": 0.00041101841650000004,
+          "median": 0.000404086,
+          "min": 0.00036138,
+          "n": 2000,
+          "p95": 0.0004664265
+        },
+        "total_seconds": {
+          "max": 0.013219285,
+          "mean": 0.011416338680000002,
+          "median": 0.011322188,
+          "min": 0.010503854,
+          "n": 2000,
+          "p95": 0.0120812268
+        }
+      },
+      "compute_seconds_per_joint_success": 0.012288846803013996,
+      "frozen_joint_pass": 1858,
+      "joint_successful": {
+        "modal_seconds": {
+          "max": 0.012522647000000001,
+          "mean": 0.011003453125403661,
+          "median": 0.010925959,
+          "min": 0.010170292000000001,
+          "n": 1858,
+          "p95": 0.01158310135
+        },
+        "spectral_seconds": {
+          "max": 0.0006966380000000001,
+          "mean": 0.0004110549176533908,
+          "median": 0.000404105,
+          "min": 0.00036138,
+          "n": 1858,
+          "p95": 0.00046664635000000004
+        },
+        "total_seconds": {
+          "max": 0.013219285,
+          "mean": 0.011414508043057051,
+          "median": 0.0113244095,
+          "min": 0.010548476000000001,
+          "n": 1858,
+          "p95": 0.012036733400000001
+        }
+      },
+      "max_modal_metric_difference": 0.0,
+      "modal_status_disagreements": 0,
+      "n": 2000
+    },
+    "SEED_3456": {
+      "all_attempts": {
+        "modal_seconds": {
+          "max": 0.015875068000000003,
+          "mean": 0.010925453076,
+          "median": 0.010878368499999999,
+          "min": 0.010222559,
+          "n": 2000,
+          "p95": 0.0114569655
+        },
+        "spectral_seconds": {
+          "max": 0.000665099,
+          "mean": 0.000402822491,
+          "median": 0.0003976715,
+          "min": 0.00035106000000000004,
+          "n": 2000,
+          "p95": 0.0004453557
+        },
+        "total_seconds": {
+          "max": 0.016387701,
+          "mean": 0.011328275567,
+          "median": 0.0112752135,
+          "min": 0.01058073,
+          "n": 2000,
+          "p95": 0.0118868718
+        }
+      },
+      "compute_seconds_per_joint_success": 0.012070618611614282,
+      "frozen_joint_pass": 1877,
+      "joint_successful": {
+        "modal_seconds": {
+          "max": 0.015875068000000003,
+          "mean": 0.01093356980820458,
+          "median": 0.010880439,
+          "min": 0.010222559,
+          "n": 1877,
+          "p95": 0.0114648826
+        },
+        "spectral_seconds": {
+          "max": 0.000665099,
+          "mean": 0.0004029722557272243,
+          "median": 0.00039792900000000005,
+          "min": 0.000351319,
+          "n": 1877,
+          "p95": 0.00044540279999999996
+        },
+        "total_seconds": {
+          "max": 0.016387701,
+          "mean": 0.011336542063931808,
+          "median": 0.011282478,
+          "min": 0.01058073,
+          "n": 1877,
+          "p95": 0.0118924946
+        }
+      },
+      "max_modal_metric_difference": 0.0,
+      "modal_status_disagreements": 0,
+      "n": 2000
+    }
+  }
+}

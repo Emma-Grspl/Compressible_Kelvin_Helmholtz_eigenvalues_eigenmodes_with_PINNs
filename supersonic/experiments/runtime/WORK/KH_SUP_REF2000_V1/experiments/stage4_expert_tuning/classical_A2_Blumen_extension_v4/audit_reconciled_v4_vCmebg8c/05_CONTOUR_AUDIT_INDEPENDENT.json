@@ -1,0 +1,60 @@
+{
+  "audit": "BLUMEN_SUPERSONIC_CONTOUR_GEOMETRIC_V4",
+  "mach": 1.1,
+  "input_csv": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/audit_reconciled_v4_vCmebg8c/01_FORWARD.csv",
+  "n_csv_points": 40,
+  "alpha_tolerance": 1e-08,
+  "contour_absolute_tolerance": 0.01,
+  "cr_comparison": "signed cr",
+  "checks": [
+    {
+      "alpha": 0.17363014,
+      "component": "cr",
+      "expected": 0.15,
+      "required": true,
+      "matching_rows": 1,
+      "measured": 0.15369301426734408,
+      "compared_value": 0.15369301426734408,
+      "absolute_error": 0.0036930142673440858,
+      "alpha_actual": 0.173630136986,
+      "csv_line": 8,
+      "status": "PASS"
+    },
+    {
+      "alpha": 0.21760771,
+      "component": "ci",
+      "expected": 0.07,
+      "required": true,
+      "matching_rows": 1,
+      "measured": 0.07115432800623649,
+      "compared_value": 0.07115432800623649,
+      "absolute_error": 0.0011543280062364797,
+      "alpha_actual": 0.217607707402,
+      "csv_line": 26,
+      "status": "PASS"
+    },
+    {
+      "alpha": 0.25334445,
+      "component": "ci",
+      "expected": 0.05,
+      "required": true,
+      "matching_rows": 1,
+      "measured": 0.0510409278257526,
+      "compared_value": 0.0510409278257526,
+      "absolute_error": 0.0010409278257525953,
+      "alpha_actual": 0.253344446373,
+      "csv_line": 41,
+      "status": "PASS"
+    },
+    {
+      "alpha": 0.28808859,
+      "component": "ci",
+      "expected": 0.03,
+      "required": false,
+      "matching_rows": 0,
+      "status": "MISSING"
+    }
+  ],
+  "required_checks_pass": true,
+  "scope": "CONTOUR AGREEMENT ONLY: spectral convergence, modal continuity, reverse continuation, and global branch identity must be audited separately"
+}

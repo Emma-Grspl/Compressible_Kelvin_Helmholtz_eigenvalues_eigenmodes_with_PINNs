@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_SUB2SUP_DIRECT_V1/kh_sub2sup_eval_v1.py", line 213, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_SUB2SUP_DIRECT_V1/kh_sub2sup_eval_v1.py", line 210, in main
+    elif a.stage=='worker':req(a.index is not None,'worker requires --index');worker(out,a.index)
+                                                                              ^^^^^^^^^^^^^^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_SUB2SUP_DIRECT_V1/kh_sub2sup_eval_v1.py", line 106, in worker
+    from src.physics.kh_supersonic_riccati_residual import y_to_xi
+ModuleNotFoundError: No module named 'src'

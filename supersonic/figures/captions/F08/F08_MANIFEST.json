@@ -1,0 +1,63 @@
+{
+  "asset_id": "F08",
+  "title": "Comparison of training strategies",
+  "status": "PRODUCED_REQUIRES_EDITORIAL_REVIEW",
+  "sources": {
+    "subsonic": "Subsonic training protocol described in the manuscript.",
+    "supersonic": {
+      "path": "DOCUMENTATION/MANUSCRIPT_AUDITS/SECTION_04_NEURAL_METHODOLOGY_AUDIT.md",
+      "sha256": "99be7c47c9b38b023477fd276f7e9471f981fe35c170b37582eac7181cde97c2",
+      "section": "A7. Training and optimization"
+    }
+  },
+  "generator": {
+    "path": "09_ARTICLE_ASSETS/GENERATION_SCRIPTS/generate_f08_training_pipeline.py",
+    "sha256": "368125304b5bb92ec0cef961e0c53d34ffa54e80142dc6d34e98d8a280f9b8da"
+  },
+  "data": {
+    "path": "09_ARTICLE_ASSETS/FIGURES/F08/data/F08_PIPELINES.json",
+    "sha256": "0e0fa3c2167af28e4a0eaf4f4ceb3b4af183e302ace01e3e38345370491d02bf"
+  },
+  "caption": {
+    "path": "09_ARTICLE_ASSETS/FIGURES/F08/F08_CAPTION.md",
+    "sha256": "054f7c796f6caf34f79c13a5bc5c34df38b07605c71d129f97c273fafddf2f8d"
+  },
+  "exports": {
+    "repository": {
+      "pdf": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F08/repository/F08_training_pipeline_comparison_REPOSITORY.pdf",
+        "sha256": "5c1eb88fe88c6d9f838ca0c13c5d2cc3f87fc012cdb59f610e76378cc4c915dc"
+      },
+      "svg": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F08/repository/F08_training_pipeline_comparison_REPOSITORY.svg",
+        "sha256": "28ce18d115993e0f22151799c64a7f6b072f6b3f3212c3e21410f344e02554c9"
+      },
+      "png": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F08/repository/F08_training_pipeline_comparison_REPOSITORY.png",
+        "sha256": "1134dd379f9fc1a07668ea36d6cac4c788f514dac9e8aeaea3a19c8c257368cd"
+      }
+    },
+    "publication": {
+      "pdf": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F08/publication/F08_training_pipeline_comparison_PUBLICATION.pdf",
+        "sha256": "f076de17ca77e9e1b570d5259344654ad29d5258bf092be9e65b5639a9a73f13"
+      },
+      "svg": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F08/publication/F08_training_pipeline_comparison_PUBLICATION.svg",
+        "sha256": "7a231c26757cb232e3c05009f4ea53ef2872d7e1c56b131c8a2d5319753185f6"
+      },
+      "png": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F08/publication/F08_training_pipeline_comparison_PUBLICATION.png",
+        "sha256": "53e22831eeb863d88c65f27cd5c817306df8987949fc58fcc255dc896031431d"
+      }
+    }
+  },
+  "png_dpi": 320,
+  "scientific_recomputation": false,
+  "historical_results_modified": false,
+  "same_data_for_both_versions": true,
+  "interpretation_limits": [
+    "The figure documents the implemented training order.",
+    "It does not establish that either order is optimal."
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "schema": "C50_RANDOM_SHOOT_TEST2000_AUDIT_V1",
+  "n_expected": 6000,
+  "n_verified": 6000,
+  "n_source_csv": 60,
+  "source_sha256": "0a5c16b6ba400d01a3aa739194979e6d4ee107dcf3e3c7f66fdfd878724f2db8",
+  "summary_by_seed": [
+    {
+      "seed": 1234,
+      "n_points": 2000,
+      "optimizer_success": 2000,
+      "stage1_certified": 1800,
+      "amplitude_success": 1800,
+      "numerical_success": 1800,
+      "mode_valid": 1800,
+      "metric_success": 1734,
+      "historical_six_threshold_pass": 1733,
+      "joint_success": 1733,
+      "boundary_hit": 153,
+      "ci_within_1e_2": 1802,
+      "ci_abs_err_p50": 1.0631113746904786e-05,
+      "ci_abs_err_p95": 0.12880260601941704,
+      "spectral_time_p50_s": 2.6977552469907096,
+      "spectral_time_p95_s": 4.540681548509019,
+      "full_time_p50_s": 3.35356747150945,
+      "full_time_p95_s": 5.390292887260146,
+      "p_rel_p50": 1.9295829231173455e-06,
+      "q_rel_p50": 6.83955889284511e-06,
+      "gamma_finite": 1734
+    },
+    {
+      "seed": 2345,
+      "n_points": 2000,
+      "optimizer_success": 2000,
+      "stage1_certified": 1774,
+      "amplitude_success": 1774,
+      "numerical_success": 1774,
+      "mode_valid": 1774,
+      "metric_success": 1706,
+      "historical_six_threshold_pass": 1706,
+      "joint_success": 1706,
+      "boundary_hit": 166,
+      "ci_within_1e_2": 1777,
+      "ci_abs_err_p50": 1.0483590291168743e-05,
+      "ci_abs_err_p95": 0.22349732383760526,
+      "spectral_time_p50_s": 2.7272402005037293,
+      "spectral_time_p95_s": 4.53113914314963,
+      "full_time_p50_s": 3.392084541497752,
+      "full_time_p95_s": 5.341050530754728,
+      "p_rel_p50": 1.876899377781394e-06,
+      "q_rel_p50": 6.5916516159585265e-06,
+      "gamma_finite": 1706
+    },
+    {
+      "seed": 3456,
+      "n_points": 2000,
+      "optimizer_success": 2000,
+      "stage1_certified": 1791,
+      "amplitude_success": 1791,
+      "numerical_success": 1791,
+      "mode_valid": 1791,
+      "metric_success": 1720,
+      "historical_six_threshold_pass": 1719,
+      "joint_success": 1719,
+      "boundary_hit": 153,
+      "ci_within_1e_2": 1793,
+      "ci_abs_err_p50": 1.0388633591824903e-05,
+      "ci_abs_err_p95": 0.16351393209514373,
+      "spectral_time_p50_s": 2.7828258810041007,
+      "spectral_time_p95_s": 4.673202265848522,
+      "full_time_p50_s": 3.447211562015582,
+      "full_time_p95_s": 5.498690930596785,
+      "p_rel_p50": 1.9151493257277383e-06,
+      "q_rel_p50": 6.477339113205015e-06,
+      "gamma_finite": 1720
+    }
+  ],
+  "details": {
+    "1234": {
+      "counts": {
+        "optimizer_success": 2000,
+        "stage1_certified": 1800,
+        "amplitude_success": 1800,
+        "numerical_success": 1800,
+        "mode_valid": 1800,
+        "metric_success": 1734,
+        "historical_six_threshold_pass": 1733,
+        "joint_success": 1733,
+        "boundary_hit": 153
+      },
+      "metric_coverage": {
+        "ci_abs_err": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1800
+        },
+        "ci_rel_err_reg": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1800
+        },
+        "omega_abs_err": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1800
+        },
+        "p_rel": {
+          "finite_all": 1734,
+          "finite_numerical_success": 1734
+        },
+        "q_rel": {
+          "finite_all": 1734,
+          "finite_numerical_success": 1734
+        },
+        "p_overlap": {
+          "finite_all": 1734,
+          "finite_numerical_success": 1734
+        },
+        "q_overlap": {
+          "finite_all": 1734,
+          "finite_numerical_success": 1734
+        },
+        "rho_rel": {
+          "finite_all": 1734,
+          "finite_numerical_success": 1734
+        },
+        "u_rel": {
+          "finite_all": 1734,
+          "finite_numerical_success": 1734
+        },
+        "v_rel": {
+          "finite_all": 1734,
+          "finite_numerical_success": 1734
+        },
+        "gamma_rel": {
+          "finite_all": 1734,
+          "finite_numerical_success": 1734
+        }
+      },
+      "error_types": [
+        {
+          "type": "ValueError",
+          "message": "Predicted trajectory does not cover the reference modal mask",
+          "count": 66
+        }
+      ]
+    },
+    "2345": {
+      "counts": {
+        "optimizer_success": 2000,
+        "stage1_certified": 1774,
+        "amplitude_success": 1774,
+        "numerical_success": 1774,
+        "mode_valid": 1774,
+        "metric_success": 1706,
+        "historical_six_threshold_pass": 1706,
+        "joint_success": 1706,
+        "boundary_hit": 166
+      },
+      "metric_coverage": {
+        "ci_abs_err": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1774
+        },
+        "ci_rel_err_reg": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1774
+        },
+        "omega_abs_err": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1774
+        },
+        "p_rel": {
+          "finite_all": 1706,
+          "finite_numerical_success": 1706
+        },
+        "q_rel": {
+          "finite_all": 1706,
+          "finite_numerical_success": 1706
+        },
+        "p_overlap": {
+          "finite_all": 1706,
+          "finite_numerical_success": 1706
+        },
+        "q_overlap": {
+          "finite_all": 1706,
+          "finite_numerical_success": 1706
+        },
+        "rho_rel": {
+          "finite_all": 1706,
+          "finite_numerical_success": 1706
+        },
+        "u_rel": {
+          "finite_all": 1706,
+          "finite_numerical_success": 1706
+        },
+        "v_rel": {
+          "finite_all": 1706,
+          "finite_numerical_success": 1706
+        },
+        "gamma_rel": {
+          "finite_all": 1706,
+          "finite_numerical_success": 1706
+        }
+      },
+      "error_types": [
+        {
+          "type": "ValueError",
+          "message": "Predicted trajectory does not cover the reference modal mask",
+          "count": 68
+        }
+      ]
+    },
+    "3456": {
+      "counts": {
+        "optimizer_success": 2000,
+        "stage1_certified": 1791,
+        "amplitude_success": 1791,
+        "numerical_success": 1791,
+        "mode_valid": 1791,
+        "metric_success": 1720,
+        "historical_six_threshold_pass": 1719,
+        "joint_success": 1719,
+        "boundary_hit": 153
+      },
+      "metric_coverage": {
+        "ci_abs_err": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1791
+        },
+        "ci_rel_err_reg": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1791
+        },
+        "omega_abs_err": {
+          "finite_all": 2000,
+          "finite_numerical_success": 1791
+        },
+        "p_rel": {
+          "finite_all": 1720,
+          "finite_numerical_success": 1720
+        },
+        "q_rel": {
+          "finite_all": 1720,
+          "finite_numerical_success": 1720
+        },
+        "p_overlap": {
+          "finite_all": 1720,
+          "finite_numerical_success": 1720
+        },
+        "q_overlap": {
+          "finite_all": 1720,
+          "finite_numerical_success": 1720
+        },
+        "rho_rel": {
+          "finite_all": 1720,
+          "finite_numerical_success": 1720
+        },
+        "u_rel": {
+          "finite_all": 1720,
+          "finite_numerical_success": 1720
+        },
+        "v_rel": {
+          "finite_all": 1720,
+          "finite_numerical_success": 1720
+        },
+        "gamma_rel": {
+          "finite_all": 1720,
+          "finite_numerical_success": 1720
+        }
+      },
+      "error_types": [
+        {
+          "type": "ValueError",
+          "message": "Predicted trajectory does not cover the reference modal mask",
+          "count": 71
+        }
+      ]
+    }
+  },
+  "successes_per_test_point": {
+    "0": 121,
+    "1": 132,
+    "2": 215,
+    "3": 1532
+  },
+  "input_sha256": {
+    "random_seed1234_chunk00.csv": "e81ad3c2d81b7185c3fd3641e04583f2440a7c11eb971462c989d688aba410e4",
+    "random_seed1234_chunk01.csv": "e939013c071a27f4bb1ba19f593939631bc1c1c1aa318e6c339c02bc4686ef03",
+    "random_seed1234_chunk02.csv": "bf5dd594a51f95e78c1440236eb950f450376b30c7423e8ec99772e4d3908fb1",
+    "random_seed1234_chunk03.csv": "e1208bc110d5e5f7a2bf3c059d735172c5415ce52f892581b7b4df5260ead75f",
+    "random_seed1234_chunk04.csv": "36f65addd79f7f97a5e9299f93f4f07fc4b727a8bd40ea5c032d4d7764e65a5f",
+    "random_seed1234_chunk05.csv": "f67e504ddab820dd5143831de2aff15eeff678170428bb0032bf7819f0509dff",
+    "random_seed1234_chunk06.csv": "61a7bcbcb118020e259e4917b6ecacc562f8059b8e6fadb80ae4d74e300adc9b",
+    "random_seed1234_chunk07.csv": "8fb4c2683c03b73b210837eec295adc5bc61441b809f3a45732791abde5a119f",
+    "random_seed1234_chunk08.csv": "8228e94d99cc51345748cc6fd2d8ff7aed14d94bcc334a00ae8084e2e9a9d100",
+    "random_seed1234_chunk09.csv": "088ff2c0fb763ab4cd10761aceeefe78ae9e1b2b99a2fd5afb2f73d043efcaea",
+    "random_seed1234_chunk10.csv": "6082ea89c67c99c1ff6ff5514c6c80e24e165f66a5bb254a72e01788ad794a0c",
+    "random_seed1234_chunk11.csv": "7334107c0ef0d4c62e8172798716f6d4ac25819f7eace3fe336b5ced16eefadd",
+    "random_seed1234_chunk12.csv": "30fca7c4daad4f40819f951a41a9c576c340dda2b1d17645dbacf506e19673c3",
+    "random_seed1234_chunk13.csv": "c73140045b42d93fbc0708fdf4dac38ed11820f703a6620351f3aaebbccce5e3",
+    "random_seed1234_chunk14.csv": "13a2b1a80dc823d97feb3996c378130ed7546409f34d833eb5d8bb359442218e",
+    "random_seed1234_chunk15.csv": "140c363edd10204bdb632b142c752376c91e28dc8ce85cd490a53275dcd5e02a",
+    "random_seed1234_chunk16.csv": "34c5fd82bdd9ad8d5c22fbf7ff5dbb40db6fc2a5ce2a626ad35f533771c19965",
+    "random_seed1234_chunk17.csv": "da529bd54f4568cc6cb6dd9808266092fff5275364a7dc6037557ab1248610fe",
+    "random_seed1234_chunk18.csv": "f06211b4e33c9fa535bacabf064cc4ce6fa442a7a827f59b60dcbd307809a993",
+    "random_seed1234_chunk19.csv": "8dc98849761e91dd123cf5c0e0095b77610344151e58f53edf3b9981b8394839",
+    "random_seed2345_chunk00.csv": "113c6bd4165e368d1d0c1bd97126d901b923f6280e2c02b7b5c35a4ed07dd019",
+    "random_seed2345_chunk01.csv": "32513b7a548139645b51bd5096fa566b0fa67a948af5f9f924c785bd64009aca",
+    "random_seed2345_chunk02.csv": "3f894576a4f805187543cd7019496f47a32ece69399a016271fb4387198093d4",
+    "random_seed2345_chunk03.csv": "3ba6d4ea3dc0834b10ce156c108a4de93c3efd52408c38579a1badddea58f584",
+    "random_seed2345_chunk04.csv": "3cc945f154d9cfc3da9a3367fabdf22247f1efa1d9cec37a428466baa02ee3d8",
+    "random_seed2345_chunk05.csv": "32122ca202ef0f797122db29072f09a9acc55ec06d306663d89dcdb96ab3fff4",
+    "random_seed2345_chunk06.csv": "2a29c19327a0c0476b9d32b8f39d38250e4c21f1e5a8d98b401b37946eb92c32",
+    "random_seed2345_chunk07.csv": "4884969af4e399fedbc1a2a7189f9fa034685dc25b4a26bf58a1b343c5da42d2",
+    "random_seed2345_chunk08.csv": "73922a295056abe1477f6e17ca148edc45d7dd1c31bf0ce13f930bcb3fa79480",
+    "random_seed2345_chunk09.csv": "09cd38ae090b0201e9f6864eb0b3e06e593de3fa6f1fe08a34f108465e1c9f7e",
+    "random_seed2345_chunk10.csv": "f869706e36421cb83781605ab448b80a9d89d6fde1274ed2e2cbf9344c775fb9",
+    "random_seed2345_chunk11.csv": "470c8819bb6a7893556b0fe2e84b8f5d3303a026a0a6484ede166ac6e8efb345",
+    "random_seed2345_chunk12.csv": "7828b19c3c4a9d7e3512fe9f6e7fe8cc282dfa787b5ce30f44c854ca2f4f6543",
+    "random_seed2345_chunk13.csv": "fcfd81a4d098efb786729ae94c6035d897e0e14c52cf9ffecc2f9b4aba1700ea",
+    "random_seed2345_chunk14.csv": "b511719f5b05ef08b517d4bdab9d85aa0a6c5e1f88d9626957e1d9e4f7146405",
+    "random_seed2345_chunk15.csv": "3013a28ad72df346f3b8586b4f839b6465536e7e5572cb43cada62d9bee85e72",
+    "random_seed2345_chunk16.csv": "fbbab8913717109dd2a3d057cbf16243621ca0d052b22a43e0efa13a1006fa54",
+    "random_seed2345_chunk17.csv": "7d536375b00fbbb4feeeea1e77bdf1e4b0e6858419ce0cd31f47c8fe02b9da58",
+    "random_seed2345_chunk18.csv": "646f7c4c9dac3d3e7de8bc010f2d230b5d4db64d89ebeaff011594a6848af841",
+    "random_seed2345_chunk19.csv": "04e55a869d5e84628c68743e169a97ab1e722d014e2c127b24257e0de7d80ef3",
+    "random_seed3456_chunk00.csv": "7e26c74b67fe447d5dba53c2f728e5f354133c978375cdd1aa57555843b1901e",
+    "random_seed3456_chunk01.csv": "2071e9b3789f65cab6644790d161c8b2887036f75031cdd018115d23763da206",
+    "random_seed3456_chunk02.csv": "b269a62f1622a32d59d7c22a0c25aa0c82f7cbbcbc132ccef6eef06f2c75a509",
+    "random_seed3456_chunk03.csv": "9830a981837dada82b4a4cc5c3fbeeb700baa22745e04c5c9d31dca66962c6e0",
+    "random_seed3456_chunk04.csv": "9b376e4d93d290a8a43e89b4f95bd03c98d4ef21d189e628d10a9d4e4a09e4f3",
+    "random_seed3456_chunk05.csv": "b8330ce0da94e073148bf2cd74e66ea6c88b7d336e727c0eddd865b05dfe34cc",
+    "random_seed3456_chunk06.csv": "438f2f624433179be34572aa0e9d63eab795e29c2b42a7ceae78cee4ccd124fb",
+    "random_seed3456_chunk07.csv": "fde1d6b9233cb782a85efbe6cd96b48b382496e005eeec372b6f4cd6f7cc1304",
+    "random_seed3456_chunk08.csv": "5dc0349c72b722dfe72401e3079363aac3bc107200164d7be0163f270b1da042",
+    "random_seed3456_chunk09.csv": "c6bff72577d579c054a8cb6450d108b4ca21d5d7cbb5b501deefa47bda4294e9",
+    "random_seed3456_chunk10.csv": "f6c127daf84e79408159e7f0c532e5afe3edbc2b7a7e5e58f49e688f08fabcb8",
+    "random_seed3456_chunk11.csv": "534f709a709e141372a1096b555d04648d891a1b54fe8126bfe4aea5bc2a29f5",
+    "random_seed3456_chunk12.csv": "8723ee464e1da5acb5948c68d5630b67fa6af7af8b4c326a4aeeb951c7475173",
+    "random_seed3456_chunk13.csv": "bb01ca73a0ffcd02b5b96df1f2161b8674807684edc976fca672634855e04067",
+    "random_seed3456_chunk14.csv": "b54cbf519863769f2f3c768c201246d805a0d7a0c2d76b39c63c9d8a16ac90cb",
+    "random_seed3456_chunk15.csv": "3c5aab9b2a9645e5eb65dc28099682cbc4a707b5e344c3af3ac318734736383c",
+    "random_seed3456_chunk16.csv": "bbdfa50a3163c047f6e8c7915e14f2119e981aa0c666f5bb6de4afe2a97c3104",
+    "random_seed3456_chunk17.csv": "af57eea4be17b6276a7e090a351c4142a47c87e49907e331b0bfc8fc5a04af0f",
+    "random_seed3456_chunk18.csv": "f02971eb988e4bcaebe66bd08483d556884b14d48a366d0aed52f26f93621f87",
+    "random_seed3456_chunk19.csv": "557e3c66d5a101c4b863d9d38ce87372c79feeb0f8687c641151783d48f22d70"
+  }
+}

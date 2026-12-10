@@ -1,0 +1,18 @@
+Loading pytorch-gpu/py3/2.1.1
+  Loading requirement: cuda/11.8.0 nccl/2.18.5-1-cuda cudnn/8.7.0.84-cuda
+    gcc/8.5.0 openmpi/4.1.5-cuda intel-mkl/2020.4 magma/2.7.1-cuda sox/14.4.2
+    sparsehash/2.0.3 libjpeg-turbo/2.1.3 ffmpeg/4.4.4
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/code/scripts/evaluation/run_dense_supersonic_convergence_audit.py", line 557, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/code/scripts/evaluation/run_dense_supersonic_convergence_audit.py", line 553, in main
+    return run_task(repo, freeze_dir, output_dir, task_index, args.overwrite)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/code/scripts/evaluation/run_dense_supersonic_convergence_audit.py", line 372, in run_task
+    campaign, modal = load_solver_modules(repo)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/code/scripts/evaluation/run_dense_supersonic_convergence_audit.py", line 284, in load_solver_modules
+    import scripts.evaluation.run_dense_supersonic_campaign as campaign  # type: ignore
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'scripts.evaluation'

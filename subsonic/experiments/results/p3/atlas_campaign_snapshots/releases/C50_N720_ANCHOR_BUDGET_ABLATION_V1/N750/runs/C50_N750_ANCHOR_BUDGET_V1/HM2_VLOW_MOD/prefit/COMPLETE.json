@@ -1,0 +1,45 @@
+{
+  "campaign": "C50_N750_ANCHOR_BUDGET_V1",
+  "chart": "HM2_VLOW_MOD",
+  "stage": "prefit",
+  "checkpoint_sha256": "ff05cdd0dce8e010028b6f313bdb70825f0bcdc9d3d4c58ce8bb52105fa7258b",
+  "config_sha256": "e598702d46b05574e699375d6582c3b91572fdbee0e226605a9837138518e366",
+  "campaign_manifest_sha256": "0269c9ea412fb330590eaf78701a1a4cd9b729052987b00a268ad5c0ca153058",
+  "package_lock_sha256": "8937eb1e6349bc02a3ad45ca195deb9888e057a9e015f0e2b7950e0bb4510284",
+  "predecessor": {
+    "stage": "primary",
+    "sha256": "aa7efc056cce3bd45a091e021eb8c4479a2cef835f9eb5727be1a6f764079102"
+  },
+  "outputs": {
+    "model_state.pt": "ff05cdd0dce8e010028b6f313bdb70825f0bcdc9d3d4c58ce8bb52105fa7258b",
+    "history.csv": "dc6fc03abb9b1383e1541c37b742e2b8c95959cee3ee30fd354e7f0ca74ecc50",
+    "model_terminal.pt": "ff05cdd0dce8e010028b6f313bdb70825f0bcdc9d3d4c58ce8bb52105fa7258b",
+    "model_best.pt": "d431eaf286ea10f6b0dfcbde5d9919b087ac2e07f75780d35c21ca6250b82ad7",
+    "START.json": "b1a5e75d23b0155ce2f5f76c13c1352a09556f2bb715ba789486b8bff6da4127",
+    "training_anchors.csv": "2e4f1114f1af1b93c7be13881f894c63f012a5de9618b2d2ef4fd99411002f84"
+  },
+  "best_epoch": 3000,
+  "epochs": 3000,
+  "selection": "terminal prefit",
+  "pde_collocation_samples": 0,
+  "classically_supervised_ids": [
+    "A720_0019",
+    "A720_0067",
+    "A720_0107",
+    "A720_0115",
+    "A720_0179",
+    "A720_0227",
+    "A720_0259",
+    "A720_0656",
+    "A720_0657",
+    "A720_0658",
+    "A720_0659",
+    "A720_0660",
+    "A720_0661",
+    "A720_0662",
+    "A720_0663"
+  ],
+  "coupling_gradient_norm": null,
+  "modal_supervision": false,
+  "modal_configuration": null
+}

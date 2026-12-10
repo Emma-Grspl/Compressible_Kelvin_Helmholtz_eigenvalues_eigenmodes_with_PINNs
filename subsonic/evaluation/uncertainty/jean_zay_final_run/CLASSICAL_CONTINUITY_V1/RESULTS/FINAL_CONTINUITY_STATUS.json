@@ -1,0 +1,38 @@
+{
+  "status": "CONTINUITY_SCREENING_COMPLETE_REVIEW_REQUIRED",
+  "scope": "frozen TEST 2000 scatter + P1/P2 12-point alpha chain",
+  "interpretation": "local smoothness screening; NOT a proof of global branch continuity",
+  "test_points": 2000,
+  "test_graph_edges": 6789,
+  "p12_points": 12,
+  "p12_chain_edges": 11,
+  "test_convergence_all_fields_pass": 2000,
+  "p12_convergence_all_fields_pass": 12,
+  "test_min_nearest_pressure_overlap": 0.9564222492902001,
+  "test_max_local_ci_interpolation_residual": 0.013685366766481223,
+  "p12_min_pressure_overlap": 0.9712452323926553,
+  "test_review_candidate_count": 47,
+  "test_review_covers_top25_spectral_and_top25_modal": true,
+  "test_coords_normalization": {
+    "Mach_min": 0.02007402584,
+    "Mach_max": 0.979697559476,
+    "eta_min": 0.020022374988,
+    "eta_max": 0.979359596949
+  },
+  "test_neighbor_count": 6,
+  "local_quadratic_neighbors": 20,
+  "reference_sources_are_unchanged": true,
+  "source_sha256": {
+    "convergence_script": "c34ce9213f1093dd9b863a984cb4c62cd7646675cf380bcb622e9142172f38ec",
+    "convergence_result": "f335cbe587a0eb317cf473e594fdd11692bbfddc4d5680d5c0cd3ab9233b450d",
+    "convergence_status": "8f3221d54dc106fc767cfe8e737f33a97f999a12d674b9a00da564f624fc7274",
+    "continuity_script": "3a9c916537c29e0d90b7438239cbc5d8fc53b2777081444d1746af56046729a8"
+  },
+  "output_sha256": {
+    "TEST_LOCAL_CONTINUITY_2000.csv": "dbeff4eb10775c4c113920c03f327082dcd1a1ea92fd6b441ffe1c9d634b2f55",
+    "TEST_REVIEW_CANDIDATES.csv": "6f28c9996360adf3e00e9a20ecacc1c3744020340807217e047068b8e73ca66e",
+    "TEST_NEIGHBOR_EDGES.csv": "ea65d58294802d9db98e08c8283fbdd0bbb00d39ac324397ea5347af03873d04",
+    "P12_R0_REPRODUCTION_12.csv": "1dc0a90d5a29132143c2d6cd7ca864e9dafa578a52f0aefea9b9186067b2a921",
+    "P12_CHAIN_CONTINUITY_11_EDGES.csv": "dcbfbd92aa73eee0d39453ecd1da3549cae6bf4740d00309660cb751a2425523"
+  }
+}

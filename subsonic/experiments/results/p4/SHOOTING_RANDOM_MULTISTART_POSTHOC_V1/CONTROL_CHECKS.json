@@ -1,0 +1,31 @@
+{
+  "schema": "KH_SUBSONIC_RANDOM_MULTISTART_POSTHOC_CONTROLS_V1",
+  "status": "PASS",
+  "checks": {
+    "three_seeds": true,
+    "rows_per_seed": {
+      "1234": 2000,
+      "2345": 2000,
+      "3456": 2000
+    },
+    "identical_test_ids_and_coordinates": true,
+    "identical_frozen_spectral_labels": true,
+    "distinct_ci0_per_test": true,
+    "all_60_archived_chunk_sha256_match": true,
+    "stage1_certified_equals_numerical_success": true,
+    "original_joint_success_6000": 5158,
+    "corrected_joint_success_6000": 5363,
+    "random_rescoring_promotions": 205,
+    "permutations": 6,
+    "budgets": [
+      1,
+      2,
+      3
+    ],
+    "combination_rows": 18,
+    "pointwise_rows": 36000,
+    "reference_used_for_selection": false,
+    "posthoc_rescoring_used_for_selection": false,
+    "final_authority_matches_seed_counts": true
+  }
+}

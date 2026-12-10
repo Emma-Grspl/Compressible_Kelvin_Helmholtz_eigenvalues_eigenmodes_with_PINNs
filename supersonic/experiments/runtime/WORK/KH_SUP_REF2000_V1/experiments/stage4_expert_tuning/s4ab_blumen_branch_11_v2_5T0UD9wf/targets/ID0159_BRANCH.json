@@ -1,0 +1,268 @@
+{
+  "Mach": 1.075,
+  "alpha": 0.117691586,
+  "certified_seed": {
+    "M": 1.1,
+    "alpha": 0.11756402780699995,
+    "ci": 0.13003825227026328,
+    "cr": 0.08873373463638332,
+    "residual": 0.0
+  },
+  "contour_check": {
+    "reason": "no nearby unambiguous digitized ci contour at this Mach",
+    "status": "NOT_EVALUABLE"
+  },
+  "cross_route": {
+    "eigenvalue_abs_difference": 3.238557707022717e-08,
+    "mode_core20_direct_overlap": 0.9999999999999987
+  },
+  "original_comparison": {
+    "eigenvalue_abs_distance": 1.2422031068285439e-08,
+    "mirror_is_closer": false,
+    "mirror_symmetry_quotient_diagnostic_only": 1.2422031068285439e-08,
+    "modal_core20_overlap": 0.9999999999999999
+  },
+  "original_reference": {
+    "ci": 0.1359887569688957,
+    "cr": 0.042460783101496
+  },
+  "original_reference_modified": false,
+  "reverse_closure": {
+    "max_trajectory_eigenvalue_difference": 2.3053224240383887e-08,
+    "min_modal_overlap": 0.9997911467050313,
+    "return_abs_complex_error": 6.8547401164595185e-09
+  },
+  "route_ALPHA_FIRST": {
+    "end": {
+      "M": 1.075,
+      "abs_delta_c": 0.00823245874225585,
+      "alpha": 0.117691586,
+      "ci": 0.13598875981070846,
+      "cr": 0.042460803955463026,
+      "overlap_prev": 0.999915745051248,
+      "residual": 1.2116054541807831e-09
+    },
+    "max_abs_complex_step": 0.012079294562415214,
+    "min_modal_overlap": 0.9997920436480059,
+    "n_steps": 6,
+    "quality": {
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.192749788463303e-09,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.034153927569573986,
+            "mu_right": 0.04285436567567056,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 1.2100544856494087e-09,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.034153927569573986,
+            "mu_right": 0.04285436567567056,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 1.2113913304336058e-09,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.034153927569573986,
+            "mu_right": 0.04285436567567056,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_strict_core_rel_l2": 1.1269245162638545e-06
+        },
+        "pass": true
+      },
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "M": 1.075,
+            "abs_delta_c": 0.00823245874225585,
+            "alpha": 0.117691586,
+            "ci": 0.13598875981070846,
+            "cr": 0.042460803955463026,
+            "overlap_prev": 0.999915745051248,
+            "residual": 1.2116054541807831e-09
+          },
+          "box_L60": {
+            "ci": 0.13598875981070846,
+            "cr": 0.042460803955463026,
+            "residual": 1.2116054541807831e-09
+          },
+          "strict_L50_refined": {
+            "ci": 0.13598875981070846,
+            "cr": 0.042460803955463026,
+            "residual": 1.2113647494044274e-09
+          }
+        }
+      }
+    },
+    "trajectory": [
+      {
+        "M": 1.1,
+        "alpha": 0.11756402780699995,
+        "ci": 0.13003825227026328,
+        "cr": 0.08873373463638332
+      },
+      {
+        "M": 1.1,
+        "alpha": 0.117691586,
+        "ci": 0.1299602832569957,
+        "cr": 0.08896095294359654
+      },
+      {
+        "M": 1.09375,
+        "alpha": 0.117691586,
+        "ci": 0.13148066067238842,
+        "cr": 0.07990258843908213
+      },
+      {
+        "M": 1.0875,
+        "alpha": 0.117691586,
+        "ci": 0.1329937332242679,
+        "cr": 0.06968926380738352
+      },
+      {
+        "M": 1.08125,
+        "alpha": 0.117691586,
+        "ci": 0.13449729363065727,
+        "cr": 0.05770391177959844
+      },
+      {
+        "M": 1.078125,
+        "alpha": 0.117691586,
+        "ci": 0.1352447181600245,
+        "cr": 0.050659570872810554
+      },
+      {
+        "M": 1.075,
+        "alpha": 0.117691586,
+        "ci": 0.13598875981070846,
+        "cr": 0.042460803955463026
+      }
+    ]
+  },
+  "route_M_FIRST": {
+    "end": {
+      "M": 1.075,
+      "abs_delta_c": 0.0004690468508288641,
+      "alpha": 0.117691586,
+      "ci": 0.1359887617263569,
+      "cr": 0.042460771626592134,
+      "overlap_prev": 0.9999995815948511,
+      "residual": 6.992489577543399e-10
+    },
+    "max_abs_complex_step": 0.012135614404087938,
+    "min_modal_overlap": 0.9997911465289491,
+    "n_steps": 6,
+    "quality": {
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 7.36375647388932e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03415393043930585,
+            "mu_right": 0.04285436181919073,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 7.021698289882207e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03415393043930585,
+            "mu_right": 0.04285436181919073,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 6.994649279456843e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03415393043930585,
+            "mu_right": 0.04285436181919073,
+            "right_far_amplitude": 1.000000000000004e-06
+          },
+          "nominal_strict_core_rel_l2": 1.1269244319939895e-06
+        },
+        "pass": true
+      },
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "M": 1.075,
+            "abs_delta_c": 0.0004690468508288641,
+            "alpha": 0.117691586,
+            "ci": 0.1359887617263569,
+            "cr": 0.042460771626592134,
+            "overlap_prev": 0.9999995815948511,
+            "residual": 6.992489577543399e-10
+          },
+          "box_L60": {
+            "ci": 0.1359887617263569,
+            "cr": 0.042460771626592134,
+            "residual": 6.992489577543399e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.1359887617263569,
+            "cr": 0.042460771626592134,
+            "residual": 6.993448479527173e-10
+          }
+        }
+      }
+    },
+    "trajectory": [
+      {
+        "M": 1.1,
+        "alpha": 0.11756402780699995,
+        "ci": 0.13003825227026328,
+        "cr": 0.08873373463638332
+      },
+      {
+        "M": 1.09375,
+        "alpha": 0.11756402780699995,
+        "ci": 0.1315593608776881,
+        "cr": 0.07965167595312575
+      },
+      {
+        "M": 1.0875,
+        "alpha": 0.11756402780699995,
+        "ci": 0.13307316061316823,
+        "cr": 0.06940388089280897
+      },
+      {
+        "M": 1.08125,
+        "alpha": 0.11756402780699995,
+        "ci": 0.1345774505835088,
+        "cr": 0.057361860769514064
+      },
+      {
+        "M": 1.078125,
+        "alpha": 0.11756402780699995,
+        "ci": 0.13532524137297927,
+        "cr": 0.050271273248738105
+      },
+      {
+        "M": 1.075,
+        "alpha": 0.11756402780699995,
+        "ci": 0.13606965066031765,
+        "cr": 0.041998752223714755
+      },
+      {
+        "M": 1.075,
+        "alpha": 0.117691586,
+        "ci": 0.1359887617263569,
+        "cr": 0.042460771626592134
+      }
+    ]
+  },
+  "status": "ORIGINAL_CONSISTENT_WITH_TRACKED_BLUMEN_BRANCH",
+  "target_id": 159,
+  "tracked_branch": {
+    "ci": 0.1359887617263569,
+    "cr": 0.042460771626592134,
+    "locally_spectral_modal_qualified": true,
+    "reverse_path_closes": true,
+    "two_paths_agree": true
+  }
+}

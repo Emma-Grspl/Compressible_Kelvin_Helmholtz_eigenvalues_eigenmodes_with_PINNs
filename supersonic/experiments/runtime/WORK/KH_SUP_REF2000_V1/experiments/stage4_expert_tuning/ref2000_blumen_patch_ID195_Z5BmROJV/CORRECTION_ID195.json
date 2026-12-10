@@ -1,0 +1,67 @@
+{
+  "target_id": 195,
+  "Mach": 1.1,
+  "alpha": 0.09,
+  "old_ref2000": {
+    "cr": -7.343201072510351e-11,
+    "ci": 0.18499195281023195
+  },
+  "new_blumen_v1": {
+    "cr": 2.2681724722186216e-08,
+    "ci": 0.10920687643133357
+  },
+  "classical_source": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_continuation_v1/01_CONTINUATION.json",
+  "classical_source_sha256": "1462c299d6db695480ac8768dbbcd3481357d9e5ac8fe240dfdc2c6857ef8273",
+  "original_ref2000": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/new_baseline_complete_frozen/upstream_frozen_B/reference/01_ALL_2000_NUMERIC_CANDIDATES.csv",
+  "original_ref2000_sha256": "8efa61138623e57a4ae649262486e5653a44ccd54d1e4cc7dfb029c6856a3ae7",
+  "spectral": {
+    "issues": [],
+    "pass": true,
+    "settings": {
+      "box_L50": {
+        "ci": 0.10920687643133357,
+        "cr": 2.2681724722186216e-08,
+        "residual": 2.7162714145435766e-09
+      },
+      "box_L60": {
+        "ci": 0.10920687643133357,
+        "cr": 2.2681724722186216e-08,
+        "residual": 2.7162714145435766e-09
+      },
+      "strict_L50_refined": {
+        "ci": 0.10920687643133357,
+        "cr": 2.2681724722186216e-08,
+        "residual": 2.716239387815184e-09
+      }
+    }
+  },
+  "modal": {
+    "details": {
+      "modal_coarse": {
+        "gamma_mismatch_at_match": 2.7934744953742568e-09,
+        "left_far_amplitude": 1.000000000000002e-06,
+        "mu_left": 0.023226586631787102,
+        "mu_right": 0.023226589669350636,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "modal_nominal": {
+        "gamma_mismatch_at_match": 2.7197288999933306e-09,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.023226586631787102,
+        "mu_right": 0.023226589669350636,
+        "right_far_amplitude": 9.999999999999987e-07
+      },
+      "modal_strict": {
+        "gamma_mismatch_at_match": 2.71630994351193e-09,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.023226586631787102,
+        "mu_right": 0.023226589669350636,
+        "right_far_amplitude": 9.999999999999987e-07
+      },
+      "nominal_vs_strict_core_l2": 7.721807934410151e-07
+    },
+    "issues": [],
+    "pass": true
+  },
+  "method": "Certified Blumen V1 endpoint; no new classical solve"
+}

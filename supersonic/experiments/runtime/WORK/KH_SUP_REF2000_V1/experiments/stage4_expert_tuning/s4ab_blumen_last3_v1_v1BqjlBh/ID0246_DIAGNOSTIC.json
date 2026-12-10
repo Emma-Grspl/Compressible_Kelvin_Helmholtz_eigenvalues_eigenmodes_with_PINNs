@@ -1,0 +1,70 @@
+{
+  "baseline_changed": false,
+  "direct_grid_check": {
+    "issues": [],
+    "pass": true,
+    "settings": {
+      "box_L50": {
+        "ci": 0.1456502526566106,
+        "cr": 0.0314334440419216,
+        "difference_from_ref": 0.0,
+        "residual": 0.0
+      },
+      "box_L60": {
+        "ci": 0.1456502526566106,
+        "cr": 0.0314334440419216,
+        "difference_from_ref": 0.0,
+        "residual": 3.434061545769349e-11
+      },
+      "strict_L50_refined": {
+        "ci": 0.1456502526566106,
+        "cr": 0.0314334440419216,
+        "difference_from_ref": 0.0,
+        "residual": 3.417446099774291e-11
+      }
+    }
+  },
+  "from_neighbor": {
+    "245": {
+      "difference_from_reference": 2.266601120012265e-09,
+      "direct_modal_overlap_with_reference": 1.0,
+      "end": {
+        "ci": 0.14565025364378176,
+        "cr": 0.031433442001584926
+      },
+      "min_step_modal_overlap": 0.9999709034219766,
+      "n_adaptive_steps": 1,
+      "reverse": {
+        "distance_to_neighbor": 1.1304968659713015e-07,
+        "mirror_distance": 0.05087604451955056,
+        "modal_overlap_with_neighbor": 0.9999999999999941
+      },
+      "strict_spectral_modal_pass": true
+    },
+    "247": {
+      "difference_from_reference": 6.800295699549954e-08,
+      "direct_modal_overlap_with_reference": 0.9999999999999978,
+      "end": {
+        "ci": 0.14565023715639253,
+        "cr": 0.03143351025480101
+      },
+      "min_step_modal_overlap": 0.9999349255202448,
+      "n_adaptive_steps": 1,
+      "reverse": {
+        "distance_to_neighbor": 8.072792444435213e-08,
+        "mirror_distance": 0.07877401267067909,
+        "modal_overlap_with_neighbor": 0.9999999999999968
+      },
+      "strict_spectral_modal_pass": true
+    }
+  },
+  "method": "local continuation at fixed Mach from certified ID245/ID247",
+  "n_strict_qualified_matching_paths": 2,
+  "reference": {
+    "ci": 0.1456502526566106,
+    "cr": 0.0314334440419216
+  },
+  "source_ref_sha256": "6416310026857048601eb17a12f0eee4919be87ad76737dbf3c081b9e4473ead",
+  "target_id": 246,
+  "verdict": "TWO_NEIGHBOR_PATHS_SUPPORTED"
+}

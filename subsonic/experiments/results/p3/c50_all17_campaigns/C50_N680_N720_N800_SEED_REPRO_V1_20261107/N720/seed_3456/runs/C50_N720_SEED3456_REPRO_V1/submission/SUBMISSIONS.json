@@ -1,0 +1,37 @@
+[
+  {
+    "stage": "primary",
+    "job_id": "2111392",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/runs/C50_N720_SEED3456_REPRO_V1/submission/primary_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/runs/C50_N720_SEED3456_REPRO_V1/submission/primary_%A_%a.err",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/slurm/primary.slurm"
+    ]
+  },
+  {
+    "stage": "prefit",
+    "job_id": "2111393",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/runs/C50_N720_SEED3456_REPRO_V1/submission/prefit_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/runs/C50_N720_SEED3456_REPRO_V1/submission/prefit_%A_%a.err",
+      "--dependency=afterok:2111392",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/slurm/prefit.slurm"
+    ]
+  },
+  {
+    "stage": "joint",
+    "job_id": "2111394",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/runs/C50_N720_SEED3456_REPRO_V1/submission/joint_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/runs/C50_N720_SEED3456_REPRO_V1/submission/joint_%A_%a.err",
+      "--dependency=afterok:2111393",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_3456/slurm/joint.slurm"
+    ]
+  }
+]

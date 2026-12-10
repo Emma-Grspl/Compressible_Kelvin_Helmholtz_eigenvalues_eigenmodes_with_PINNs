@@ -1,0 +1,69 @@
+{
+  "Mach": 1.025,
+  "alignment_factor": {
+    "imag": 0.0034369004368257675,
+    "real": 0.9997587612489368
+  },
+  "alpha": 0.05,
+  "archived_metrics": {
+    "dp_overlap": 0.6521127183074067,
+    "mask_n": 241,
+    "modal_pass": 0,
+    "p_overlap": 0.9996473157384016,
+    "p_rel_l2": 0.026556433062601557
+  },
+  "archived_neural_eigenvalue": {
+    "ci": 0.013693290762603283,
+    "cr": -0.002435624599456787
+  },
+  "candidate": "P01_WIDTH_X1P5",
+  "checkpoint_config_path": "02_PIPELINES/REFERENCE/PINN_01/resolved_config.json",
+  "checkpoint_embedded_config_matches_resolved_config": true,
+  "checkpoint_path": "01_CHECKPOINTS/REFERENCE/PINN_01/selected_checkpoint.pt",
+  "checkpoint_sha256": "2b49eebeb87b17a85acd76d1bb929fa20457c884f9dd51164ef25d99761de88e",
+  "checks": {
+    "accepted": true,
+    "checkpoint_sha256_pass": true,
+    "classification_reproduction_pass": true,
+    "grid_pass": true,
+    "mask_reproduction_pass": true,
+    "metric_abs_deltas": {
+      "dp_overlap": 1.6820264470140955e-07,
+      "p_overlap": 7.800546875103009e-10,
+      "p_rel_l2": 2.9363094612017138e-08
+    },
+    "metric_tolerance_abs": 1e-05,
+    "metric_tolerance_rel": 2e-05,
+    "metrics_reproduction_pass": true,
+    "mode_sha256_pass": true,
+    "single_alignment_factor_for_pressure_and_derivative": true,
+    "spectral_max_abs_delta": 2.9802322387695312e-08,
+    "spectral_reproduction_pass": true,
+    "spectral_tolerance_abs": 5e-05
+  },
+  "classical_eigenvalue": {
+    "ci": 0.013539324877748294,
+    "cr": 5.961369383845518e-12
+  },
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "inference_only": true,
+  "mode_sha256": "daae73e4192018d13e40a4093df8b5ab257967cddcf1f03172bf77b98543b39a",
+  "parent": "PINN_01",
+  "reason": "minimum dp_overlap among REFERENCE modal failures with S5 pass",
+  "reference_mode_path": "08_RUNTIME/WORK/KH_SUP_REF2000_V1/references/CLASSICAL_REF2000_REBUILD_FIX1_20261205/points/ID0048/mode_strict.npz",
+  "representation": "Riccati (kappa, q, centered log-amplitude)",
+  "reproduced_metrics": {
+    "dp_overlap": 0.6521128865100514,
+    "mask_n": 241,
+    "modal_pass": 0,
+    "p_overlap": 0.9996473149583469,
+    "p_rel_l2": 0.02655646242569617
+  },
+  "reproduced_neural_eigenvalue": {
+    "ci": 0.013693290762603283,
+    "cr": -0.002435654401779175
+  },
+  "role": "difficult",
+  "target_id": 48
+}

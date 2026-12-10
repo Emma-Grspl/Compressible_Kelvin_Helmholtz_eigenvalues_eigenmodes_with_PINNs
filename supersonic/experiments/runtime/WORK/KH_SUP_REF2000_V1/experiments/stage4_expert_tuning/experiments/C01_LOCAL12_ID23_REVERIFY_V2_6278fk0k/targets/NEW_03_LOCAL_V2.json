@@ -1,0 +1,247 @@
+{
+  "Mach": 1.025,
+  "alpha": 0.1405,
+  "anchor_id": 118,
+  "certification_sources": [
+    "MODAL115_SAME_MACH_BELOW",
+    "MODAL115_SAME_MACH_ABOVE"
+  ],
+  "ci": 0.06533697044596999,
+  "comparisons": {
+    "MODAL115_SAME_MACH_ABOVE__V1_NEW_01": {
+      "abs_delta_c": 5.865662713628409e-12,
+      "at_least_one_strict_reverse": true,
+      "historical_endpoint_deltas": [
+        4.634212423889895e-11,
+        3.7156530381285075e-11
+      ],
+      "matches_original_v1_endpoints": true,
+      "modal_overlap": 1.0,
+      "same_strict_branch": true,
+      "sources": [
+        "MODAL115_SAME_MACH_ABOVE",
+        "V1_NEW_01"
+      ]
+    },
+    "MODAL115_SAME_MACH_ABOVE__V1_NEW_04": {
+      "abs_delta_c": 2.0712415600206938e-12,
+      "at_least_one_strict_reverse": true,
+      "historical_endpoint_deltas": [
+        4.634212423889895e-11,
+        3.7156530381285075e-11
+      ],
+      "matches_original_v1_endpoints": true,
+      "modal_overlap": 1.0,
+      "same_strict_branch": true,
+      "sources": [
+        "MODAL115_SAME_MACH_ABOVE",
+        "V1_NEW_04"
+      ]
+    },
+    "MODAL115_SAME_MACH_BELOW__MODAL115_SAME_MACH_ABOVE": {
+      "abs_delta_c": 4.943270127752828e-10,
+      "at_least_one_strict_reverse": true,
+      "historical_endpoint_deltas": [
+        4.479851089699349e-10,
+        5.314827037461857e-10
+      ],
+      "matches_original_v1_endpoints": true,
+      "modal_overlap": 1.0,
+      "same_strict_branch": true,
+      "sources": [
+        "MODAL115_SAME_MACH_BELOW",
+        "MODAL115_SAME_MACH_ABOVE"
+      ]
+    },
+    "MODAL115_SAME_MACH_BELOW__V1_NEW_01": {
+      "abs_delta_c": 4.884615038477292e-10,
+      "at_least_one_strict_reverse": true,
+      "historical_endpoint_deltas": [
+        4.479851089699349e-10,
+        5.314827037461857e-10
+      ],
+      "matches_original_v1_endpoints": true,
+      "modal_overlap": 1.0,
+      "same_strict_branch": true,
+      "sources": [
+        "MODAL115_SAME_MACH_BELOW",
+        "V1_NEW_01"
+      ]
+    },
+    "MODAL115_SAME_MACH_BELOW__V1_NEW_04": {
+      "abs_delta_c": 4.922573383135115e-10,
+      "at_least_one_strict_reverse": true,
+      "historical_endpoint_deltas": [
+        4.479851089699349e-10,
+        5.314827037461857e-10
+      ],
+      "matches_original_v1_endpoints": true,
+      "modal_overlap": 1.0,
+      "same_strict_branch": true,
+      "sources": [
+        "MODAL115_SAME_MACH_BELOW",
+        "V1_NEW_04"
+      ]
+    },
+    "V1_NEW_04__V1_NEW_01": {
+      "abs_delta_c": 3.796021586680051e-12,
+      "at_least_one_strict_reverse": true,
+      "historical_endpoint_deltas": [
+        4.427277260032822e-11,
+        3.922571543640678e-11
+      ],
+      "matches_original_v1_endpoints": true,
+      "modal_overlap": 1.0,
+      "same_strict_branch": true,
+      "sources": [
+        "V1_NEW_04",
+        "V1_NEW_01"
+      ]
+    }
+  },
+  "cr": 4.75133152482807e-11,
+  "frozen_modified": false,
+  "index": 3,
+  "modal_npz": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_ID23_REVERIFY_V2_6278fk0k/modes/new_c01_local_anchor_118.npz",
+  "modal_npz_sha256": "3794f64831445ed2556cbe77512ee0b4f8da0d7b1ad5b9efe2fb8e1d32883f20",
+  "nominal_metrics": {
+    "gamma_mismatch_at_match": 8.926889220292773e-11,
+    "left_far_amplitude": 1.0000000000000004e-06,
+    "mu_left": 0.0312111331036265,
+    "mu_right": 0.031211133123185488,
+    "right_far_amplitude": 1.0000000000000004e-06
+  },
+  "original_cross_route": {
+    "abs_delta_c": 8.349848685984514e-11,
+    "modal_overlap": 1.0
+  },
+  "original_v1_status": "MATCHED_BRANCH_WITH_UNRESOLVED_REVERSE_OR_INDEPENDENCE",
+  "origins": [
+    {
+      "Mach": 1.025,
+      "alpha": 0.1137,
+      "label": "MODAL115_SAME_MACH_BELOW"
+    },
+    {
+      "Mach": 1.025,
+      "alpha": 0.1567,
+      "label": "MODAL115_SAME_MACH_ABOVE"
+    },
+    {
+      "Mach": 1.025,
+      "alpha": 0.1665,
+      "label": "V1_NEW_04"
+    },
+    {
+      "Mach": 1.0,
+      "alpha": 0.1445,
+      "label": "V1_NEW_01"
+    }
+  ],
+  "ref2000_values_used": false,
+  "routes": {
+    "MODAL115_SAME_MACH_ABOVE": {
+      "endpoint": {
+        "Mach": 1.025,
+        "alpha": 0.1405,
+        "ci": 0.06533697093810044,
+        "cr": 9.64220755220186e-13
+      },
+      "max_forward_eigenvalue_jump": 0.011241023838610201,
+      "min_forward_modal_overlap": 0.9994769954918881,
+      "n_steps": 7,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 2.163069938412629e-09,
+        "min_modal_overlap": 0.9994769953746675,
+        "pass": true,
+        "return_abs_complex_error": 5.82177959529258e-10
+      },
+      "seed": {
+        "Mach": 1.025,
+        "alpha": 0.1567,
+        "ci": 0.1047183742291253,
+        "cr": 1.4225259143772108e-10
+      },
+      "seed_label": "MODAL115_SAME_MACH_ABOVE",
+      "strict_spectral_modal_pass": true
+    },
+    "MODAL115_SAME_MACH_BELOW": {
+      "endpoint": {
+        "Mach": 1.025,
+        "alpha": 0.1405,
+        "ci": 0.06533697044596999,
+        "cr": 4.75133152482807e-11
+      },
+      "max_forward_eigenvalue_jump": 0.0030556965626806556,
+      "min_forward_modal_overlap": 0.9998887796856193,
+      "n_steps": 11,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 1.9605461134666884e-09,
+        "min_modal_overlap": 0.9998887797005054,
+        "pass": true,
+        "return_abs_complex_error": 5.974652349009122e-11
+      },
+      "seed": {
+        "Mach": 1.025,
+        "alpha": 0.1137,
+        "ci": 0.0411292777297817,
+        "cr": 1.972406917422368e-11
+      },
+      "seed_label": "MODAL115_SAME_MACH_BELOW",
+      "strict_spectral_modal_pass": true
+    },
+    "V1_NEW_01": {
+      "endpoint": {
+        "Mach": 1.025,
+        "alpha": 0.1405,
+        "ci": 0.06533697093225702,
+        "cr": 1.4745217353801225e-12
+      },
+      "max_forward_eigenvalue_jump": 0.009712917737205708,
+      "min_forward_modal_overlap": 0.9985038379629538,
+      "n_steps": 4,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 1.544560578167056e-11,
+        "min_modal_overlap": 0.998503837962775,
+        "pass": true,
+        "return_abs_complex_error": 5.901537426901119e-12
+      },
+      "seed": {
+        "Mach": 1.0,
+        "alpha": 0.1445,
+        "ci": 0.028758464060192123,
+        "cr": 2.328467892629941e-12
+      },
+      "seed_label": "V1_NEW_01",
+      "strict_spectral_modal_pass": true
+    },
+    "V1_NEW_04": {
+      "endpoint": {
+        "Mach": 1.025,
+        "alpha": 0.1405,
+        "ci": 0.06533697093603238,
+        "cr": 1.079085890758664e-12
+      },
+      "max_forward_eigenvalue_jump": 0.012811305526017572,
+      "min_forward_modal_overlap": 0.9993612203263249,
+      "n_steps": 13,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 6.992794411041825e-08,
+        "min_modal_overlap": 0.9993612203311664,
+        "pass": true,
+        "return_abs_complex_error": 1.2668158333131377e-08
+      },
+      "seed": {
+        "Mach": 1.025,
+        "alpha": 0.1665,
+        "ci": 0.11445641075416403,
+        "cr": 0.04601236588669095
+      },
+      "seed_label": "V1_NEW_04",
+      "strict_spectral_modal_pass": true
+    }
+  },
+  "status": "QUALIFIED_BLUMEN_ANCHOR_AND_MODAL_LOCAL_V2",
+  "training": false,
+  "version": "C01_LOCAL12_ID23_REVERIFY_V2"
+}

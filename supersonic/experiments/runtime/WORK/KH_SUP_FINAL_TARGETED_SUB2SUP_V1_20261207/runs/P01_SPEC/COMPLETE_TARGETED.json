@@ -1,0 +1,42 @@
+{
+  "best_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P01_SPEC/best_joint_checkpoint.pt",
+    "sha256": "99816dffba65225dfed947e9ffb70fb9363fd04b8dbbff6429d978a8317ec21a"
+  },
+  "config": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/configs/P01_SPEC_full.json",
+    "sha256": "cff36fca22f1b6ea97f66ce9d96e46bd7ae5ef177be9911fec7f3380fb5d1c99"
+  },
+  "final_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P01_SPEC/final_checkpoint.pt",
+    "sha256": "3f453267b01301d928402408d821d09babdc4fa173ec129606bdae556550599b"
+  },
+  "fresh_initialization": true,
+  "initial_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FINAL_TARGETED_SUB2SUP_V1_20261207/runs/P01_SPEC/initial_checkpoint.pt",
+    "sha256": "d8f906dcc1fca5dfaa1697785a0b573123e345dbd0c2f70f70e4d18af010d329"
+  },
+  "learning_rates": [
+    0.00015,
+    0.00015,
+    4e-05,
+    7e-05
+  ],
+  "n_full_anchors": 23,
+  "name": "P01_SPEC",
+  "parent": "PINN_01",
+  "phase": "full",
+  "plan_sha256": "7bda02ea30cc131da78c170500713d3e2cf9a39ededb080c1b8e435dc2e2e1ed",
+  "representation": "riccati",
+  "seed": 261103,
+  "steps": [
+    6000,
+    4000,
+    4000
+  ],
+  "test_audited": false,
+  "trainer": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_01_trainer.py",
+    "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+  }
+}

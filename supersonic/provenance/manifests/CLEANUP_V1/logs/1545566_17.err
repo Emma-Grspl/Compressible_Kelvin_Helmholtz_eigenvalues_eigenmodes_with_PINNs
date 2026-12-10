@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/06_MANIFESTS/CLEANUP_V1/smoke.py", line 82, in <module>
+    dt.worker(index)
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ARTICLE_FINAL_20261208/07_SHOOTING_BENCHMARK/PIPELINE/time_direct_pinn.py", line 240, in worker
+    trainer = rb.runtime(modelinfo, rp)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/robustness.py", line 696, in runtime
+    t, control, cfg = launcher.checktask(root, name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_FOCUS5_ABLATION_CAMPAIGN_V1.py", line 266, in checktask
+    req(sha(t['control_checkpoint']['path'])==t['control_checkpoint']['sha256'],task+' original control checkpoint drift')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_FOCUS5_ABLATION_CAMPAIGN_V1.py", line 38, in sha
+    with Path(p).open('rb') as f:
+         ^^^^^^^^^^^^^^^^^^
+  File "/gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L01_N160_C/best_joint_checkpoint.pt'

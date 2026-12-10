@@ -1,0 +1,27 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+method & budget & seed & n_attempted & original_joint_pass & rescoring_promoted & final_joint_pass & master_joint_pass \\
+\midrule
+PINN_direct_GPU & 680 & 1234 & 2000 & 1984 & 0 & 1984 & 1984 \\
+PINN_direct_GPU & 680 & 2345 & 2000 & 1984 & 0 & 1984 & 1984 \\
+PINN_direct_GPU & 680 & 3456 & 2000 & 1984 & 0 & 1984 & 1984 \\
+PINN_direct_GPU & 720 & 1234 & 2000 & 1984 & 0 & 1984 & 1984 \\
+PINN_direct_GPU & 720 & 2345 & 2000 & 1987 & 0 & 1987 & 1987 \\
+PINN_direct_GPU & 720 & 3456 & 2000 & 1988 & 0 & 1988 & 1988 \\
+PINN_direct_GPU & 800 & 1234 & 2000 & 1991 & 0 & 1991 & 1991 \\
+PINN_direct_GPU & 800 & 2345 & 2000 & 1989 & 0 & 1989 & 1989 \\
+PINN_direct_GPU & 800 & 3456 & 2000 & 1987 & 0 & 1987 & 1987 \\
+PINN_seeded_shooting & 680 & 1234 & 2000 & 1930 & 70 & 2000 & 2000 \\
+PINN_seeded_shooting & 680 & 2345 & 2000 & 1931 & 66 & 1997 & 1997 \\
+PINN_seeded_shooting & 680 & 3456 & 2000 & 1923 & 72 & 1995 & 1995 \\
+PINN_seeded_shooting & 720 & 1234 & 2000 & 1930 & 70 & 2000 & 2000 \\
+PINN_seeded_shooting & 720 & 2345 & 2000 & 1930 & 66 & 1996 & 1996 \\
+PINN_seeded_shooting & 720 & 3456 & 2000 & 1925 & 72 & 1997 & 1997 \\
+PINN_seeded_shooting & 800 & 1234 & 2000 & 1922 & 74 & 1996 & 1996 \\
+PINN_seeded_shooting & 800 & 2345 & 2000 & 1929 & 69 & 1998 & 1998 \\
+PINN_seeded_shooting & 800 & 3456 & 2000 & 1929 & 70 & 1999 & 1999 \\
+random_seeded_shooting & NaN & 1234 & 2000 & 1733 & 66 & 1799 & 1799 \\
+random_seeded_shooting & NaN & 2345 & 2000 & 1706 & 68 & 1774 & 1774 \\
+random_seeded_shooting & NaN & 3456 & 2000 & 1719 & 71 & 1790 & 1790 \\
+\bottomrule
+\end{tabular}

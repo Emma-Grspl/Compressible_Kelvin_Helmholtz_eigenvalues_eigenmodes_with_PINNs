@@ -1,0 +1,50 @@
+{
+  "best_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_16/best_joint_checkpoint.pt",
+    "sha256": "7fa801d53af686d022c39dbf8468905426ff43b84443ad1ce14e3ee95a54ff74"
+  },
+  "candidate": "BASELINE",
+  "config": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/configs/full/SEED_2345/PINN_16.json",
+    "sha256": "fa33efdda7eedd70340ab813e4c8afa2c5f53066c50c0ab1a9b0784b9bdc7d97"
+  },
+  "final_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_16/final_checkpoint.pt",
+    "sha256": "7b964a631fb664e734e813c322a8abdae4b1cd02edc3d3b76f0810a1623ac28a"
+  },
+  "history": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_16/training_history.csv",
+    "sha256": "4fc05fe97b975f5381b9cf218ca80031a170015909854b866a13af48736806e5"
+  },
+  "index": 15,
+  "initial_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_16/initial_checkpoint.pt",
+    "sha256": "3a5c15a8d0502e76fb6175610e37dc9759fb4473b1242a43bef74a78495a6c15"
+  },
+  "learning_rates": [
+    0.0002,
+    0.0001,
+    5e-05,
+    5e-05
+  ],
+  "n_anchors": 13,
+  "parent": "PINN_16",
+  "phase": "full",
+  "plan_sha256": "d151c3e841a52c8dbf8997cadf624d1749890181e66c0e5f2ba02a7f134ce992",
+  "seed": 2345,
+  "selected_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_16/final_checkpoint.pt",
+    "sha256": "7b964a631fb664e734e813c322a8abdae4b1cd02edc3d3b76f0810a1623ac28a"
+  },
+  "selection_policy": "final_checkpoint.pt",
+  "steps": [
+    2000,
+    4000,
+    4000
+  ],
+  "test_audited": false,
+  "trainer": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_base_abl_v1.py",
+    "sha256": "0974887c6033738db4494225fd0aa841536c08ce75ec4c214a13f5a079bcff45"
+  }
+}

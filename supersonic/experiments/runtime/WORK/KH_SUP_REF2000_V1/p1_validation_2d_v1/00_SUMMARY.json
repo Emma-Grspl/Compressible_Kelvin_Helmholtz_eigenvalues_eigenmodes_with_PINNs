@@ -1,0 +1,68 @@
+{
+  "purpose": "P1 V5 forensic diagnostics only - NOT production certification",
+  "v5_source": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_robust_reaudit_v5",
+  "task_count": 4,
+  "settings_per_point": 10,
+  "all_selected_residuals_pass_1e-8": true,
+  "strict_refinement_checks": {
+    "accuracy_coarse": {
+      "max_delta_cr": 1.051076993813238e-05,
+      "max_delta_ci": 7.013406782364597e-06,
+      "max_delta_c": 1.2635828401306545e-05,
+      "max_relative_ci": 0.04411660764426951
+    },
+    "accuracy_nominal": {
+      "max_delta_cr": 2.1790082516126574e-07,
+      "max_delta_ci": 6.789287678429302e-07,
+      "max_delta_c": 7.130392986439667e-07,
+      "max_relative_ci": 0.004270682565375945
+    },
+    "strict_L50_refined": {
+      "max_delta_cr": 5.4237301316817366e-09,
+      "max_delta_ci": 4.431068587951777e-09,
+      "max_delta_c": 7.003657428261704e-09,
+      "max_relative_ci": 2.7872861279209563e-05
+    },
+    "box_L60": {
+      "max_delta_cr": 1.2537462734663052e-09,
+      "max_delta_ci": 9.598676070827778e-10,
+      "max_delta_c": 1.5789951049187788e-09,
+      "max_relative_ci": 6.037879154335549e-06
+    }
+  },
+  "maximum_pair_delta_cr": 7.920675781925013e-10,
+  "maximum_pair_delta_ci": 5.378091249839717e-07,
+  "maximum_pair_delta_c": 5.378091249839717e-07,
+  "cr_initialization_diversity_confirmed": false,
+  "input_sha256": {
+    "results/task_000/DONE.json": "157f8b6cb09c3e2d2273d6f2466dc457d52df81d4c6224812a29b3233635a471",
+    "results/task_000/spectral_runs.csv": "655f4983a1e251200b72f2d5104cb0111ae7d854d7e1e1858a803dfdeac293ec",
+    "results/task_000/all_optimizer_attempts.json": "70789c57c5dcc2c62af8b5625a8a5422be61b043f30ae177b6fb00c69affc124",
+    "results/task_000/modal_runs.csv": "a6a951ecc95d885260436929581d7bda46907a0f1661183e6957afc48b6ebe97",
+    "results/task_000/modal_errors.csv": "0a789ee0e849ccbbeb9f7ecf51ebee29b2f34a76852b252c1da9b3712157bdd2",
+    "results/task_001/DONE.json": "bb0403339ef867f275734e62d0472cffa8cc5e189c77d3904972cd4f95fb9983",
+    "results/task_001/spectral_runs.csv": "7506ff250b4c5a2ab5764d28e9917052548f88dc881d26460083e636088e5fb0",
+    "results/task_001/all_optimizer_attempts.json": "d23563489624ad29c17889b4a0fdc0b797e76b58036a45c424330bbb9bb94764",
+    "results/task_001/modal_runs.csv": "f3b6d9a296d6e0a126826ecf982215a676f8f12f85bb307f99b8873a89b98681",
+    "results/task_001/modal_errors.csv": "d85f0cccd8c96f7f710629fd5b84fda721bb67a31c81b1b81bed783feb59be1e",
+    "results/task_002/DONE.json": "f55615e12237921812b406679b9fddc03272f3e2b768afed30a4f34dc32cdd44",
+    "results/task_002/spectral_runs.csv": "4b67c06684b99ea38fcfeb1af373e1d7221ccae92457089a24983bdffe80c13b",
+    "results/task_002/all_optimizer_attempts.json": "59c8db5a05bf31052e0f9c8f43e67070bec613163181bbc81f38971785d93b56",
+    "results/task_002/modal_runs.csv": "e4cf1cbc7a54f119979c136a4cfa000b4677b81857c94fccf84435b31b469c2d",
+    "results/task_002/modal_errors.csv": "fe31a96bfd87b2bf084c799a7a21da218be65c70a273747045a5cefa3835f7fe",
+    "results/task_003/DONE.json": "fdb001322ca7c67c248657e664de6c5c5c57f688372d24bbf02d46c59fcc6ea9",
+    "results/task_003/spectral_runs.csv": "2a8e30e28ae6f99d5adff1fdd1714515abfb8416c680abeef4b2ced7a91101e6",
+    "results/task_003/all_optimizer_attempts.json": "c243b19942f0bdb98db8d8f2ea9967e58cf065beb8a328c19304da769a5aa326",
+    "results/task_003/modal_runs.csv": "214d5c11201c506ed27536ec9b4546e2df16f6ae7d93cb32f2dbcebaf45e326f",
+    "results/task_003/modal_errors.csv": "6505507492d28ee51ce2b30c609537a743994a527a0b0f9d5364800c888c0ebf"
+  },
+  "issues": [],
+  "limitations": [
+    "V5 roots use historical L50 warm starts and a distance-to-seed filter.",
+    "Confirmed pairs vary the ci seed, not independently cr.",
+    "This read-only report does not reintegrate the Riccati equations.",
+    "The modal metric is a nominal-vs-strict self-consistency check, not full eigenmode accuracy.",
+    "No independent branch or neutral-boundary validation is performed.",
+    "Relative errors use diagnostic regularization floors; NO new acceptance thresholds are imposed."
+  ]
+}

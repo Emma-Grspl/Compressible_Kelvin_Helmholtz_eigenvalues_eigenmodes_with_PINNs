@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_REF2000_CLASSICAL_REBUILD_FIX1/ref2000_classical_rebuild_v1.py", line 553, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_REF2000_CLASSICAL_REBUILD_FIX1/ref2000_classical_rebuild_v1.py", line 544, in main
+    elif args.stage=='worker':worker(args)
+                              ^^^^^^^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_REF2000_CLASSICAL_REBUILD_FIX1/ref2000_classical_rebuild_v1.py", line 386, in worker
+    require(not failures,f'worker {a.index} unresolved point IDs {failures}')
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_REF2000_CLASSICAL_REBUILD_FIX1/ref2000_classical_rebuild_v1.py", line 49, in require
+    if not c:raise RuntimeError('STOP: '+str(msg))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: STOP: worker 106 unresolved point IDs [1071, 1072]

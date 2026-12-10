@@ -1,0 +1,382 @@
+{
+  "purpose": "READ_ONLY_C50_ANCHOR_BUDGET_SCIENTIFIC_COMPARISON",
+  "test_coordinate_sha256": "2d9d334d9a166ba4bc4ca1d1320e054ee5d2123bf1350a8525969bddb347c2f5",
+  "accepted_test_manifest_sha256": "99469ae5cbd89fc223769599585b647f7a1882ce22221e76ccd0bfba5b704683",
+  "thresholds": {
+    "ci_abs_err": [
+      "<=",
+      0.01
+    ],
+    "ci_rel_err_reg": [
+      "<=",
+      0.1
+    ],
+    "omega_abs_err": [
+      "<=",
+      0.002
+    ],
+    "p_rel": [
+      "<=",
+      0.35
+    ],
+    "p_overlap": [
+      ">=",
+      0.9
+    ],
+    "q_overlap": [
+      ">=",
+      0.8
+    ]
+  },
+  "baseline_N720_atlas_sha256": "a9482f5be19a74237b310721515dd0087a81dfaad06e77f25cea8ebbdb58b325",
+  "experiments": {
+    "600": {
+      "package_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600",
+      "run_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/runs/C50_N600_ANCHOR_BUDGET_V1",
+      "input_files": {
+        "ATLAS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/runs/C50_N600_ANCHOR_BUDGET_V1/atlas/ATLAS.json",
+          "sha256": "a3bc5a1e46a717acb76a992cc46a756dafa97169025df1f3a400ec724b41cd06"
+        },
+        "CAMPAIGN": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/runs/C50_N600_ANCHOR_BUDGET_V1/CAMPAIGN.json",
+          "sha256": "826bb076a6b82c20918565f59d8debbc2731c4921918dd53faaeab8f991c039f"
+        },
+        "START": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/runs/C50_N600_ANCHOR_BUDGET_V1/final_evaluation/START.json",
+          "sha256": "da892beac14400105be172772e8cad5a4bb8a89860d2676add4a35d6013ff160"
+        },
+        "SUMMARY": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/runs/C50_N600_ANCHOR_BUDGET_V1/final_evaluation/SUMMARY.json",
+          "sha256": "ce4f66b7a871bdeb14140624764148e9e81e13e454f209c4c229538499f15b98"
+        },
+        "SEALED_RESULTS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/runs/C50_N600_ANCHOR_BUDGET_V1/final_evaluation/SEALED_RESULTS.csv",
+          "sha256": "f7d92cc5729ee9f7345c4cc0fa01597950fb2cb747e7b5af7d49e374710078f5"
+        },
+        "TEST_ACCEPTANCE": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/runs/C50_N600_ANCHOR_BUDGET_V1/sealed_references/sealed_test2000_v1/ACCEPTED_LABELS.json",
+          "sha256": "99469ae5cbd89fc223769599585b647f7a1882ce22221e76ccd0bfba5b704683"
+        },
+        "PACKAGE_LOCK": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/provenance/PACKAGE_LOCK.json",
+          "sha256": "6dd8c6fa8251a79051794bc69dc2a2217b6979f5ac1ac52808e6df391e01d10a"
+        },
+        "TRAINING_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/configs/global/training.json",
+          "sha256": "a70b4d43daf62d134fcce659676a72fcd798f38b72cfb038e4371ed232572a7c"
+        },
+        "RELEASE_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N600/configs/global/release.json",
+          "sha256": "eecdf3d631d9aa7a6aca0d286a755f828e3edfde1e8a35d293258a93c695634f"
+        },
+        "TRAIN_REFERENCE_INDEX": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_C50_N720_DATASETS_v1/TRAIN/ANCHOR_BUDGET_ABLATION_V1_20261103/NEW130_ACCEPTANCE_AND_INDEX_v1/REFERENCE_INDEX_N600.json",
+          "sha256": "bc4d955cc91920af25b907a674df0616d2160a0de089a12c97241bc6e11d970d"
+        }
+      },
+      "summary": {
+        "status": "COMPLETE",
+        "n_total": 2000,
+        "passes": 1957,
+        "failures_or_invalid": 43,
+        "execution_errors": 0,
+        "fraction": 0.9785,
+        "atlas_sha256": "a3bc5a1e46a717acb76a992cc46a756dafa97169025df1f3a400ec724b41cd06",
+        "scope": "Final sealed evaluation only; no feedback into training or selection",
+        "metrics_protocol": "historical global defaults ymax12 amplitude_floor.02; six thresholds frozen; new labels/grid so not an identity replay of 2021/2048"
+      }
+    },
+    "650": {
+      "package_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650",
+      "run_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/runs/C50_N650_ANCHOR_BUDGET_V1",
+      "input_files": {
+        "ATLAS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/runs/C50_N650_ANCHOR_BUDGET_V1/atlas/ATLAS.json",
+          "sha256": "ff857757d24fe60ddeb02f6f75da9c2a8713c1bed2ef070f5003f8deb2619b0c"
+        },
+        "CAMPAIGN": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/runs/C50_N650_ANCHOR_BUDGET_V1/CAMPAIGN.json",
+          "sha256": "11f397aa545cd9b44bffcec830257bcace487270d57fc181197bb9cfa07fd0fe"
+        },
+        "START": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/runs/C50_N650_ANCHOR_BUDGET_V1/final_evaluation/START.json",
+          "sha256": "5b055124d70ca78a0030b5b36f2ef924c8ee5fc0a07e7c6caa2b0be6672db2e4"
+        },
+        "SUMMARY": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/runs/C50_N650_ANCHOR_BUDGET_V1/final_evaluation/SUMMARY.json",
+          "sha256": "9357d57220f11513431f5a0abd1c9c0a14b592ae71a76bb4941100d032b7533b"
+        },
+        "SEALED_RESULTS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/runs/C50_N650_ANCHOR_BUDGET_V1/final_evaluation/SEALED_RESULTS.csv",
+          "sha256": "2aac60f52ab910953cf4e7507696215810bdb573b28ad794ffa02aed3c3280e9"
+        },
+        "TEST_ACCEPTANCE": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/runs/C50_N650_ANCHOR_BUDGET_V1/sealed_references/sealed_test2000_v1/ACCEPTED_LABELS.json",
+          "sha256": "99469ae5cbd89fc223769599585b647f7a1882ce22221e76ccd0bfba5b704683"
+        },
+        "PACKAGE_LOCK": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/provenance/PACKAGE_LOCK.json",
+          "sha256": "b4193507f47a2f3742fe552ee86f62835f38b2661037a14007b3e287d352ea4f"
+        },
+        "TRAINING_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/configs/global/training.json",
+          "sha256": "753c143f31944b85c01477001a4fa4ab805bf8f75edc260aba90514dec82b8b8"
+        },
+        "RELEASE_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N650/configs/global/release.json",
+          "sha256": "a69e1ee492fe99adb8279f0d828f9e9e871e4adea587d806f6937c92703dd252"
+        },
+        "TRAIN_REFERENCE_INDEX": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_C50_N720_DATASETS_v1/TRAIN/ANCHOR_BUDGET_ABLATION_V1_20261103/NEW130_ACCEPTANCE_AND_INDEX_v1/REFERENCE_INDEX_N650.json",
+          "sha256": "9eb9eb8b5c6cf818aa0d9513785e2d922660a9931b392ea8b2d7f51f0279d78e"
+        }
+      },
+      "summary": {
+        "status": "COMPLETE",
+        "n_total": 2000,
+        "passes": 1972,
+        "failures_or_invalid": 28,
+        "execution_errors": 0,
+        "fraction": 0.986,
+        "atlas_sha256": "ff857757d24fe60ddeb02f6f75da9c2a8713c1bed2ef070f5003f8deb2619b0c",
+        "scope": "Final sealed evaluation only; no feedback into training or selection",
+        "metrics_protocol": "historical global defaults ymax12 amplitude_floor.02; six thresholds frozen; new labels/grid so not an identity replay of 2021/2048"
+      }
+    },
+    "720": {
+      "package_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1",
+      "run_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01",
+      "input_files": {
+        "ATLAS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/atlas/ATLAS.json",
+          "sha256": "a9482f5be19a74237b310721515dd0087a81dfaad06e77f25cea8ebbdb58b325"
+        },
+        "CAMPAIGN": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/CAMPAIGN.json",
+          "sha256": "10379872995e80d48c232dce7f7663b286de4e3588b93ff18df64a937eacf1f2"
+        },
+        "START": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/final_evaluation/START.json",
+          "sha256": "9c12780869a89389f231baf0ecf23555d5e4b55e0bcf873cf6e388aeb55b3c7a"
+        },
+        "SUMMARY": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/final_evaluation/SUMMARY.json",
+          "sha256": "ef90f9de54f942ee6e404d6f1551b5d100f1b70995ea8320669565de3cd2374d"
+        },
+        "SEALED_RESULTS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/final_evaluation/SEALED_RESULTS.csv",
+          "sha256": "c832aa70234d6d2ce7105b9b26b40849dcfea662288262f45b8ba0b27a92e2bf"
+        },
+        "TEST_ACCEPTANCE": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/runs/C50_N720_SPECTRAL_MODAL_FULL_01/sealed_references/sealed_test2000_v1/ACCEPTED_LABELS.json",
+          "sha256": "99469ae5cbd89fc223769599585b647f7a1882ce22221e76ccd0bfba5b704683"
+        },
+        "PACKAGE_LOCK": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/provenance/PACKAGE_LOCK.json",
+          "sha256": "5b4194cfaae13700a7de28abc1d6713beab2315063ff7ecefd11ab2c548adfcc"
+        },
+        "TRAINING_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/configs/global/training.json",
+          "sha256": "3f5347c74f01b36ac726a665dfc3d8fac3d3f5bc81fa86ade79b63d43cad707d"
+        },
+        "RELEASE_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/configs/global/release.json",
+          "sha256": "8ba9c3c9f6429e357f64dafff5c67e81347d52bc7128176ad9d8514dab3cffd7"
+        },
+        "TRAIN_ACCEPTANCE": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/adapted_references/TRAIN/train720_full_01/ACCEPTED_LABELS.json",
+          "sha256": "199c1115ce9ee036cb7bce894e13907ff4c7e603a41e63bc6cd8c555776f4c09"
+        }
+      },
+      "summary": {
+        "status": "COMPLETE",
+        "n_total": 2000,
+        "passes": 1984,
+        "failures_or_invalid": 16,
+        "execution_errors": 0,
+        "fraction": 0.992,
+        "atlas_sha256": "a9482f5be19a74237b310721515dd0087a81dfaad06e77f25cea8ebbdb58b325",
+        "scope": "Final sealed evaluation only; no feedback into training or selection",
+        "metrics_protocol": "historical global defaults ymax12 amplitude_floor.02; six thresholds frozen; new labels/grid so not an identity replay of 2021/2048"
+      }
+    },
+    "750": {
+      "package_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750",
+      "run_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1",
+      "input_files": {
+        "ATLAS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1/atlas/ATLAS.json",
+          "sha256": "0086cd0c009390c0ae081f409cf58de3d9e55c0016360f3e5acf9b4883a432eb"
+        },
+        "CAMPAIGN": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1/CAMPAIGN.json",
+          "sha256": "0269c9ea412fb330590eaf78701a1a4cd9b729052987b00a268ad5c0ca153058"
+        },
+        "START": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1/final_evaluation/START.json",
+          "sha256": "647e800b0eb13e76220bd8c2029a3163d47bbcef45a03d22d2ad440150c49375"
+        },
+        "SUMMARY": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1/final_evaluation/SUMMARY.json",
+          "sha256": "01a57c03009626cdd29933a54b2d74c6ef5c49751a9872e17a9fbe3050eb2db2"
+        },
+        "SEALED_RESULTS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1/final_evaluation/SEALED_RESULTS.csv",
+          "sha256": "f8b0724db772e814c09e82c5861a831adf0687dd6c28d44938d0f387b67f2288"
+        },
+        "TEST_ACCEPTANCE": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/runs/C50_N750_ANCHOR_BUDGET_V1/sealed_references/sealed_test2000_v1/ACCEPTED_LABELS.json",
+          "sha256": "99469ae5cbd89fc223769599585b647f7a1882ce22221e76ccd0bfba5b704683"
+        },
+        "PACKAGE_LOCK": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/provenance/PACKAGE_LOCK.json",
+          "sha256": "8937eb1e6349bc02a3ad45ca195deb9888e057a9e015f0e2b7950e0bb4510284"
+        },
+        "TRAINING_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/configs/global/training.json",
+          "sha256": "0615b076de42a55e51bd5c66ff1c2c2c8ae587681d8c3a1a7ed041e85b8598fa"
+        },
+        "RELEASE_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N750/configs/global/release.json",
+          "sha256": "469108cd5eefe1e64961f7cea0ba7d6aec4385fa14937e2747cbdb2875ab0135"
+        },
+        "TRAIN_REFERENCE_INDEX": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_C50_N720_DATASETS_v1/TRAIN/ANCHOR_BUDGET_ABLATION_V1_20261103/NEW130_ACCEPTANCE_AND_INDEX_v1/REFERENCE_INDEX_N750.json",
+          "sha256": "408d1b34783e8dcfa9d030b0ad601595f9eabcc757fe055bca17983c7c744ebc"
+        }
+      },
+      "summary": {
+        "status": "COMPLETE",
+        "n_total": 2000,
+        "passes": 1983,
+        "failures_or_invalid": 17,
+        "execution_errors": 0,
+        "fraction": 0.9915,
+        "atlas_sha256": "0086cd0c009390c0ae081f409cf58de3d9e55c0016360f3e5acf9b4883a432eb",
+        "scope": "Final sealed evaluation only; no feedback into training or selection",
+        "metrics_protocol": "historical global defaults ymax12 amplitude_floor.02; six thresholds frozen; new labels/grid so not an identity replay of 2021/2048"
+      }
+    },
+    "800": {
+      "package_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800",
+      "run_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/runs/C50_N800_ANCHOR_BUDGET_V1",
+      "input_files": {
+        "ATLAS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/runs/C50_N800_ANCHOR_BUDGET_V1/atlas/ATLAS.json",
+          "sha256": "f71c7344fedfb84126dc023eb7e65d47f0970f3e74055eb71339f56c211cd134"
+        },
+        "CAMPAIGN": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/runs/C50_N800_ANCHOR_BUDGET_V1/CAMPAIGN.json",
+          "sha256": "92796514c5f4a26dde435f8fc34fe60073bc1e9faa113aa1a78732851def4ec0"
+        },
+        "START": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/runs/C50_N800_ANCHOR_BUDGET_V1/final_evaluation/START.json",
+          "sha256": "498db573f087930454895a7b24115ad16463e1b7449f1b73d41c07c5fe9ce883"
+        },
+        "SUMMARY": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/runs/C50_N800_ANCHOR_BUDGET_V1/final_evaluation/SUMMARY.json",
+          "sha256": "a99a07cdfaae810010f04b4e6b22aae13f4ebe0facf397c63051b3b7427141cc"
+        },
+        "SEALED_RESULTS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/runs/C50_N800_ANCHOR_BUDGET_V1/final_evaluation/SEALED_RESULTS.csv",
+          "sha256": "a777dc3a25a8b462334ff0ecef42e008609fa82e9616ac1ca715fafde2c99922"
+        },
+        "TEST_ACCEPTANCE": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/runs/C50_N800_ANCHOR_BUDGET_V1/sealed_references/sealed_test2000_v1/ACCEPTED_LABELS.json",
+          "sha256": "99469ae5cbd89fc223769599585b647f7a1882ce22221e76ccd0bfba5b704683"
+        },
+        "PACKAGE_LOCK": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/provenance/PACKAGE_LOCK.json",
+          "sha256": "d760f62661054a104f329378b3dfeda1a8ecf09c0909306e15b7ed1539287fbc"
+        },
+        "TRAINING_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/configs/global/training.json",
+          "sha256": "c67331f3a8aaf148529d01f6b3d987329b33ae5ff3262a6b29d64440cb25b8e3"
+        },
+        "RELEASE_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N800/configs/global/release.json",
+          "sha256": "412d8433f3d401c89615c55279714b489338def9366dc067a0d56242481480a5"
+        },
+        "TRAIN_REFERENCE_INDEX": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_C50_N720_DATASETS_v1/TRAIN/ANCHOR_BUDGET_ABLATION_V1_20261103/NEW130_ACCEPTANCE_AND_INDEX_v1/REFERENCE_INDEX_N800.json",
+          "sha256": "552941499bf0f71fa260c849558a12c86a39681beb9d8546d7821b0e5159eba5"
+        }
+      },
+      "summary": {
+        "status": "COMPLETE",
+        "n_total": 2000,
+        "passes": 1991,
+        "failures_or_invalid": 9,
+        "execution_errors": 0,
+        "fraction": 0.9955,
+        "atlas_sha256": "f71c7344fedfb84126dc023eb7e65d47f0970f3e74055eb71339f56c211cd134",
+        "scope": "Final sealed evaluation only; no feedback into training or selection",
+        "metrics_protocol": "historical global defaults ymax12 amplitude_floor.02; six thresholds frozen; new labels/grid so not an identity replay of 2021/2048"
+      }
+    },
+    "850": {
+      "package_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850",
+      "run_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1",
+      "input_files": {
+        "ATLAS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/atlas/ATLAS.json",
+          "sha256": "5a1aacfd358b51a77251a4ca33282770a91b5a261dd1bb8ffc016e546f23d8c3"
+        },
+        "CAMPAIGN": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/CAMPAIGN.json",
+          "sha256": "f617522d9e568ab637b871abf0eb7c73c8732279c5f0abc4110ee696fa5970ed"
+        },
+        "START": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/final_evaluation/START.json",
+          "sha256": "190c316832ec0cd7b9199f0f2d40c17a13415ce00de8b3171c656c22bd78ea2d"
+        },
+        "SUMMARY": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/final_evaluation/SUMMARY.json",
+          "sha256": "9cdfc17f63de2e80358e7896893cbe901fb0367797b4b29e7035e07a7c1c789c"
+        },
+        "SEALED_RESULTS": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/final_evaluation/SEALED_RESULTS.csv",
+          "sha256": "af2d2ae2f6a8386b418d1f53c0162e00e3c6603b2d53e5e70892f2cb60676c41"
+        },
+        "TEST_ACCEPTANCE": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/sealed_references/sealed_test2000_v1/ACCEPTED_LABELS.json",
+          "sha256": "99469ae5cbd89fc223769599585b647f7a1882ce22221e76ccd0bfba5b704683"
+        },
+        "PACKAGE_LOCK": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/provenance/PACKAGE_LOCK.json",
+          "sha256": "42ec175a4feb8f281d657645c72eb11787c5e19218a393905aa62035c47e02f4"
+        },
+        "TRAINING_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/configs/global/training.json",
+          "sha256": "da947144b674268a871709968b909c20db72bbdb7f8e2564e82a1d2bf92e14fb"
+        },
+        "RELEASE_CONFIG": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/configs/global/release.json",
+          "sha256": "00296ac6fbfbd24a87ffbe3bf3684f2cfd51c4104699064c040e885406cedfa3"
+        },
+        "TRAIN_REFERENCE_INDEX": {
+          "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_C50_N720_DATASETS_v1/TRAIN/ANCHOR_BUDGET_ABLATION_V1_20261103/NEW130_ACCEPTANCE_AND_INDEX_v1/REFERENCE_INDEX_N850.json",
+          "sha256": "22b6658e7e4ff57807174cf269ae721770c4a07c50504fbf6f0d43e8d6a9f223"
+        }
+      },
+      "summary": {
+        "status": "COMPLETE",
+        "n_total": 2000,
+        "passes": 1991,
+        "failures_or_invalid": 9,
+        "execution_errors": 0,
+        "fraction": 0.9955,
+        "atlas_sha256": "5a1aacfd358b51a77251a4ca33282770a91b5a261dd1bb8ffc016e546f23d8c3",
+        "scope": "Final sealed evaluation only; no feedback into training or selection",
+        "metrics_protocol": "historical global defaults ymax12 amplitude_floor.02; six thresholds frozen; new labels/grid so not an identity replay of 2021/2048"
+      }
+    }
+  },
+  "note": "SHA256 evidence of input manifests and evaluation files; joint checkpoint bytes are not copied or rehashed here.",
+  "limitations": [
+    "Previously studied TEST2000; do not treat as statistically independent holdout.",
+    "Single training realization per budget; no multi-seed uncertainty.",
+    "Local-distance diagnostic is descriptive, not a TRAIN selection rule."
+  ]
+}

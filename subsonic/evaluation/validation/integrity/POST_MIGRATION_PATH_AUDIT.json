@@ -1,0 +1,132 @@
+{
+  "legacy_path_occurrences_in_maintained_tree": [
+    {
+      "file": "scripts/verify/reorganize_repository.py",
+      "line": 54,
+      "text": "(\"experiments/P1_fixed_M_alpha/\", \"results/p1/fixed_M_alpha_snapshot/\"),"
+    },
+    {
+      "file": "scripts/verify/reorganize_repository.py",
+      "line": 55,
+      "text": "(\"experiments/P2_fixed_M_alpha_sweep/\", \"results/p2/fixed_M_alpha_sweep_snapshot/\"),"
+    },
+    {
+      "file": "scripts/verify/reorganize_repository.py",
+      "line": 66,
+      "text": "(\"src/p1_p2_partial_snapshot/\", \"src/pinn/p1_p2_partial_snapshot/\"),"
+    }
+  ],
+  "note": "Legacy tokens in reorganize_repository.py are migration source mappings, not runtime dependencies.",
+  "external_absolute_occurrences": [
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/HPC_VALIDATE_CPU.slurm",
+      "line": 10,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "#SBATCH --output=/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/logs/cpu_%j.out"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/HPC_VALIDATE_CPU.slurm",
+      "line": 11,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "#SBATCH --error=/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/logs/cpu_%j.err"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/HPC_VALIDATE_CPU.slurm",
+      "line": 14,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "VALIDATION_ROOT=\"/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1\""
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/ENVIRONMENT_PREFLIGHT.sh",
+      "line": 5,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "VALIDATION_ROOT=\"/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1\""
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/HPC_VALIDATE_GPU.slurm",
+      "line": 11,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "#SBATCH --output=/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/logs/gpu_%j.out"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/HPC_VALIDATE_GPU.slurm",
+      "line": 12,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "#SBATCH --error=/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/logs/gpu_%j.err"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/HPC_VALIDATE_GPU.slurm",
+      "line": 15,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "VALIDATION_ROOT=\"/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1\""
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 4,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "`/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1`,"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 16,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "'mkdir -p /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/package /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/logs /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/runs'"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 39,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "usv13rn@jean-zay.idris.fr:/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/package/"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 56,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/package/KH_ARTICLE_SUBSONIC/src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/ENVIRONMENT_PREFLIGHT.sh --environment-only"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 78,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/package/KH_ARTICLE_SUBSONIC/src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/ENVIRONMENT_PREFLIGHT.sh --locate-checkpoints"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 84,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "column -s, -t < /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/preflight_v1/CHECKPOINT_RESOLUTION.csv"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 93,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/package/KH_ARTICLE_SUBSONIC/src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/ENVIRONMENT_PREFLIGHT.sh --stage-checkpoints"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 104,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "mkdir -p /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/logs"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 105,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "sbatch /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/package/KH_ARTICLE_SUBSONIC/src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/HPC_VALIDATE_CPU.slurm"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 125,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "sbatch /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/package/KH_ARTICLE_SUBSONIC/src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/HPC_VALIDATE_GPU.slurm"
+    },
+    {
+      "file": "src/pinn/reconstruction/P12_PINN_TRAINER_V1/HPC_VALIDATION_V1/VALIDATION_PROCEDURE.md",
+      "line": 148,
+      "classification": "REQUIRED_HPC_PATH_OR_DOCUMENTED_PROVENANCE",
+      "text": "rsync -av usv13rn@jean-zay.idris.fr:/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC_P12_VALIDATION/V1/runs/ /path/to/P12_HPC_RESULTS_V1/"
+    }
+  ],
+  "external_note": "Remaining absolute paths are explicit Jean Zay scheduler/validation locations; portable local code uses repository-root-relative pathlib paths.",
+  "status": "PASS"
+}

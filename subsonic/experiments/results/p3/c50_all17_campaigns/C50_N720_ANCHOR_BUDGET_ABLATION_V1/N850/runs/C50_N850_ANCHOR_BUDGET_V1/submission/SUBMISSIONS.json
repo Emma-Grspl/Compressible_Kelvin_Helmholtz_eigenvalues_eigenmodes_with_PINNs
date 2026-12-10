@@ -1,0 +1,37 @@
+[
+  {
+    "stage": "primary",
+    "job_id": "1959583",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/submission/primary_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/submission/primary_%A_%a.err",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/slurm/primary.slurm"
+    ]
+  },
+  {
+    "stage": "prefit",
+    "job_id": "1959584",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/submission/prefit_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/submission/prefit_%A_%a.err",
+      "--dependency=afterok:1959583",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/slurm/prefit.slurm"
+    ]
+  },
+  {
+    "stage": "joint",
+    "job_id": "1959585",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/submission/joint_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/runs/C50_N850_ANCHOR_BUDGET_V1/submission/joint_%A_%a.err",
+      "--dependency=afterok:1959584",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_BUDGET_ABLATION_V1/N850/slurm/joint.slurm"
+    ]
+  }
+]

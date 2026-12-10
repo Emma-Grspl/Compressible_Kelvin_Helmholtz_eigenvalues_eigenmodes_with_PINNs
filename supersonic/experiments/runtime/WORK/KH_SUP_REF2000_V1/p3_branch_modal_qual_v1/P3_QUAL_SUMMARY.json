@@ -1,0 +1,42 @@
+{
+  "branch_points_bidirectionally_comparable": 25,
+  "branch_points_expected": 40,
+  "branch_points_reported": 40,
+  "branch_screen_pass": 25,
+  "combined_modal_spectral_screen_pass": 37,
+  "expected_modal_points": 40,
+  "expected_spectral_points": 40,
+  "expected_tasks": 50,
+  "finished_tasks": 50,
+  "limitations": [
+    "P2 candidates start from historical/continuation predictors, not globally independent branch discovery",
+    "No full neutral curve mapping or special analytical treatment at M=1",
+    "P2 strict spectral checks use same underlying shooting formulation, not independent solver",
+    "Modal errors measure three-resolution self-consistency, not independent eigenfunction correctness",
+    "Analytic far-field tails are constructed at prescribed amplitude, not independent residual tests",
+    "No globally frozen tolerances or 2000-point certified dataset",
+    "Blumen digitized contours: physical agreement within absolute 1e-2 where evaluable; missing coverage not rejection"
+  ],
+  "max_bidirectional_delta_ci": 2.7166423943736362e-08,
+  "max_bidirectional_delta_cr": 9.859945082624222e-09,
+  "max_nominal_strict_modal_l2_core": 1.0471414474377071e-05,
+  "missing_tasks": [],
+  "modal_points_checked": 40,
+  "modal_screen_pass": 37,
+  "screen_thresholds_provisional": {
+    "branch_delta_ci_max": 1e-06,
+    "branch_delta_cr_max": 1e-06,
+    "branch_relative_ci_max": 0.01,
+    "modal_match_max": 1e-06,
+    "mode_analytic_tail_amplitude_max": 1e-05,
+    "nominal_strict_core_p_l2_max": 0.001,
+    "spectral_residual_max": 1e-08,
+    "strict_delta_ci_max": 1e-07,
+    "strict_delta_cr_max": 1e-07,
+    "strict_relative_ci_max": 0.005
+  },
+  "spectral_points_checked": 40,
+  "spectral_screen_pass": 40,
+  "status": "QUALIFICATION_SCREEN_ONLY_NOT_REF2000_CERTIFICATE",
+  "version": "KH_SUP_P3_BRANCH_MODAL_QUAL_V1"
+}

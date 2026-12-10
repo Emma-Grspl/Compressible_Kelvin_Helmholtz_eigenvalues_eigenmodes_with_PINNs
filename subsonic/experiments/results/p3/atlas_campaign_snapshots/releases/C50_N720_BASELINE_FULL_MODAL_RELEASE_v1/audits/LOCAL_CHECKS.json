@@ -1,0 +1,81 @@
+{
+  "status": "PASS_LOCAL_CHECKS_WITH_TENSOR_SKIPS",
+  "package_lock_sha256": "e3674b049b4d37d4777c3c430beed231700d25f5e954fd69008459be9cc0c67c",
+  "compiled_python_files": 39,
+  "compiled_files": [
+    "scripts/adapt_sealed_references.py",
+    "scripts/adapt_train_references.py",
+    "scripts/assemble_atlas.py",
+    "scripts/assign_anchors.py",
+    "scripts/common.py",
+    "scripts/diagnose_train.py",
+    "scripts/evaluate_final.py",
+    "scripts/evaluation_core.py",
+    "scripts/freeze_package.py",
+    "scripts/init_campaign.py",
+    "scripts/labels.py",
+    "scripts/preflight.py",
+    "scripts/record_reference_acceptance.py",
+    "scripts/reference_adapter_core.py",
+    "scripts/run_local_checks.py",
+    "scripts/submit_campaign.py",
+    "scripts/train_joint.py",
+    "scripts/train_prefit.py",
+    "scripts/train_primary.py",
+    "scripts/train_stage.py",
+    "scripts/validate_checkpoint.py",
+    "source/__init__.py",
+    "source/originals/joint_pinn_global_validation.py",
+    "source/originals/test_mid_joint_pinn_full_gep.py",
+    "source/originals/train_kh_subsonic_2d_pressure_pq_firstorder_mini.py",
+    "source/originals/train_subsonic_joint_spectral_modal_chart.py",
+    "source/originals/train_subsonic_seedGEP_pQscaled2d_continuous_M_alpha.py",
+    "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha.py",
+    "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha_etaaware.py",
+    "source/runtime/__init__.py",
+    "source/runtime/base.py",
+    "source/runtime/eta.py",
+    "source/runtime/joint.py",
+    "source/runtime/legacy.py",
+    "source/runtime/metrics.py",
+    "source/runtime/scaled.py",
+    "tests/test_adapter_v2.py",
+    "tests/test_guards.py",
+    "tests/test_tensor_contracts.py"
+  ],
+  "unittest_returncode": 0,
+  "torch_available": false,
+  "tensor_tests_status": "SKIPPED_PYTORCH_UNAVAILABLE",
+  "slurm_syntax": [
+    {
+      "file": "slurm/joint.slurm",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "file": "slurm/prefit.slurm",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "file": "slurm/primary.slurm",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "preflight_expected_blocked": true,
+  "geometry": {
+    "unique": 720,
+    "experts": 50,
+    "uses": 864,
+    "min": 10,
+    "max": 52
+  },
+  "training_executed": false,
+  "optimizer_steps_executed": 0,
+  "slurm_submitted": false,
+  "classical_solver_executed": false,
+  "sealed_test_opened": false,
+  "real_producer_outputs_examined": 0,
+  "synthetic_producer_serialized_fixture_points": 5
+}

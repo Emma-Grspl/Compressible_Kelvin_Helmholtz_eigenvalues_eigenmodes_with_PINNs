@@ -1,0 +1,37 @@
+FOCUS_ABLATION_GPU_COMMAND P01_WIDTH_X1P5 pilot /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_01_trainer.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/tasks/P01_WIDTH_X1P5/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/pilot_runs/P01_WIDTH_X1P5 --device cuda --prefit-steps 3 --modal-steps 3 --joint-steps 3 --spectral-lr 0.00015 --modal-lr 0.00015 --joint-spectral-lr 4e-05 --joint-modal-lr 7e-05 --n-interior 1024 --n-boundary 96 --print-every 1
+train Mach: 1.00 1.03 1.05 1.06 1.10 1.11 1.11 1.11 1.13 1.13 1.13 1.15 1.18 1.18 1.20 1.21 1.21 1.25
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.00 loss=5.939558e+01
+[spectral_prefit] 2/3 M=1.03 loss=5.642763e+01
+[spectral_prefit] 3/3 M=1.21 loss=8.305860e+00
+[modal_frozen] 1/3 M=1.13 loss=1.048116e+02 rk=1.110e-01 rq=8.873e-02
+[modal_frozen] 2/3 M=1.15 loss=5.408498e+01 rk=1.036e-01 rq=9.369e-02
+[modal_frozen] 3/3 M=1.17 loss=4.672554e+01 rk=9.830e-02 rq=9.445e-02
+[joint] 1/3 Mphys=1.098 Manchor=1.11 loss=6.647170e+02 spec=1.185e+01
+[joint] 2/3 Mphys=1.233 Manchor=1.18 loss=5.867506e+02 spec=1.097e+01
+[joint] 3/3 Mphys=1.143 Manchor=1.00 loss=2.558116e+03 spec=5.040e+01
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/pilot_runs/P01_WIDTH_X1P5/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 23,
+    "n_mach": 18,
+    "cr_mae": 0.16206499972646676,
+    "cr_max_abs": 0.2650235593926662,
+    "ci_mae": 0.030406182177434356,
+    "ci_max_abs": 0.11354550438707958,
+    "omega_i_mae": 0.002576193781161667,
+    "spectral_error_mean": 0.16726696779975955,
+    "spectral_error_max": 0.2779921669643784
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/pilot_runs/P01_WIDTH_X1P5
+FOCUS_ABLATION_GPU_PASS P01_WIDTH_X1P5 pilot BEST_SHA 129495e1cafaac6cad541042c1de770dec527f4709a03c057cbe508690e81872

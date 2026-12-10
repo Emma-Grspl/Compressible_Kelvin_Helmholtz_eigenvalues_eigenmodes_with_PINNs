@@ -1,0 +1,84 @@
+{
+  "baseline_changed": false,
+  "cross_route_distance": 4.701145247508184e-10,
+  "cross_route_modal_overlap": 1.0,
+  "method": "two original V2 routes with long legs partitioned",
+  "paths": {
+    "ALPHA_FIRST": {
+      "distance_to_reference": 1.5837522367416723e-10,
+      "end": {
+        "M": 1.025,
+        "alpha": 0.331588453,
+        "ci": 0.01552794477040011,
+        "cr": 0.1808039315484754
+      },
+      "min_step_modal_overlap": 0.9988652485249679,
+      "mode_overlap_with_reference": 0.9999999999999998,
+      "n_steps": 81,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 7.461392831228969e-10,
+        "min_modal_overlap": 0.9988652485612197,
+        "pass": true,
+        "return_abs_complex_error": 4.6838958764971754e-12
+      },
+      "spectral_modal_gate_pass": true
+    },
+    "M_FIRST": {
+      "distance_to_reference": 4.630606346492422e-10,
+      "end": {
+        "M": 1.025,
+        "alpha": 0.331588453,
+        "ci": 0.01552794523587662,
+        "cr": 0.18080393148260215
+      },
+      "min_step_modal_overlap": 0.9995030018572132,
+      "mode_overlap_with_reference": 1.0,
+      "n_steps": 83,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 5.038691951876194e-09,
+        "min_modal_overlap": 0.9995030018995542,
+        "pass": true,
+        "return_abs_complex_error": 3.630761939014392e-13
+      },
+      "spectral_modal_gate_pass": true
+    }
+  },
+  "reference": {
+    "ci": 0.0155279447820618,
+    "cr": 0.1808039313905301
+  },
+  "reference_grid_check": {
+    "issues": [],
+    "pass": true,
+    "settings": {
+      "box_L50": {
+        "ci": 0.0155279447820618,
+        "cr": 0.1808039313905301,
+        "difference_from_ref": 0.0,
+        "residual": 0.0
+      },
+      "box_L60": {
+        "ci": 0.015527944782061806,
+        "cr": 0.1808039313905301,
+        "difference_from_ref": 5.204170427930421e-18,
+        "residual": 1.5780716590696565e-12
+      },
+      "strict_L50_refined": {
+        "ci": 0.015527944782061806,
+        "cr": 0.1808039313905301,
+        "difference_from_ref": 5.204170427930421e-18,
+        "residual": 1.0118415306616443e-12
+      }
+    }
+  },
+  "seed": {
+    "M": 1.1,
+    "alpha": 0.160064027807,
+    "ci": 0.1045022299460002,
+    "cr": 0.14193583844170718,
+    "residual": 0.0
+  },
+  "source_ref_sha256": "6416310026857048601eb17a12f0eee4919be87ad76737dbf3c081b9e4473ead",
+  "target_id": 87,
+  "verdict": "TWO_ROUTES_SUPPORTED"
+}

@@ -1,0 +1,193 @@
+{
+  "alignment": "one complex pressure-derived factor per target, applied unchanged to p and physical dp/dy",
+  "asset_id": "F04",
+  "caption": {
+    "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/F04_CAPTION.md",
+    "sha256": "107b42a8fa44e01192b1de7fc3d1ad11976fddda81b22693e4e3802d6d5fb7b6"
+  },
+  "exports": {
+    "publication": {
+      "pdf": {
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/publication/F04_PUBLICATION.pdf",
+        "sha256": "943e7fb5995dc2a42dd3538335ec85450e0697ec94cf24e728a3d109ed46ee9b"
+      },
+      "png": {
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/publication/F04_PUBLICATION.png",
+        "sha256": "02068ec0b54331f348dc39b96aeb95a52f565bb2c0dd9e800b2af99b07bd1a2a"
+      },
+      "svg": {
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/publication/F04_PUBLICATION.svg",
+        "sha256": "281acbc8450e055dcd08dd292698ddc74dcee74e418ffc6124b3fdbe51422dc1"
+      }
+    },
+    "repository": {
+      "pdf": {
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/repository/F04_REPOSITORY.pdf",
+        "sha256": "54b927486e98a89ad77a44be5368d05b5cf2883917b0296ac0718e8c243fc3d7"
+      },
+      "png": {
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/repository/F04_REPOSITORY.png",
+        "sha256": "2ce8de6a69709053298082e346b0ea86b98a26cf67f4cdd62494a789c7637bf1"
+      },
+      "svg": {
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/repository/F04_REPOSITORY.svg",
+        "sha256": "6fdc3731faa243878ed4d9d1e2f1a6d9c2ca92224fe689f45478dfaedee2fdd7"
+      }
+    }
+  },
+  "frozen_targets": [
+    {
+      "Mach": 1.125,
+      "alpha": 0.098147795,
+      "candidate": "P01_WIDTH_X1P5",
+      "checkpoint_sha256": "2b49eebeb87b17a85acd76d1bb929fa20457c884f9dd51164ef25d99761de88e",
+      "parent": "PINN_01",
+      "reference_mode_sha256": "c17fd73db7c16b915525f107f9d756b6b2a1392454916526449e3059b940b98d",
+      "representation": "Riccati (kappa, q, centered log-amplitude)",
+      "role": "typical",
+      "target_id": 252
+    },
+    {
+      "Mach": 1.0,
+      "alpha": 0.104927683,
+      "candidate": "P04_SPEC",
+      "checkpoint_sha256": "d330aed7030d925731874faed42b9305de59a76aa421b9971f57f98f42cb986a",
+      "parent": "PINN_04",
+      "reference_mode_sha256": "8d0bc25d0bd3a8818acaa3efce9a4ea8c818e9bd4a0c8d402de98c13a9dc66f4",
+      "representation": "Riccati (kappa, q, centered log-amplitude)",
+      "role": "difficult",
+      "target_id": 13
+    },
+    {
+      "Mach": 1.125,
+      "alpha": 0.090315515,
+      "candidate": "P02_DIRECT_P_SCALED",
+      "checkpoint_sha256": "05553d45142741513e4729c474f7c0bb1433a606fcb9a7039baffa760253b3f0",
+      "parent": "PINN_02",
+      "reference_mode_sha256": "7ca5f0192cde92396000f9cd7fa10d113c05ff48f2177cfb24537e1c75e1bc7a",
+      "representation": "direct p_scaled (Re p, Im p, Re p_y, Im p_y)",
+      "role": "direct representation",
+      "target_id": 250
+    }
+  ],
+  "generated_utc": "2026-12-10T12:31:54.923780+00:00",
+  "generator": {
+    "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/GENERATION_SCRIPTS/generate_f04_nearest_anchor.py",
+    "sha256": "38b872b62a8dea321454198dc85276c2743b361fa8968a5da78a179ff6199938"
+  },
+  "graphical_parameters": {
+    "canvas_publication_in": [
+      7.2,
+      7.82
+    ],
+    "canvas_repository_in": [
+      7.2,
+      8.15
+    ],
+    "classical_style": "black; real solid; imaginary dotted; 2.2 pt",
+    "neural_style": "Direct PINN magenta; real dashed; imaginary dash-dot; 2.0 pt",
+    "png_dpi": 320,
+    "x_limits": [
+      -12,
+      12
+    ],
+    "x_scale": "linear",
+    "y_scale": "linear; pressure limits shared across cases; derivative limits adapted per case and printed through axis ticks"
+  },
+  "inference_exporter": {
+    "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/GENERATION_SCRIPTS/export_f04_nearest_anchor_fields.py",
+    "sha256": "4959f26b3bf6e3713e737ca500369b26c0ddd17a242164e3ac18922a88b086cc"
+  },
+  "intermediate_data": {
+    "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_PLOTTED_DATA.csv",
+    "rows": 723,
+    "sha256": "68a966e096d579b517b06ab7faadb0cd1846a375093057e0c984cc0654c60519"
+  },
+  "limitations": [
+    "Three predeclared examples; no post-view replacement.",
+    "REFERENCE is development-selected and not an independent held-out atlas.",
+    "The adverse derivative case is not typical.",
+    "No global branch or stability-boundary claim follows from these examples."
+  ],
+  "no_new_classical_calculation": true,
+  "no_optimization": true,
+  "no_shooting": true,
+  "no_training": true,
+  "previews": [
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/preview/F04_dual_version_preview.png",
+      "sha256": "9f9984a02885dd8715f1b777a19c78e8f19335f9975ee586b1170137992fb0bc"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/preview/F04_dual_version_preview.svg",
+      "sha256": "dda32faefce8ed4bc501efdd907f29ebb1ac601d969471d174f79a320a23df0a"
+    }
+  ],
+  "reproduction_status": "PASS",
+  "selection_protocol": "Historical deterministic rules reapplied to the nearest-anchor REFERENCE table before curve inspection",
+  "sources": [
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/POINTWISE_REFERENCE_2000.csv",
+      "sha256": "56861d36035bcdb2da7721d91b85be3d133961d57185cb1fb0812eb356b1fbb1"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/ROUTING_2000.csv",
+      "sha256": "58db8dd9bb2b30e99a5eafe5eae0b3a47122a4b4c8d9fa3fc3a23d70626d009d"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/MODEL_REGISTRY.csv",
+      "sha256": "41d1b0f709531302f572ff48ca9fbd8bb1817becf5981787fa86166c2e692333"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_REPRODUCTION_CHECKS.json",
+      "sha256": "68b6fbd48e073f4ab1fc598c5cf6434ca763d87dc4f351be6e305a11f290717b"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0252_FIELDS.npz",
+      "sha256": "419d38ebe162b204fdc47d5cf356267af62270ab0ba7c16cc0d927cf5813af8b"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0252_FIELDS.csv",
+      "sha256": "02bc7fb54308a7f2acb09c0a97aac011ea2781cd1738adc125f43d568fa9e8be"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0252_METADATA.json",
+      "sha256": "4212a906bdb01bb4bd954afd2e515cbd014b74a164e82ae345ed70badc2285bb"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0013_FIELDS.npz",
+      "sha256": "d2ed9897fbfb9cce0c80e55364e57baef80c97b1dd0523f55b7fe3dde82dcc45"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0013_FIELDS.csv",
+      "sha256": "23a45941f2a6acbc93d789ee5cb8a8111e8e582a580ddcd2762be8d0c4264f2b"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0013_METADATA.json",
+      "sha256": "4ff499a6296a18b891b8578127987752f628251c862cecb7b0d22b7eb5a9bb70"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0250_FIELDS.npz",
+      "sha256": "fa1e4d7fcba5eed5b13afb44ce340a3f3be1529be035efe4038fbfee184a8a92"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0250_FIELDS.csv",
+      "sha256": "8f7d577c8bfd014b483a87aab4c94b49b52fe6b5f7a4290a9cd98d83202ed2c2"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F04/data/F04_TARGET_0250_METADATA.json",
+      "sha256": "0beeef72fed618077e6742b605cd62df5ba39223d69ab9a38bb7dbbe61857464"
+    }
+  ],
+  "status": "PRODUCED_REQUIRES_EDITORIAL_REVIEW",
+  "style": {
+    "path": "09_ARTICLE_ASSETS/FIGURE_STYLE.json",
+    "sha256": "0af4c8823ce6eecc9f64f8a25d1ca9116e591d030e84fd46beb174f0f0e29de7"
+  },
+  "title": "Complex eigenmode reconstruction",
+  "versions": {
+    "publication": "general title removed and vertical space reclaimed; no internal target identifiers displayed",
+    "repository": "general title present"
+  },
+  "versions_share_intermediate_data": true
+}

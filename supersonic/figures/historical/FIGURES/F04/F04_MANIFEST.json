@@ -1,0 +1,192 @@
+{
+  "alignment": "one complex pressure-derived factor per target, applied unchanged to p and physical dp/dy",
+  "asset_id": "F04",
+  "caption": {
+    "path": "09_ARTICLE_ASSETS/FIGURES/F04/F04_CAPTION.md",
+    "sha256": "41e43adaec8c90de3b1962a35db9c7d8612a966a7d6b1f7fefd828cd4096a76d"
+  },
+  "exports": {
+    "publication": {
+      "pdf": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F04/publication/F04_PUBLICATION.pdf",
+        "sha256": "b7add826167ab54feda484cb6ed30b4b900d5262335a8a15bd51768d036b370b"
+      },
+      "png": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F04/publication/F04_PUBLICATION.png",
+        "sha256": "26e754a1492361aa6a6cb8f0a6f74bee6b26232dc7a0f92fb753f2dbc809ad29"
+      },
+      "svg": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F04/publication/F04_PUBLICATION.svg",
+        "sha256": "4c6f5316ec78b7248efc4507d743a7a7ae02f373f2f4e3581c6f27de5ea05aba"
+      }
+    },
+    "repository": {
+      "pdf": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F04/repository/F04_REPOSITORY.pdf",
+        "sha256": "b744f4cd444789679488c60edc257a263b1fb89316a84e16032a47f2a45019d2"
+      },
+      "png": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F04/repository/F04_REPOSITORY.png",
+        "sha256": "954b2ea9282b8ee2add81765b3c6c7ce880ed4d9c92713e2acf004d7373f428e"
+      },
+      "svg": {
+        "path": "09_ARTICLE_ASSETS/FIGURES/F04/repository/F04_REPOSITORY.svg",
+        "sha256": "f3cb20749b8964342abd2c27f8a9de0e4c4a4b602a89121fc4a4c1786cee06c4"
+      }
+    }
+  },
+  "frozen_targets": [
+    {
+      "Mach": 1.325,
+      "alpha": 0.244446279,
+      "candidate": "D_PINN_09",
+      "checkpoint_sha256": "6ffb47513d4e84c3169d36ebbe921b4aca9f4f9a4997b6e54717c7420881d940",
+      "parent": "PINN_09",
+      "reference_mode_sha256": "356f9632231a17d60c9b10f338014d31e96490f26a1565222b4d97894f2807ca",
+      "representation": "Riccati (kappa, q, centered log-amplitude)",
+      "role": "typical",
+      "target_id": 667
+    },
+    {
+      "Mach": 1.025,
+      "alpha": 0.05,
+      "candidate": "P01_WIDTH_X1P5",
+      "checkpoint_sha256": "2b49eebeb87b17a85acd76d1bb929fa20457c884f9dd51164ef25d99761de88e",
+      "parent": "PINN_01",
+      "reference_mode_sha256": "daae73e4192018d13e40a4093df8b5ab257967cddcf1f03172bf77b98543b39a",
+      "representation": "Riccati (kappa, q, centered log-amplitude)",
+      "role": "difficult",
+      "target_id": 48
+    },
+    {
+      "Mach": 1.0,
+      "alpha": 0.062299268,
+      "candidate": "P02_DIRECT_P_SCALED",
+      "checkpoint_sha256": "05553d45142741513e4729c474f7c0bb1433a606fcb9a7039baffa760253b3f0",
+      "parent": "PINN_02",
+      "reference_mode_sha256": "296ab4e114e2e2b71fc490b7aeb0bf4d17a5bbc7fcec563c9f917afb07e058cd",
+      "representation": "direct p_scaled (Re p, Im p, Re p_y, Im p_y)",
+      "role": "direct representation",
+      "target_id": 6
+    }
+  ],
+  "generated_utc": "2026-12-10T08:19:37.733375+00:00",
+  "generator": {
+    "path": "09_ARTICLE_ASSETS/GENERATION_SCRIPTS/generate_f04_complex_eigenmodes.py",
+    "sha256": "08271b34ea5ad6d9fac565992daed475275e0065709a1ba897d0395c97239d93"
+  },
+  "graphical_parameters": {
+    "canvas_publication_in": [
+      7.2,
+      7.82
+    ],
+    "canvas_repository_in": [
+      7.2,
+      8.15
+    ],
+    "classical_style": "black; real solid; imaginary dotted; 2.2 pt",
+    "neural_style": "Direct PINN magenta; real dashed; imaginary dash-dot; 2.0 pt",
+    "png_dpi": 320,
+    "x_limits": [
+      -12,
+      12
+    ],
+    "x_scale": "linear",
+    "y_scale": "linear; pressure limits shared across cases; derivative limits adapted per case and printed through axis ticks"
+  },
+  "inference_exporter": {
+    "path": "09_ARTICLE_ASSETS/GENERATION_SCRIPTS/export_f04_neural_fields.py",
+    "sha256": "d096c52dc4d67055004e62c854efd17ae32e07c1c5805b4fc95ffb7b9a518b27"
+  },
+  "intermediate_data": {
+    "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_PLOTTED_DATA.csv",
+    "rows": 723,
+    "sha256": "43af58d7e5d88ac0f7afcab04033066b3cef17277503fc81b992f7e3a97b3271"
+  },
+  "limitations": [
+    "Three predeclared examples; no post-view replacement.",
+    "REFERENCE is development-selected and not an independent held-out atlas.",
+    "The adverse derivative case is not typical.",
+    "No global branch or stability-boundary claim follows from these examples."
+  ],
+  "no_new_classical_calculation": true,
+  "no_optimization": true,
+  "no_shooting": true,
+  "no_training": true,
+  "previews": [
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/preview/F04_dual_version_preview.png",
+      "sha256": "80264de44b3716c7f2c9ec911ac08fe85b18ea68a59c49d353a4d563cf4fb8a1"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/preview/F04_dual_version_preview.svg",
+      "sha256": "f62f278f3356ed81f0a6024e3ee14284377ba17c6bbbe6345372361eb1e3cf51"
+    }
+  ],
+  "reproduction_status": "PASS",
+  "sources": [
+    {
+      "path": "09_ARTICLE_ASSETS/F04_INFERENCE_EXPORT_SPEC.md",
+      "sha256": "06b3c52f3d6ae59806846e6913f2cfeb97e44041b6249431d09c9183db83b042"
+    },
+    {
+      "path": "04_RESULTS/REFERENCE/POINTWISE_FIX1_2000.csv",
+      "sha256": "25a7b5fb566e2d3132cf62d287da76d39011f4582de90f0b6a5bc804a306c5a0"
+    },
+    {
+      "path": "03_REFERENCES/FIXED_ROUTING_2000.csv",
+      "sha256": "a139284d63a132cb42fdf628bac3ee7a4dc82e9331dff4e951f411d43e69832c"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_REPRODUCTION_CHECKS.json",
+      "sha256": "cb41dd20c669a41a35cfa5ff4dfca84dbd5401681b8613f65fee7b089769ab7c"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0667_FIELDS.npz",
+      "sha256": "bcc8c91fc2536512281077cbd00085276647f7bebf717aff893894b48d7fd6f8"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0667_FIELDS.csv",
+      "sha256": "6ee74f233cb49586097909de99a823b141f7831d49eb269dada83627b78afaaf"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0667_METADATA.json",
+      "sha256": "e7f735f2f55f351cf47abee58c21bf9eda389ad4147b4b59df21829f98619317"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0048_FIELDS.npz",
+      "sha256": "d8c975f4548b92a077b07fc2cbc03559260b25b13f49c53461f3f9ccae6e1940"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0048_FIELDS.csv",
+      "sha256": "a95ec262436e1b6030e532d84b96f3306e4891002f3e93d11c87653ca2a2a0a1"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0048_METADATA.json",
+      "sha256": "abad401c48109bbb987b7f047a054f89e5e08cad98fc7ad8fa6472a85c822f4d"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0006_FIELDS.npz",
+      "sha256": "c804ef598db46e4ca1f1e8b7f97a6f3c0e88de65e1e38084a2be5505e537b10f"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0006_FIELDS.csv",
+      "sha256": "ca4eb8d0bbc06a23dec219cf2cf609f2a5415fd506119ee3adbcb5267b971626"
+    },
+    {
+      "path": "09_ARTICLE_ASSETS/FIGURES/F04/data/F04_TARGET_0006_METADATA.json",
+      "sha256": "d5d85ec952166b3afa749c72266414dcc16ed185f38d86f39868b570bcd0fd94"
+    }
+  ],
+  "status": "PRODUCED_REQUIRES_EDITORIAL_REVIEW",
+  "style": {
+    "path": "09_ARTICLE_ASSETS/FIGURE_STYLE.json",
+    "sha256": "0af4c8823ce6eecc9f64f8a25d1ca9116e591d030e84fd46beb174f0f0e29de7"
+  },
+  "title": "Complex eigenmode reconstruction",
+  "versions": {
+    "publication": "general title removed and vertical space reclaimed; no internal target identifiers displayed",
+    "repository": "general title present"
+  },
+  "versions_share_intermediate_data": true
+}

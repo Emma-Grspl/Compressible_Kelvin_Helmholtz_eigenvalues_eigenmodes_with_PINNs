@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/blumen_extension_v4.py", line 442, in <module>
+    main()
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/blumen_extension_v4.py", line 438, in main
+    elif args.audit:audit(s4,out)
+                    ^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/blumen_extension_v4.py", line 344, in audit
+    target=out/'03_FINAL_AUDIT.json';require(not target.exists(),'Audit already exists')
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/blumen_extension_v4.py", line 47, in require
+    if not cond: raise RuntimeError('[V4 STOP] ' + msg)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [V4 STOP] Audit already exists
+AUDIT ERROR: Rapport existant : /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/run_required_v4_20261022_01/05_CONTOUR_AUDIT_INDEPENDENT.json; utiliser un chemin nouveau
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/blumen_extension_v4.py", line 442, in <module>
+    main()
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/blumen_extension_v4.py", line 439, in main
+    elif args.seal:seal(s4,out)
+                   ^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/blumen_extension_v4.py", line 407, in seal
+    with target.open('x',encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/classical_A2_Blumen_extension_v4/run_required_v4_20261022_01/04_SHA256_PROVENANCE.txt'

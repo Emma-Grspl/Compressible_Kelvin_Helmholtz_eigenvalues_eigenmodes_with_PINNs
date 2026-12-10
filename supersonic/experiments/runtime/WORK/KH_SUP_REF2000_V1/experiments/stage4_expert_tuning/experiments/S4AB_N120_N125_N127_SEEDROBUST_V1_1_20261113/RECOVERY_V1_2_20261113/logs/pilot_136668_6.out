@@ -1,0 +1,21 @@
+RUN_V1_2 pilot N120_S3_R1 budget 120 seed_group 3 repeat 1 expert_index None PYTHONHASHSEED 0
+SMOKE_PASS task 0 N 120 PINN_01 anchors 15 modal_samples 1920
+SMOKE_PASS task 1 N 120 PINN_02 anchors 20 modal_samples 2560
+SMOKE_PASS task 2 N 120 PINN_03 anchors 20 modal_samples 2560
+SMOKE_PASS task 3 N 120 PINN_04 anchors 16 modal_samples 2048
+SMOKE_PASS task 4 N 120 PINN_05 anchors 19 modal_samples 2432
+SMOKE_PASS task 5 N 120 PINN_06 anchors 15 modal_samples 1920
+SMOKE_PASS task 6 N 120 PINN_07 anchors 12 modal_samples 1536
+SMOKE_PASS task 7 N 120 PINN_08 anchors 17 modal_samples 2176
+SMOKE_PASS task 8 N 120 PINN_09 anchors 14 modal_samples 1792
+SMOKE_PASS task 9 N 120 PINN_10 anchors 12 modal_samples 1536
+SMOKE_PASS task 10 N 120 PINN_11 anchors 14 modal_samples 1792
+SMOKE_PASS task 11 N 120 PINN_12 anchors 9 modal_samples 1152
+SMOKE_PASS task 12 N 120 PINN_13 anchors 13 modal_samples 1664
+SMOKE_PASS task 13 N 120 PINN_14 anchors 14 modal_samples 1792
+SMOKE_PASS task 14 N 120 PINN_15 anchors 7 modal_samples 896
+SMOKE_PASS task 15 N 120 PINN_16 anchors 13 modal_samples 1664
+SMOKE_PASS task 16 N 120 PINN_17 anchors 10 modal_samples 1280
+ALL_17_CPU_SMOKE_PASS; safe to submit GPU arrays
+
+SEEDROBUST_V1_2_PILOT_PASS N120_S3_R1

@@ -1,0 +1,37 @@
+GPU_EXEC L01_N160_B pilot /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_01_trainer.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/L01_N160_B/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L01_N160_B --device cuda --prefit-steps 3 --modal-steps 3 --joint-steps 3 --spectral-lr 1e-4 --modal-lr 7e-5 --joint-spectral-lr 2.5e-5 --joint-modal-lr 2.5e-5 --n-interior 1024 --n-boundary 96 --print-every 1
+train Mach: 1.00 1.03 1.05 1.06 1.10 1.11 1.11 1.11 1.13 1.13 1.13 1.15 1.18 1.18 1.20 1.21 1.21 1.25
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.21 loss=9.504505e-01
+[spectral_prefit] 2/3 M=1.05 loss=5.792121e+01
+[spectral_prefit] 3/3 M=1.21 loss=7.310121e-01
+[modal_frozen] 1/3 M=1.14 loss=8.045925e+01 rk=8.938e-02 rq=7.723e-02
+[modal_frozen] 2/3 M=1.02 loss=5.768551e+01 rk=8.701e-02 rq=7.651e-02
+[modal_frozen] 3/3 M=1.24 loss=4.948583e+01 rk=8.623e-02 rq=7.733e-02
+[joint] 1/3 Mphys=1.073 Manchor=1.18 loss=8.815310e+02 spec=1.624e+01
+[joint] 2/3 Mphys=1.098 Manchor=1.25 loss=6.039044e+01 spec=5.417e-01
+[joint] 3/3 Mphys=1.047 Manchor=1.11 loss=3.060419e+02 spec=5.395e+00
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L01_N160_B/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 23,
+    "n_mach": 18,
+    "cr_mae": 0.14352504263333737,
+    "cr_max_abs": 0.31194549798488824,
+    "ci_mae": 0.03286599679576776,
+    "ci_max_abs": 0.12195103334969173,
+    "omega_i_mae": 0.002661804272886793,
+    "spectral_error_mean": 0.14865044581740022,
+    "spectral_error_max": 0.32899287382855197
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/pilot_runs/L01_N160_B
+MEGA_GPU_TRAIN_PASS L01_N160_B pilot SHA_PASS

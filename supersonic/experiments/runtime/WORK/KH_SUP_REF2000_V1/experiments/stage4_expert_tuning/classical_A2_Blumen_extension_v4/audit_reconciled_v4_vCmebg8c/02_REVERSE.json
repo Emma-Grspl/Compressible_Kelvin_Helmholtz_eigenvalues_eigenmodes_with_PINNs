@@ -1,0 +1,3369 @@
+{
+  "c_symmetry_comparison_only_not_global_branch_proof": true,
+  "failures": [],
+  "max_literal_distance": 1.4864646695624392e-09,
+  "max_quotient_distance": 1.4864646695624392e-09,
+  "n_forward": 40,
+  "n_reverse": 40,
+  "reverse": [
+    {
+      "alpha": 0.253344446373,
+      "ci": 0.0510409278257526,
+      "cr": 0.2019710563870594,
+      "jump_quotient": 0.0,
+      "literal_distance": 0.0,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.764771356925639e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.021682702733628666,
+            "mu_right": 0.12477753829997824,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 1.9781232541893982e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.021682702733628666,
+            "mu_right": 0.12477753829997824,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 2.0106332022860378e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.021682702733628666,
+            "mu_right": 0.12477753829997824,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 3.1889458385415638e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "modal_pair_from_previous": null,
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.0510409278257526,
+            "cr": 0.2019710563870594
+          },
+          "box_L60": {
+            "ci": 0.0510409278257526,
+            "cr": 0.2019710563870594,
+            "residual": 2.0111890595318204e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.0510409278257526,
+            "cr": 0.2019710563870594,
+            "residual": 2.0142032359207476e-10
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.0106332022860378e-10,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.021682702733628666,
+        "mu_right": 0.12477753829997824,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 0.0
+    },
+    {
+      "alpha": 0.252607707402,
+      "ci": 0.051451426693009734,
+      "cr": 0.2016299029358658,
+      "jump_quotient": 0.0005337555594845748,
+      "literal_distance": 3.8413799312529574e-10,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9999890019153278,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.999997170829182,
+            "direct": {
+              "defect": 2.829170817952864e-06,
+              "overlap": 0.999997170829182,
+              "phase_aligned_normalized_l2": 0.002378726893929971
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.18902996051387255,
+              "overlap": 0.8109700394861274,
+              "phase_aligned_normalized_l2": 0.6148657748059694
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9999890019153278,
+            "direct": {
+              "defect": 1.0998084672197983e-05,
+              "overlap": 0.9999890019153278,
+              "phase_aligned_normalized_l2": 0.0046900073927869206
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4688313988277637,
+              "overlap": 0.5311686011722363,
+              "phase_aligned_normalized_l2": 0.9683299012503577
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9999627304755504,
+            "direct": {
+              "defect": 3.72695244496013e-05,
+              "overlap": 0.9999627304755504,
+              "phase_aligned_normalized_l2": 0.008633599996479023
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.6102834717148521,
+              "overlap": 0.3897165282851479,
+              "phase_aligned_normalized_l2": 1.1047927151414894
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.051451426693009734,
+            "cr": 0.2016299029358658,
+            "residual": 1.5142753919668056e-10
+          },
+          "box_L60": {
+            "ci": 0.051451426693009734,
+            "cr": 0.2016299029358658,
+            "residual": 1.5142753919668056e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.051451426693009734,
+            "cr": 0.2016299029358658,
+            "residual": 1.5183136394678366e-10
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.5137970776318474e-10,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.02180067280016532,
+        "mu_right": 0.12430692724757787,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 3.8413799312529574e-10
+    },
+    {
+      "alpha": 0.250107707402,
+      "ci": 0.05284564513359095,
+      "cr": 0.20046173089655323,
+      "jump_quotient": 0.0018189202768368964,
+      "literal_distance": 1.1512234058127412e-13,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.999873838689666,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999675281786926,
+            "direct": {
+              "defect": 3.247182130738935e-05,
+              "overlap": 0.9999675281786926,
+              "phase_aligned_normalized_l2": 0.008058761853707968
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.18544857661044056,
+              "overlap": 0.8145514233895594,
+              "phase_aligned_normalized_l2": 0.6090132619417093
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.999873838689666,
+            "direct": {
+              "defect": 0.00012616131033404976,
+              "overlap": 0.999873838689666,
+              "phase_aligned_normalized_l2": 0.015884666212045487
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4631159039538999,
+              "overlap": 0.5368840960461001,
+              "phase_aligned_normalized_l2": 0.9624093764650258
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9995737891152378,
+            "direct": {
+              "defect": 0.0004262108847622459,
+              "overlap": 0.9995737891152378,
+              "phase_aligned_normalized_l2": 0.02919626293765166
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.6057727943898331,
+              "overlap": 0.3942272056101669,
+              "phase_aligned_normalized_l2": 1.1007023161507685
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.05284564513359095,
+            "cr": 0.20046173089655323,
+            "residual": 4.129666422415598e-12
+          },
+          "box_L60": {
+            "ci": 0.05284564513359095,
+            "cr": 0.20046173089655323,
+            "residual": 4.129666422415598e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.05284564513359095,
+            "cr": 0.20046173089655323,
+            "residual": 3.716274089387484e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 4.1822344174739895e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.022194757241427814,
+        "mu_right": 0.12271356809825233,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.1512234058127412e-13
+    },
+    {
+      "alpha": 0.24760770740200003,
+      "ci": 0.05424182034859809,
+      "cr": 0.199276968493713,
+      "jump_quotient": 0.0018311109147683968,
+      "literal_distance": 1.3770867267002284e-12,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998745623485196,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999676891354171,
+            "direct": {
+              "defect": 3.2310864582885124e-05,
+              "overlap": 0.9999676891354171,
+              "phase_aligned_normalized_l2": 0.008038764156620732
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.17994832355394408,
+              "overlap": 0.8200516764460559,
+              "phase_aligned_normalized_l2": 0.5999138664074103
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998745623485196,
+            "direct": {
+              "defect": 0.00012543765148043118,
+              "overlap": 0.9998745623485196,
+              "phase_aligned_normalized_l2": 0.01583904362519601
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4541542892267738,
+              "overlap": 0.5458457107732262,
+              "phase_aligned_normalized_l2": 0.9530522432970543
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9995781615403929,
+            "direct": {
+              "defect": 0.00042183845960708233,
+              "overlap": 0.9995781615403929,
+              "phase_aligned_normalized_l2": 0.029046117110797524
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.598741488739676,
+              "overlap": 0.401258511260324,
+              "phase_aligned_normalized_l2": 1.0942956535961166
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.05424182034859809,
+            "cr": 0.199276968493713,
+            "residual": 3.672555754171864e-12
+          },
+          "box_L60": {
+            "ci": 0.05424182034859809,
+            "cr": 0.199276968493713,
+            "residual": 3.672555754171864e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.05424182034859809,
+            "cr": 0.199276968493713,
+            "residual": 3.309862740220879e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.7518579068833186e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.022579207511678002,
+        "mu_right": 0.12112574049253426,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.3770867267002284e-12
+    },
+    {
+      "alpha": 0.24510770740200002,
+      "ci": 0.05563996785801848,
+      "cr": 0.19807516944175962,
+      "jump_quotient": 0.0018436749766090838,
+      "literal_distance": 1.4758823438986956e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998752760121871,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999678486481978,
+            "direct": {
+              "defect": 3.2151351802234274e-05,
+              "overlap": 0.9999678486481978,
+              "phase_aligned_normalized_l2": 0.008018896657550123
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.1745206393785872,
+              "overlap": 0.8254793606214128,
+              "phase_aligned_normalized_l2": 0.59079715533944
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998752760121871,
+            "direct": {
+              "defect": 0.0001247239878129358,
+              "overlap": 0.9998752760121871,
+              "phase_aligned_normalized_l2": 0.01579392211028887
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4451072559708362,
+              "overlap": 0.5548927440291638,
+              "phase_aligned_normalized_l2": 0.9435117974576006
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9995824554805084,
+            "direct": {
+              "defect": 0.0004175445194916083,
+              "overlap": 0.9995824554805084,
+              "phase_aligned_normalized_l2": 0.028897907173067335
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5916790334369508,
+              "overlap": 0.4083209665630492,
+              "phase_aligned_normalized_l2": 1.0878226265682756
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.05563996785801848,
+            "cr": 0.19807516944175962,
+            "residual": 3.972963056018028e-12
+          },
+          "box_L60": {
+            "ci": 0.05563996785801848,
+            "cr": 0.19807516944175962,
+            "residual": 3.972963056018028e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.05563996785801848,
+            "cr": 0.19807516944175962,
+            "residual": 3.5146414824632957e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 4.017991558987976e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.022954004850747774,
+        "mu_right": 0.11954344563199532,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.4758823438986956e-14
+    },
+    {
+      "alpha": 0.24260770740200002,
+      "ci": 0.05704010302963335,
+      "cr": 0.1968558696298469,
+      "jump_quotient": 0.0018566288078459244,
+      "literal_distance": 1.3517593248066124e-13,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998759794193599,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999680066906914,
+            "direct": {
+              "defect": 3.199330930858668e-05,
+              "overlap": 0.9999680066906914,
+              "phase_aligned_normalized_l2": 0.0079991636198526
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.1691667825734663,
+              "overlap": 0.8308332174265337,
+              "phase_aligned_normalized_l2": 0.5816644781546597
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998759794193599,
+            "direct": {
+              "defect": 0.00012402058064009402,
+              "overlap": 0.9998759794193599,
+              "phase_aligned_normalized_l2": 0.01574932256575463
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4359800900721347,
+              "overlap": 0.5640199099278653,
+              "phase_aligned_normalized_l2": 0.9337880809607013
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9995866688421178,
+            "direct": {
+              "defect": 0.0004133311578822241,
+              "overlap": 0.9995866688421178,
+              "phase_aligned_normalized_l2": 0.028751735873933735
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.584582689219215,
+              "overlap": 0.415417310780785,
+              "phase_aligned_normalized_l2": 1.081279509857849
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.05704010302963335,
+            "cr": 0.1968558696298469,
+            "residual": 3.840013073720702e-12
+          },
+          "box_L60": {
+            "ci": 0.05704010302963335,
+            "cr": 0.1968558696298469,
+            "residual": 3.840013073720702e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.05704010302963335,
+            "cr": 0.1968558696298469,
+            "residual": 3.4056589909275744e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.911016207362547e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.023319130533051655,
+        "mu_right": 0.11796668433343745,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.3517593248066124e-13
+    },
+    {
+      "alpha": 0.24010770740200002,
+      "ci": 0.058442241460742825,
+      "cr": 0.19561858623164577,
+      "jump_quotient": 0.0018699899431436262,
+      "literal_distance": 1.2917600117394872e-13,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998766723228569,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999681632369426,
+            "direct": {
+              "defect": 3.183676305740235e-05,
+              "overlap": 0.9999681632369426,
+              "phase_aligned_normalized_l2": 0.007979569293815594
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.1638879642034904,
+              "overlap": 0.8361120357965096,
+              "phase_aligned_normalized_l2": 0.5725171861236837
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998766723228569,
+            "direct": {
+              "defect": 0.00012332767714307025,
+              "overlap": 0.9998766723228569,
+              "phase_aligned_normalized_l2": 0.01570526517719903
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4267783634925293,
+              "overlap": 0.5732216365074707,
+              "phase_aligned_normalized_l2": 0.9238813381517448
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.999590799725595,
+            "direct": {
+              "defect": 0.0004092002744050527,
+              "overlap": 0.999590799725595,
+              "phase_aligned_normalized_l2": 0.028607700865503075
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5774491347012568,
+              "overlap": 0.4225508652987432,
+              "phase_aligned_normalized_l2": 1.0746619326106763
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.058442241460742825,
+            "cr": 0.19561858623164577,
+            "residual": 3.750776284509096e-12
+          },
+          "box_L60": {
+            "ci": 0.058442241460742825,
+            "cr": 0.19561858623164577,
+            "residual": 3.750776284509096e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.058442241460742825,
+            "cr": 0.19561858623164577,
+            "residual": 3.349782416823872e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.87367270227387e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.023674566045826427,
+        "mu_right": 0.11639545710320492,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.2917600117394872e-13
+    },
+    {
+      "alpha": 0.23760770740200002,
+      "ci": 0.05984639898098992,
+      "cr": 0.19436281661673233,
+      "jump_quotient": 0.0018837769685943022,
+      "literal_distance": 1.4447283684967486e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998773544844709,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999683182599673,
+            "direct": {
+              "defect": 3.1681740032651895e-05,
+              "overlap": 0.9999683182599673,
+              "phase_aligned_normalized_l2": 0.007960118093678246
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.158685347085887,
+              "overlap": 0.841314652914113,
+              "phase_aligned_normalized_l2": 0.56335663142611
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998773544844709,
+            "direct": {
+              "defect": 0.0001226455155290962,
+              "overlap": 0.9998773544844709,
+              "phase_aligned_normalized_l2": 0.015661769729446044
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.417507920233273,
+              "overlap": 0.582492079766727,
+              "phase_aligned_normalized_l2": 0.913792011601407
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9995948463990664,
+            "direct": {
+              "defect": 0.0004051536009336276,
+              "overlap": 0.9995948463990664,
+              "phase_aligned_normalized_l2": 0.028465895416572712
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5702744510367386,
+              "overlap": 0.42972554896326143,
+              "phase_aligned_normalized_l2": 1.0679648412159817
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.05984639898098992,
+            "cr": 0.19436281661673233,
+            "residual": 3.659748212711998e-12
+          },
+          "box_L60": {
+            "ci": 0.05984639898098992,
+            "cr": 0.19436281661673233,
+            "residual": 3.659748212711998e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.05984639898098992,
+            "cr": 0.19436281661673233,
+            "residual": 3.248909484689504e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.796040930116053e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.024020293112987933,
+        "mu_right": 0.11482976410276347,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.4447283684967486e-14
+    },
+    {
+      "alpha": 0.23510770740200002,
+      "ci": 0.06125259165971199,
+      "cr": 0.19308803718842163,
+      "jump_quotient": 0.0018980095996953446,
+      "literal_distance": 3.714066345514227e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.999878025674462,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999684717317148,
+            "direct": {
+              "defect": 3.1528268285230254e-05,
+              "overlap": 0.9999684717317148,
+              "phase_aligned_normalized_l2": 0.00794081460370789
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.15356004514613342,
+              "overlap": 0.8464399548538666,
+              "phase_aligned_normalized_l2": 0.554184166403432
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.999878025674462,
+            "direct": {
+              "defect": 0.00012197432553795462,
+              "overlap": 0.999878025674462,
+              "phase_aligned_normalized_l2": 0.015618855626322604
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.40817486207202414,
+              "overlap": 0.5918251379279759,
+              "phase_aligned_normalized_l2": 0.9035207380818928
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9995988072861834,
+            "direct": {
+              "defect": 0.0004011927138165561,
+              "overlap": 0.9995988072861834,
+              "phase_aligned_normalized_l2": 0.02832640866105536
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5630541144178767,
+              "overlap": 0.43694588558212333,
+              "phase_aligned_normalized_l2": 1.0611824672674126
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.06125259165971199,
+            "cr": 0.19308803718842163,
+            "residual": 3.5595171428295664e-12
+          },
+          "box_L60": {
+            "ci": 0.06125259165971199,
+            "cr": 0.19308803718842163,
+            "residual": 3.5595171428295664e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.06125259165971199,
+            "cr": 0.19308803718842163,
+            "residual": 3.1586405978354064e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.670718886782664e-12,
+        "left_far_amplitude": 9.999999999999987e-07,
+        "mu_left": 0.024356293723131483,
+        "mu_right": 0.11326960511626419,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 3.714066345514227e-14
+    },
+    {
+      "alpha": 0.232607707402,
+      "ci": 0.06266083581181421,
+      "cr": 0.19179370212941102,
+      "jump_quotient": 0.001912708769497883,
+      "literal_distance": 1.6390390064140162e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998786856705777,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999686236229033,
+            "direct": {
+              "defect": 3.137637709671459e-05,
+              "overlap": 0.9999686236229033,
+              "phase_aligned_normalized_l2": 0.007921663600117666
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.14851312281371265,
+              "overlap": 0.8514868771862873,
+              "phase_aligned_normalized_l2": 0.5450011427762563
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998786856705777,
+            "direct": {
+              "defect": 0.00012131432942230624,
+              "overlap": 0.9998786856705777,
+              "phase_aligned_normalized_l2": 0.01557654194115666
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.39878553370847725,
+              "overlap": 0.6012144662915228,
+              "phase_aligned_normalized_l2": 0.8930683442027013
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996026809526671,
+            "direct": {
+              "defect": 0.00039731904733286694,
+              "overlap": 0.9996026809526671,
+              "phase_aligned_normalized_l2": 0.028189325899455876
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5557829965794847,
+              "overlap": 0.44421700342051534,
+              "phase_aligned_normalized_l2": 1.054308300810996
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.06266083581181421,
+            "cr": 0.19179370212941102,
+            "residual": 3.462058876488429e-12
+          },
+          "box_L60": {
+            "ci": 0.06266083581181421,
+            "cr": 0.19179370212941102,
+            "residual": 3.462058876488429e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.06266083581181421,
+            "cr": 0.19179370212941102,
+            "residual": 3.0722154378622326e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.6018267545454067e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.024682550159778396,
+        "mu_right": 0.11171497951403944,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.6390390064140162e-14
+    },
+    {
+      "alpha": 0.230107707402,
+      "ci": 0.06407114800461862,
+      "cr": 0.19047924204690106,
+      "jump_quotient": 0.0019278967269241553,
+      "literal_distance": 1.8652490251804595e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998793342570422,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999687739028497,
+            "direct": {
+              "defect": 3.122609715033864e-05,
+              "overlap": 0.9999687739028497,
+              "phase_aligned_normalized_l2": 0.007902670074138063
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.14354559445447934,
+              "overlap": 0.8564544055455207,
+              "phase_aligned_normalized_l2": 0.5358089108151886
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998793342570422,
+            "direct": {
+              "defect": 0.00012066574295777066,
+              "overlap": 0.9998793342570422,
+              "phase_aligned_normalized_l2": 0.015534847469979914
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.38934650738909604,
+              "overlap": 0.610653492610904,
+              "phase_aligned_normalized_l2": 0.8824358417347927
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996064660931971,
+            "direct": {
+              "defect": 0.0003935339068028565,
+              "overlap": 0.9996064660931971,
+              "phase_aligned_normalized_l2": 0.028054728899166232
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5484553740842675,
+              "overlap": 0.4515446259157325,
+              "phase_aligned_normalized_l2": 1.0473350696737578
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.06407114800461862,
+            "cr": 0.19047924204690106,
+            "residual": 3.37382107246084e-12
+          },
+          "box_L60": {
+            "ci": 0.06407114800461862,
+            "cr": 0.19047924204690106,
+            "residual": 3.37382107246084e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.06407114800461862,
+            "cr": 0.19047924204690106,
+            "residual": 2.992472899587203e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.5521460890976502e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.024999045035190515,
+        "mu_right": 0.11016588621231384,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.8652490251804595e-14
+    },
+    {
+      "alpha": 0.227607707402,
+      "ci": 0.0654835450647764,
+      "cr": 0.18914406250910343,
+      "jump_quotient": 0.0019435971428502948,
+      "literal_distance": 2.113594372828829e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998799712235611,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999689225393086,
+            "direct": {
+              "defect": 3.107746069141992e-05,
+              "overlap": 0.9999689225393086,
+              "phase_aligned_normalized_l2": 0.00788383925399547
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.13865842384017923,
+              "overlap": 0.8613415761598208,
+              "phase_aligned_normalized_l2": 0.5266088184604949
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998799712235611,
+            "direct": {
+              "defect": 0.00012002877643890741,
+              "overlap": 0.9998799712235611,
+              "phase_aligned_normalized_l2": 0.015493790784627719
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3798645670798595,
+              "overlap": 0.6201354329201405,
+              "phase_aligned_normalized_l2": 0.8716244226498698
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996101615187486,
+            "direct": {
+              "defect": 0.0003898384812514033,
+              "overlap": 0.9996101615187486,
+              "phase_aligned_normalized_l2": 0.027922696189709308
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5410649470819187,
+              "overlap": 0.4589350529180814,
+              "phase_aligned_normalized_l2": 1.040254725614759
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.0654835450647764,
+            "cr": 0.18914406250910343,
+            "residual": 3.275083464302304e-12
+          },
+          "box_L60": {
+            "ci": 0.0654835450647764,
+            "cr": 0.18914406250910343,
+            "residual": 3.275083464302304e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.0654835450647764,
+            "cr": 0.18914406250910343,
+            "residual": 2.893801479225156e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.5029080651970124e-12,
+        "left_far_amplitude": 9.999999999999987e-07,
+        "mu_left": 0.025305761327717103,
+        "mu_right": 0.10862232362942659,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 2.113594372828829e-14
+    },
+    {
+      "alpha": 0.225107707402,
+      "ci": 0.06689804408569798,
+      "cr": 0.1877875424608001,
+      "jump_quotient": 0.0019598352281855217,
+      "literal_distance": 2.1347597031275538e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998805963642103,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999690694982819,
+            "direct": {
+              "defect": 3.093050171809608e-05,
+              "overlap": 0.9999690694982819,
+              "phase_aligned_normalized_l2": 0.007865176630959547
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.13385252365567446,
+              "overlap": 0.8661474763443255,
+              "phase_aligned_normalized_l2": 0.517402210385063
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998805963642103,
+            "direct": {
+              "defect": 0.00011940363578966107,
+              "overlap": 0.9998805963642103,
+              "phase_aligned_normalized_l2": 0.015453390294020342
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3703466922528815,
+              "overlap": 0.6296533077471185,
+              "phase_aligned_normalized_l2": 0.8606354538977365
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996137661439852,
+            "direct": {
+              "defect": 0.00038623385601477267,
+              "overlap": 0.9996137661439852,
+              "phase_aligned_normalized_l2": 0.02779330336663034
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.533604868135117,
+              "overlap": 0.466395131864883,
+              "phase_aligned_normalized_l2": 1.0330584379744614
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.06689804408569798,
+            "cr": 0.1877875424608001,
+            "residual": 3.1737917423090743e-12
+          },
+          "box_L60": {
+            "ci": 0.06689804408569798,
+            "cr": 0.1877875424608001,
+            "residual": 3.1737917423090743e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.06689804408569798,
+            "cr": 0.1877875424608001,
+            "residual": 2.7867639560071827e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.3737764576666106e-12,
+        "left_far_amplitude": 1.000000000000002e-06,
+        "mu_left": 0.025602682423318812,
+        "mu_right": 0.1070842896376594,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 2.1347597031275538e-14
+    },
+    {
+      "alpha": 0.222607707402,
+      "ci": 0.06831466243483184,
+      "cr": 0.18640903250552593,
+      "jump_quotient": 0.001976637863619108,
+      "literal_distance": 1.691094288592743e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998812094762565,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999692147438167,
+            "direct": {
+              "defect": 3.0785256183274434e-05,
+              "overlap": 0.9999692147438167,
+              "phase_aligned_normalized_l2": 0.00784668798707766
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.12912875504338306,
+              "overlap": 0.8708712449566169,
+              "phase_aligned_normalized_l2": 0.5081904269924475
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998812094762565,
+            "direct": {
+              "defect": 0.00011879052374352828,
+              "overlap": 0.9998812094762565,
+              "phase_aligned_normalized_l2": 0.015413664310833311
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.36080004134668475,
+              "overlap": 0.6391999586533152,
+              "phase_aligned_normalized_l2": 0.8494704719372943
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996172789748019,
+            "direct": {
+              "defect": 0.00038272102519809614,
+              "overlap": 0.9996172789748019,
+              "phase_aligned_normalized_l2": 0.027666623400700568
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5260677815778338,
+              "overlap": 0.4739322184221661,
+              "phase_aligned_normalized_l2": 1.0257365954062805
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.06831466243483184,
+            "cr": 0.18640903250552593,
+            "residual": 3.072358449834061e-12
+          },
+          "box_L60": {
+            "ci": 0.06831466243483184,
+            "cr": 0.18640903250552593,
+            "residual": 3.072358449834061e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.06831466243483184,
+            "cr": 0.18640903250552593,
+            "residual": 2.6696975208507167e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.2720971700009256e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.025889792161505432,
+        "mu_right": 0.10555178151010897,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.691094288592743e-14
+    },
+    {
+      "alpha": 0.220107707402,
+      "ci": 0.06973341776175807,
+      "cr": 0.18500785304076753,
+      "jump_quotient": 0.0019940337434813365,
+      "literal_distance": 5.306236910969835e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998818103589169,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999693582377882,
+            "direct": {
+              "defect": 3.06417622117916e-05,
+              "overlap": 0.9999693582377882,
+              "phase_aligned_normalized_l2": 0.007828379425116236
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.12448792718512369,
+              "overlap": 0.8755120728148763,
+              "phase_aligned_normalized_l2": 0.49897480334205996
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998818103589169,
+            "direct": {
+              "defect": 0.0001181896410831218,
+              "overlap": 0.9998818103589169,
+              "phase_aligned_normalized_l2": 0.015374631122932466
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.35123193495662686,
+              "overlap": 0.6487680650433731,
+              "phase_aligned_normalized_l2": 0.838131177032124
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996206990962074,
+            "direct": {
+              "defect": 0.00037930090379256765,
+              "overlap": 0.9996206990962074,
+              "phase_aligned_normalized_l2": 0.027542726945332326
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5184458737222353,
+              "overlap": 0.48155412627776467,
+              "phase_aligned_normalized_l2": 1.0182788161620915
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.06973341776175807,
+            "cr": 0.18500785304076753,
+            "residual": 2.9813513644368692e-12
+          },
+          "box_L60": {
+            "ci": 0.06973341776175807,
+            "cr": 0.18500785304076753,
+            "residual": 2.9813513644368692e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.06973341776175807,
+            "cr": 0.18500785304076753,
+            "residual": 2.5731807208490176e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.189193958008358e-12,
+        "left_far_amplitude": 1.000000000000002e-06,
+        "mu_left": 0.026167074886610017,
+        "mu_right": 0.10402479586238557,
+        "right_far_amplitude": 1.000000000000002e-06
+      },
+      "symmetry_quotient_distance": 5.306236910969835e-14
+    },
+    {
+      "alpha": 0.217607707402,
+      "ci": 0.07115432800607616,
+      "cr": 0.18358329222927997,
+      "jump_quotient": 0.0020120535350815595,
+      "literal_distance": 1.7817253344458497e-13,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.1575642873871547e-10,
+            "left_far_amplitude": 1.000000000000002e-06,
+            "mu_left": 0.026434515504687246,
+            "mu_right": 0.10250332858790762,
+            "right_far_amplitude": 9.999999999999968e-07
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 1.3505076922961082e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.026434515504687246,
+            "mu_right": 0.10250332858790762,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 3.0537674358932485e-12,
+            "left_far_amplitude": 1.000000000000002e-06,
+            "mu_left": 0.026434515504687246,
+            "mu_right": 0.10250332858790762,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 2.650926708373474e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.999882398811982,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999694999396517,
+            "direct": {
+              "defect": 3.0500060348326308e-05,
+              "overlap": 0.9999694999396517,
+              "phase_aligned_normalized_l2": 0.007810257402714242
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.11993079692104536,
+              "overlap": 0.8800692030789546,
+              "phase_aligned_normalized_l2": 0.4897566679914534
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.999882398811982,
+            "direct": {
+              "defect": 0.00011760118801795727,
+              "overlap": 0.999882398811982,
+              "phase_aligned_normalized_l2": 0.015336309074738763
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.34164983880715116,
+              "overlap": 0.6583501611928488,
+              "phase_aligned_normalized_l2": 0.826619427314833
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996240256600822,
+            "direct": {
+              "defect": 0.00037597433991776175,
+              "overlap": 0.9996240256600822,
+              "phase_aligned_normalized_l2": 0.027421682658719606
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5107309340589693,
+              "overlap": 0.4892690659410307,
+              "phase_aligned_normalized_l2": 1.0106739672703253
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.07115432800607616,
+            "cr": 0.18358329222927997,
+            "residual": 2.8631365560123533e-12
+          },
+          "box_L60": {
+            "ci": 0.07115432800607616,
+            "cr": 0.18358329222927997,
+            "residual": 2.8631365560123533e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.07115432800607616,
+            "cr": 0.18358329222927997,
+            "residual": 2.457250274542155e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.0537674358932485e-12,
+        "left_far_amplitude": 1.000000000000002e-06,
+        "mu_left": 0.026434515504687246,
+        "mu_right": 0.10250332858790762,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.7817253344458497e-13
+    },
+    {
+      "alpha": 0.21613013698600003,
+      "ci": 0.0719951465561995,
+      "cr": 0.18273004188245906,
+      "jump_quotient": 0.001197919858997886,
+      "literal_distance": 2.1127656828742802e-13,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9999590795578599,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.999989384755297,
+            "direct": {
+              "defect": 1.0615244703027216e-05,
+              "overlap": 0.999989384755297,
+              "phase_aligned_normalized_l2": 0.004607655521635101
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.11635357864073403,
+              "overlap": 0.883646421359266,
+              "phase_aligned_normalized_l2": 0.4823973023157033
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9999590795578599,
+            "direct": {
+              "defect": 4.0920442140102153e-05,
+              "overlap": 0.9999590795578599,
+              "phase_aligned_normalized_l2": 0.00904659517609826
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3339881666629462,
+              "overlap": 0.6660118333370538,
+              "phase_aligned_normalized_l2": 0.8172981911921086
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9998695537266153,
+            "direct": {
+              "defect": 0.00013044627338465453,
+              "overlap": 0.9998695537266153,
+              "phase_aligned_normalized_l2": 0.016152168485045873
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.5044944935130913,
+              "overlap": 0.49550550648690866,
+              "phase_aligned_normalized_l2": 1.0044844384191238
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.0719951465561995,
+            "cr": 0.18273004188245906,
+            "residual": 2.8622322552188607e-12
+          },
+          "box_L60": {
+            "ci": 0.0719951465561995,
+            "cr": 0.18273004188245906,
+            "residual": 2.8622322552188607e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.0719951465561995,
+            "cr": 0.18273004188245906,
+            "residual": 2.4586912560109097e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.07563941807003e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.026587947063925383,
+        "mu_right": 0.10160669120039356,
+        "right_far_amplitude": 9.999999999999968e-07
+      },
+      "symmetry_quotient_distance": 2.1127656828742802e-13
+    },
+    {
+      "alpha": 0.21363013698600003,
+      "ci": 0.07341952305197053,
+      "cr": 0.1812667275967451,
+      "jump_quotient": 0.002042091354587141,
+      "literal_distance": 9.324764873317909e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998833089406134,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999697215897067,
+            "direct": {
+              "defect": 3.0278410293349545e-05,
+              "overlap": 0.9999697215897067,
+              "phase_aligned_normalized_l2": 0.007781826301498838
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.11285450977621247,
+              "overlap": 0.8871454902237875,
+              "phase_aligned_normalized_l2": 0.4750884334020614
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998833089406134,
+            "direct": {
+              "defect": 0.00011669105938660884,
+              "overlap": 0.9998833089406134,
+              "phase_aligned_normalized_l2": 0.015276849111424047
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3263943947374617,
+              "overlap": 0.6736056052625383,
+              "phase_aligned_normalized_l2": 0.8079534574930188
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996291235353029,
+            "direct": {
+              "defect": 0.0003708764646971341,
+              "overlap": 0.9996291235353029,
+              "phase_aligned_normalized_l2": 0.02723514144252363
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.49824334113273194,
+              "overlap": 0.5017566588672681,
+              "phase_aligned_normalized_l2": 0.9982417954911845
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.07341952305197053,
+            "cr": 0.1812667275967451,
+            "residual": 2.7177268882237202e-12
+          },
+          "box_L60": {
+            "ci": 0.07341952305197053,
+            "cr": 0.1812667275967451,
+            "residual": 2.7177268882237202e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.07341952305197053,
+            "cr": 0.1812667275967451,
+            "residual": 2.3224924702380932e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.9542954916373093e-12,
+        "left_far_amplitude": 9.999999999999987e-07,
+        "mu_left": 0.026839699069287876,
+        "mu_right": 0.10009399336302928,
+        "right_far_amplitude": 9.999999999999968e-07
+      },
+      "symmetry_quotient_distance": 9.324764873317909e-14
+    },
+    {
+      "alpha": 0.21113013698600003,
+      "ci": 0.07484610235834965,
+      "cr": 0.1797780213032413,
+      "jump_quotient": 0.0020618862591585707,
+      "literal_distance": 2.50984693997498e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998838642462258,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999698584396433,
+            "direct": {
+              "defect": 3.0141560356744534e-05,
+              "overlap": 0.9999698584396433,
+              "phase_aligned_normalized_l2": 0.007764220547710444
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.1085173873771138,
+              "overlap": 0.8914826126228862,
+              "phase_aligned_normalized_l2": 0.46586991183615584
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998838642462258,
+            "direct": {
+              "defect": 0.00011613575377422691,
+              "overlap": 0.9998838642462258,
+              "phase_aligned_normalized_l2": 0.015240456277567736
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3168116447055441,
+              "overlap": 0.6831883552944559,
+              "phase_aligned_normalized_l2": 0.7960045787626402
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.999632204100662,
+            "direct": {
+              "defect": 0.00036779589933799706,
+              "overlap": 0.999632204100662,
+              "phase_aligned_normalized_l2": 0.027121795638858318
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4902470827798616,
+              "overlap": 0.5097529172201384,
+              "phase_aligned_normalized_l2": 0.9901990535037505
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.07484610235834965,
+            "cr": 0.1797780213032413,
+            "residual": 2.5662168126156842e-12
+          },
+          "box_L60": {
+            "ci": 0.07484610235834965,
+            "cr": 0.1797780213032413,
+            "residual": 2.5662168126156842e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.07484610235834965,
+            "cr": 0.1797780213032413,
+            "residual": 2.134994189570634e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.7705414247138024e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.027081572945868684,
+        "mu_right": 0.09858679937006518,
+        "right_far_amplitude": 9.999999999999987e-07
+      },
+      "symmetry_quotient_distance": 2.50984693997498e-14
+    },
+    {
+      "alpha": 0.20863013698600003,
+      "ci": 0.07627490352959267,
+      "cr": 0.17826307569476563,
+      "jump_quotient": 0.002082434388782788,
+      "literal_distance": 2.650121560127215e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998844063845945,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999699933276279,
+            "direct": {
+              "defect": 3.0006672372073773e-05,
+              "overlap": 0.9999699933276279,
+              "phase_aligned_normalized_l2": 0.0077468280440543885
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.10426624402465967,
+              "overlap": 0.8957337559753403,
+              "phase_aligned_normalized_l2": 0.4566535755354592
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998844063845945,
+            "direct": {
+              "defect": 0.00011559361540547375,
+              "overlap": 0.9998844063845945,
+              "phase_aligned_normalized_l2": 0.01520484234745456
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.30724264556522773,
+              "overlap": 0.6927573544347723,
+              "phase_aligned_normalized_l2": 0.7838911219872665
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996351884304585,
+            "direct": {
+              "defect": 0.00036481156954148997,
+              "overlap": 0.9996351884304585,
+              "phase_aligned_normalized_l2": 0.02701153714772597
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4821262505411804,
+              "overlap": 0.5178737494588196,
+              "phase_aligned_normalized_l2": 0.9819635945809604
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.07627490352959267,
+            "cr": 0.17826307569476563,
+            "residual": 2.4818180585351235e-12
+          },
+          "box_L60": {
+            "ci": 0.07627490352959267,
+            "cr": 0.17826307569476563,
+            "residual": 2.4818180585351235e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.07627490352959267,
+            "cr": 0.17826307569476563,
+            "residual": 2.0542424674321074e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.6854975901195473e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.02731355619645005,
+        "mu_right": 0.09708510187716993,
+        "right_far_amplitude": 9.999999999999987e-07
+      },
+      "symmetry_quotient_distance": 2.650121560127215e-14
+    },
+    {
+      "alpha": 0.20613013698600002,
+      "ci": 0.07770594595122789,
+      "cr": 0.17672099924844326,
+      "jump_quotient": 0.0021037780726164603,
+      "literal_distance": 2.5966524022483135e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998849351374876,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999701261981622,
+            "direct": {
+              "defect": 2.9873801837831948e-05,
+              "overlap": 0.9999701261981622,
+              "phase_aligned_normalized_l2": 0.007729657409980334
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.10010159240857075,
+              "overlap": 0.8998984075914293,
+              "phase_aligned_normalized_l2": 0.44744070536456726
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998849351374876,
+            "direct": {
+              "defect": 0.00011506486251244841,
+              "overlap": 0.9998849351374876,
+              "phase_aligned_normalized_l2": 0.015170027192622195
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.2976953070967825,
+              "overlap": 0.7023046929032175,
+              "phase_aligned_normalized_l2": 0.7716155870597515
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996380758295556,
+            "direct": {
+              "defect": 0.0003619241704444498,
+              "overlap": 0.9996380758295556,
+              "phase_aligned_normalized_l2": 0.026904429763310346
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.47387189681802055,
+              "overlap": 0.5261281031819794,
+              "phase_aligned_normalized_l2": 0.9735213370214548
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.07770594595122789,
+            "cr": 0.17672099924844326,
+            "residual": 2.39774123423861e-12
+          },
+          "box_L60": {
+            "ci": 0.07770594595122789,
+            "cr": 0.17672099924844326,
+            "residual": 2.39774123423861e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.07770594595122789,
+            "cr": 0.17672099924844326,
+            "residual": 1.9544384246531954e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.5659381548930557e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.02753563724556236,
+        "mu_right": 0.09558889241951872,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 2.5966524022483135e-14
+    },
+    {
+      "alpha": 0.20363013698600002,
+      "ci": 0.07913924935110071,
+      "cr": 0.17515085287575524,
+      "jump_quotient": 0.0021259629036632626,
+      "literal_distance": 2.800507664503285e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998854502773238,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999702569914412,
+            "direct": {
+              "defect": 2.9743008558846817e-05,
+              "overlap": 0.9999702569914412,
+              "phase_aligned_normalized_l2": 0.007712717881375775
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.09602389142459034,
+              "overlap": 0.9039761085754097,
+              "phase_aligned_normalized_l2": 0.4382325670796052
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998854502773238,
+            "direct": {
+              "defect": 0.00011454972267621599,
+              "overlap": 0.9998854502773238,
+              "phase_aligned_normalized_l2": 0.015136031360711169
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.28817758705635155,
+              "overlap": 0.7118224129436485,
+              "phase_aligned_normalized_l2": 0.7591805938725668
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996408656021367,
+            "direct": {
+              "defect": 0.00035913439786328105,
+              "overlap": 0.9996408656021367,
+              "phase_aligned_normalized_l2": 0.02680053722831992
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4654752081582664,
+              "overlap": 0.5345247918417336,
+              "phase_aligned_normalized_l2": 0.9648577181722353
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.07913924935110071,
+            "cr": 0.17515085287575524,
+            "residual": 2.2698230430248115e-12
+          },
+          "box_L60": {
+            "ci": 0.07913924935110071,
+            "cr": 0.17515085287575524,
+            "residual": 2.2698230430248115e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.07913924935110071,
+            "cr": 0.17515085287575524,
+            "residual": 1.8455220103936984e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.4786101119299313e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.027747805546606524,
+        "mu_right": 0.0940981612965312,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 2.800507664503285e-14
+    },
+    {
+      "alpha": 0.20113013698600002,
+      "ci": 0.08057483380939329,
+      "cr": 0.17355164623190386,
+      "jump_quotient": 0.0021490380700745115,
+      "literal_distance": 2.8033200073620857e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998859515647094,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999703856428542,
+            "direct": {
+              "defect": 2.9614357145768544e-05,
+              "overlap": 0.9999703856428542,
+              "phase_aligned_normalized_l2": 0.007696019379623279
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.09203354603396363,
+              "overlap": 0.9079664539660364,
+              "phase_aligned_normalized_l2": 0.4290304092578139
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998859515647094,
+            "direct": {
+              "defect": 0.00011404843529061459,
+              "overlap": 0.9998859515647094,
+              "phase_aligned_normalized_l2": 0.015102876235380768
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.2786974737628979,
+              "overlap": 0.7213025262371021,
+              "phase_aligned_normalized_l2": 0.7465888744990752
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996435570386975,
+            "direct": {
+              "defect": 0.00035644296130254993,
+              "overlap": 0.9996435570386975,
+              "phase_aligned_normalized_l2": 0.02669992364418108
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4569276275236095,
+              "overlap": 0.5430723724763905,
+              "phase_aligned_normalized_l2": 0.9559577684433653
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.08057483380939329,
+            "cr": 0.17355164623190386,
+            "residual": 2.114088846878987e-12
+          },
+          "box_L60": {
+            "ci": 0.08057483380939329,
+            "cr": 0.17355164623190386,
+            "residual": 2.114088846878987e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.08057483380939329,
+            "cr": 0.17355164623190386,
+            "residual": 1.691646507579544e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.321311352210538e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.027950051701920355,
+        "mu_right": 0.09261289744199529,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 2.8033200073620857e-14
+    },
+    {
+      "alpha": 0.19863013698600002,
+      "ci": 0.08201271977008501,
+      "cr": 0.17192233364427206,
+      "jump_quotient": 0.00217305672824475,
+      "literal_distance": 1.5511421711216918e-13,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998864387458214,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999705120824522,
+            "direct": {
+              "defect": 2.9487917547754705e-05,
+              "overlap": 0.9999705120824522,
+              "phase_aligned_normalized_l2": 0.007679572585470458
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.08813090715815741,
+              "overlap": 0.9118690928418426,
+              "phase_aligned_normalized_l2": 0.4198354610038495
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998864387458214,
+            "direct": {
+              "defect": 0.00011356125417860685,
+              "overlap": 0.9998864387458214,
+              "phase_aligned_normalized_l2": 0.015070584207561886
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.269262968754967,
+              "overlap": 0.730737031245033,
+              "phase_aligned_normalized_l2": 0.7338432649482681
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996461494029435,
+            "direct": {
+              "defect": 0.00035385059705650423,
+              "overlap": 0.9996461494029435,
+              "phase_aligned_normalized_l2": 0.02660265389229068
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.44822098167295976,
+              "overlap": 0.5517790183270402,
+              "phase_aligned_normalized_l2": 0.946806191015838
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.08201271977008501,
+            "cr": 0.17192233364427206,
+            "residual": 2.059083770551802e-12
+          },
+          "box_L60": {
+            "ci": 0.08201271977008501,
+            "cr": 0.17192233364427206,
+            "residual": 2.059083770551802e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.08201271977008501,
+            "cr": 0.17192233364427206,
+            "residual": 1.6186850140664127e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.229615616663044e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.02814236759850288,
+        "mu_right": 0.09113308827922298,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.5511421711216918e-13
+    },
+    {
+      "alpha": 0.19613013698600001,
+      "ci": 0.08345292805135493,
+      "cr": 0.1702618096067278,
+      "jump_quotient": 0.002198076425582329,
+      "literal_distance": 1.6893970787913562e-13,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998869115493718,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999706362343126,
+            "direct": {
+              "defect": 2.936376568740684e-05,
+              "overlap": 0.9999706362343126,
+              "phase_aligned_normalized_l2": 0.007663389026717466
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.08431627160835553,
+              "overlap": 0.9156837283916445,
+              "phase_aligned_normalized_l2": 0.41064892939920233
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998869115493718,
+            "direct": {
+              "defect": 0.00011308845062818484,
+              "overlap": 0.9998869115493718,
+              "phase_aligned_normalized_l2": 0.015039178875735526
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.25988206954449977,
+              "overlap": 0.7401179304555002,
+              "phase_aligned_normalized_l2": 0.7209466964269963
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996486419177006,
+            "direct": {
+              "defect": 0.00035135808229935783,
+              "overlap": 0.9996486419177006,
+              "phase_aligned_normalized_l2": 0.02650879409929308
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.43934761198900185,
+              "overlap": 0.5606523880109981,
+              "phase_aligned_normalized_l2": 0.9373874460317909
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.08345292805135493,
+            "cr": 0.1702618096067278,
+            "residual": 1.985472526380645e-12
+          },
+          "box_L60": {
+            "ci": 0.08345292805135493,
+            "cr": 0.1702618096067278,
+            "residual": 1.985472526380645e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.08345292805135493,
+            "cr": 0.1702618096067278,
+            "residual": 1.5177669499677264e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.1022110062725675e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.028324746560915565,
+        "mu_right": 0.08965871955728717,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.6893970787913562e-13
+    },
+    {
+      "alpha": 0.193630136986,
+      "ci": 0.08489547985802022,
+      "cr": 0.1685689037862586,
+      "jump_quotient": 0.0022241595787829043,
+      "literal_distance": 3.2841218207507694e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998873696833617,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999707580158569,
+            "direct": {
+              "defect": 2.924198414311352e-05,
+              "overlap": 0.9999707580158569,
+              "phase_aligned_normalized_l2": 0.007647481172662476
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.08058988204953632,
+              "overlap": 0.9194101179504637,
+              "phase_aligned_normalized_l2": 0.4014719966561462
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998873696833617,
+            "direct": {
+              "defect": 0.00011263031663832912,
+              "overlap": 0.9998873696833617,
+              "phase_aligned_normalized_l2": 0.015008685261429738
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.2505627524940731,
+              "overlap": 0.7494372475059269,
+              "phase_aligned_normalized_l2": 0.7079021860314787
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996510337504795,
+            "direct": {
+              "defect": 0.00034896624952052147,
+              "overlap": 0.9996510337504795,
+              "phase_aligned_normalized_l2": 0.02641841212187142
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.430300506930555,
+              "overlap": 0.569699493069445,
+              "phase_aligned_normalized_l2": 0.9276858379112565
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.08489547985802022,
+            "cr": 0.1685689037862586,
+            "residual": 1.852715914514582e-12
+          },
+          "box_L60": {
+            "ci": 0.08489547985802022,
+            "cr": 0.1685689037862586,
+            "residual": 1.852715914514582e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.08489547985802022,
+            "cr": 0.1685689037862586,
+            "residual": 1.4178591890568556e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.0226576636029363e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.028497183524935552,
+        "mu_right": 0.08818977516784852,
+        "right_far_amplitude": 1.000000000000002e-06
+      },
+      "symmetry_quotient_distance": 3.2841218207507694e-14
+    },
+    {
+      "alpha": 0.191130136986,
+      "ci": 0.08634039679341973,
+      "cr": 0.1668423754702632,
+      "jump_quotient": 0.0022513740196018596,
+      "literal_distance": 3.1911118326943863e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998878128312781,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999708773370326,
+            "direct": {
+              "defect": 2.912266296739574e-05,
+              "overlap": 0.9999708773370326,
+              "phase_aligned_normalized_l2": 0.007631862546901083
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.07695192699858344,
+              "overlap": 0.9230480730014166,
+              "phase_aligned_normalized_l2": 0.39230581693006655
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998878128312781,
+            "direct": {
+              "defect": 0.00011218716872185563,
+              "overlap": 0.9998878128312781,
+              "phase_aligned_normalized_l2": 0.014979130062981337
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.24131295584221435,
+              "overlap": 0.7586870441577857,
+              "phase_aligned_normalized_l2": 0.694712826774077
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996533239975646,
+            "direct": {
+              "defect": 0.00034667600243543095,
+              "overlap": 0.9996533239975646,
+              "phase_aligned_normalized_l2": 0.026331578093058947
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.42107343418810184,
+              "overlap": 0.5789265658118982,
+              "phase_aligned_normalized_l2": 0.9176856043200219
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.08634039679341973,
+            "cr": 0.1668423754702632,
+            "residual": 1.752021399775571e-12
+          },
+          "box_L60": {
+            "ci": 0.08634039679341973,
+            "cr": 0.1668423754702632,
+            "residual": 1.752021399775571e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.08634039679341973,
+            "cr": 0.1668423754702632,
+            "residual": 1.3193830636288747e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.9316175762973706e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.02865967523435448,
+        "mu_right": 0.08672623693737161,
+        "right_far_amplitude": 1.000000000000002e-06
+      },
+      "symmetry_quotient_distance": 3.1911118326943863e-14
+    },
+    {
+      "alpha": 0.188630136986,
+      "ci": 0.08778770087204925,
+      "cr": 0.16508090737835615,
+      "jump_quotient": 0.00227979361671716,
+      "literal_distance": 2.9844007634856e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998882406478697,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999709940993935,
+            "direct": {
+              "defect": 2.9005900606504653e-05,
+              "overlap": 0.9999709940993935,
+              "phase_aligned_normalized_l2": 0.007616547854048401
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.07340254085553322,
+              "overlap": 0.9265974591444668,
+              "phase_aligned_normalized_l2": 0.3831515127349316
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998882406478697,
+            "direct": {
+              "defect": 0.00011175935213025845,
+              "overlap": 0.9998882406478697,
+              "phase_aligned_normalized_l2": 0.01495054193868961
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.2321405628997436,
+              "overlap": 0.7678594371002564,
+              "phase_aligned_normalized_l2": 0.6813817768325531
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996555116670907,
+            "direct": {
+              "defect": 0.0003444883329093429,
+              "overlap": 0.9996555116670907,
+              "phase_aligned_normalized_l2": 0.026248365012295258
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4116610705596503,
+              "overlap": 0.5883389294403497,
+              "phase_aligned_normalized_l2": 0.9073710052229466
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.08778770087204925,
+            "cr": 0.16508090737835615,
+            "residual": 1.6520815364164514e-12
+          },
+          "box_L60": {
+            "ci": 0.08778770087204925,
+            "cr": 0.16508090737835615,
+            "residual": 1.6520815364164514e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.08778770087204925,
+            "cr": 0.16508090737835615,
+            "residual": 1.2171963675380877e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.844867261914473e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.028812220464990487,
+        "mu_right": 0.08526808439217459,
+        "right_far_amplitude": 9.999999999999968e-07
+      },
+      "symmetry_quotient_distance": 2.9844007634856e-14
+    },
+    {
+      "alpha": 0.186130136986,
+      "ci": 0.08923741453264167,
+      "cr": 0.16328309874568553,
+      "jump_quotient": 0.002309498988398411,
+      "literal_distance": 3.1678244745042513e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998886527543228,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999711081950365,
+            "direct": {
+              "defect": 2.889180496346011e-05,
+              "overlap": 0.9999711081950365,
+              "phase_aligned_normalized_l2": 0.007601553125968418
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.06994180396776872,
+              "overlap": 0.9300581960322313,
+              "phase_aligned_normalized_l2": 0.3740101708985164
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998886527543228,
+            "direct": {
+              "defect": 0.00011134724567718468,
+              "overlap": 0.9998886527543228,
+              "phase_aligned_normalized_l2": 0.014922951831134797
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.22305338544045894,
+              "overlap": 0.7769466145595411,
+              "phase_aligned_normalized_l2": 0.6679122478895846
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996575956604362,
+            "direct": {
+              "defect": 0.00034240433956378435,
+              "overlap": 0.9996575956604362,
+              "phase_aligned_normalized_l2": 0.026168849403968235
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.4020591275494495,
+              "overlap": 0.5979408724505505,
+              "phase_aligned_normalized_l2": 0.8967264103944408
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.08923741453264167,
+            "cr": 0.16328309874568553,
+            "residual": 1.5549093366287354e-12
+          },
+          "box_L60": {
+            "ci": 0.08923741453264167,
+            "cr": 0.16328309874568553,
+            "residual": 1.5549093366287354e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.08923741453264167,
+            "cr": 0.16328309874568553,
+            "residual": 1.1180600162753365e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.7868814734955113e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.02895482028022741,
+        "mu_right": 0.0838152944915466,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 3.1678244745042513e-14
+    },
+    {
+      "alpha": 0.183630136986,
+      "ci": 0.09068956065172175,
+      "cr": 0.1614474575694309,
+      "jump_quotient": 0.0023405783215096196,
+      "literal_distance": 1.9752979391814175e-13,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998890487327359,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999712195053653,
+            "direct": {
+              "defect": 2.8780494634728093e-05,
+              "overlap": 0.9999712195053653,
+              "phase_aligned_normalized_l2": 0.0075868958915656795
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.06656974272636995,
+              "overlap": 0.93343025727363,
+              "phase_aligned_normalized_l2": 0.36488283798054943
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998890487327359,
+            "direct": {
+              "defect": 0.00011095126726412552,
+              "overlap": 0.9998890487327359,
+              "phase_aligned_normalized_l2": 0.014896393339605766
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.2140591473079524,
+              "overlap": 0.7859408526920476,
+              "phase_aligned_normalized_l2": 0.6543074924039192
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996595747516932,
+            "direct": {
+              "defect": 0.0003404252483067971,
+              "overlap": 0.9996595747516932,
+              "phase_aligned_normalized_l2": 0.026093112053060943
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3922644707286971,
+              "overlap": 0.6077355292713029,
+              "phase_aligned_normalized_l2": 0.8857363837267803
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.09068956065172175,
+            "cr": 0.1614474575694309,
+            "residual": 1.4603306509400975e-12
+          },
+          "box_L60": {
+            "ci": 0.09068956065172175,
+            "cr": 0.1614474575694309,
+            "residual": 1.4603306509400975e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.09068956065172175,
+            "cr": 0.1614474575694309,
+            "residual": 1.0365296174205733e-12
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.6204800230801936e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029087478323315295,
+        "mu_right": 0.08236784132373916,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.9752979391814175e-13
+    },
+    {
+      "alpha": 0.181130136986,
+      "ci": 0.09214416255759413,
+      "cr": 0.15957239189031594,
+      "jump_quotient": 0.002373128316286843,
+      "literal_distance": 3.531275304726542e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998894281197666,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999713278996535,
+            "direct": {
+              "defect": 2.8672100346516238e-05,
+              "overlap": 0.9999713278996535,
+              "phase_aligned_normalized_l2": 0.007572595373650469
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.06328632969395154,
+              "overlap": 0.9367136703060485,
+              "phase_aligned_normalized_l2": 0.3557705150625935
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998894281197666,
+            "direct": {
+              "defect": 0.00011057188023344544,
+              "overlap": 0.9998894281197666,
+              "phase_aligned_normalized_l2": 0.014870903148998412
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.20516546825986948,
+              "overlap": 0.7948345317401305,
+              "phase_aligned_normalized_l2": 0.6405707896241749
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996614475646903,
+            "direct": {
+              "defect": 0.00033855243530966916,
+              "overlap": 0.9996614475646903,
+              "phase_aligned_normalized_l2": 0.02602123883713722
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3822752309810884,
+              "overlap": 0.6177247690189116,
+              "phase_aligned_normalized_l2": 0.8743857626712461
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.09214416255759413,
+            "cr": 0.15957239189031594,
+            "residual": 1.3671480062530922e-12
+          },
+          "box_L60": {
+            "ci": 0.09214416255759413,
+            "cr": 0.15957239189031594,
+            "residual": 1.3671480062530922e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.09214416255759413,
+            "cr": 0.15957239189031594,
+            "residual": 9.448428506117963e-13
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.5831168861102023e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029210201152668345,
+        "mu_right": 0.08092569575855425,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 3.531275304726542e-14
+    },
+    {
+      "alpha": 0.178630136986,
+      "ci": 0.09360124404482659,
+      "cr": 0.15765619995681698,
+      "jump_quotient": 0.0024072552806966756,
+      "literal_distance": 1.958969965469429e-13,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998897903992773,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999714332333629,
+            "direct": {
+              "defect": 2.8566766637094787e-05,
+              "overlap": 0.9999714332333629,
+              "phase_aligned_normalized_l2": 0.007558672719081676
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.0600914837632367,
+              "overlap": 0.9399085162367633,
+              "phase_aligned_normalized_l2": 0.346674151800323
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998897903992773,
+            "direct": {
+              "defect": 0.00011020960072272157,
+              "overlap": 0.9998897903992773,
+              "phase_aligned_normalized_l2": 0.014846521526790144
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.1963798480703579,
+              "overlap": 0.8036201519296421,
+              "phase_aligned_normalized_l2": 0.6267054301190599
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996632125470358,
+            "direct": {
+              "defect": 0.00033678745296417123,
+              "overlap": 0.9996632125470358,
+              "phase_aligned_normalized_l2": 0.025953321674274037
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3720909058856037,
+              "overlap": 0.6279090941143963,
+              "phase_aligned_normalized_l2": 0.8626597311635726
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.09360124404482659,
+            "cr": 0.15765619995681698,
+            "residual": 1.2775981285253091e-12
+          },
+          "box_L60": {
+            "ci": 0.09360124404482659,
+            "cr": 0.15765619995681698,
+            "residual": 1.2775981285253091e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.09360124404482659,
+            "cr": 0.15765619995681698,
+            "residual": 8.111238919695008e-13
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.4492339457006495e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029322998627689494,
+        "mu_right": 0.07948882504895587,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.958969965469429e-13
+    },
+    {
+      "alpha": 0.176130136986,
+      "ci": 0.0950608293897018,
+      "cr": 0.15569705909213843,
+      "jump_quotient": 0.00244307640212661,
+      "literal_distance": 9.208412926697548e-14,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.999890134993815,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999715353461746,
+            "direct": {
+              "defect": 2.8464653825444053e-05,
+              "overlap": 0.9999715353461746,
+              "phase_aligned_normalized_l2": 0.0075451512675948455
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.05698507034585254,
+              "overlap": 0.9430149296541475,
+              "phase_aligned_normalized_l2": 0.33759463960748115
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.999890134993815,
+            "direct": {
+              "defect": 0.00010986500618503925,
+              "overlap": 0.999890134993815,
+              "phase_aligned_normalized_l2": 0.014823292899018035
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.18770965091198544,
+              "overlap": 0.8122903490880146,
+              "phase_aligned_normalized_l2": 0.6127146985538791
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996648679406338,
+            "direct": {
+              "defect": 0.0003351320593661944,
+              "overlap": 0.9996648679406338,
+              "phase_aligned_normalized_l2": 0.02588945960680502
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3617124496614008,
+              "overlap": 0.6382875503385992,
+              "phase_aligned_normalized_l2": 0.8505438844191413
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.0950608293897018,
+            "cr": 0.15569705909213843,
+            "residual": 1.2207111261555592e-12
+          },
+          "box_L60": {
+            "ci": 0.0950608293897018,
+            "cr": 0.15569705909213843,
+            "residual": 1.2207111261555592e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.0950608293897018,
+            "cr": 0.15569705909213843,
+            "residual": 7.56120763824132e-13
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.4086412756242466e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029425884354255666,
+        "mu_right": 0.07805719237319139,
+        "right_far_amplitude": 1.000000000000002e-06
+      },
+      "symmetry_quotient_distance": 9.208412926697548e-14
+    },
+    {
+      "alpha": 0.173630136986,
+      "ci": 0.09652294336514036,
+      "cr": 0.1536930130420879,
+      "jump_quotient": 0.0024807212354264817,
+      "literal_distance": 1.4864646695624392e-09,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.4180548835512415e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.029518876200535133,
+            "mu_right": 0.07663075630474135,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 8.425162545564555e-12,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.029518876200535133,
+            "mu_right": 0.07663075630474135,
+            "right_far_amplitude": 9.999999999999987e-07
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 1.2128235409261941e-12,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.029518876200535133,
+            "mu_right": 0.07663075630474135,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 1.9955653976340268e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998904612544991,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999716340596272,
+            "direct": {
+              "defect": 2.8365940372809817e-05,
+              "overlap": 0.9999716340596272,
+              "phase_aligned_normalized_l2": 0.007532056873498742
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.053966901589809546,
+              "overlap": 0.9460330984101905,
+              "phase_aligned_normalized_l2": 0.32853280381054656
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998904612544991,
+            "direct": {
+              "defect": 0.00010953874550090337,
+              "overlap": 0.9998904612544991,
+              "phase_aligned_normalized_l2": 0.01480126653370605
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.17916209003553207,
+              "overlap": 0.8208379099644679,
+              "phase_aligned_normalized_l2": 0.5986018543832488
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.999666411747293,
+            "direct": {
+              "defect": 0.00033358825270701775,
+              "overlap": 0.999666411747293,
+              "phase_aligned_normalized_l2": 0.02582976007271526
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.35114235030274943,
+              "overlap": 0.6488576496972506,
+              "phase_aligned_normalized_l2": 0.838024284018965
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.09652294336514036,
+            "cr": 0.1536930130420879,
+            "residual": 1.0773014286431192e-12
+          },
+          "box_L60": {
+            "ci": 0.09652294336514036,
+            "cr": 0.1536930130420879,
+            "residual": 1.0773014286431192e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.09652294336514036,
+            "cr": 0.1536930130420879,
+            "residual": 6.444759034451426e-13
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.2128235409261941e-12,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029518876200535133,
+        "mu_right": 0.07663075630474135,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.4864646695624392e-09
+    },
+    {
+      "alpha": 0.172564027807,
+      "ci": 0.09714722709555754,
+      "cr": 0.15282423147216523,
+      "jump_quotient": 0.0010698184856791808,
+      "literal_distance": 1.1295348975240847e-09,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.999980119537908,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999948539212908,
+            "direct": {
+              "defect": 5.146078709161728e-06,
+              "overlap": 0.9999948539212908,
+              "phase_aligned_normalized_l2": 0.0032081392454697873
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.0518529724688066,
+              "overlap": 0.9481470275311934,
+              "phase_aligned_normalized_l2": 0.3220340741872096
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.999980119537908,
+            "direct": {
+              "defect": 1.9880462092003448e-05,
+              "overlap": 0.999980119537908,
+              "phase_aligned_normalized_l2": 0.006305626391089699
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.17309363261161226,
+              "overlap": 0.8269063673883877,
+              "phase_aligned_normalized_l2": 0.5883768054769193
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9999395151872781,
+            "direct": {
+              "defect": 6.048481272191708e-05,
+              "overlap": 0.9999395151872781,
+              "phase_aligned_normalized_l2": 0.010998619251698559
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3434119380746081,
+              "overlap": 0.6565880619253919,
+              "phase_aligned_normalized_l2": 0.8287483792739605
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.09714722709555754,
+            "cr": 0.15282423147216523,
+            "residual": 3.119929301431554e-10
+          },
+          "box_L60": {
+            "ci": 0.09714722709555754,
+            "cr": 0.15282423147216523,
+            "residual": 3.119929301431554e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.09714722709555754,
+            "cr": 0.15282423147216523,
+            "residual": 3.119430713490372e-10
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 3.1222477100891533e-10,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029555527895841732,
+        "mu_right": 0.07602403110554741,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.1295348975240847e-09
+    },
+    {
+      "alpha": 0.170064027807,
+      "ci": 0.09861299185075184,
+      "cr": 0.15075244817133043,
+      "jump_quotient": 0.0025378637400750533,
+      "literal_distance": 3.6193619184737876e-12,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998908934230188,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999717685793776,
+            "direct": {
+              "defect": 2.823142062235995e-05,
+              "overlap": 0.9999717685793776,
+              "phase_aligned_normalized_l2": 0.007514176019013654
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.04981388274557641,
+              "overlap": 0.9501861172544236,
+              "phase_aligned_normalized_l2": 0.3156386628585808
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998908934230188,
+            "direct": {
+              "defect": 0.000109106576981155,
+              "overlap": 0.9998908934230188,
+              "phase_aligned_normalized_l2": 0.01477203960062083
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.1671956031877424,
+              "overlap": 0.8328043968122576,
+              "phase_aligned_normalized_l2": 0.5782656883954683
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996684161329468,
+            "direct": {
+              "defect": 0.0003315838670532312,
+              "overlap": 0.9996684161329468,
+              "phase_aligned_normalized_l2": 0.02575204329963862
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.33574146650668224,
+              "overlap": 0.6642585334933178,
+              "phase_aligned_normalized_l2": 0.8194406220180719
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.09861299185075184,
+            "cr": 0.15075244817133043,
+            "residual": 1.9295601172180843e-10
+          },
+          "box_L60": {
+            "ci": 0.09861299185075184,
+            "cr": 0.15075244817133043,
+            "residual": 1.9295601172180843e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.09861299185075184,
+            "cr": 0.15075244817133043,
+            "residual": 1.9328522663461207e-10
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 1.9293355786205721e-10,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029634447384792633,
+        "mu_right": 0.0746049252134603,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 3.6193619184737876e-12
+    },
+    {
+      "alpha": 0.167564027807,
+      "ci": 0.10008134751694232,
+      "cr": 0.148630365647478,
+      "jump_quotient": 0.0025805624581617084,
+      "literal_distance": 1.177111110789684e-12,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.999891171988111,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.999971858174642,
+            "direct": {
+              "defect": 2.8141825358041217e-05,
+              "overlap": 0.999971858174642,
+              "phase_aligned_normalized_l2": 0.007502243045655241
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.047008728911535624,
+              "overlap": 0.9529912710884644,
+              "phase_aligned_normalized_l2": 0.3066226635835506
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.999891171988111,
+            "direct": {
+              "defect": 0.00010882801188905056,
+              "overlap": 0.999891171988111,
+              "phase_aligned_normalized_l2": 0.014753169956931328
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.15897454755206086,
+              "overlap": 0.8410254524479391,
+              "phase_aligned_normalized_l2": 0.563869750123308
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.999669679142787,
+            "direct": {
+              "defect": 0.00033032085721296234,
+              "overlap": 0.999669679142787,
+              "phase_aligned_normalized_l2": 0.02570295147304925
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3247265955925943,
+              "overlap": 0.6752734044074057,
+              "phase_aligned_normalized_l2": 0.8058865870488159
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.10008134751694232,
+            "cr": 0.148630365647478,
+            "residual": 2.0056290374498515e-10
+          },
+          "box_L60": {
+            "ci": 0.10008134751694232,
+            "cr": 0.148630365647478,
+            "residual": 2.0056290374498515e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.10008134751694232,
+            "cr": 0.148630365647478,
+            "residual": 2.008711119106584e-10
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.0054411955634314e-10,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.0297035379285991,
+        "mu_right": 0.07319089262083028,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.177111110789684e-12
+    },
+    {
+      "alpha": 0.165064027807,
+      "ci": 0.10155232068898108,
+      "cr": 0.14645544571218905,
+      "jump_quotient": 0.0026256501666777846,
+      "literal_distance": 1.6110243873851453e-12,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998914292447109,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999719435711566,
+            "direct": {
+              "defect": 2.8056428843403758e-05,
+              "overlap": 0.9999719435711566,
+              "phase_aligned_normalized_l2": 0.007490851599571808
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.04429077605905496,
+              "overlap": 0.955709223940945,
+              "phase_aligned_normalized_l2": 0.2976265312738599
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998914292447109,
+            "direct": {
+              "defect": 0.00010857075528913906,
+              "overlap": 0.9998914292447109,
+              "phase_aligned_normalized_l2": 0.014735722261846487
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.15089949749235954,
+              "overlap": 0.8491005025076405,
+              "phase_aligned_normalized_l2": 0.5493623530828438
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.999670821207683,
+            "direct": {
+              "defect": 0.00032917879231697533,
+              "overlap": 0.999670821207683,
+              "phase_aligned_normalized_l2": 0.02565847978025882
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.31354098096065297,
+              "overlap": 0.686459019039347,
+              "phase_aligned_normalized_l2": 0.7918850686313678
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.10155232068898108,
+            "cr": 0.14645544571218905,
+            "residual": 2.0868577463379696e-10
+          },
+          "box_L60": {
+            "ci": 0.10155232068898108,
+            "cr": 0.14645544571218905,
+            "residual": 2.0868577463379696e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.10155232068898108,
+            "cr": 0.14645544571218905,
+            "residual": 2.0897720720532224e-10
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.086766131838233e-10,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029762837249804813,
+        "mu_right": 0.07178187047310162,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.6110243873851453e-12
+    },
+    {
+      "alpha": 0.162564027807,
+      "ci": 0.1030259385399531,
+      "cr": 0.1442249354016825,
+      "jump_quotient": 0.0026733360836190094,
+      "literal_distance": 1.0561201997505835e-09,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998916640802523,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.999972024475797,
+            "direct": {
+              "defect": 2.7975524202972224e-05,
+              "overlap": 0.999972024475797,
+              "phase_aligned_normalized_l2": 0.007480043342517772
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.0416596035861726,
+              "overlap": 0.9583403964138274,
+              "phase_aligned_normalized_l2": 0.2886506663292936
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998916640802523,
+            "direct": {
+              "defect": 0.00010833591974768186,
+              "overlap": 0.9998916640802523,
+              "phase_aligned_normalized_l2": 0.01471977715508505
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.14297682197337058,
+              "overlap": 0.8570231780266294,
+              "phase_aligned_normalized_l2": 0.5347463360760326
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996718387673034,
+            "direct": {
+              "defect": 0.0003281612326966332,
+              "overlap": 0.9996718387673034,
+              "phase_aligned_normalized_l2": 0.025618791255507478
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.3021944493439469,
+              "overlap": 0.6978055506560531,
+              "phase_aligned_normalized_l2": 0.7774245292553443
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.1030259385399531,
+            "cr": 0.1442249354016825,
+            "residual": 2.1763497282640151e-10
+          },
+          "box_L60": {
+            "ci": 0.1030259385399531,
+            "cr": 0.1442249354016825,
+            "residual": 2.1763497282640151e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.1030259385399531,
+            "cr": 0.1442249354016825,
+            "residual": 2.1790943563549853e-10
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.176326179276934e-10,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.02981239084170389,
+        "mu_right": 0.07037778803352222,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.0561201997505835e-09
+    },
+    {
+      "alpha": 0.160064027807,
+      "ci": 0.10450222883587712,
+      "cr": 0.14193583863683207,
+      "jump_quotient": 0.0027238570147289534,
+      "literal_distance": 1.1271410593790439e-09,
+      "modal": null,
+      "modal_pair_from_previous": {
+        "core20_direct_overlap": 0.9998918751832284,
+        "needs_manual_review": false,
+        "per_core": {
+          "10": {
+            "best_possible_if_symmetry_proved": 0.9999721005460938,
+            "direct": {
+              "defect": 2.789945390624382e-05,
+              "overlap": 0.9999721005460938,
+              "phase_aligned_normalized_l2": 0.0074698666529254484
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.039114739581268876,
+              "overlap": 0.9608852604187311,
+              "phase_aligned_normalized_l2": 0.27969533275072317
+            }
+          },
+          "20": {
+            "best_possible_if_symmetry_proved": 0.9998918751832284,
+            "direct": {
+              "defect": 0.00010812481677158203,
+              "overlap": 0.9998918751832284,
+              "phase_aligned_normalized_l2": 0.014705428709941239
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.13521266286952605,
+              "overlap": 0.864787337130474,
+              "phase_aligned_normalized_l2": 0.5200243511019961
+            }
+          },
+          "40": {
+            "best_possible_if_symmetry_proved": 0.9996727276092596,
+            "direct": {
+              "defect": 0.00032727239074037406,
+              "overlap": 0.9996727276092596,
+              "phase_aligned_normalized_l2": 0.02558407280869776
+            },
+            "reflected_conjugate_diagnostic": {
+              "defect": 0.2906985206774516,
+              "overlap": 0.7093014793225484,
+              "phase_aligned_normalized_l2": 0.7624939615202885
+            }
+          }
+        }
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.10450222883587712,
+            "cr": 0.14193583863683207,
+            "residual": 2.274171700897718e-10
+          },
+          "box_L60": {
+            "ci": 0.10450222883587712,
+            "cr": 0.14193583863683207,
+            "residual": 2.274171700897718e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.10450222883587712,
+            "cr": 0.14193583863683207,
+            "residual": 2.2766693377505981e-10
+          }
+        }
+      },
+      "strict_mode": {
+        "gamma_mismatch_at_match": 2.2746358064661107e-10,
+        "left_far_amplitude": 1.0000000000000004e-06,
+        "mu_left": 0.029852253239051472,
+        "mu_right": 0.06897856510357436,
+        "right_far_amplitude": 1.0000000000000004e-06
+      },
+      "symmetry_quotient_distance": 1.1271410593790439e-09
+    }
+  ],
+  "status": "FULL_REVERSE_SYMMETRY_CONSISTENT",
+  "training_authorized": false,
+  "version": "KH_SUP_S4_BLUMEN_EXTENSION_V4_20261022"
+}

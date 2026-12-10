@@ -1,0 +1,135 @@
+{
+  "automatic_variant_selection": false,
+  "baseline_joint": 1923,
+  "baseline_modal": 1995,
+  "baseline_spectral": 1928,
+  "baseline_unchanged": true,
+  "n_evaluations": 135,
+  "pointwise_sha256": "4902dd13125ca8db045760052fca125844b3245c8c8fca8c223d3d3425ff6706",
+  "variants": [
+    {
+      "criterion_violations": {
+        "CI_ABS": 5,
+        "CI_REG": 21,
+        "CR_ABS": 16,
+        "CR_REG": 23,
+        "DP_OVERLAP": 5
+      },
+      "delta_joint": -4,
+      "failure_components": {
+        "CI_ONLY": 4,
+        "CR_AND_CI": 17,
+        "CR_ONLY": 6
+      },
+      "joint_categories": {
+        "BOTH_FAIL": 5,
+        "JOINT_PASS": 11,
+        "SPECTRAL_ONLY_FAIL": 22
+      },
+      "n": 38,
+      "new_joint": 11,
+      "new_s5": 11,
+      "new_s8": 33,
+      "old_joint": 15,
+      "old_s5": 20,
+      "old_s8": 33,
+      "parent": "PINN_01",
+      "persistent_failures": 22,
+      "recovered": 1,
+      "regressions": 5,
+      "variant": "P01_SPEC"
+    },
+    {
+      "criterion_violations": {
+        "CI_ABS": 5,
+        "CI_REG": 21,
+        "CR_ABS": 16,
+        "CR_REG": 21
+      },
+      "delta_joint": -3,
+      "failure_components": {
+        "CI_ONLY": 5,
+        "CR_AND_CI": 16,
+        "CR_ONLY": 5
+      },
+      "joint_categories": {
+        "JOINT_PASS": 12,
+        "SPECTRAL_ONLY_FAIL": 26
+      },
+      "n": 38,
+      "new_joint": 12,
+      "new_s5": 12,
+      "new_s8": 38,
+      "old_joint": 15,
+      "old_s5": 20,
+      "old_s8": 33,
+      "parent": "PINN_01",
+      "persistent_failures": 22,
+      "recovered": 1,
+      "regressions": 4,
+      "variant": "P01_SPEC_PSCALED"
+    },
+    {
+      "criterion_violations": {
+        "CI_ABS": 10,
+        "CI_REG": 10,
+        "CR_ABS": 14,
+        "CR_REG": 16,
+        "OMEGA": 3
+      },
+      "delta_joint": 0,
+      "failure_components": {
+        "CI_ONLY": 3,
+        "CR_AND_CI": 8,
+        "CR_ONLY": 8
+      },
+      "joint_categories": {
+        "JOINT_PASS": 13,
+        "SPECTRAL_ONLY_FAIL": 19
+      },
+      "n": 32,
+      "new_joint": 13,
+      "new_s5": 13,
+      "new_s8": 32,
+      "old_joint": 13,
+      "old_s5": 13,
+      "old_s8": 32,
+      "parent": "PINN_02",
+      "persistent_failures": 18,
+      "recovered": 1,
+      "regressions": 1,
+      "variant": "P02_SPEC"
+    },
+    {
+      "criterion_violations": {
+        "CI_ABS": 2,
+        "CI_REG": 1,
+        "CR_ABS": 7,
+        "CR_REG": 10,
+        "OMEGA": 1
+      },
+      "delta_joint": 1,
+      "failure_components": {
+        "CI_ONLY": 1,
+        "CR_AND_CI": 1,
+        "CR_ONLY": 9
+      },
+      "joint_categories": {
+        "JOINT_PASS": 16,
+        "SPECTRAL_ONLY_FAIL": 11
+      },
+      "n": 27,
+      "new_joint": 16,
+      "new_s5": 16,
+      "new_s8": 27,
+      "old_joint": 15,
+      "old_s5": 15,
+      "old_s8": 27,
+      "parent": "PINN_04",
+      "persistent_failures": 10,
+      "recovered": 2,
+      "regressions": 1,
+      "variant": "P04_SPEC"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "best_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_02/best_joint_checkpoint.pt",
+    "sha256": "4309c6e05e2a50bdc3f478cd9ac71523d56b8d54bc868db58a5d3369ae6dfbbf"
+  },
+  "candidate": "P02_DIRECT_P_SCALED",
+  "config": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/configs/full/SEED_2345/PINN_02.json",
+    "sha256": "40300d2b80e4bf0844de403849e9e13fc1cff871d9cc5f48c337664602216f1f"
+  },
+  "final_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_02/final_checkpoint.pt",
+    "sha256": "fbd6a2a47249aa5e6af4b00a7f5efb0ecda402f990aef86fc3e713d017492217"
+  },
+  "history": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_02/training_history.csv",
+    "sha256": "4f953839785f65ad7bd6b932861c0b61058e6d3fa925c79a2633a51764fca797"
+  },
+  "index": 1,
+  "initial_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_02/initial_checkpoint.pt",
+    "sha256": "9e3ebb069eefeb04a5712bf5327707859aa2d616726f55b56beba5450b790fed"
+  },
+  "learning_rates": [
+    0.0002,
+    0.0001,
+    5e-05,
+    5e-05
+  ],
+  "n_anchors": 12,
+  "parent": "PINN_02",
+  "phase": "full",
+  "plan_sha256": "d151c3e841a52c8dbf8997cadf624d1749890181e66c0e5f2ba02a7f134ce992",
+  "seed": 2345,
+  "selected_checkpoint": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_02/best_joint_checkpoint.pt",
+    "sha256": "4309c6e05e2a50bdc3f478cd9ac71523d56b8d54bc868db58a5d3369ae6dfbbf"
+  },
+  "selection_policy": "best_joint_checkpoint.pt",
+  "steps": [
+    2000,
+    4000,
+    4000
+  ],
+  "test_audited": false,
+  "trainer": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/source/train_direct_v1.py",
+    "sha256": "c0c3da340b669ec989b9035ac3b2c2bf54dd59f244d789a37169d6de599c4f04"
+  }
+}

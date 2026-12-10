@@ -1,0 +1,93 @@
+{
+  "components": {
+    "ci": {
+      "global_reference_span": 0.18473899737508323,
+      "max": {
+        "Mach": 1.1,
+        "alpha": 0.09,
+        "chart": "C00",
+        "ci_abs_error": 0.0826286928102319,
+        "ci_local_relative_percent": 44.66610117630031,
+        "ci_near_zero_1pct_range": false,
+        "ci_pred": 0.10236326,
+        "ci_ref": 0.1849919528102319,
+        "ci_span_norm_percent": 44.72726061323558,
+        "distance_to_nearest_chart_anchor_normalized": 0.20000000000000018,
+        "n_charts": 1,
+        "overlap_best_ci_percent_diagnostic_only": 44.72726061323558,
+        "overlap_chart_list": "C00",
+        "reference_branch_review_flag": false,
+        "reference_source": "V2_SCREEN_PASS",
+        "target_id": 195
+      },
+      "mean_normalized_percent": 1.4790584935686935,
+      "over_threshold_5pct_n_chart_predictions": 177,
+      "over_threshold_5pct_n_unique_targets": 159,
+      "over_threshold_multiple_charts_n": 116,
+      "over_threshold_nearest_anchor_distance_mean": 0.16346461159642361,
+      "over_threshold_other_chart_under_both_limits_n_diagnostic_only": 85,
+      "over_threshold_ref_near_zero_1pct_span_n_chart_predictions": 0,
+      "over_threshold_ref_near_zero_abs_1e_minus_3_n_chart_predictions": 0,
+      "over_threshold_v3_or_recovered_n_chart_predictions": 11,
+      "p95_normalized_percent": 5.575223163201263
+    },
+    "cr": {
+      "global_reference_span": 0.5303116409469731,
+      "max": {
+        "Mach": 1.075,
+        "alpha": 0.111005051,
+        "chart": "C01",
+        "cr_abs_error": 0.058662012068387594,
+        "cr_local_relative_percent": 85778729909.69374,
+        "cr_near_zero_1pct_range": true,
+        "cr_pred": 0.058662012,
+        "cr_ref": -6.838759693707972e-11,
+        "cr_span_norm_percent": 11.061799805796328,
+        "distance_to_nearest_chart_anchor_normalized": 0.1536271183545755,
+        "n_charts": 2,
+        "overlap_best_cr_percent_diagnostic_only": 7.901763761693031,
+        "overlap_chart_list": "C00;C01",
+        "reference_branch_review_flag": true,
+        "reference_source": "V3_NUMERIC_BRANCH_UNCONFIRMED",
+        "target_id": 158
+      },
+      "mean_normalized_percent": 1.0015586014688167,
+      "over_threshold_5pct_n_chart_predictions": 50,
+      "over_threshold_5pct_n_unique_targets": 46,
+      "over_threshold_multiple_charts_n": 38,
+      "over_threshold_nearest_anchor_distance_mean": 0.20498227990051965,
+      "over_threshold_other_chart_under_both_limits_n_diagnostic_only": 28,
+      "over_threshold_ref_near_zero_1pct_span_n_chart_predictions": 16,
+      "over_threshold_ref_near_zero_abs_1e_minus_3_n_chart_predictions": 16,
+      "over_threshold_v3_or_recovered_n_chart_predictions": 8,
+      "p95_normalized_percent": 3.2674820348387366
+    }
+  },
+  "dataset": "REF2000 fixed 2000 candidate eigenpairs; 1989 non-anchor coordinates; 1794 covered unique coordinates; 3022 chart predictions",
+  "n_predictions": 3022,
+  "n_unique_covered": 1794,
+  "near_zero_flags": "abs(ref)<=1% of global component range and independent abs(ref)<=1e-3; floored relative diagnostic denom=max(abs(ref),1% global span)",
+  "normalization": "componentwise abs error / global fixed 2000-point reference range; NOT per-point relative error; modal pressure L2 is a separate metric",
+  "reference_caveats": [
+    "REF2000 references are candidate numerical eigenpairs; V3 local recovery does not by itself certify global branch identity.",
+    "Any disagreement with digitized Blumen curves must be assessed only where geometrically evaluable; do not reject otherwise numerically strict points.",
+    "Oracle best-of-overlap is a DIAGNOSTIC only, NOT a valid atlas routing score.",
+    "Shared REF2000 informed domain geometry and is NOT a sealed independent test.",
+    "All chart predictions at overlap coordinates counted separately in 3022 predictions.",
+    "Near-zero local c values can inflate LOCAL relative error but CANNOT inflate range-normalized 5% thresholds."
+  ],
+  "reference_scales": {
+    "ci": 0.18473899737508323,
+    "cr": 0.5303116409469731
+  },
+  "source_sha256": {
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/atlas_n76_ref2000_spectral_audit_v1/results/00_SUMMARY.json": "0ca15271d29151202e17fcc10422ffaff4f642a5c61873e6a3b7e9c23cd8bb59",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/atlas_n76_ref2000_spectral_audit_v1/results/01_PER_CHART_NONANCHOR_PREDICTIONS.csv": "15c0d5280096e14fca7c63c78f615c19f1f6f184a4e540267141052ea5b0672d",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/ref2000_branch_audit_v1/results/01_ALL_2000_NUMERIC_CANDIDATES.csv": "8efa61138623e57a4ae649262486e5653a44ccd54d1e4cc7dfb029c6856a3ae7",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline_plus_modale/audits/comparison/AB_METRICS.json": "108ddbe4aba1706ed7b97a0faaef65f7902226b2e5bf45f71e4ac9d4b3eb08c1",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline_plus_modale/audits/ref2000_spectral/00_SUMMARY.json": "62848fe7c0d11315694fe5d1c3568caedc8b62c1644ef7a4a4f4e2d95b8cae65",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline_plus_modale/audits/ref2000_spectral/01_PER_CHART_NONANCHOR_PREDICTIONS.csv": "1bf8575cf0fbaf91824175cdc69e5191a5a4dfbae94b5f0288f0d4e10808d01f"
+  },
+  "status": "READ_ONLY_DIAGNOSTIC_NO_RETRAINING_NO_BRANCH_CERTIFICATION",
+  "version": "N76_PLUS_MODALE_REF2000_EXTREME_ERROR_AUDIT_V1"
+}

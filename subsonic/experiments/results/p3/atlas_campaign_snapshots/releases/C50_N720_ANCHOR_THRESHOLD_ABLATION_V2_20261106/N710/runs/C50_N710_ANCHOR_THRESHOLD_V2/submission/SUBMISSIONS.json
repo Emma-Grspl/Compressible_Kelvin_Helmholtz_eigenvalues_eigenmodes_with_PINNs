@@ -1,0 +1,37 @@
+[
+  {
+    "stage": "primary",
+    "job_id": "2048470",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/runs/C50_N710_ANCHOR_THRESHOLD_V2/submission/primary_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/runs/C50_N710_ANCHOR_THRESHOLD_V2/submission/primary_%A_%a.err",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/slurm/primary.slurm"
+    ]
+  },
+  {
+    "stage": "prefit",
+    "job_id": "2048471",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/runs/C50_N710_ANCHOR_THRESHOLD_V2/submission/prefit_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/runs/C50_N710_ANCHOR_THRESHOLD_V2/submission/prefit_%A_%a.err",
+      "--dependency=afterok:2048470",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/slurm/prefit.slurm"
+    ]
+  },
+  {
+    "stage": "joint",
+    "job_id": "2048472",
+    "argv": [
+      "sbatch",
+      "--parsable",
+      "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/runs/C50_N710_ANCHOR_THRESHOLD_V2/submission/joint_%A_%a.out",
+      "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/runs/C50_N710_ANCHOR_THRESHOLD_V2/submission/joint_%A_%a.err",
+      "--dependency=afterok:2048471",
+      "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N710/slurm/joint.slurm"
+    ]
+  }
+]

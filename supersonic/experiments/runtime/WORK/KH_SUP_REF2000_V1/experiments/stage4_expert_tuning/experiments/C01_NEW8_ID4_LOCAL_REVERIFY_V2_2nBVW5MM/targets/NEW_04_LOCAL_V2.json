@@ -1,0 +1,88 @@
+{
+  "Mach": 1.05,
+  "alpha": 0.1117,
+  "anchor_id": 103,
+  "ci": 0.06745641645323919,
+  "comparison": {
+    "historical_v1_endpoint_deltas": [
+      2.681357873843274e-10,
+      1.2580864873392476e-10
+    ],
+    "local_abs_delta_c": 1.016597101038158e-10,
+    "local_independent_routes_agree": true,
+    "local_modal_overlap": 1.0,
+    "matches_original_Blumen_path": true,
+    "one_or_more_local_reverse_closes": true
+  },
+  "cr": 9.652011226711043e-13,
+  "historical_v1_cross_route": {
+    "abs_delta_c": 1.4588059591314193e-10,
+    "modal_overlap": 1.0
+  },
+  "historical_v1_reverse": {
+    "pass": false,
+    "reason": "RuntimeError('STOP: reverse mismatch at intermediate waypoint')"
+  },
+  "historical_v1_status": "MATCHED_BRANCH_WITH_UNRESOLVED_REVERSE_OR_INDEPENDENCE",
+  "index": 4,
+  "modal_npz": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_NEW8_ID4_LOCAL_REVERIFY_V2_2nBVW5MM/modes/new_c01_anchor_103.npz",
+  "modal_npz_sha256": "25a7eafa8c20dfb3031bbadb71bb7b2e9c4bbcd6a0451b398d574b5191d38559",
+  "mode_generated": true,
+  "nominal_metrics": {
+    "gamma_mismatch_at_match": 8.887229425555922e-12,
+    "left_far_amplitude": 1.0000000000000004e-06,
+    "mu_left": 0.02238972719817356,
+    "mu_right": 0.02238972719840805,
+    "right_far_amplitude": 1.0000000000000004e-06
+  },
+  "ref2000_modified": false,
+  "routes": {
+    "1": {
+      "endpoint": {
+        "Mach": 1.05,
+        "alpha": 0.1117,
+        "ci": 0.06745641645323919,
+        "cr": 9.652011226711043e-13
+      },
+      "max_forward_eigenvalue_jump": 0.007319772971826816,
+      "min_forward_modal_overlap": 0.9996020049380465,
+      "n_steps": 4,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 8.983669881105605e-11,
+        "min_modal_overlap": 0.9996020049390043,
+        "pass": true,
+        "return_abs_complex_error": 8.456277247406977e-12
+      },
+      "source_Mach": 1.025,
+      "source_alpha": 0.1137,
+      "strict_endpoint_spectral_and_modal_pass": true
+    },
+    "5": {
+      "endpoint": {
+        "Mach": 1.05,
+        "alpha": 0.1117,
+        "ci": 0.06745641635293896,
+        "cr": 1.7535090408036378e-11
+      },
+      "max_forward_eigenvalue_jump": 0.014936242928177967,
+      "min_forward_modal_overlap": 0.99964504948849,
+      "n_steps": 4,
+      "reverse": {
+        "max_trajectory_eigenvalue_difference": 3.8971935079434135e-09,
+        "min_modal_overlap": 0.9996450493529477,
+        "pass": true,
+        "return_abs_complex_error": 3.8971935079434135e-09
+      },
+      "source_Mach": 1.075,
+      "source_alpha": 0.1087,
+      "strict_endpoint_spectral_and_modal_pass": true
+    }
+  },
+  "sources": [
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_NEW8_CLASSICAL_MODAL_V1_FpCJuRlO/targets/NEW_01.json",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_NEW8_CLASSICAL_MODAL_V1_FpCJuRlO/targets/NEW_05.json"
+  ],
+  "status": "QUALIFIED_BLUMEN_ANCHOR_AND_MODAL_LOCAL_V2",
+  "training": false,
+  "version": "V2"
+}

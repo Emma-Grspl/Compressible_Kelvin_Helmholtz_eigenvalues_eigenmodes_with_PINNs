@@ -1,0 +1,30 @@
+{
+  "status": "PREPARED_REQUIRES_CPU_PILOTS",
+  "n_atlases": 27,
+  "n_expert_trainings": 459,
+  "budgets": [
+    120,
+    125,
+    127
+  ],
+  "seed_offsets": [
+    0,
+    100000,
+    200000
+  ],
+  "repetitions": [
+    1,
+    2,
+    3
+  ],
+  "source_sha256": {
+    "N120_N125_TASKS": "591f5a2755be83ab6744910ebcf2f5930ddee95e6167a76cc01fcf6583feeda8",
+    "N130_TASKS": "519f9f07d09e47fd5b833bb41421bfb2aa37192b9a983e34d3fba217b1413d22",
+    "N130_DRIVER": "1fe63e81ee33f47c114123d35dd4b132d99e8dae641995103de13c474e162bdc",
+    "N130_INPUTS_MANIFEST": "0c7e3706b250ce1be7b8289cf38b524b21d2f01d0bc9b384ecbdba12b73012ad"
+  },
+  "N127_BANK_SHA": "f17fbee367bb6d190f84b4dc1b5ab9e31e515ffc33846987a75b531ea00dd085",
+  "experiment": "S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113",
+  "interpretation": "Three seed vectors, each retrained from scratch three times per budget. The 17-expert base seed vector comes from historical N125.",
+  "evaluation": "REF2000 not used for seed or checkpoint selection; identical fixed router required."
+}

@@ -1,0 +1,363 @@
+{
+  "campaign": "C50_N680_SEED2345_REPRO_V1",
+  "chart": "HIGH_HIM",
+  "stage": "prefit",
+  "predecessor": {
+    "stage": "primary",
+    "sha256": "235fd32274c6f6bf4b042120192d655f8f4b492014932000ae745f175f787ea9"
+  },
+  "device": "cuda",
+  "gpu": "Tesla V100-SXM2-32GB",
+  "package_lock_sha256": "7d852b4f62e23189c1318ba27808c9707e18519d1153da8d72fd38f6b7213978",
+  "config": {
+    "index": 26,
+    "chart": "HIGH_HIM",
+    "family": "pq_legacy",
+    "domain": {
+      "mach_min": 0.35,
+      "mach_max": 0.7,
+      "eta_min": 0.5,
+      "eta_max": 0.65
+    },
+    "primary": {
+      "epochs": 18000,
+      "n_train": 4096,
+      "n_sym": 768,
+      "n_y": 5001,
+      "ymax": 80.0,
+      "central_ymax": 20.0,
+      "sym_ymax": 20.0,
+      "lr": 0.0002,
+      "width": 256,
+      "depth": 7,
+      "n_freq": 12,
+      "w_compat": 40.0,
+      "w_ode": 1.0,
+      "w_bc": 30.0,
+      "w_gauge": 100.0,
+      "w_q_center": 2.0,
+      "w_parity": 0.4,
+      "amp_mask_frac": 0.05,
+      "ci_idw_eta_scale": 0.08,
+      "ci_idw_mach_scale": 0.1,
+      "ci_idw_power": 4.0,
+      "seed": 2345
+    },
+    "joint": {
+      "epochs": 18000,
+      "n_train": 4096,
+      "n_sym": 768,
+      "n_y": 5001,
+      "ymax": 80.0,
+      "central_ymax": 20.0,
+      "sym_ymax": 20.0,
+      "width": 256,
+      "depth": 7,
+      "n_freq": 12,
+      "w_compat": 40.0,
+      "w_ode": 1.0,
+      "w_bc": 30.0,
+      "w_gauge": 100.0,
+      "w_q_center": 2.0,
+      "w_parity": 0.4,
+      "amp_mask_frac": 0.05,
+      "field_lr": 5e-05,
+      "ci_lr": 0.0002,
+      "ci_prefit_steps": 3000,
+      "ci_width": 96,
+      "ci_depth": 3,
+      "w_ci": 1000.0,
+      "seed": 2345
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "primary_weight_decay": 1e-08,
+      "prefit_weight_decay": 1e-10,
+      "joint_weight_decay": 1e-08,
+      "foreach": false,
+      "betas": "PYTORCH_DEFAULT_UNSPECIFIED_IN_SOURCE",
+      "eps": "PYTORCH_DEFAULT_UNSPECIFIED_IN_SOURCE"
+    },
+    "scheduler": {
+      "primary": "CosineAnnealingLR",
+      "joint": "LambdaLR cosine",
+      "minimum_fraction": 0.05,
+      "prefit": null
+    },
+    "clip_norm": 10.0,
+    "dtype": "float64",
+    "selection": "minimum observed pre-update training loss; save post-update weights",
+    "modal_labels_role": "post-training diagnostics only; no Gamma term",
+    "blockers": [],
+    "parameter_provenance": {
+      "primary.epochs": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --epochs",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.n_train": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --n-train",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.n_sym": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --n-sym",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.n_y": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --n-y",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.ymax": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --ymax",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.central_ymax": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --central-ymax",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.sym_ymax": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --sym-ymax",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.lr": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --lr",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.width": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --width",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.depth": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --depth",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.n_freq": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --n-freq",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.w_compat": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --w-compat",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.w_ode": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --w-ode",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.w_bc": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --w-bc",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.w_gauge": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --w-gauge",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.w_q_center": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --w-q-center",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.w_parity": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --w-parity",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.amp_mask_frac": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha.py:338",
+        "status": "SNAPSHOT_DEFAULT_NOT_CERTIFIED_EXECUTED"
+      },
+      "primary.ci_idw_eta_scale": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --ci-idw-eta-scale",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.ci_idw_mach_scale": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --ci-idw-mach-scale",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.ci_idw_power": {
+        "source": "provenance/primary_launchers/slurm/run_subsonic_seedGEP_pq2d_REPAIR_HIGH_HIM.slurm --ci-idw-power",
+        "status": "EXPLICIT_PRIMARY_LAUNCHER"
+      },
+      "primary.seed": {
+        "source": "source/originals/train_subsonic_seedGEP_pq2d_continuous_M_alpha.py main torch.manual_seed(1234)",
+        "status": "SOURCE_LITERAL"
+      },
+      "joint.epochs": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.epochs",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_train": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.n_train",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_sym": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.n_sym",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_y": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.n_y",
+        "status": "DOCUMENTED"
+      },
+      "joint.ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.central_ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.central_ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.sym_ymax": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.sym_ymax",
+        "status": "DOCUMENTED"
+      },
+      "joint.width": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.width",
+        "status": "DOCUMENTED"
+      },
+      "joint.depth": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.depth",
+        "status": "DOCUMENTED"
+      },
+      "joint.n_freq": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.n_freq",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_compat": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.w_compat",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_ode": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.w_ode",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_bc": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.w_bc",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_gauge": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.w_gauge",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_q_center": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.w_q_center",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_parity": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.w_parity",
+        "status": "DOCUMENTED"
+      },
+      "joint.amp_mask_frac": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.amp_mask_frac",
+        "status": "DOCUMENTED"
+      },
+      "joint.field_lr": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.field_lr",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_lr": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.ci_lr",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_prefit_steps": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.ci_prefit_steps",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_width": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.ci_width",
+        "status": "DOCUMENTED"
+      },
+      "joint.ci_depth": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.ci_depth",
+        "status": "DOCUMENTED"
+      },
+      "joint.w_ci": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.w_ci",
+        "status": "DOCUMENTED"
+      },
+      "joint.seed": {
+        "source": "provenance/CHECKPOINT_ARGS_50_COMPLETE.json:HIGH_HIM.args.seed",
+        "status": "DOCUMENTED"
+      },
+      "domain.mach_min": {
+        "source": "data/CHART_USAGE_50.csv:HIGH_HIM",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.mach_max": {
+        "source": "data/CHART_USAGE_50.csv:HIGH_HIM",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.eta_min": {
+        "source": "data/CHART_USAGE_50.csv:HIGH_HIM",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "domain.eta_max": {
+        "source": "data/CHART_USAGE_50.csv:HIGH_HIM",
+        "status": "FROZEN_COORDINATE_DOMAIN"
+      },
+      "family": {
+        "source": "data/CHART_USAGE_50.csv and historical checkpoint args",
+        "status": "DOCUMENTED"
+      },
+      "optimizer.name": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.primary_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.prefit_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.joint_weight_decay": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.foreach": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "optimizer.betas": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "PYTORCH_IMPLICIT_DEFAULT_PIN_RUNTIME"
+      },
+      "optimizer.eps": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "PYTORCH_IMPLICIT_DEFAULT_PIN_RUNTIME"
+      },
+      "scheduler.primary": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.joint": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.minimum_fraction": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "scheduler.prefit": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "clip_norm": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "dtype": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "selection": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      },
+      "modal_labels_role": {
+        "source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main",
+        "status": "SOURCE_LITERAL"
+      }
+    },
+    "common_source": "source/originals/train_subsonic_joint_spectral_modal_chart.py and primary trainer main"
+  },
+  "labels_manifest_sha256": "c441e86ce47b24185434504cf78ef17483614669c2c26af8f38c2b5a708baaad",
+  "modal_supervision": false,
+  "modal_config": null
+}

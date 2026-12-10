@@ -1,0 +1,33 @@
+{
+  "title": "KH supersonic N76 fullc atlas baseline (immutable snapshot)",
+  "classification": "SPECTRAL_REFERENCE_SUPERVISION_ONLY_PLUS_MODAL_PHYSICS; NOT DIRECT MODAL ANCHOR SUPERVISION",
+  "reference_point_count": 2000,
+  "atlas_chart_count": 12,
+  "distinct_spectral_training_anchors": 76,
+  "chart_anchor_uses": 152,
+  "modal_reference_npz_count": 76,
+  "modal_audit_reference_status": "IN_SAMPLE_ON_76_TRAINED_SPECTRAL_COORDINATES; NOT AN INDEPENDENT MODAL TEST",
+  "ref2000_spectral_audit_status": "EXTERNAL_DIAGNOSTIC; NOT SEALED INDEPENDENT TEST",
+  "historical_test_status": "SEALED - DO NOT OPEN",
+  "anchor6_status": "NOMINAL_AND_STRICT_PASS; COARSE_MATCH_1.006e-6_SLIGHTLY_OVER_1e-6",
+  "branch_limitation": "REF2000 global branch certification not asserted; ID69 Blumen discrepancy flagged",
+  "original_training_config_sha256": "03a10f13c77fbdb18487eddd56a639ccfc1cf4cb919d686e67b2de4f43d216b9",
+  "immutable_src_paths": {
+    "campaign/atlas_n76_fullc_refresh_v2": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/atlas_n76_fullc_refresh_v2",
+    "campaign/atlas_n76_anchors_rebuild_v2": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/atlas_n76_anchors_rebuild_v2",
+    "campaign/atlas_n76_anchor06_recheck_v3": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/atlas_n76_anchor06_recheck_v3",
+    "campaign/atlas_n76_ref2000_spectral_audit_v1": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/atlas_n76_ref2000_spectral_audit_v1",
+    "campaign/atlas_n76_baseline_modal_audit_v1": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/atlas_n76_baseline_modal_audit_v1",
+    "campaign/ref2000_branch_audit_v1": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/ref2000_branch_audit_v1",
+    "campaign/ref2000_production_v2": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/ref2000_production_v2",
+    "campaign/ref2000_recovery_v3": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/ref2000_recovery_v3",
+    "campaign/p1_calibration_v1": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1",
+    "campaign/p1_robust_reaudit_v5": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_robust_reaudit_v5",
+    "campaign/p2_domain_scout_v1": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p2_domain_scout_v1",
+    "campaign/p3_branch_modal_qual_v1": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p3_branch_modal_qual_v1",
+    "repository_code/src": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/src",
+    "repository_code/scripts/pinn_supersonic": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/scripts/pinn_supersonic",
+    "freeze_toolkit": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/atlas_n76_baseline_modal_audit_v1"
+  },
+  "baseline_goal": "Measure delta in spectral and modal metrics for otherwise identical baseline_plus_modale"
+}

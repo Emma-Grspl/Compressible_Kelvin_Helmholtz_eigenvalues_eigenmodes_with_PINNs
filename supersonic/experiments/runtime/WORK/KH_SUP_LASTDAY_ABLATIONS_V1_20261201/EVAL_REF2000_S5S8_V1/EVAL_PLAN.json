@@ -1,0 +1,413 @@
+{
+  "baseline_joint": 1839,
+  "baseline_s5": 1856,
+  "campaign": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201",
+  "modal_unknown_keep_unknown": 16,
+  "protocol": "KH_SUP_LASTDAY_S5S8_EVAL_V1",
+  "s8_root": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S8_24_CHECKPOINTS_V2",
+  "sources": {
+    "benchmark": {
+      "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_N120_REF2000_ROUTED_2000_V1.csv",
+      "sha256": "63be7d336ff89950b64b56cfad909953d8be3dc2909b53b88c93417ad62e1b2c"
+    },
+    "campaign_plan": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/PLAN.json",
+      "sha256": "bd9442338ddf8b4f1267b6c617ee81c02bca291e79c4e48a3eada954a288e7c7"
+    },
+    "campaign_source": {
+      "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_LASTDAY_ABLATION_CAMPAIGN_V1.py",
+      "sha256": "f9a806ee8a99d99f7414e47c52a7ad19aad67a234e7a2d2b0a111d2f5f6db383"
+    },
+    "prior_focus_campaign_plan": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/PLAN.json",
+      "sha256": "929663ca50f68ce5f499210a45635877ded5069e953003696fbf8bbf5521f507"
+    },
+    "prior_focus_eval_plan": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/EVAL_REF2000_S5S8_V1/EVAL_PLAN.json",
+      "sha256": "d57f650fd08855f4156685a5d39370547045c787a82c38dc6ff536c6ca61b701"
+    },
+    "prior_focus_eval_pointwise": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/EVAL_REF2000_S5S8_V1/POINTWISE_6_S5S8.csv",
+      "sha256": "3fa4af6fad52b355931b6f6cf977a42555b9dd41b4f2b8238024d8e78d74fa28"
+    },
+    "prior_focus_eval_report": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_FOCUS5_ABLATIONS_V1_20261130/EVAL_REF2000_S5S8_V1/REPORT_FOCUS5.json",
+      "sha256": "3930bc95ff099ce1d637f2ec63e740ca42e59746bf16746b3bf1c8dc33bd017a"
+    },
+    "prior_pointwise": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/results/MODAL_S8_N160_COMPARE_V1/N160_HYBRID_S5_MODAL_POINTWISE_2000.csv",
+      "sha256": "e694e58ee8ef7a5a02ce9da1e2e30681a333e318faf5ec272b53067a185c8684"
+    },
+    "s5_s8_eval_source": {
+      "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_LASTDAY_S5S8_EVAL_V1.py",
+      "sha256": "d0abae768e557c394c9cee848181b4d87c85dd135ba4c8fa20d8c169fefaa592"
+    },
+    "s5_scoring_source": {
+      "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_MEGA_S5_EVAL_V1.py",
+      "sha256": "ad84d335ace57cddadf5ffa077762c0e190cb9f287a1f23070fd7e85be3c1a1e"
+    },
+    "s5_worker": {
+      "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_MEGA_S5_EVAL_V1.py",
+      "sha256": "ad84d335ace57cddadf5ffa077762c0e190cb9f287a1f23070fd7e85be3c1a1e"
+    },
+    "s8_manifest": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S8_24_CHECKPOINTS_V2/MANIFEST_S8.json",
+      "sha256": "efd17e90aa0e209686844fadaf75a4c5efc0e080937a6c897646e35d7c0ad87c"
+    },
+    "s8_mega_source": {
+      "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_MEGA_PARALLEL_V1.py",
+      "sha256": "e62e4b5b40f17ea20a3b98e641a24fbf84a19fe29c91d8aac5294b5f178aaad2"
+    },
+    "s8_provenance": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S8_24_CHECKPOINTS_V2/REPORT_RECONCILED_V1/PROVENANCE_RECONCILIATION_V1.json",
+      "sha256": "b3c589740537fd09bdadde8b680f097a3789922bb2c3f48ea1215971cbb8249f"
+    },
+    "s8_reconciled": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S8_24_CHECKPOINTS_V2/REPORT_RECONCILED_V1/REPORT_S8.json",
+      "sha256": "84b93d7fd63636952298ecbdb0c8d38eb514a455339dafa3abef5751d7e381ef"
+    },
+    "s8_reconciled_pointwise": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S8_24_CHECKPOINTS_V2/REPORT_RECONCILED_V1/S8_POINTWISE_ALL_CANDIDATES.csv",
+      "sha256": "fd1f95d78a08bf3b58a6b9255279e87360b320e5350dcb5d669981ea811f5498"
+    },
+    "s8_reference_choices": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S8_24_CHECKPOINTS_V2/REFERENCE_CHOICES.csv",
+      "sha256": "a604f1a7a2928d243e75e9181b8567b13d71918f5368c51cc5dadc9a19626d5f"
+    },
+    "s8_scoring": {
+      "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/kh_sup_n120_composite_modal_s8_v1.py",
+      "sha256": "9307c878db0c3b228f8f173036d6fc127be0787cd8a651b5a38505ac57b2344d"
+    }
+  },
+  "status": "REF2000_DEVELOPMENT_S8_PROVISIONAL_NO_MODEL_PROMOTION",
+  "tasks": [
+    {
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P01_LR_HALF/best_joint_checkpoint.pt",
+        "sha256": "f49c46e6969294af5971cd16b87608dce661519cb32e0e051b36b6be12438c2d"
+      },
+      "complete": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P01_LR_HALF/COMPLETE_ABLATION_V1.json",
+        "sha256": "a143870a3b435253dcdb29cef0944adeab81cb855bee56291b49577733e386c2"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P01_LR_HALF/config.json",
+        "sha256": "48729ff1acbcc75b345aa980600e76e2c32b3d532815136738714f1e14f47e07"
+      },
+      "control": "L01_N160_C",
+      "control_checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L01_N160_C/best_joint_checkpoint.pt",
+        "sha256": "f444e0b4c149a5f9e16b46b8b653ffa05df17506db05c6259a97076bcdf6bfe7"
+      },
+      "dataset": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/datasets/PINN_01_N160.csv",
+        "sha256": "c1c1dfcfe5ba26157aaeab3ff27013a0e3aeb28f1f5037cd032231bafaefb85c"
+      },
+      "full_anchors": 23,
+      "index": 0,
+      "index_file": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/indexes/PINN_01_MODAL_INDEX_N160.csv",
+        "sha256": "52a2731d98ba5a9ff098542fba0328b53d8202aeb876c8d6d4237d3631fdfce1"
+      },
+      "n_points": 38,
+      "name": "P01_LR_HALF",
+      "parent": "PINN_01",
+      "seed": 261103,
+      "task": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P01_LR_HALF/TASK.json",
+        "sha256": "8c50d2bbaa8a4200a24ba837ad0006033ab22e9d06f4c1074d9bc4c5040dfb54"
+      },
+      "trainer": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_01_trainer.py",
+        "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+      }
+    },
+    {
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P01_MODAL_KQ_X2/best_joint_checkpoint.pt",
+        "sha256": "5751fe1a1f6b63484ba8dce398cde70ac2c1735378291888289197460d54a519"
+      },
+      "complete": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P01_MODAL_KQ_X2/COMPLETE_ABLATION_V1.json",
+        "sha256": "85457f8d94c7cde83bc2dd48bc2873cc0f9ae34cc7b4aa0cd6593c67f20d88b3"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P01_MODAL_KQ_X2/config.json",
+        "sha256": "f2910eb92e3d9beb6f28e9b063427af86cfe7dd1f87d8b3a08db8bdef89aee2f"
+      },
+      "control": "L01_N160_C",
+      "control_checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L01_N160_C/best_joint_checkpoint.pt",
+        "sha256": "f444e0b4c149a5f9e16b46b8b653ffa05df17506db05c6259a97076bcdf6bfe7"
+      },
+      "dataset": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/datasets/PINN_01_N160.csv",
+        "sha256": "c1c1dfcfe5ba26157aaeab3ff27013a0e3aeb28f1f5037cd032231bafaefb85c"
+      },
+      "full_anchors": 23,
+      "index": 1,
+      "index_file": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/indexes/PINN_01_MODAL_INDEX_N160.csv",
+        "sha256": "52a2731d98ba5a9ff098542fba0328b53d8202aeb876c8d6d4237d3631fdfce1"
+      },
+      "n_points": 38,
+      "name": "P01_MODAL_KQ_X2",
+      "parent": "PINN_01",
+      "seed": 261103,
+      "task": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P01_MODAL_KQ_X2/TASK.json",
+        "sha256": "1d3c9ffc3f835ddb5da7dbb61b82a89fbe09d60135f81cddba1ce56b2d066667"
+      },
+      "trainer": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_01_trainer.py",
+        "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+      }
+    },
+    {
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P02_LR_HALF/best_joint_checkpoint.pt",
+        "sha256": "41e1dcb73f42214a8b3629eabb3f18fe610dc589c7140561b154117024992c85"
+      },
+      "complete": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P02_LR_HALF/COMPLETE_ABLATION_V1.json",
+        "sha256": "86a740aa73f3785f221369a89fa57c2d668a81b64ea730155728e827ecc117a9"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P02_LR_HALF/config.json",
+        "sha256": "76c62a12b564dfb4e3715059a490edf4dd72d058e380dc0bb447068bf6b8291e"
+      },
+      "control": "L02_H2A_A",
+      "control_checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L02_H2A_A/best_joint_checkpoint.pt",
+        "sha256": "950684b52b4b21fca0db5f92ba016425de76e106ee0eb965ee825016081dc8f7"
+      },
+      "dataset": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/datasets/H2_CHILD_A.csv",
+        "sha256": "bf28e1fd3f9528d8f2d3891b2e66784a25fe5f7a648271d3d8c611412f38c1a0"
+      },
+      "full_anchors": 12,
+      "index": 2,
+      "index_file": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C00_TARGETED23_FULL_V1_e00095da/inputs/MODAL_REFERENCE_INDEX_115.csv",
+        "sha256": "d523390096021b31ce65c21fd12da9d6f4535605605c963cd95c6139792616a9"
+      },
+      "n_points": 32,
+      "name": "P02_LR_HALF",
+      "parent": "PINN_02",
+      "seed": 261201,
+      "task": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P02_LR_HALF/TASK.json",
+        "sha256": "56daaafbf252a5865f48cd74aecebdc7c84cd8d7e19e4270287894119c26ccc8"
+      },
+      "trainer": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c00_abl_v1.py",
+        "sha256": "cb543818234a23aceba4b8939d8a656618cd661aac7fa70f0492b1c89ba9ce25"
+      }
+    },
+    {
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P02_LR_QUARTER/best_joint_checkpoint.pt",
+        "sha256": "5895e81cf063b2c705728a0ac207e46ad8583d2a28eb158f9a56b940a5352eca"
+      },
+      "complete": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P02_LR_QUARTER/COMPLETE_ABLATION_V1.json",
+        "sha256": "e89fb06ce00f808fa2a5f7773d69a938b90ff39de86cb2af267ba0ec8909e8b4"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P02_LR_QUARTER/config.json",
+        "sha256": "f73fd19fc13d49d56223dda3d47734c99ca6e74bf4940cb48f9b27c445d65fcb"
+      },
+      "control": "L02_H2A_A",
+      "control_checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L02_H2A_A/best_joint_checkpoint.pt",
+        "sha256": "950684b52b4b21fca0db5f92ba016425de76e106ee0eb965ee825016081dc8f7"
+      },
+      "dataset": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/datasets/H2_CHILD_A.csv",
+        "sha256": "bf28e1fd3f9528d8f2d3891b2e66784a25fe5f7a648271d3d8c611412f38c1a0"
+      },
+      "full_anchors": 12,
+      "index": 3,
+      "index_file": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C00_TARGETED23_FULL_V1_e00095da/inputs/MODAL_REFERENCE_INDEX_115.csv",
+        "sha256": "d523390096021b31ce65c21fd12da9d6f4535605605c963cd95c6139792616a9"
+      },
+      "n_points": 32,
+      "name": "P02_LR_QUARTER",
+      "parent": "PINN_02",
+      "seed": 261201,
+      "task": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P02_LR_QUARTER/TASK.json",
+        "sha256": "45e67dc103eadbf61a296e6c21d09b80873cc3975d0acc877530341ff69e4cda"
+      },
+      "trainer": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c00_abl_v1.py",
+        "sha256": "cb543818234a23aceba4b8939d8a656618cd661aac7fa70f0492b1c89ba9ce25"
+      }
+    },
+    {
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P04_LR_HALF/best_joint_checkpoint.pt",
+        "sha256": "889902c5c9a312409dcfbc514306e80289cb63bbec96a3fb1ec74a60f04186c2"
+      },
+      "complete": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P04_LR_HALF/COMPLETE_ABLATION_V1.json",
+        "sha256": "166c0ea99e819e8ee4f2d88ae5f1ce448319d79e9f7e89cac6778fc550d6be44"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P04_LR_HALF/config.json",
+        "sha256": "7c47b46f18023c95f2fd925324723b7fe236b56c490a94481d0d49cddf32af1f"
+      },
+      "control": "L04_N120_A",
+      "control_checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/L04_N120_A/best_joint_checkpoint.pt",
+        "sha256": "dcdcc395c23d9db7102820260f049d4b46a0724185c8105571715c405e96a579"
+      },
+      "dataset": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_04.csv",
+        "sha256": "2ee6a42e45620be95720098533a2d881626b2c8c2486caeb812bbb65900a621b"
+      },
+      "full_anchors": 16,
+      "index": 4,
+      "index_file": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/inputs/MODAL_REFERENCE_INDEX_127.csv",
+        "sha256": "101bfa644c064702283cb9e4564ca8090c4858e71b03f1589ff2ed24c00b2b0c"
+      },
+      "n_points": 27,
+      "name": "P04_LR_HALF",
+      "parent": "PINN_04",
+      "seed": 261401,
+      "task": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P04_LR_HALF/TASK.json",
+        "sha256": "d3c917c22610247a2786913aea5f4c960c83036ad17d96ede1840a1a673931da"
+      },
+      "trainer": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py",
+        "sha256": "019e9ba85aaaf7b2201f43e9e7481b6fdf56a8368e41b611b8970a8ffad925b7"
+      }
+    },
+    {
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P05_LR_HALF/best_joint_checkpoint.pt",
+        "sha256": "9cbc094bfc6339e2605726b0fef1136da45d6d9aa129d49f1647f0d17fe67b47"
+      },
+      "complete": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P05_LR_HALF/COMPLETE_ABLATION_V1.json",
+        "sha256": "b50cd2ccfe140f4abe15a9cea41990114b63f028dd4b2c5918c8cfbaa61e3d63"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P05_LR_HALF/config.json",
+        "sha256": "d03a59bb15aeaebbd5bd278b23ba88af8778d34d27d47a51d193fb5a54c60a73"
+      },
+      "control": "D_PINN_05",
+      "control_checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/D_PINN_05/best_joint_checkpoint.pt",
+        "sha256": "a6bcbd5b7fa5da573cdd7ba435b2aef6990fa62ffb1d21cb582050af7c2a53e3"
+      },
+      "dataset": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_05.csv",
+        "sha256": "b15a4799ff6fc9456356a6258deb7d7d133159d883cc6724b3c8ced15b77801c"
+      },
+      "full_anchors": 19,
+      "index": 5,
+      "index_file": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_TRAIN127_V1_DCVX5MVI/inputs/MODAL_REFERENCE_INDEX_127.csv",
+        "sha256": "101bfa644c064702283cb9e4564ca8090c4858e71b03f1589ff2ed24c00b2b0c"
+      },
+      "n_points": 49,
+      "name": "P05_LR_HALF",
+      "parent": "PINN_05",
+      "seed": 266005,
+      "task": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P05_LR_HALF/TASK.json",
+        "sha256": "5ed91707714697a65cb3f76898274cefcc2f739700d4b248fee4c4f705e32e98"
+      },
+      "trainer": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c01_abl_v1.py",
+        "sha256": "019e9ba85aaaf7b2201f43e9e7481b6fdf56a8368e41b611b8970a8ffad925b7"
+      }
+    },
+    {
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P07_LR_QUARTER/best_joint_checkpoint.pt",
+        "sha256": "681bcff6bf0b1bb4184b6c867411ef81f67cb69f90ce173ebdc184431040fd12"
+      },
+      "complete": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P07_LR_QUARTER/COMPLETE_ABLATION_V1.json",
+        "sha256": "6fe8b98ea34d19d9ab99088306c9f58342623bd10daa6b24d5043f6f884faf7e"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P07_LR_QUARTER/config.json",
+        "sha256": "764d7c8e821a11eb5b42d5b4ec986eeb45534652b2f430cede82b19e50a020af"
+      },
+      "control": "D_PINN_07",
+      "control_checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/D_PINN_07/best_joint_checkpoint.pt",
+        "sha256": "6ba2d7f0f0d5dc3b95c87456d9d66440258db175d0d8e2857f0f34d3bd51664f"
+      },
+      "dataset": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_07/dataset.csv",
+        "sha256": "51d6d7b80433ad3835c63f38adfb2c3a653dcbaa8a25689ff47819611fa7a3f1"
+      },
+      "full_anchors": 40,
+      "index": 6,
+      "index_file": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_07/modal_index.csv",
+        "sha256": "59c6684757e39fae8cf8a08835e0618cc44a311122068531e913be97b520b206"
+      },
+      "n_points": 178,
+      "name": "P07_LR_QUARTER",
+      "parent": "PINN_07",
+      "seed": 266007,
+      "task": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P07_LR_QUARTER/TASK.json",
+        "sha256": "19abd056e87cd2b1437cbdc0e5b9478535cc5456cea75b56174baa0118cf3e13"
+      },
+      "trainer": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_07/trainer.py",
+        "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+      }
+    },
+    {
+      "checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P07_LR_075/best_joint_checkpoint.pt",
+        "sha256": "d8fd7f7cb610f43af134b2c2855f78af0622c381ff61df5f93b653b02eacf02e"
+      },
+      "complete": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P07_LR_075/COMPLETE_ABLATION_V1.json",
+        "sha256": "7596aab30f3cc1702a13e9a56c95908f234a2986acd993422f74281e5cddd60c"
+      },
+      "config": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P07_LR_075/config.json",
+        "sha256": "da67f27fe3bf3e978f262fc307e439a166726322966a9ce7ecc7886c9a054904"
+      },
+      "control": "D_PINN_07",
+      "control_checkpoint": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/runs/D_PINN_07/best_joint_checkpoint.pt",
+        "sha256": "6ba2d7f0f0d5dc3b95c87456d9d66440258db175d0d8e2857f0f34d3bd51664f"
+      },
+      "dataset": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_07/dataset.csv",
+        "sha256": "51d6d7b80433ad3835c63f38adfb2c3a653dcbaa8a25689ff47819611fa7a3f1"
+      },
+      "full_anchors": 40,
+      "index": 7,
+      "index_file": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_07/modal_index.csv",
+        "sha256": "59c6684757e39fae8cf8a08835e0618cc44a311122068531e913be97b520b206"
+      },
+      "n_points": 178,
+      "name": "P07_LR_075",
+      "parent": "PINN_07",
+      "seed": 266007,
+      "task": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P07_LR_075/TASK.json",
+        "sha256": "2fbdd52e301dec6a1a48b2af88c51f0822adf4cf7e717401f689e984aa0f3871"
+      },
+      "trainer": {
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_07/trainer.py",
+        "sha256": "8461ce9224c40082360e512e8f4f582954416518261fbe5716d12e416f2627d8"
+      }
+    }
+  ]
+}

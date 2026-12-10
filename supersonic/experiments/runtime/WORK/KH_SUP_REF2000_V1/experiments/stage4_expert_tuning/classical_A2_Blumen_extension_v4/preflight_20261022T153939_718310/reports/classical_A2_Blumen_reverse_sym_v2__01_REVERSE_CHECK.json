@@ -1,0 +1,1407 @@
+{
+  "failures": [],
+  "historical_v1_reverse_symmetry_check": [
+    {
+      "alpha": 0.09,
+      "ci": 0.10920687643133357,
+      "cr": 2.2681724722186216e-08,
+      "literal_distance": 0.0,
+      "reverse_index": 0,
+      "symmetry_quotient_distance": 0.0
+    },
+    {
+      "alpha": 0.09034556380699993,
+      "ci": 0.11066867895652412,
+      "cr": -1.051197664100698e-10,
+      "literal_distance": 1.0402536000577969e-10,
+      "reverse_index": 1,
+      "symmetry_quotient_distance": 1.0402536000577969e-10
+    },
+    {
+      "alpha": 0.09146530780699993,
+      "ci": 0.11601758146832379,
+      "cr": -4.056961567371135e-11,
+      "literal_distance": 1.5799053192315095e-09,
+      "reverse_index": 2,
+      "symmetry_quotient_distance": 1.5799053192315095e-09
+    },
+    {
+      "alpha": 0.09239842780699993,
+      "ci": 0.12158020878863833,
+      "cr": -3.490382906997e-10,
+      "literal_distance": 1.3736871628348634e-09,
+      "reverse_index": 3,
+      "symmetry_quotient_distance": 1.3736871628348634e-09
+    },
+    {
+      "alpha": 0.09317602780699993,
+      "ci": 0.12777801629362875,
+      "cr": -2.264452873381467e-09,
+      "literal_distance": 7.3702436999308865e-09,
+      "reverse_index": 4,
+      "symmetry_quotient_distance": 7.3702436999308865e-09
+    },
+    {
+      "alpha": 0.09382402780699993,
+      "ci": 0.13628608752580204,
+      "cr": -1.1726478184456878e-09,
+      "literal_distance": 1.8507593604881006e-08,
+      "reverse_index": 5,
+      "symmetry_quotient_distance": 1.8507593604881006e-08
+    },
+    {
+      "alpha": 0.09436402780699993,
+      "ci": 0.14436892863703682,
+      "cr": -0.010947175124060866,
+      "literal_distance": 0.021894391629266458,
+      "reverse_index": 6,
+      "symmetry_quotient_distance": 4.470276753797309e-08
+    }
+  ],
+  "max_literal_distance": 0.2838716768859295,
+  "max_quotient_distance": 2.254665413548206e-07,
+  "n_forward": 35,
+  "n_reverse": 35,
+  "notes": [
+    "Spectral root identities compared modulo c -> -conj(c).",
+    "Symmetry consistency is not a mode-continuation or global Blumen identity certificate.",
+    "REF2000 eigenvalues never used to initialize this reverse path."
+  ],
+  "original_endpoint": {
+    "alpha": 0.09,
+    "ci": 0.10920687643133357,
+    "cr": 2.2681724722186216e-08
+  },
+  "reverse": [
+    {
+      "alpha": 0.09,
+      "ci": 0.10920687643133357,
+      "cr": 2.2681724722186216e-08,
+      "literal_distance": 0.0,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 2.7934744953742568e-09,
+            "left_far_amplitude": 1.000000000000002e-06,
+            "mu_left": 0.023226586631787102,
+            "mu_right": 0.023226589669350636,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 2.7197288999933306e-09,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.023226586631787102,
+            "mu_right": 0.023226589669350636,
+            "right_far_amplitude": 9.999999999999987e-07
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 2.71630994351193e-09,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.023226586631787102,
+            "mu_right": 0.023226589669350636,
+            "right_far_amplitude": 9.999999999999987e-07
+          },
+          "nominal_vs_strict_core_l2": 7.721807934410151e-07
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.10920687643133357,
+            "cr": 2.2681724722186216e-08,
+            "residual": 2.7162714145435766e-09
+          },
+          "box_L60": {
+            "ci": 0.10920687643133357,
+            "cr": 2.2681724722186216e-08,
+            "residual": 2.7162714145435766e-09
+          },
+          "strict_L50_refined": {
+            "ci": 0.10920687643133357,
+            "cr": 2.2681724722186216e-08,
+            "residual": 2.716239387815184e-09
+          }
+        }
+      },
+      "symmetry_quotient_distance": 0.0
+    },
+    {
+      "alpha": 0.09034556380699993,
+      "ci": 0.11066867895652412,
+      "cr": -1.051197664100698e-10,
+      "literal_distance": 1.0402536000577969e-10,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 8.256356747570876e-11,
+            "left_far_amplitude": 9.999999999999987e-07,
+            "mu_left": 0.023577731715783614,
+            "mu_right": 0.02357773170162274,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 3.327614579336546e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.023577731715783614,
+            "mu_right": 0.02357773170162274,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 2.965483509698961e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.023577731715783614,
+            "mu_right": 0.02357773170162274,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 7.797284520192495e-07
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.11066867895652412,
+            "cr": -1.051197664100698e-10,
+            "residual": 2.958519939873601e-11
+          },
+          "box_L60": {
+            "ci": 0.11066867895652412,
+            "cr": -1.051197664100698e-10,
+            "residual": 2.958519939873601e-11
+          },
+          "strict_L50_refined": {
+            "ci": 0.11066867895652412,
+            "cr": -1.051197664100698e-10,
+            "residual": 2.948093981008794e-11
+          }
+        }
+      },
+      "step_quotient_distance": 0.0014618025253648826,
+      "symmetry_quotient_distance": 1.0402536000577969e-10
+    },
+    {
+      "alpha": 0.09146530780699993,
+      "ci": 0.11601758146832379,
+      "cr": -4.056961567371135e-11,
+      "literal_distance": 1.5799053192315095e-09,
+      "modal": null,
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.11601758146832379,
+            "cr": -4.056961567371135e-11,
+            "residual": 7.68766826229209e-12
+          },
+          "box_L60": {
+            "ci": 0.11601758146832379,
+            "cr": -4.056961567371135e-11,
+            "residual": 7.68766826229209e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.11601758146832379,
+            "cr": -4.056961567371135e-11,
+            "residual": 7.565944194862476e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.005348902511799675,
+      "symmetry_quotient_distance": 1.5799053192315095e-09
+    },
+    {
+      "alpha": 0.09239842780699993,
+      "ci": 0.12158020878863833,
+      "cr": -3.490382906997e-10,
+      "literal_distance": 1.3736871628348634e-09,
+      "modal": null,
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.12158020878863833,
+            "cr": -3.490382906997e-10,
+            "residual": 3.964347935958069e-11
+          },
+          "box_L60": {
+            "ci": 0.12158020878863833,
+            "cr": -3.490382906997e-10,
+            "residual": 3.964347935958069e-11
+          },
+          "strict_L50_refined": {
+            "ci": 0.12158020878863833,
+            "cr": -3.490382906997e-10,
+            "residual": 3.950398541266318e-11
+          }
+        }
+      },
+      "step_quotient_distance": 0.005562627320314548,
+      "symmetry_quotient_distance": 1.3736871628348634e-09
+    },
+    {
+      "alpha": 0.09317602780699993,
+      "ci": 0.12777801629362875,
+      "cr": -2.264452873381467e-09,
+      "literal_distance": 7.3702436999308865e-09,
+      "modal": null,
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.12777801629362875,
+            "cr": -2.264452873381467e-09,
+            "residual": 1.5529107731187967e-10
+          },
+          "box_L60": {
+            "ci": 0.12777801629362875,
+            "cr": -2.264452873381467e-09,
+            "residual": 1.5529107731187967e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.12777801629362875,
+            "cr": -2.264452873381467e-09,
+            "residual": 1.551249833439945e-10
+          }
+        }
+      },
+      "step_quotient_distance": 0.00619780750499072,
+      "symmetry_quotient_distance": 7.3702436999308865e-09
+    },
+    {
+      "alpha": 0.09382402780699993,
+      "ci": 0.13628608752580204,
+      "cr": -1.1726478184456878e-09,
+      "literal_distance": 1.8507593604881006e-08,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.4238062344056824e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.029060569456565828,
+            "mu_right": 0.029060569290120537,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 3.982782132064593e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.029060569456565828,
+            "mu_right": 0.029060569290120537,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 3.129597633314804e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.029060569456565828,
+            "mu_right": 0.029060569290120537,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 8.923034840687573e-07
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "same",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.13628608752580204,
+            "cr": -1.1726478184456878e-09,
+            "residual": 3.124647742909095e-11
+          },
+          "box_L60": {
+            "ci": 0.13628608752580204,
+            "cr": -1.1726478184456878e-09,
+            "residual": 3.124647742909095e-11
+          },
+          "strict_L50_refined": {
+            "ci": 0.13628608752580204,
+            "cr": -1.1726478184456878e-09,
+            "residual": 3.104913189910964e-11
+          }
+        }
+      },
+      "step_quotient_distance": 0.008508071232173356,
+      "symmetry_quotient_distance": 1.8507593604881006e-08
+    },
+    {
+      "alpha": 0.09436402780699993,
+      "ci": 0.14436892863703682,
+      "cr": -0.010947175124060866,
+      "literal_distance": 0.021894391629266458,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 3.312139212719272e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03141799358039778,
+            "mu_right": 0.02985695299588964,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 1.90677945551007e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03141799358039778,
+            "mu_right": 0.02985695299588964,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 1.852019139684168e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03141799358039778,
+            "mu_right": 0.02985695299588964,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 9.243206025507621e-07
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.14436892863703682,
+            "cr": -0.010947175124060866,
+            "residual": 1.8515524238727688e-10
+          },
+          "box_L60": {
+            "ci": 0.14436892863703682,
+            "cr": -0.010947175124060866,
+            "residual": 1.8515524238727688e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.14436892863703682,
+            "cr": -0.010947175124060866,
+            "residual": 1.849998684693259e-10
+          }
+        }
+      },
+      "step_quotient_distance": 0.013607826349272812,
+      "symmetry_quotient_distance": 4.470276753797309e-08
+    },
+    {
+      "alpha": 0.09481402780699993,
+      "ci": 0.1440880320332223,
+      "cr": -0.01668576261325356,
+      "literal_distance": 0.03337174948386541,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 4.0632470693907195e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03196894993460913,
+            "mu_right": 0.02957596121888149,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 6.49689728282522e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03196894993460913,
+            "mu_right": 0.02957596121888149,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 7.437110729186946e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03196894993460913,
+            "mu_right": 0.02957596121888149,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 9.297619682205622e-07
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.1440880320332223,
+            "cr": -0.01668576261325356,
+            "residual": 7.440156947144079e-11
+          },
+          "box_L60": {
+            "ci": 0.1440880320332223,
+            "cr": -0.01668576261325356,
+            "residual": 7.440156947144079e-11
+          },
+          "strict_L50_refined": {
+            "ci": 0.1440880320332223,
+            "cr": -0.01668576261325356,
+            "residual": 7.456491209204205e-11
+          }
+        }
+      },
+      "step_quotient_distance": 0.005745458143016398,
+      "symmetry_quotient_distance": 2.254665413548206e-07
+    },
+    {
+      "alpha": 0.09631402780699994,
+      "ci": 0.14315256900689247,
+      "cr": -0.028364560169703117,
+      "literal_distance": 0.056729109813930284,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.14315256900689247,
+            "cr": -0.028364560169703117,
+            "residual": 3.543887877875632e-09
+          },
+          "box_L60": {
+            "ci": 0.14315256900689247,
+            "cr": -0.028364560169703117,
+            "residual": 3.543887877875632e-09
+          },
+          "strict_L50_refined": {
+            "ci": 0.14315256900689247,
+            "cr": -0.028364560169703117,
+            "residual": 3.544069944205409e-09
+          }
+        }
+      },
+      "step_quotient_distance": 0.011716202603154416,
+      "symmetry_quotient_distance": 1.0999939442466508e-08
+    },
+    {
+      "alpha": 0.09756402780699994,
+      "ci": 0.14237401806338965,
+      "cr": -0.035215395133920975,
+      "literal_distance": 0.07043077900376436,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.14237401806338965,
+            "cr": -0.035215395133920975,
+            "residual": 5.063167600464506e-10
+          },
+          "box_L60": {
+            "ci": 0.14237401806338965,
+            "cr": -0.035215395133920975,
+            "residual": 5.063167600464506e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.14237401806338965,
+            "cr": -0.035215395133920975,
+            "residual": 5.065475952308984e-10
+          }
+        }
+      },
+      "step_quotient_distance": 0.006894931564459436,
+      "symmetry_quotient_distance": 1.128353285236335e-08
+    },
+    {
+      "alpha": 0.10006402780699994,
+      "ci": 0.14081969248257317,
+      "cr": -0.04586482796816609,
+      "literal_distance": 0.0917296855754482,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.14081969248257317,
+            "cr": -0.04586482796816609,
+            "residual": 1.0434340169654928e-09
+          },
+          "box_L60": {
+            "ci": 0.14081969248257317,
+            "cr": -0.04586482796816609,
+            "residual": 1.0434340169654928e-09
+          },
+          "strict_L50_refined": {
+            "ci": 0.14081969248257317,
+            "cr": -0.04586482796816609,
+            "residual": 1.0437246025539946e-09
+          }
+        }
+      },
+      "step_quotient_distance": 0.010762264989409917,
+      "symmetry_quotient_distance": 4.651627473311391e-08
+    },
+    {
+      "alpha": 0.10256402780699994,
+      "ci": 0.13926899365564174,
+      "cr": -0.05437750139189414,
+      "literal_distance": 0.10875502146409062,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.13926899365564174,
+            "cr": -0.05437750139189414,
+            "residual": 1.0584164253788832e-11
+          },
+          "box_L60": {
+            "ci": 0.13926899365564174,
+            "cr": -0.05437750139189414,
+            "residual": 1.0584164253788832e-11
+          },
+          "strict_L50_refined": {
+            "ci": 0.13926899365564174,
+            "cr": -0.05437750139189414,
+            "residual": 1.0926535871083297e-11
+          }
+        }
+      },
+      "step_quotient_distance": 0.008652761158780026,
+      "symmetry_quotient_distance": 2.534298947319149e-08
+    },
+    {
+      "alpha": 0.10506402780699994,
+      "ci": 0.13772187416482967,
+      "cr": -0.06164649931281739,
+      "literal_distance": 0.12329300996237573,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.2467691252647472e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03882732245566634,
+            "mu_right": 0.02881668544925843,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 1.1208733454712947e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03882732245566634,
+            "mu_right": 0.02881668544925843,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 1.5822076133170658e-12,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.03882732245566634,
+            "mu_right": 0.02881668544925843,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 1.0560463988807085e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.13772187416482967,
+            "cr": -0.06164649931281739,
+            "residual": 1.6844094373531574e-12
+          },
+          "box_L60": {
+            "ci": 0.13772187416482967,
+            "cr": -0.06164649931281739,
+            "residual": 1.6844094373531574e-12
+          },
+          "strict_L50_refined": {
+            "ci": 0.13772187416482967,
+            "cr": -0.06164649931281739,
+            "residual": 2.0329095341099632e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.007431817374857726,
+      "symmetry_quotient_distance": 1.5915865934997638e-08
+    },
+    {
+      "alpha": 0.10756402780699995,
+      "ci": 0.13617828375274604,
+      "cr": -0.06807264515117345,
+      "literal_distance": 0.1361452942798034,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.13617828375274604,
+            "cr": -0.06807264515117345,
+            "residual": 4.2897242329279963e-10
+          },
+          "box_L60": {
+            "ci": 0.13617828375274604,
+            "cr": -0.06807264515117345,
+            "residual": 4.2897242329279963e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.13617828375274604,
+            "cr": -0.06807264515117345,
+            "residual": 4.2935989576832356e-10
+          }
+        }
+      },
+      "step_quotient_distance": 0.006608934989549935,
+      "symmetry_quotient_distance": 9.774583210443385e-09
+    },
+    {
+      "alpha": 0.11006402780699995,
+      "ci": 0.13463817258043864,
+      "cr": -0.07387732455679508,
+      "literal_distance": 0.14775465445638875,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.13463817258043864,
+            "cr": -0.07387732455679508,
+            "residual": 1.0214315021414689e-10
+          },
+          "box_L60": {
+            "ci": 0.13463817258043864,
+            "cr": -0.07387732455679508,
+            "residual": 1.0214315021414689e-10
+          },
+          "strict_L50_refined": {
+            "ci": 0.13463817258043864,
+            "cr": -0.07387732455679508,
+            "residual": 1.0259147022597424e-10
+          }
+        }
+      },
+      "step_quotient_distance": 0.006005517914810838,
+      "symmetry_quotient_distance": 8.749909045951593e-09
+    },
+    {
+      "alpha": 0.11256402780699995,
+      "ci": 0.13310149482897585,
+      "cr": -0.0791983376705165,
+      "literal_distance": 0.1583966801467311,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.13310149482897585,
+            "cr": -0.0791983376705165,
+            "residual": 2.3474567962102136e-11
+          },
+          "box_L60": {
+            "ci": 0.13310149482897585,
+            "cr": -0.0791983376705165,
+            "residual": 2.3474567962102136e-11
+          },
+          "strict_L50_refined": {
+            "ci": 0.13310149482897585,
+            "cr": -0.0791983376705165,
+            "residual": 2.3861236048393954e-11
+          }
+        }
+      },
+      "step_quotient_distance": 0.005538461796224298,
+      "symmetry_quotient_distance": 7.512398159022466e-09
+    },
+    {
+      "alpha": 0.11506402780699995,
+      "ci": 0.13156820437218417,
+      "cr": -0.08412845355402222,
+      "literal_distance": 0.16825691118429947,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.13156820437218417,
+            "cr": -0.08412845355402222,
+            "residual": 4.545048094328175e-13
+          },
+          "box_L60": {
+            "ci": 0.13156820437218417,
+            "cr": -0.08412845355402222,
+            "residual": 4.545048094328175e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.13156820437218417,
+            "cr": -0.08412845355402222,
+            "residual": 9.741222361845837e-13
+          }
+        }
+      },
+      "step_quotient_distance": 0.005163043893836647,
+      "symmetry_quotient_distance": 6.393313302307524e-09
+    },
+    {
+      "alpha": 0.11756402780699995,
+      "ci": 0.13003825661976598,
+      "cr": -0.0887337312216527,
+      "literal_distance": 0.17746746585803608,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.13003825661976598,
+            "cr": -0.0887337312216527,
+            "residual": 5.027612311318924e-13
+          },
+          "box_L60": {
+            "ci": 0.13003825661976598,
+            "cr": -0.0887337312216527,
+            "residual": 5.027612311318924e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.13003825661976598,
+            "cr": -0.0887337312216527,
+            "residual": 8.563363114990493e-13
+          }
+        }
+      },
+      "step_quotient_distance": 0.004852764420524195,
+      "symmetry_quotient_distance": 5.529788322647972e-09
+    },
+    {
+      "alpha": 0.12006402780699996,
+      "ci": 0.1285116079318586,
+      "cr": -0.09306322962626182,
+      "literal_distance": 0.1861264621484843,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.3387780971993507e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.04710531580705484,
+            "mu_right": 0.029295779202697228,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 1.069164753630064e-11,
+            "left_far_amplitude": 9.999999999999987e-07,
+            "mu_left": 0.04710531580705484,
+            "mu_right": 0.029295779202697228,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 4.590111453155828e-13,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.04710531580705484,
+            "mu_right": 0.029295779202697228,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 1.2485194318248905e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.1285116079318586,
+            "cr": -0.09306322962626182,
+            "residual": 5.404106215633523e-13
+          },
+          "box_L60": {
+            "ci": 0.1285116079318586,
+            "cr": -0.09306322962626182,
+            "residual": 5.404106215633523e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.1285116079318586,
+            "cr": -0.09306322962626182,
+            "residual": 8.969614317743386e-13
+          }
+        }
+      },
+      "step_quotient_distance": 0.004590774733288728,
+      "symmetry_quotient_distance": 4.850730525270034e-09
+    },
+    {
+      "alpha": 0.12256402780699996,
+      "ci": 0.1269882158538176,
+      "cr": -0.09715459663855437,
+      "literal_distance": 0.19430919575517647,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.1269882158538176,
+            "cr": -0.09715459663855437,
+            "residual": 5.703346077860386e-13
+          },
+          "box_L60": {
+            "ci": 0.1269882158538176,
+            "cr": -0.09715459663855437,
+            "residual": 5.703346077860386e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.1269882158538176,
+            "cr": -0.09715459663855437,
+            "residual": 9.447984843000297e-13
+          }
+        }
+      },
+      "step_quotient_distance": 0.004365776844126803,
+      "symmetry_quotient_distance": 4.300335451801165e-09
+    },
+    {
+      "alpha": 0.12506402780699996,
+      "ci": 0.12546803898943878,
+      "cr": -0.10103749288136168,
+      "literal_distance": 0.2020749878968637,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.12546803898943878,
+            "cr": -0.10103749288136168,
+            "residual": 5.930476654988729e-13
+          },
+          "box_L60": {
+            "ci": 0.12546803898943878,
+            "cr": -0.10103749288136168,
+            "residual": 5.930476654988729e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.12546803898943878,
+            "cr": -0.10103749288136168,
+            "residual": 9.575578717974885e-13
+          }
+        }
+      },
+      "step_quotient_distance": 0.0041698706132684395,
+      "symmetry_quotient_distance": 3.843085872344424e-09
+    },
+    {
+      "alpha": 0.12756402780699996,
+      "ci": 0.12395103696863755,
+      "cr": -0.10473579581007847,
+      "literal_distance": 0.20947159346608507,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.12395103696863755,
+            "cr": -0.10473579581007847,
+            "residual": 6.094407097483572e-13
+          },
+          "box_L60": {
+            "ci": 0.12395103696863755,
+            "cr": -0.10473579581007847,
+            "residual": 6.094407097483572e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.12395103696863755,
+            "cr": -0.10473579581007847,
+            "residual": 9.946750896719814e-13
+          }
+        }
+      },
+      "step_quotient_distance": 0.003997341577057206,
+      "symmetry_quotient_distance": 3.4560088084736903e-09
+    },
+    {
+      "alpha": 0.13006402780699997,
+      "ci": 0.122437170413855,
+      "cr": -0.10826907684231908,
+      "literal_distance": 0.21653815528563183,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.122437170413855,
+            "cr": -0.10826907684231908,
+            "residual": 6.204247587680343e-13
+          },
+          "box_L60": {
+            "ci": 0.122437170413855,
+            "cr": -0.10826907684231908,
+            "residual": 6.204247587680343e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.122437170413855,
+            "cr": -0.10826907684231908,
+            "residual": 1.0442978159111905e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.003843938969140958,
+      "symmetry_quotient_distance": 3.1232592762184945e-09
+    },
+    {
+      "alpha": 0.13256402780699997,
+      "ci": 0.12092640090909977,
+      "cr": -0.11165362497473091,
+      "literal_distance": 0.22330725133994198,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.12092640090909977,
+            "cr": -0.11165362497473091,
+            "residual": 6.257037939382331e-13
+          },
+          "box_L60": {
+            "ci": 0.12092640090909977,
+            "cr": -0.11165362497473091,
+            "residual": 6.257037939382331e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.12092640090909977,
+            "cr": -0.11165362497473091,
+            "residual": 1.053587178627189e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.003706425576901659,
+      "symmetry_quotient_distance": 2.833633735656621e-09
+    },
+    {
+      "alpha": 0.13506402780699997,
+      "ci": 0.11941869096943904,
+      "cr": -0.1149031764435137,
+      "literal_distance": 0.22980635409467398,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.11941869096943904,
+            "cr": -0.1149031764435137,
+            "residual": 6.258832416478728e-13
+          },
+          "box_L60": {
+            "ci": 0.11941869096943904,
+            "cr": -0.1149031764435137,
+            "residual": 6.258832416478728e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.11941869096943904,
+            "cr": -0.1149031764435137,
+            "residual": 1.0552047890162694e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.0035822861430126005,
+      "symmetry_quotient_distance": 2.579005693321975e-09
+    },
+    {
+      "alpha": 0.13756402780699997,
+      "ci": 0.11791400401119555,
+      "cr": -0.11802944757040888,
+      "literal_distance": 0.23605889618813816,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.11791400401119555,
+            "cr": -0.11802944757040888,
+            "residual": 6.19951665945601e-13
+          },
+          "box_L60": {
+            "ci": 0.11791400401119555,
+            "cr": -0.11802944757040888,
+            "residual": 6.19951665945601e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.11791400401119555,
+            "cr": -0.11802944757040888,
+            "residual": 1.0658942205719461e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.003469532245298573,
+      "symmetry_quotient_distance": 2.353534839837209e-09
+    },
+    {
+      "alpha": 0.14006402780699997,
+      "ci": 0.11641230432316783,
+      "cr": -0.12104253211498778,
+      "literal_distance": 0.24208506513571776,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.4805973854100067e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.05794546837242484,
+            "mu_right": 0.02983329370972628,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 1.1980402214078472e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.05794546837242484,
+            "mu_right": 0.02983329370972628,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 4.960844902840628e-13,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.05794546837242484,
+            "mu_right": 0.02983329370972628,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 1.517803642042103e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.11641230432316783,
+            "cr": -0.12104253211498778,
+            "residual": 6.085946191972856e-13
+          },
+          "box_L60": {
+            "ci": 0.11641230432316783,
+            "cr": -0.12104253211498778,
+            "residual": 6.085946191972856e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.11641230432316783,
+            "cr": -0.12104253211498778,
+            "residual": 1.0833279769210226e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.003366568048592326,
+      "symmetry_quotient_distance": 2.152588779566576e-09
+    },
+    {
+      "alpha": 0.14256402780699998,
+      "ci": 0.11491355703905419,
+      "cr": -0.12395120306286422,
+      "literal_distance": 0.24790240690562815,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.11491355703905419,
+            "cr": -0.12395120306286422,
+            "residual": 5.991778004645644e-13
+          },
+          "box_L60": {
+            "ci": 0.11491355703905419,
+            "cr": -0.12395120306286422,
+            "residual": 5.991778004645644e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.11491355703905419,
+            "cr": -0.12395120306286422,
+            "residual": 1.110276858728317e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.0032720956747409585,
+      "symmetry_quotient_distance": 1.972652112769756e-09
+    },
+    {
+      "alpha": 0.14506402780699998,
+      "ci": 0.11341772811027477,
+      "cr": -0.12676314556623752,
+      "literal_distance": 0.25352629180005826,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.11341772811027477,
+            "cr": -0.12676314556623752,
+            "residual": 5.822280391134684e-13
+          },
+          "box_L60": {
+            "ci": 0.11341772811027477,
+            "cr": -0.12676314556623752,
+            "residual": 5.822280391134684e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.11341772811027477,
+            "cr": -0.12676314556623752,
+            "residual": 1.1191375533999147e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.003185047068168802,
+      "symmetry_quotient_distance": 1.8108686184750345e-09
+    },
+    {
+      "alpha": 0.14756402780699998,
+      "ci": 0.11192478428003787,
+      "cr": -0.12948513934565273,
+      "literal_distance": 0.2589702792577821,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.11192478428003787,
+            "cr": -0.12948513934565273,
+            "residual": 5.512150877171903e-13
+          },
+          "box_L60": {
+            "ci": 0.11192478428003787,
+            "cr": -0.12948513934565273,
+            "residual": 5.512150877171903e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.11192478428003787,
+            "cr": -0.12948513934565273,
+            "residual": 1.2797239104337062e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.0031045340093832936,
+      "symmetry_quotient_distance": 1.6647424160826408e-09
+    },
+    {
+      "alpha": 0.15006402780699998,
+      "ci": 0.1104346930589055,
+      "cr": -0.1321232033626476,
+      "literal_distance": 0.26424640720114934,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.1104346930589055,
+            "cr": -0.1321232033626476,
+            "residual": 5.039599540040854e-13
+          },
+          "box_L60": {
+            "ci": 0.1104346930589055,
+            "cr": -0.1321232033626476,
+            "residual": 5.039599540040854e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.1104346930589055,
+            "cr": -0.1321232033626476,
+            "residual": 1.262232868014944e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.0030298108200115166,
+      "symmetry_quotient_distance": 1.5333420613206067e-09
+    },
+    {
+      "alpha": 0.15256402780699999,
+      "ci": 0.10894742269862084,
+      "cr": -0.13468271190929057,
+      "literal_distance": 0.2693654242127237,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.10894742269862084,
+            "cr": -0.13468271190929057,
+            "residual": 4.399757112602387e-13
+          },
+          "box_L60": {
+            "ci": 0.10894742269862084,
+            "cr": -0.13468271190929057,
+            "residual": 4.399757112602387e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.10894742269862084,
+            "cr": -0.13468271190929057,
+            "residual": 1.2266217098758045e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.0029602461257334112,
+      "symmetry_quotient_distance": 1.4147716899585088e-09
+    },
+    {
+      "alpha": 0.155064027807,
+      "ci": 0.10746294216985437,
+      "cr": -0.1371684887366529,
+      "literal_distance": 0.2743369777933772,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.10746294216985437,
+            "cr": -0.1371684887366529,
+            "residual": 3.6139314155694057e-13
+          },
+          "box_L60": {
+            "ci": 0.10746294216985437,
+            "cr": -0.1371684887366529,
+            "residual": 3.6139314155694057e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.10746294216985437,
+            "cr": -0.1371684887366529,
+            "residual": 1.1997566026673586e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.002895301171853865,
+      "symmetry_quotient_distance": 1.307872744407618e-09
+    },
+    {
+      "alpha": 0.157564027807,
+      "ci": 0.10598122113849037,
+      "cr": -0.1395848841106915,
+      "literal_distance": 0.2791697682190356,
+      "modal": null,
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.10598122113849037,
+            "cr": -0.1395848841106915,
+            "residual": 2.730102051190034e-13
+          },
+          "box_L60": {
+            "ci": 0.10598122113849037,
+            "cr": -0.1395848841106915,
+            "residual": 2.730102051190034e-13
+          },
+          "strict_L50_refined": {
+            "ci": 0.10598122113849037,
+            "cr": -0.1395848841106915,
+            "residual": 1.1617003027746125e-12
+          }
+        }
+      },
+      "step_quotient_distance": 0.002834512977296366,
+      "symmetry_quotient_distance": 3.995188393215611e-12
+    },
+    {
+      "alpha": 0.160064027807,
+      "ci": 0.10450222994497291,
+      "cr": -0.1419358384442223,
+      "literal_distance": 0.2838716768859295,
+      "modal": {
+        "details": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.6123793412291386e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.0689785652772678,
+            "mu_right": 0.029852253552870415,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 1.3571600701517705e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.0689785652772678,
+            "mu_right": 0.029852253552870415,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 3.912356391698749e-13,
+            "left_far_amplitude": 1.000000000000002e-06,
+            "mu_left": 0.0689785652772678,
+            "mu_right": 0.029852253552870415,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_l2": 1.799199524119336e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "orientation": "mirror",
+      "spectral": {
+        "issues": [],
+        "pass": true,
+        "settings": {
+          "box_L50": {
+            "ci": 0.10450222994497291,
+            "cr": -0.1419358384442223,
+            "residual": 8.26465830438082e-14
+          },
+          "box_L60": {
+            "ci": 0.10450222994497291,
+            "cr": -0.1419358384442223,
+            "residual": 8.26465830438082e-14
+          },
+          "strict_L50_refined": {
+            "ci": 0.10450222994497291,
+            "cr": -0.1419358384442223,
+            "residual": 7.11134009387401e-13
+          }
+        }
+      },
+      "step_quotient_distance": 0.0027774810942379925,
+      "symmetry_quotient_distance": 2.716834047673542e-12
+    }
+  ],
+  "status": "FULL_REVERSE_SYMMETRY_CONSISTENT",
+  "training_authorized": false,
+  "version": "KH_SUP_S4_A2_BLUMEN_REVERSE_SYM_V2"
+}

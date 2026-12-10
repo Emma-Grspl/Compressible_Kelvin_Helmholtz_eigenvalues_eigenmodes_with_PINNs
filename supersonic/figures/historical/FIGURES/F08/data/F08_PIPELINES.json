@@ -1,0 +1,42 @@
+{
+  "Subsonic": [
+    {
+      "kind": "modal",
+      "title": "Modal training",
+      "line1": "Fixed interpolated $c_i$",
+      "line2": "Physics + modal data"
+    },
+    {
+      "kind": "spectral",
+      "title": "Spectral prefit",
+      "line1": "Modal network frozen",
+      "line2": "Classical spectral data"
+    },
+    {
+      "kind": "joint",
+      "title": "Joint training",
+      "line1": "Both networks trainable",
+      "line2": "Physics + classical data"
+    }
+  ],
+  "Supersonic": [
+    {
+      "kind": "spectral",
+      "title": "Spectral prefit",
+      "line1": "Modal network frozen",
+      "line2": "Spectral data: $c_r,c_i$"
+    },
+    {
+      "kind": "modal",
+      "title": "Modal training",
+      "line1": "Spectral network frozen",
+      "line2": "Physics + modal data"
+    },
+    {
+      "kind": "joint",
+      "title": "Joint training",
+      "line1": "Both networks trainable",
+      "line2": "Physics + classical data"
+    }
+  ]
+}

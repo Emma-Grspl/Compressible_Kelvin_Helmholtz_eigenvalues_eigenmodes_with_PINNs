@@ -1,0 +1,62 @@
+{
+  "version": "P1_TARGETED_REPAIR_V2",
+  "status": "DIAGNOSTIC_ONLY_NOT_CERTIFIED",
+  "timestamp_utc": "2026-10-14T05:49:28.811811+00:00",
+  "task_index": 0,
+  "Mach": 1.5,
+  "alpha": 0.27,
+  "original_audit_path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/audit/tasks/task_000",
+  "frozen_code_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/code",
+  "failed_settings": [
+    {
+      "setting": "matching_y0p5",
+      "old_residual": 2.3317898516025056e-08,
+      "old_cr": 0.403514362879259,
+      "old_ci": 0.0004165216734289,
+      "strict_cr": 0.4035142250961763,
+      "strict_ci": 0.000414615364697,
+      "direct_residual_at_strict_L50": 1.0712005565115545e-10,
+      "direct_residual_components": [
+        -3.6021651807216504e-11,
+        1.0088184635397143e-10
+      ],
+      "direct_integration_failures": 0,
+      "restarts": [
+        {
+          "seed_source": "accepted_box_L50",
+          "linear_ci_diff_step": 0.001,
+          "accepted": true,
+          "residual_norm": 1.0712005565115545e-10,
+          "cr": 0.4035142250961763,
+          "ci": 0.000414615364697,
+          "delta_c_vs_strict": 0.0,
+          "relative_ci_difference_vs_strict": 0.0,
+          "optimizer_success": true,
+          "optimizer_nfev": 1,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "integration_failures": 0,
+          "active_lower_ci": false,
+          "active_upper_ci": false
+        },
+        {
+          "seed_source": "accepted_box_L50",
+          "linear_ci_diff_step": 0.02,
+          "accepted": true,
+          "residual_norm": 1.0712005565115545e-10,
+          "cr": 0.4035142250961763,
+          "ci": 0.000414615364697,
+          "delta_c_vs_strict": 0.0,
+          "relative_ci_difference_vs_strict": 0.0,
+          "optimizer_success": true,
+          "optimizer_nfev": 1,
+          "optimizer_message": "`gtol` termination condition is satisfied.",
+          "integration_failures": 0,
+          "active_lower_ci": false,
+          "active_upper_ci": false
+        }
+      ]
+    }
+  ],
+  "all_old_failed_settings_recovered": true,
+  "conditions": "Unmodified classical equation/integration settings and 1e-8 residual threshold. Restarted from accepted L50, with diagnostic finite-difference variations; initial failures preserved."
+}

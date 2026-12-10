@@ -1,0 +1,118 @@
+{
+  "Mach": 1.1,
+  "alpha": 0.1457,
+  "anchor_id": 106,
+  "ci": 0.11303766806626143,
+  "cr": 0.12746387012319704,
+  "cross_route": {
+    "abs_delta_c": 0.0,
+    "modal_overlap": 1.0
+  },
+  "endpoint_checks": "multi_grid_spectral + nominal_strict_modal + 2_paths + reverse + original_Bluemen_V1_origin",
+  "frozen_modified": false,
+  "index": 7,
+  "modal_npz": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_NEW8_CLASSICAL_MODAL_V1_FpCJuRlO/modes/new_c01_anchor_106.npz",
+  "modal_npz_sha256": "cbf5d443274951dd8f5a3c14ba6940e89efa8c49620212f1f83b91b462404b5b",
+  "nominal_metrics": {
+    "gamma_mismatch_at_match": 1.0161537320098947e-10,
+    "left_far_amplitude": 1.0000000000000004e-06,
+    "mu_left": 0.029897569555949542,
+    "mu_right": 0.061027926575338835,
+    "right_far_amplitude": 1.0000000000000004e-06
+  },
+  "other_v1_seed": {
+    "abs_delta_c": 5.842482942250159e-10,
+    "modal_overlap": 1.0,
+    "seed": {
+      "M": 1.1,
+      "alpha": 0.14756402780699998,
+      "ci": 0.11192478271463967,
+      "cr": 0.12948513991212937,
+      "residual": 0.0
+    },
+    "strict_pass": true
+  },
+  "reverse_M_first": {
+    "max_trajectory_eigenvalue_difference": 4.104568765822742e-09,
+    "min_modal_overlap": 0.9999930455359664,
+    "pass": true,
+    "return_abs_complex_error": 4.104568765822742e-09
+  },
+  "routes": {
+    "ALPHA_FIRST": {
+      "end": {
+        "M": 1.1,
+        "alpha": 0.1457,
+        "ci": 0.11303766806626143,
+        "cr": 0.12746387012319704
+      },
+      "max_eigenvalue_jump": 0.0007971564003838783,
+      "min_modal_overlap": 0.9999930455371343,
+      "n_steps": 2,
+      "strict_spectral_modal_pass": true,
+      "trajectory": [
+        {
+          "M": 1.1,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11341772642695132,
+          "cr": 0.1267631462338207
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.1457,
+          "ci": 0.11303766806626143,
+          "cr": 0.12746387012319704
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.1457,
+          "ci": 0.11303766806626143,
+          "cr": 0.12746387012319704
+        }
+      ]
+    },
+    "M_FIRST": {
+      "end": {
+        "M": 1.1,
+        "alpha": 0.1457,
+        "ci": 0.11303766806626143,
+        "cr": 0.12746387012319704
+      },
+      "max_eigenvalue_jump": 0.0007971564003838783,
+      "min_modal_overlap": 0.9999930455371343,
+      "n_steps": 2,
+      "strict_spectral_modal_pass": true,
+      "trajectory": [
+        {
+          "M": 1.1,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11341772642695132,
+          "cr": 0.1267631462338207
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.14506402780699998,
+          "ci": 0.11341772642695132,
+          "cr": 0.1267631462338207
+        },
+        {
+          "M": 1.1,
+          "alpha": 0.1457,
+          "ci": 0.11303766806626143,
+          "cr": 0.12746387012319704
+        }
+      ]
+    }
+  },
+  "seed": {
+    "M": 1.1,
+    "alpha": 0.14506402780699998,
+    "ci": 0.11341772642695132,
+    "cr": 0.1267631462338207,
+    "residual": 0.0
+  },
+  "seed_source": "certified Blumen V1 M=1.1 35-point trajectory",
+  "status": "QUALIFIED_BLUMEN_ANCHOR_AND_MODAL",
+  "trained": false,
+  "uses_test2000_as_solver_seed": false
+}

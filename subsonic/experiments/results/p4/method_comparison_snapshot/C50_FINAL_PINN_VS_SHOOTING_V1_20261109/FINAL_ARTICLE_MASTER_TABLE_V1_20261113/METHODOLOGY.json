@@ -1,0 +1,12 @@
+{
+  "schema": "C50_FINAL_ARTICLE_MASTER_V1",
+  "rows": 29,
+  "original_observations": 42000,
+  "gpu_inference": "V100 32GB, median of 3 repeats per TEST point",
+  "spectral_metrics": "PINN: all outputs; shooting: numerically certified outputs only",
+  "modal_metrics": "Evaluable modes, including 834 V2 extended-domain reconstructions",
+  "shooting_times": "Existing V1 CPU measurements, spectral_s/full_grid_s. Missing full_grid_s values excluded and counted.",
+  "hybrid_latency": "GPU PINN initialization and CPU shooting are separately timed; no measured GPU+CPU end-to-end time",
+  "classical_reference": "Defines numerical reference; no independent accuracy or comparable runtime supplied",
+  "posthoc_correction": "V2 modal support correction developed after TEST inspection and validated on 27 TRAIN anchors"
+}

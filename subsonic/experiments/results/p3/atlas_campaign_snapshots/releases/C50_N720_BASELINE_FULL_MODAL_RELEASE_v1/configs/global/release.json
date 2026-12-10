@@ -1,0 +1,58 @@
+{
+  "status": "RELEASED",
+  "snapshot_defaults_policy_accepted": true,
+  "n3_standard_budgets_resolved": true,
+  "label_schema_and_conventions_accepted": true,
+  "accepted_labels_manifest_sha256": "199c1115ce9ee036cb7bce894e13907ff4c7e603a41e63bc6cd8c555776f4c09",
+  "freeze_status_sha256": "c1232a08286ae74eb16616a04deb0d6dd25083b867e589394d03409cda1085e4",
+  "runtime_versions": {
+    "python": "3.11.6",
+    "torch": "2.1.1",
+    "numpy": "1.24.4",
+    "pandas": "2.1.3"
+  },
+  "slurm_account_partition_verified_on_target": true,
+  "review_evidence": {
+    "operator": "usv13rn",
+    "parser_defaults_policy": "Explicitly adopted for new baseline",
+    "scientific_acceptance_sha256": "199c1115ce9ee036cb7bce894e13907ff4c7e603a41e63bc6cd8c555776f4c09",
+    "numerical_screening_sha256": "1d98ca32633a73e7945ed7b72d951bb62540e5402f8a5ade6494019311d441ac",
+    "slurm": "sbatch --test-only primary.slurm succeeded",
+    "historical_protocol": "48-standard method applied to all 50",
+    "limits": "Operational acceptance; no independent grid convergence claimed",
+    "numeric_train_labels_fix_v2": {
+      "reason": "PRIMARY array 1342755 failed on NumPy object dtype",
+      "change": "Cast Mach, eta, alpha, ci to float64 before IDW",
+      "unchanged": "TRAIN/TEST, labels, physics, architectures, hyperparameters",
+      "previous_campaign": "C50_N720_BASELINE_FULL_01"
+    },
+    "new_modal_protocol_v1": {
+      "type": "USER_REQUESTED_SPECTRAL_AND_MODAL_SUPERVISION_FROM_SCRATCH",
+      "old_campaign_not_reused": "C50_N720_BASELINE_FIXED_01",
+      "new_training_stages": "PRIMARY and JOINT supervise p and q; PREFIT supervises ci",
+      "new_hyperparameters": {
+        "version": "C50_N720_FULL_MODAL_v1",
+        "scope": "720 fixed global TRAIN coordinate pairs; 864 local uses across 50 charts",
+        "active_stages": [
+          "primary",
+          "joint"
+        ],
+        "prefit": "c_i only, modal field frozen by not stepping field optimizer",
+        "mode_labels": "complex p(y), q(y) from accepted per-anchor NPZ; no solver; no TEST",
+        "gauge": "one shared complex normalisation p_classic(0); q uses same factor",
+        "scaled_family": "for pQscaled, q_prediction=alpha*Q_prediction",
+        "w_p": 1.0,
+        "w_q": 1.0,
+        "profiles_per_step": 2,
+        "y_per_profile": 128,
+        "central_ymax": 12.0,
+        "sampling": "64 y samples |y|<=12 and 64 from full classical y grid per mode per step; sampled from fixed profiles only",
+        "new_experimental_choices": true,
+        "note": "New explicit modal loss and sampling hyperparameters. Not falsely attributed to historical C50/N340."
+      },
+      "train_only": "same 720 accepted coordinates and NPZ; no TEST",
+      "scientific_limitation": "Loss weights and number of y samples are explicit new choices, not historical facts"
+    }
+  },
+  "adapted_train_snapshot": "train720_full_01"
+}

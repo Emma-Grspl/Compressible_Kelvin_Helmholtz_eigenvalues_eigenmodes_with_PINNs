@@ -1,0 +1,18 @@
+N120 PINN_02 H1/H2 DIRECT REF2000 S5 V1
+SOURCE_AUDIT_SHA_PASS 22230ab6c753ec137d02e03cd63ab3c1a8907922ca0a35481960854c3fce3dd6
+HISTORICAL_TRAINER_SHA_PASS cb543818234a23aceba4b8939d8a656618cd661aac7fa70f0492b1c89ba9ce25
+NOTE: REF2000 was used in development, not independent test.
+NOTE: S5 direct only. NO PINN-seeded shooting was re-run. NO modal S8 was computed.
+NOTE: Other 16 experts are held fixed analytically; global S5 estimates use old successes unchanged.
+NOTE: H2 uses deterministic A if Mach<=1.10, else B. No reference oracle.
+NOTE: 13 previously common shooting failures are marked for diagnosis, not claimed recovered by shooting.
+
+S5 DIRECT ON 32 N120 PINN_02-ROUTED TARGETS:
+ORIGINAL: 9/32 = 28.12%; global if other 16 fixed 1745/2000 (87.25%); direct S5 on common13 2/13; cr_pred_negative=3
+H1: 5/32 = 15.62%; global if other 16 fixed 1741/2000 (87.05%); direct S5 on common13 0/13; cr_pred_negative=7
+H2: 19/32 = 59.38%; global if other 16 fixed 1755/2000 (87.75%); direct S5 on common13 7/13; cr_pred_negative=9
+
+H1 vs ORIGINAL: recovered=0, regressed=4, recovered_direct_among_common13=0
+H2 vs ORIGINAL: recovered=10, regressed=0, recovered_direct_among_common13=5
+
+NEXT: test actual PINN-seeded shooting with unchanged historical solver, same seeds and reference-independent selection.

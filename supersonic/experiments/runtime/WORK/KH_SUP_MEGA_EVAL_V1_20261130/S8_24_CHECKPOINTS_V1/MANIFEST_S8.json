@@ -1,0 +1,89 @@
+{
+  "addon": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_PINN04_ADDON_V1_20261130",
+  "addon_plan_sha256": "74fb81be9742655406099fe37507b9ebe12dea3e010a39efa6e0d74b6760a21d",
+  "benchmark": {
+    "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_N120_REF2000_ROUTED_2000_V1.csv",
+    "sha256": "63be7d336ff89950b64b56cfad909953d8be3dc2909b53b88c93417ad62e1b2c"
+  },
+  "evaluation_policy": "SAME_REFERENCE_NPZ_SHA_PER_TARGET; 16_PRIOR_UNKNOWN_STAY_UNKNOWN",
+  "main": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129",
+  "main_plan_sha256": "af8ea0c9544a91050db4a10046c23629bb240b3e72055abce101de65392e2fbb",
+  "mega_source": {
+    "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_MEGA_PARALLEL_V1.py",
+    "sha256": "e62e4b5b40f17ea20a3b98e641a24fbf84a19fe29c91d8aac5294b5f178aaad2"
+  },
+  "n160": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129",
+  "n_old_evaluated_routed": 1877,
+  "n_routed_unique": 1893,
+  "old_reference_provenance_note": "V3 numerical SCREEN_PASS is not physical Blumen branch proof",
+  "prior_joint_pass": 1839,
+  "prior_pointwise": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/results/MODAL_S8_N160_COMPARE_V1/N160_HYBRID_S5_MODAL_POINTWISE_2000.csv",
+    "sha256": "e694e58ee8ef7a5a02ce9da1e2e30681a333e318faf5ec272b53067a185c8684"
+  },
+  "prior_s5_pass": 1856,
+  "prior_unknown_modal": 16,
+  "protocol": "KH_SUP_MEGA_24_PROVISIONAL_MODAL_S8_V1",
+  "reference_choices": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S8_24_CHECKPOINTS_V1/REFERENCE_CHOICES.csv",
+    "sha256": "a604f1a7a2928d243e75e9181b8567b13d71918f5368c51cc5dadc9a19626d5f"
+  },
+  "s5_dir": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S5_24_CHECKPOINTS_V1",
+  "s5_manifest": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S5_24_CHECKPOINTS_V1/MANIFEST_S5.json",
+    "sha256": "45131f88fcd73eb4b31d8f91250fc9ab1804e17cd45f0efd24dcc2e7bb8766e9"
+  },
+  "s5_pointwise": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S5_24_CHECKPOINTS_V1/S5_POINTWISE_ALL.csv",
+    "sha256": "34c32fe338add2aa7b893dd10bfb49e15e209f3469424f67044d3e708cd647fb"
+  },
+  "s5_report": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_EVAL_V1_20261130/S5_24_CHECKPOINTS_V1/REPORT_S5.json",
+    "sha256": "faff208be6e62b18fbe8525a2dd5ad30103ec9ea042664a1b99bb60daf3d5a55"
+  },
+  "s8_source": {
+    "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/kh_sup_n120_composite_modal_s8_v1.py",
+    "sha256": "9307c878db0c3b228f8f173036d6fc127be0787cd8a651b5a38505ac57b2344d"
+  },
+  "science_status": "PROVISIONAL_NOT_CANONICAL; REF2000_DEVELOPMENT_NOT_INDEPENDENT",
+  "source_reference_inventory": {
+    "bench_coordinate_unmatched": [
+      "2000",
+      "2001",
+      "2002",
+      "2003",
+      "2004",
+      "2005",
+      "2006",
+      "2007",
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "bench_v3_candidate_ids": [
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "157",
+      "158",
+      "159",
+      "160",
+      "341",
+      "342",
+      "343"
+    ],
+    "spectrum_label_diff_gt_1e-6": [
+      [
+        "66"

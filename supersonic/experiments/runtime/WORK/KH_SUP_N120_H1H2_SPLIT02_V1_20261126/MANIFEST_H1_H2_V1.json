@@ -1,0 +1,118 @@
+{
+  "budget_classical_global": "N120 historical, all other experts unchanged; no new classical labels",
+  "caveat": "Historical modal statuses and global_master_split labels do not equal current training selection. Retained verbatim; actual trainer load must match training coordinates in smoke.",
+  "experiment": "N120_SPLIT02_H1_H2_V1",
+  "historical_run": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1",
+  "historical_task": 1,
+  "index_historical_split_counts": {
+    "(empty)": 5,
+    "test": 3,
+    "train": 10,
+    "validation": 2
+  },
+  "modal_loader": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/modal_c00_abl_v1.py",
+  "modal_loader_sha256": "eb85b2c50481d183e8a0469eb44d36a79634ff23bc6b9a42edcfafc4b9b566a3",
+  "modal_reference_index": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C00_TARGETED23_FULL_V1_e00095da/inputs/MODAL_REFERENCE_INDEX_115.csv",
+  "modal_reference_index_sha256": "d523390096021b31ce65c21fd12da9d6f4535605605c963cd95c6139792616a9",
+  "modal_status_counts": {
+    "(empty)": 5,
+    "QUALIFIED_BLUMEN_ANCHOR_AND_MODAL": 5,
+    "THREE_MODE_PASS": 10
+  },
+  "new_local_assignments": 26,
+  "original_local_assignments": 20,
+  "parent_config_sha256": "0f38a88f5610adab8acf9880c689a876c9aed9575e6485a75fb1ecd307af70c2",
+  "parent_dataset": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/datasets/N120_PINN_02.csv",
+  "parent_dataset_sha256": "275ced6e95288b48c7d74514fc45d09a14b2553690a5401f001f6cbed27e8065",
+  "parent_expert": "PINN_02",
+  "split": {
+    "axis": "Mach",
+    "child_A": [
+      1.0,
+      1.125
+    ],
+    "child_B": [
+      1.0750000000000002,
+      1.25
+    ],
+    "child_local_assignments": 26,
+    "cut": 1.1,
+    "dispatch_if_parent_02": "Mach <=1.10 -> A, otherwise B",
+    "half_overlap": 0.025,
+    "shared": 6
+  },
+  "status": "PREPARED_NOT_TRAINED",
+  "tasks": {
+    "H1_CONTROL": {
+      "bounds": {
+        "Mach": [
+          1.0,
+          1.25
+        ],
+        "alpha": [
+          0.05,
+          0.13
+        ]
+      },
+      "config": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/configs/H1_CONTROL.json",
+      "config_sha256": "1d040b7e9ee19f29b5378ca5d65355952ea1f6d6c78e7b62a81b1eee26234494",
+      "dataset": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/datasets/H1_CONTROL.csv",
+      "dataset_sha256": "275ced6e95288b48c7d74514fc45d09a14b2553690a5401f001f6cbed27e8065",
+      "n_distinct_Mach": 12,
+      "n_training_anchors": 20,
+      "seed": 20261126
+    },
+    "H2_CHILD_A": {
+      "bounds": {
+        "Mach": [
+          1.0,
+          1.125
+        ],
+        "alpha": [
+          0.05,
+          0.13
+        ]
+      },
+      "config": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/configs/H2_CHILD_A.json",
+      "config_sha256": "933c5a824ed3369e18f1743fc47ff3c9e71fa1819de5957d69d577ecc3c73945",
+      "dataset": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/datasets/H2_CHILD_A.csv",
+      "dataset_sha256": "bf28e1fd3f9528d8f2d3891b2e66784a25fe5f7a648271d3d8c611412f38c1a0",
+      "n_distinct_Mach": 8,
+      "n_training_anchors": 12,
+      "seed": 20261126
+    },
+    "H2_CHILD_B": {
+      "bounds": {
+        "Mach": [
+          1.0750000000000002,
+          1.25
+        ],
+        "alpha": [
+          0.05,
+          0.13
+        ]
+      },
+      "config": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/configs/H2_CHILD_B.json",
+      "config_sha256": "9470bd67ce1448fe1fdb5df489f32d3821a724f424c9accbe57e1c7d723b8780",
+      "dataset": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N120_H1H2_SPLIT02_V1_20261126/datasets/H2_CHILD_B.csv",
+      "dataset_sha256": "e20e4a34598f9279843e6200985c63977d5c9a2c52186f150e6921181b6cacea",
+      "n_distinct_Mach": 8,
+      "n_training_anchors": 14,
+      "seed": 20261126
+    }
+  },
+  "train_budget_note": "H2 costs ~2 independent chart trainings vs one H1; do not attribute differences solely to domain split without cost control.",
+  "trainer": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_N120_N125_N127_SEEDROBUST_V1_1_20261113/experiments/N120_S1_R1/code/train_c00_abl_v1.py",
+  "trainer_family": "c00",
+  "trainer_sha256": "cb543818234a23aceba4b8939d8a656618cd661aac7fa70f0492b1c89ba9ce25",
+  "training_full_steps": [
+    2000,
+    4000,
+    4000
+  ],
+  "training_pilot_steps": [
+    3,
+    3,
+    3
+  ]
+}

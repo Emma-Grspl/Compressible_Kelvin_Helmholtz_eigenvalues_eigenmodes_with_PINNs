@@ -1,0 +1,38 @@
+{
+  "artifact_sha256": {
+    "EXPERT_COMPOSITE_SELECTION_DEV_V2.csv": "bd99095dfbffad4f9e1cd921e52f95647a1962eea84b5a602274095c1f7cc93b",
+    "POINTWISE_2000_COMPOSITE_DEV_V2.csv": "bb5b738c45e7f13a4aa1460c49aa85cdf75f119f4dcdbd11ce14e334fa656eec",
+    "S5_BY_PARENT_V2.csv": "90e50ace80d7106d344cedbbeb67dc818d76d1d172ab4f6e2fce1d2f09c48422",
+    "S5_BY_REFERENCE_MAGNITUDE_V2.csv": "ad1deb000d29991c6bd7bedb6a0df2255d72a2416766491a605a981222e1c169",
+    "S5_RAW_UNAVAILABLE_V2.csv": "831f7080bc9ae3fba26c2abda136c3c63ee903403b07848382c6a9d69e7e8ff9",
+    "S5_SMALL_REFERENCE_AUDIT_V2.csv": "7ecb35ba56427101adf77c649ad94099376c795a694b9bd09568abcdeb523dab",
+    "S5_SPECTRAL_FAIL_DETAILS_V2.csv": "664caa9df2628c9e245d28a7e5885ef25ea3261957dd1b16eded5c68db79907d"
+  },
+  "composite": {
+    "WARNING": "POST-HOC REF2000 DEVELOPMENT SELECTION, S8 PROVISIONAL, NOT INDEPENDENT VALIDATION / NO PROMOTION",
+    "delta_to_95pct": 7,
+    "focus_joint": 249,
+    "modal_unknown": 16,
+    "nonfocus_joint": 1658,
+    "threshold_95pct": 1900,
+    "total_joint": 1907,
+    "total_points": 2000
+  },
+  "protocol": "KH_SUP_95PCT_SPECTRAL_AND_COMPOSITE_AUDIT_V2",
+  "raw_coverage": 292,
+  "raw_unavailable": 32,
+  "s5_score_verbatim": "abs_dcr <= .01; abs_dcr/max(abs(cr_ref),.05) <= .10; abs_dci <= .01; abs_dci/max(abs(ci_ref),.05) <= .10; alpha*abs_dci <= .002",
+  "sensitivity_regularization_floors": [
+    0.05,
+    0.075,
+    0.1
+  ],
+  "source_shas": {
+    "baseline_pointwise": "e694e58ee8ef7a5a02ce9da1e2e30681a333e318faf5ec272b53067a185c8684",
+    "eval_report": "3930bc95ff099ce1d637f2ec63e740ca42e59746bf16746b3bf1c8dc33bd017a",
+    "focus_s5_worker_source": "ad84d335ace57cddadf5ffa077762c0e190cb9f287a1f23070fd7e85be3c1a1e",
+    "historical_s5_pointwise": "34c32fe338add2aa7b893dd10bfb49e15e209f3469424f67044d3e708cd647fb",
+    "s8_report": "84b93d7fd63636952298ecbdb0c8d38eb514a455339dafa3abef5751d7e381ef"
+  },
+  "status": "REF2000_DEVELOPMENT_ONLY_S8_PROVISIONAL_NO_MODEL_PROMOTION"
+}

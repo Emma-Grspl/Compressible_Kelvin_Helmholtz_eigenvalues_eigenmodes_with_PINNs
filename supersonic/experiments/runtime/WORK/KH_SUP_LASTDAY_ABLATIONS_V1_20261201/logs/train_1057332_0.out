@@ -1,0 +1,51 @@
+FOCUS_ABLATION_GPU_COMMAND P01_LR_HALF train /gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3 -B /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/code/PINN_01_trainer.py --config /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/tasks/P01_LR_HALF/config.json --output-dir /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P01_LR_HALF --device cuda --prefit-steps 2000 --modal-steps 4000 --joint-steps 4000 --spectral-lr 0.00015 --modal-lr 0.00015 --joint-spectral-lr 2e-05 --joint-modal-lr 3.5e-05 --n-interior 1024 --n-boundary 96 --print-every 500
+train Mach: 1.00 1.03 1.05 1.06 1.10 1.11 1.11 1.11 1.13 1.13 1.13 1.15 1.18 1.18 1.20 1.21 1.21 1.25
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/2000 M=1.00 loss=7.052444e+01
+[spectral_prefit] 500/2000 M=1.10 loss=1.567297e-01
+[spectral_prefit] 1000/2000 M=1.13 loss=1.213028e-01
+[spectral_prefit] 1500/2000 M=1.11 loss=2.487073e-02
+[spectral_prefit] 2000/2000 M=1.03 loss=1.980237e-02
+[modal_frozen] 1/4000 M=1.13 loss=1.051314e+02 rk=9.365e-02 rq=6.137e-02
+[modal_frozen] 500/4000 M=1.14 loss=3.766891e-01 rk=2.381e-02 rq=2.135e-02
+[modal_frozen] 1000/4000 M=1.13 loss=1.741785e-01 rk=1.223e-02 rq=8.400e-03
+[modal_frozen] 1500/4000 M=1.22 loss=1.695948e+00 rk=1.059e-02 rq=1.162e-02
+[modal_frozen] 2000/4000 M=1.20 loss=5.548796e-02 rk=5.524e-03 rq=5.206e-03
+[modal_frozen] 2500/4000 M=1.19 loss=1.126801e+00 rk=4.004e-03 rq=3.393e-03
+[modal_frozen] 3000/4000 M=1.18 loss=1.461806e-01 rk=2.697e-03 rq=2.336e-03
+[modal_frozen] 3500/4000 M=1.05 loss=2.873844e-01 rk=2.064e-03 rq=2.482e-03
+[modal_frozen] 4000/4000 M=1.24 loss=7.090613e-02 rk=3.833e-03 rq=4.406e-03
+[joint] 1/4000 Mphys=1.006 Manchor=1.15 loss=2.075556e+01 spec=4.135e-01
+[joint] 500/4000 Mphys=1.102 Manchor=1.20 loss=7.122996e-02 spec=1.007e-03
+[joint] 1000/4000 Mphys=1.243 Manchor=1.20 loss=2.633838e-01 spec=4.432e-03
+[joint] 1500/4000 Mphys=1.040 Manchor=1.21 loss=3.308850e-01 spec=3.731e-03
+[joint] 2000/4000 Mphys=1.101 Manchor=1.25 loss=1.738936e+00 spec=3.434e-02
+[joint] 2500/4000 Mphys=1.036 Manchor=1.03 loss=2.629554e-01 spec=4.304e-03
+[joint] 3000/4000 Mphys=1.120 Manchor=1.25 loss=5.572436e-01 spec=1.082e-02
+[joint] 3500/4000 Mphys=1.190 Manchor=1.13 loss=4.102188e-02 spec=4.867e-04
+[joint] 4000/4000 Mphys=1.197 Manchor=1.15 loss=4.012947e+00 spec=7.981e-02
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P01_LR_HALF/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 23,
+    "n_mach": 18,
+    "cr_mae": 0.001445005547664612,
+    "cr_max_abs": 0.0052298833501797926,
+    "ci_mae": 0.002360113176605562,
+    "ci_max_abs": 0.01028217746651064,
+    "omega_i_mae": 0.0002141917645182734,
+    "spectral_error_mean": 0.0030413578768331826,
+    "spectral_error_max": 0.010443154430451155
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_LASTDAY_ABLATIONS_V1_20261201/runs/P01_LR_HALF
+LASTDAY_ABLATION_GPU_PASS P01_LR_HALF train BEST_SHA f49c46e6969294af5971cd16b87608dce661519cb32e0e051b36b6be12438c2d

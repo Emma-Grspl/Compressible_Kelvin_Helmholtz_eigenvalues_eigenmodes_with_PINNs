@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_COMPOSITE17_FIX1_EVAL_WORKMANIFEST_V2_20261207/smoke.py", line 44, in <module>
+    model, scorer, fn, loader = ev.build_model(parent, plan)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_COMPOSITE17_FIX1_EVAL_V1/evaluate.py", line 237, in build_model
+    _adapter,hist,_pkg=mega.runtime(mroot,task)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_MEGA_PARALLEL_V1.py", line 631, in runtime
+    p=check(out);n=module('mega_n160_v5runtime',p['adapter']);hist=n.get_hist()
+                                                                   ^^^^^^^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/kh_sup_n160_joint_v5.py", line 55, in get_hist
+    import kh_sup_n120_multisplit_train_v1 as hist
+ModuleNotFoundError: No module named 'kh_sup_n120_multisplit_train_v1'

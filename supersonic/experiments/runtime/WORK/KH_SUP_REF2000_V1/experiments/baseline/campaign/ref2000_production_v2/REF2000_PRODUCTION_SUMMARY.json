@@ -1,0 +1,28 @@
+{
+  "blumen_comparisons": {
+    "ci_CONSISTENT": 427,
+    "ci_NOT_EVALUABLE": 1573,
+    "cr_CONSISTENT": 403,
+    "cr_NOT_EVALUABLE": 1597
+  },
+  "complete": true,
+  "expected_targets": 2000,
+  "limitations": [
+    "P0 is provisional, P2 physically checked where evaluable, but neither is a global branch oracle",
+    "Alpha intervals are based on P2 explored coverage, NOT certified neutral limits",
+    "This campaign screens 3 strict spectral settings plus 2 modal settings; it is NOT the full historical eight-setting independent certificate",
+    "At M=1 or near branch changes multiple roots can coexist; nonmatching roots are flagged rather than substituted",
+    "Blumen manual-digitization reference is compared only where geometrically evaluable"
+  ],
+  "missing_target_ids": [],
+  "numerical_modal_screen_pass": 1978,
+  "reported_targets": 2000,
+  "review_required": 22,
+  "status": "PRODUCTION_DIAGNOSTIC_NOT_FINAL_CERTIFICATE",
+  "status_counts": {
+    "REVIEW_SPECTRAL": 1,
+    "SCREEN_PASS": 1978,
+    "UNRESOLVED_SPECTRAL": 21
+  },
+  "version": "KH_SUP_REF2000_PRODUCTION_V2"
+}

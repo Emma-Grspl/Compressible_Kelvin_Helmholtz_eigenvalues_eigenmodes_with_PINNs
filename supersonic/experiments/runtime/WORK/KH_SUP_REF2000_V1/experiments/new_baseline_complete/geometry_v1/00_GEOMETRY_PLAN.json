@@ -1,0 +1,74 @@
+{
+  "REF2000_usage": "Coordinates for geometry/coverage ONLY; no REF2000 spectral labels read for proposed anchors; not an independent sealed test",
+  "covered_ref2000": 2000,
+  "frozen_B_marker_sha256": "a768503dd6271f9aaf13e786b3db1995a987b0a5d2af1c784d5e2b6c2658b873",
+  "frozen_B_path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline_plus_modale_frozen",
+  "n_new_candidate_anchors": 9,
+  "n_new_charts": 2,
+  "n_original_charts": 12,
+  "n_original_unique_anchors": 76,
+  "n_total_charts": 14,
+  "n_total_if_qualified": 85,
+  "new_chart_anchor_membership": {
+    "C40": {
+      "new_anchor_ids": [
+        "A85_00",
+        "A85_01",
+        "A85_03",
+        "A85_04",
+        "A85_06",
+        "A85_07"
+      ],
+      "old_anchor_ids": [
+        71,
+        72,
+        73
+      ]
+    },
+    "C41": {
+      "new_anchor_ids": [
+        "A85_01",
+        "A85_02",
+        "A85_04",
+        "A85_05",
+        "A85_07",
+        "A85_08"
+      ],
+      "old_anchor_ids": [
+        73,
+        74
+      ]
+    }
+  },
+  "new_chart_bounds": {
+    "C40": {
+      "alpha_max": 0.132700511,
+      "alpha_min": 0.046950000000000006,
+      "mach_max": 2.0,
+      "mach_min": 1.85
+    },
+    "C41": {
+      "alpha_max": 0.20555,
+      "alpha_min": 0.109825511,
+      "mach_max": 2.0,
+      "mach_min": 1.85
+    }
+  },
+  "new_uncovered": 0,
+  "objective": "100% REF2000 coordinate coverage; no tuning in stage 3",
+  "old_12_policy": "Reuse SHA256-verified frozen 12 checkpoints; no fine tuning/retraining in stage 3",
+  "old_index_sha256": "194ccfdf7bde75b00b2e85c9c11e0e1fc4d37119069b77a305eec33d72d0aa5b",
+  "original_uncovered": 195,
+  "preexisting_ref2000_anchor_overlaps": 11,
+  "provisional_only": true,
+  "ref2000_count": 2000,
+  "reference_sha256": "8efa61138623e57a4ae649262486e5653a44ccd54d1e4cc7dfb029c6856a3ae7",
+  "scientific_gate": "No training until 9 new eigenpairs spectral+modal certified, no automatic relaxation of numerical tolerances",
+  "uncovered_by_Mach": {
+    "1.925": 49,
+    "1.950": 49,
+    "1.975": 49,
+    "2.000": 48
+  },
+  "version": "KH_SUP_NEW_BASELINE_COMPLETE_GEOMETRY_V1"
+}

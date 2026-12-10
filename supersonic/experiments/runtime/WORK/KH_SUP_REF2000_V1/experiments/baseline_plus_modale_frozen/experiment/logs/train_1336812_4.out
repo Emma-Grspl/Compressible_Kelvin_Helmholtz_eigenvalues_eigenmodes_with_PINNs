@@ -1,0 +1,132 @@
+[PREFLIGHT OK] C11 baseline immutable, modal data intact, only modal changes
+[RUN] C11 spectral+modal 76 anchors, 12 fixed charts, 10000 historical steps, from scratch
+train Mach: 1.15 1.20 1.25 1.30 1.35 1.40 1.45
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/2000 M=1.25 loss=6.120500e+00
+[spectral_prefit] 100/2000 M=1.40 loss=9.173096e-01
+[spectral_prefit] 200/2000 M=1.30 loss=1.042248e+00
+[spectral_prefit] 300/2000 M=1.25 loss=2.638506e-01
+[spectral_prefit] 400/2000 M=1.20 loss=8.351676e-02
+[spectral_prefit] 500/2000 M=1.30 loss=2.443111e-02
+[spectral_prefit] 600/2000 M=1.25 loss=8.481371e-02
+[spectral_prefit] 700/2000 M=1.30 loss=7.962746e-03
+[spectral_prefit] 800/2000 M=1.20 loss=2.774488e-02
+[spectral_prefit] 900/2000 M=1.45 loss=5.551010e-03
+[spectral_prefit] 1000/2000 M=1.15 loss=1.825916e-03
+[spectral_prefit] 1100/2000 M=1.15 loss=4.709554e-03
+[spectral_prefit] 1200/2000 M=1.15 loss=5.869537e-03
+[spectral_prefit] 1300/2000 M=1.45 loss=6.294683e-03
+[spectral_prefit] 1400/2000 M=1.40 loss=3.177146e-03
+[spectral_prefit] 1500/2000 M=1.20 loss=5.513459e-03
+[spectral_prefit] 1600/2000 M=1.25 loss=1.844743e-02
+[spectral_prefit] 1700/2000 M=1.15 loss=7.354690e-04
+[spectral_prefit] 1800/2000 M=1.40 loss=2.862351e-03
+[spectral_prefit] 1900/2000 M=1.30 loss=1.287204e-03
+[spectral_prefit] 2000/2000 M=1.40 loss=3.361309e-03
+[modal_frozen] 1/4000 M=1.15 loss=7.104562e+01 rk=8.491e-02 rq=9.385e-02
+[modal_frozen] 100/4000 M=1.36 loss=6.621902e-01 rk=5.537e-02 rq=7.025e-02
+[modal_frozen] 200/4000 M=1.42 loss=4.181812e-01 rk=4.214e-02 rq=4.098e-02
+[modal_frozen] 300/4000 M=1.20 loss=3.387393e-01 rk=3.352e-02 rq=3.138e-02
+[modal_frozen] 400/4000 M=1.31 loss=1.397362e-01 rk=1.902e-02 rq=1.612e-02
+[modal_frozen] 500/4000 M=1.18 loss=2.187060e-01 rk=2.224e-02 rq=2.286e-02
+[modal_frozen] 600/4000 M=1.41 loss=2.361584e-01 rk=1.672e-02 rq=1.597e-02
+[modal_frozen] 700/4000 M=1.43 loss=2.181755e-01 rk=1.471e-02 rq=1.598e-02
+[modal_frozen] 800/4000 M=1.24 loss=1.275015e-01 rk=7.769e-03 rq=7.899e-03
+[modal_frozen] 900/4000 M=1.25 loss=9.585002e-02 rk=6.921e-03 rq=7.499e-03
+[modal_frozen] 1000/4000 M=1.20 loss=1.034743e-01 rk=9.227e-03 rq=9.284e-03
+[modal_frozen] 1100/4000 M=1.28 loss=3.485522e-02 rk=4.315e-03 rq=4.621e-03
+[modal_frozen] 1200/4000 M=1.31 loss=3.370522e-02 rk=4.235e-03 rq=4.308e-03
+[modal_frozen] 1300/4000 M=1.35 loss=8.160055e-02 rk=4.173e-03 rq=4.417e-03
+[modal_frozen] 1400/4000 M=1.31 loss=2.310897e-01 rk=3.107e-03 rq=3.833e-03
+[modal_frozen] 1500/4000 M=1.23 loss=6.159479e-02 rk=3.084e-03 rq=3.627e-03
+[modal_frozen] 1600/4000 M=1.42 loss=3.531650e-02 rk=4.887e-03 rq=5.386e-03
+[modal_frozen] 1700/4000 M=1.35 loss=1.582433e-02 rk=2.575e-03 rq=2.872e-03
+[modal_frozen] 1800/4000 M=1.28 loss=2.106564e-02 rk=2.096e-03 rq=2.504e-03
+[modal_frozen] 1900/4000 M=1.23 loss=8.774803e-01 rk=2.845e-03 rq=5.790e-03
+[modal_frozen] 2000/4000 M=1.38 loss=5.425605e-02 rk=2.674e-03 rq=3.007e-03
+[modal_frozen] 2100/4000 M=1.23 loss=2.625762e-02 rk=1.893e-03 rq=2.080e-03
+[modal_frozen] 2200/4000 M=1.36 loss=1.561438e-02 rk=1.875e-03 rq=2.252e-03
+[modal_frozen] 2300/4000 M=1.44 loss=7.452085e-02 rk=3.799e-03 rq=4.706e-03
+[modal_frozen] 2400/4000 M=1.28 loss=1.563160e-02 rk=1.596e-03 rq=1.971e-03
+[modal_frozen] 2500/4000 M=1.37 loss=1.464384e-02 rk=1.690e-03 rq=1.849e-03
+[modal_frozen] 2600/4000 M=1.35 loss=1.133463e-01 rk=1.829e-03 rq=2.276e-03
+[modal_frozen] 2700/4000 M=1.21 loss=7.776574e-02 rk=1.572e-03 rq=1.599e-03
+[modal_frozen] 2800/4000 M=1.34 loss=1.917165e-02 rk=1.421e-03 rq=1.477e-03
+[modal_frozen] 2900/4000 M=1.39 loss=5.173375e-02 rk=1.857e-03 rq=1.923e-03
+[modal_frozen] 3000/4000 M=1.45 loss=1.947949e-02 rk=2.866e-03 rq=3.234e-03
+[modal_frozen] 3100/4000 M=1.29 loss=2.608912e-02 rk=1.117e-03 rq=1.108e-03
+[modal_frozen] 3200/4000 M=1.36 loss=1.243671e-02 rk=1.224e-03 rq=1.304e-03
+[modal_frozen] 3300/4000 M=1.30 loss=7.903562e-02 rk=1.052e-03 rq=1.082e-03
+[modal_frozen] 3400/4000 M=1.17 loss=1.924873e-02 rk=1.888e-03 rq=1.793e-03
+[modal_frozen] 3500/4000 M=1.38 loss=1.169475e-02 rk=1.043e-03 rq=1.137e-03
+[modal_frozen] 3600/4000 M=1.24 loss=9.151136e-03 rk=7.384e-04 rq=9.700e-04
+[modal_frozen] 3700/4000 M=1.17 loss=1.535423e-02 rk=1.908e-03 rq=2.004e-03
+[modal_frozen] 3800/4000 M=1.32 loss=1.044762e-02 rk=7.964e-04 rq=8.134e-04
+[modal_frozen] 3900/4000 M=1.43 loss=2.233776e-01 rk=1.452e-03 rq=2.160e-03
+[modal_frozen] 4000/4000 M=1.24 loss=1.687940e-01 rk=1.015e-03 rq=1.249e-03
+[joint] 1/4000 Mphys=1.274 Manchor=1.25 loss=6.655766e-01 spec=1.113e-02
+[joint] 100/4000 Mphys=1.392 Manchor=1.15 loss=8.689796e-02 spec=1.199e-03
+[joint] 200/4000 Mphys=1.247 Manchor=1.15 loss=9.988707e-02 spec=1.136e-03
+[joint] 300/4000 Mphys=1.200 Manchor=1.40 loss=1.460351e-01 spec=2.575e-03
+[joint] 400/4000 Mphys=1.158 Manchor=1.40 loss=1.151548e-01 spec=1.993e-03
+[joint] 500/4000 Mphys=1.395 Manchor=1.35 loss=1.581544e-02 spec=1.152e-05
+[joint] 600/4000 Mphys=1.187 Manchor=1.35 loss=1.435538e-02 spec=4.233e-05
+[joint] 700/4000 Mphys=1.407 Manchor=1.45 loss=1.004789e-01 spec=1.414e-03
+[joint] 800/4000 Mphys=1.324 Manchor=1.20 loss=4.778466e-02 spec=7.237e-04
+[joint] 900/4000 Mphys=1.375 Manchor=1.25 loss=1.083616e-01 spec=1.932e-03
+[joint] 1000/4000 Mphys=1.385 Manchor=1.45 loss=3.581227e-02 spec=5.191e-04
+[joint] 1100/4000 Mphys=1.326 Manchor=1.15 loss=6.035359e-02 spec=4.718e-05
+[joint] 1200/4000 Mphys=1.206 Manchor=1.30 loss=9.200088e-02 spec=1.236e-03
+[joint] 1300/4000 Mphys=1.159 Manchor=1.40 loss=7.131490e-02 spec=1.065e-03
+[joint] 1400/4000 Mphys=1.236 Manchor=1.40 loss=8.228759e-02 spec=8.827e-04
+[joint] 1500/4000 Mphys=1.186 Manchor=1.20 loss=3.861513e-02 spec=2.531e-04
+[joint] 1600/4000 Mphys=1.321 Manchor=1.35 loss=2.121064e-02 spec=7.026e-05
+[joint] 1700/4000 Mphys=1.314 Manchor=1.20 loss=3.325211e-02 spec=4.006e-04
+[joint] 1800/4000 Mphys=1.263 Manchor=1.15 loss=2.184244e-02 spec=2.911e-04
+[joint] 1900/4000 Mphys=1.165 Manchor=1.30 loss=2.112550e-01 spec=4.083e-03
+[joint] 2000/4000 Mphys=1.373 Manchor=1.20 loss=1.397177e-02 spec=1.213e-04
+[joint] 2100/4000 Mphys=1.169 Manchor=1.25 loss=4.416592e-02 spec=5.863e-04
+[joint] 2200/4000 Mphys=1.427 Manchor=1.15 loss=3.524542e-02 spec=5.462e-04
+[joint] 2300/4000 Mphys=1.212 Manchor=1.40 loss=1.984837e-02 spec=2.933e-04
+[joint] 2400/4000 Mphys=1.417 Manchor=1.25 loss=4.365437e-02 spec=7.806e-04
+[joint] 2500/4000 Mphys=1.214 Manchor=1.35 loss=1.504296e-02 spec=5.093e-05
+[joint] 2600/4000 Mphys=1.406 Manchor=1.45 loss=1.178403e-02 spec=1.214e-04
+[joint] 2700/4000 Mphys=1.196 Manchor=1.30 loss=5.567828e-02 spec=5.506e-05
+[joint] 2800/4000 Mphys=1.168 Manchor=1.35 loss=1.061387e-02 spec=1.192e-05
+[joint] 2900/4000 Mphys=1.197 Manchor=1.15 loss=1.495616e-02 spec=1.629e-04
+[joint] 3000/4000 Mphys=1.415 Manchor=1.35 loss=3.461411e-03 spec=3.694e-06
+[joint] 3100/4000 Mphys=1.260 Manchor=1.25 loss=6.283061e-03 spec=6.904e-05
+[joint] 3200/4000 Mphys=1.171 Manchor=1.15 loss=5.927999e-02 spec=1.114e-03
+[joint] 3300/4000 Mphys=1.200 Manchor=1.25 loss=2.294293e-02 spec=3.689e-04
+[joint] 3400/4000 Mphys=1.206 Manchor=1.25 loss=4.874947e-02 spec=6.480e-04
+[joint] 3500/4000 Mphys=1.255 Manchor=1.45 loss=6.789019e-01 spec=1.345e-02
+[joint] 3600/4000 Mphys=1.415 Manchor=1.40 loss=3.028770e-02 spec=2.997e-04
+[joint] 3700/4000 Mphys=1.202 Manchor=1.25 loss=1.999795e-02 spec=6.082e-05
+[joint] 3800/4000 Mphys=1.355 Manchor=1.40 loss=5.049248e-02 spec=7.454e-05
+[joint] 3900/4000 Mphys=1.447 Manchor=1.45 loss=2.320801e-02 spec=1.087e-04
+[joint] 4000/4000 Mphys=1.341 Manchor=1.40 loss=7.104374e-03 spec=8.546e-05
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline_plus_modale/payload/runs/C11/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 17,
+    "n_mach": 7,
+    "cr_mae": 9.205701398846313e-05,
+    "cr_max_abs": 0.0002440781547354276,
+    "ci_mae": 0.00025418317585085997,
+    "ci_max_abs": 0.0009128553997700753,
+    "omega_i_mae": 4.169078832517466e-05,
+    "spectral_error_mean": 0.0002842839854831747,
+    "spectral_error_max": 0.0009284201701219437
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline_plus_modale/payload/runs/C11
+[DONE] chart=C11

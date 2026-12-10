@@ -1,0 +1,63 @@
+--- baseline_frozen_trainer.py
++++ baseline_plus_modale_trainer.py
+@@ -14,6 +14,10 @@
+ 
+ from src.models.kh_supersonic_global_kappa_q_logamp import (
+     KHSupersonicGlobalPINN,
++)
++
++from scripts.pinn_supersonic.modal_n76_supervision_v1 import (
++    load_all_modal_targets, compute_modal_supervision,
+ )
+ 
+ from scripts.pinn_supersonic.train_local_supersonic_kappa_q_logamp import (
+@@ -757,6 +761,13 @@
+         )
+     )
+ 
++    # B: the only additional dataset; spectral targets and seed remain unchanged.
++    modal_supervision_targets = load_all_modal_targets(
++        config, frame, model, device
++    )
++    if set(modal_supervision_targets) != set(train_machs):
++        raise RuntimeError('Modal reference Mach set differs from spectral training set')
++
+     try:
+         torch_generator = (
+             torch.Generator(
+@@ -1014,6 +1025,18 @@
+                     device=device,
+                 )
+             )
++
++            # Only new experimental loss; physics Mach RNG remains untouched.
++            supervised_mach = min(train_machs, key=lambda m: (abs(m-mach),m))
++            model.set_mach_context(supervised_mach)
++            new_modal_loss, modal_log = compute_modal_supervision(
++                model, modal_supervision_targets[supervised_mach],
++                config['loss_weights'],
++            )
++            loss = loss + new_modal_loss
++            values.update(modal_log)
++            values['loss'] = float(loss.detach())
++            values['direct_modal_supervision'] = float(new_modal_loss.detach())
+ 
+             if not torch.isfinite(loss):
+                 raise RuntimeError(
+@@ -1160,6 +1183,16 @@
+                 * loss_spectral
+             )
+ 
++            # Same anchor Mach already selected by the original trainer;
++            # no new RNG draws and no change to spectrum/physics sampling.
++            new_modal_loss, modal_log = compute_modal_supervision(
++                model, modal_supervision_targets[anchor_mach],
++                config['loss_weights'],
++            )
++            loss = loss + new_modal_loss
++            values.update(modal_log)
++            values['direct_modal_supervision'] = float(new_modal_loss.detach())
++
+             values["spectral"] = float(
+                 loss_spectral.detach()
+             )

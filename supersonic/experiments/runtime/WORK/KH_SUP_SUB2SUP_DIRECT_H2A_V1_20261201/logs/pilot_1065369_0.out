@@ -1,0 +1,37 @@
+TRANSFER_DIRECT_RUN P02_DIRECT_P_GRAD pilot CONFIG_SHA 8bc023f37971235a14ee3c81e4a65d7459fef039cba1c20b4833fd7b87335774
+train Mach: 1.00 1.03 1.05 1.06 1.07 1.10 1.11 1.12
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.12 loss=4.649642e+00
+[spectral_prefit] 2/3 M=1.12 loss=3.596057e+00
+[spectral_prefit] 3/3 M=1.07 loss=3.038735e+01
+[modal_frozen] 1/3 M=1.11 loss=2.815187e+01 rk=9.046e-02 rq=4.402e-02
+[modal_frozen] 2/3 M=1.06 loss=4.414019e+01 rk=8.913e-02 rq=7.240e-02
+[modal_frozen] 3/3 M=1.10 loss=1.340462e+01 rk=8.321e-02 rq=9.240e-02
+[joint] 1/3 Mphys=1.054 Manchor=1.10 loss=3.681575e+02 spec=7.123e+00
+[joint] 2/3 Mphys=1.029 Manchor=1.07 loss=1.478724e+03 spec=2.939e+01
+[joint] 3/3 Mphys=1.066 Manchor=1.06 loss=2.115413e+03 spec=4.207e+01
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/runs/P02_DIRECT_P_GRAD/pilot/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 12,
+    "n_mach": 8,
+    "cr_mae": 0.1947043458141193,
+    "cr_max_abs": 0.2807123065602535,
+    "ci_mae": 0.06001578091456978,
+    "ci_max_abs": 0.11522605682024067,
+    "omega_i_mae": 0.005026408011420845,
+    "spectral_error_mean": 0.20578936827715666,
+    "spectral_error_max": 0.2910261629680442
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/runs/P02_DIRECT_P_GRAD/pilot
+TRANSFER_DIRECT_GPU_PASS P02_DIRECT_P_GRAD pilot BEST_SHA f18221a879c66dc869044c87f0c12b8596c6326f4670473b2b56a5bb77ea464a

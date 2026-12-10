@@ -1,0 +1,90 @@
+{
+  "version": "C01_LOCAL12_TRAIN127_V1",
+  "status": "PREPARED_FOR_CPU_PILOT_NO_GPU_SUBMITTED",
+  "phase": "LOCAL_SPECTRAL_AND_MODAL_TRAIN_FIT__NO_REF2000_TEST_VALUES",
+  "base": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4_AB_ANCHOR_DENSITY_V1/payload",
+  "certification_v1": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_CLASSICAL_V1_AbPaFylz",
+  "certification_v2": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_ID23_REVERIFY_V2_6278fk0k",
+  "geometry": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C01_LOCAL12_GEOMETRY_V1_9nTgUfvw",
+  "modal115_source": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/C00_TARGET8_ID4_LOCAL_REVERIFY_V2_f9zAdT3F/04_MODAL_REFERENCE_INDEX_115_VERIFIED_V2.csv",
+  "test_coords_file": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/ref2000_nonanchor_test2000_v1_kZ1Q8Mim/TEST_REF2000_NONANCHOR_2000.csv",
+  "test_coords_sha256": "646ae76959b1601f359f320e88f824ac75106125534442e37be833283a8763f8",
+  "test_coords_only_accessed": true,
+  "test_values_read": false,
+  "train_test_overlap": 0,
+  "frozen_files_modified": false,
+  "source_sha256": {
+    "configs/S4_A1_C01.json": "d44e4c4a69571add94f9614af505a17b2b74f9dc2cf3509d6619fdc43cf55cd3",
+    "datasets/S4_A1_C01_anchors.csv": "7a47928234456195b22b5a187d8034cbc789a4f1901a10c553ab14caad00cc95",
+    "assets/MODAL_REFERENCE_INDEX_99.csv": "82056bd36b4512caf28da249c992db971927497dcec19e278c93bba8e5530b15",
+    "code/scripts/pinn_supersonic/modal_n76_supervision_v1.py": "418fd8119499b69247c7a10e2100a6cc339da7a27da488d0ccf538dba6e9549b",
+    "code/scripts/pinn_supersonic/train_global_supersonic_kappa_q_logamp_continuousM.py": "a7dbc4147e42ab6fc3f4ae9c48117cee8a57317b7e728ae00f2c943d8343bb62"
+  },
+  "modal127_sha256": "101bfa644c064702283cb9e4564ca8090c4858e71b03f1589ff2ed24c00b2b0c",
+  "copied_code_sha256": {
+    "trainer": "56f9b0a09415a1f6516487cdf77cd18b34ba72df3e9fde2103ec49466f3772d7",
+    "loader": "b7756fcbccef5f2dbfa354204ad1ce2d612b225f5acfae7718837c4b643c9af4"
+  },
+  "frozen_c01_checkpoint_sha256": "a961c02f0ecafecb9a4706713ab6d1268c925a27767633b9e3c30f29170c02f3",
+  "arms": {
+    "LOW": {
+      "n_anchors": 19,
+      "historical": 6,
+      "prior8": 7,
+      "new_local12": 6,
+      "mach_values": [
+        1.0,
+        1.00625,
+        1.025,
+        1.05,
+        1.05625,
+        1.075
+      ],
+      "data_sha256": "72f71b1d0533623ed27e9509de8205e215f92dfd58e5089d203e5f2600c87288",
+      "config_sha256": "9fbfccfd9c14c9b5b969c27b8f8eac07084414283500e65e7eab9c9744a05b66",
+      "domain": {
+        "mach_min": 1.0,
+        "mach_max": 1.0875,
+        "alpha_min": 0.1,
+        "alpha_max": 0.22
+      }
+    },
+    "HIGH": {
+      "n_anchors": 20,
+      "historical": 10,
+      "prior8": 4,
+      "new_local12": 6,
+      "mach_values": [
+        1.05,
+        1.05625,
+        1.075,
+        1.1,
+        1.10625,
+        1.125,
+        1.13125,
+        1.15
+      ],
+      "data_sha256": "74271fad2b834fb3b46205d41c22bf81167cfc0916101e140ce653bd1e132f31",
+      "config_sha256": "9fca24f815a1b78ca1f345a82d3d254c4a27b61a1d3114ac42c3ee7044fee536",
+      "domain": {
+        "mach_min": 1.0375,
+        "mach_max": 1.1625,
+        "alpha_min": 0.1,
+        "alpha_max": 0.22
+      }
+    }
+  },
+  "training": {
+    "seed": 12346,
+    "prefit": 2000,
+    "modal": 4000,
+    "joint": 4000,
+    "spectral_lr": 0.0002,
+    "modal_lr": 0.0001,
+    "joint_spectral_lr": 5e-05,
+    "joint_modal_lr": 5e-05,
+    "n_interior": 1024,
+    "n_boundary": 96
+  },
+  "notice": "Geometry informed by REF2000 failures. Joint REF2000 check is diagnostic, not independent test. Train from scratch; no originals modified."
+}

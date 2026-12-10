@@ -1,0 +1,62 @@
+{
+  "block_count": 205,
+  "inputs": {
+    "blumen_ci": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/KH_RT_Blumen/supersonic/ci_datasets.csv",
+      "sha256": "2f5288e308675c94f90a763b73978d7b142f8c2d083b24978012a0a0a2e1604c"
+    },
+    "blumen_cr": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/KH_RT_Blumen/supersonic/cr_datasets.csv",
+      "sha256": "7b446b393ccabe8a5351c7de969b41f5feb78b7b5371e2490946f3bf0db94cd5"
+    },
+    "historical_P0": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/reports/KH_SUP_REF2000_PREFLIGHT_V1_20261013_140323/02_HISTORICAL_REFERENCE_POINTS.csv",
+      "sha256": "375cc71db3cbf9a4de099db7a755f3745723ddccf191c66786cbf9affe0a4b96"
+    },
+    "p1_audit": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/audit/audit_config.json",
+      "sha256": "be0a537eee91a1d8b95f4db83de3b3259aa2360e1ac2c1d37b7d0eea1572b634"
+    },
+    "p1_config": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/code/configs/production/classical/dense_supersonic_campaign_config.json",
+      "sha256": "d610c6c85bc65cc6cc73b85131e14724e5b4dbda45c50b110b6f6cfe6bbaf19a"
+    },
+    "p1_manifest": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_calibration_v1/SOURCE_SHA256.json",
+      "sha256": "7c143d857a7b5e96c1618e7beda6b6977a9d74ad9a4d9b7766bbac59e82b702e"
+    },
+    "p2_report": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p2_domain_scout_v1/P2_SCOUT_SUMMARY.json",
+      "sha256": "90f1ad508ac3a8b4514ac0ec74c49193277d4b1ba6a339653b8aa7e4029d25a4"
+    },
+    "p2_table": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p2_domain_scout_v1/P2_SCOUT_TABLE.csv",
+      "sha256": "5b2a9c7c870789106d24ff4d248e1707a1ee70741886af708b210aa22b6a2732"
+    },
+    "v5_source": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/p1_robust_reaudit_v5/scripts/kh_sup_p1_robust_reaudit_v5.py",
+      "sha256": "5d856a165dce560c17a96cecdb6e66f1ca040069289a4892109fc61d8f3b8e45"
+    }
+  },
+  "limitations": [
+    "P0 is provisional, P2 physically checked where evaluable, but neither is a global branch oracle",
+    "Alpha intervals are based on P2 explored coverage, NOT certified neutral limits",
+    "This campaign screens 3 strict spectral settings plus 2 modal settings; it is NOT the full historical eight-setting independent certificate",
+    "At M=1 or near branch changes multiple roots can coexist; nonmatching roots are flagged rather than substituted",
+    "Blumen manual-digitization reference is compared only where geometrically evaluable"
+  ],
+  "parameters": {
+    "blumen_component_abs": 0.01,
+    "branch_guard_abs_complex": 0.025,
+    "modal_match": 1e-06,
+    "modal_nominal_strict_core_l2": 0.001,
+    "original_ci_upper": 0.2,
+    "residual": 1e-08,
+    "runtime_ci_upper_search_only": 0.5,
+    "spectral_absolute_components": 1e-07,
+    "spectral_relative_ci": 0.005
+  },
+  "status": "FROZEN_2000_TARGETS_NOT_CERTIFIED",
+  "target_count": 2000,
+  "version": "KH_SUP_REF2000_PRODUCTION_V2"
+}

@@ -1,0 +1,709 @@
+{
+  "asset_statuses": {
+    "F01": "VERIFIED_UNCHANGED",
+    "F02": "REGENERATED",
+    "F03": "REGENERATED",
+    "F04": "REGENERATED",
+    "F05": "REGENERATED",
+    "F06": "REGENERATED",
+    "F07": "REGENERATED",
+    "F08": "VERIFIED_UNCHANGED",
+    "S01": "VERIFIED_UNCHANGED",
+    "S01 classical tables": "VERIFIED_UNCHANGED",
+    "S01B": "VERIFIED_UNCHANGED",
+    "S01C": "VERIFIED_UNCHANGED",
+    "S02A": "VERIFIED_UNCHANGED",
+    "S02B": "REGENERATED",
+    "S02C": "REGENERATED",
+    "S02D": "REGENERATED",
+    "T01": "VERIFIED_UNCHANGED",
+    "T02": "REGENERATED",
+    "T03": "REGENERATED"
+  },
+  "blocked_assets": [],
+  "control_totals": {
+    "method_summary": {
+      "Direct PINN": {
+        "joint": 5602,
+        "max": 0.017934746,
+        "mean": 0.011002606341500003,
+        "median": 0.01110386,
+        "min": 0.009664047,
+        "n": 6000,
+        "p95": 0.011636751,
+        "seconds_per_joint": 0.011784298116565462,
+        "total_seconds": 66.01563804899972
+      },
+      "PINN-seeded shooting": {
+        "joint": 5847,
+        "max": 29.469050402791424,
+        "mean": 1.691794618199681,
+        "median": 1.2167105160253153,
+        "min": 0.7866489754393577,
+        "n": 6000,
+        "p95": 1.9115189236114363,
+        "seconds_per_joint": 1.7360642567467186,
+        "total_seconds": 10150.767709198064
+      },
+      "Random shooting": {
+        "joint": 3079,
+        "max": 176.2243750798516,
+        "mean": 19.55731437727778,
+        "median": 17.18180915224366,
+        "min": 1.0970983006991446,
+        "n": 6000,
+        "p95": 62.736012218007836,
+        "seconds_per_joint": 38.11103808498431,
+        "total_seconds": 117343.88626366667
+      }
+    },
+    "patterns": {
+      "000": 69,
+      "001": 16,
+      "010": 3,
+      "011": 33,
+      "100": 6,
+      "101": 72,
+      "110": 36,
+      "111": 1765
+    },
+    "transitions": {
+      "POOLED": {
+        "both": 5548,
+        "direct_only": 54,
+        "hybrid_only": 299,
+        "neither": 99
+      },
+      "REFERENCE": {
+        "both": 1860,
+        "direct_only": 19,
+        "hybrid_only": 89,
+        "neither": 32
+      },
+      "SEED_2345": {
+        "both": 1820,
+        "direct_only": 17,
+        "hybrid_only": 127,
+        "neither": 36
+      },
+      "SEED_3456": {
+        "both": 1868,
+        "direct_only": 18,
+        "hybrid_only": 83,
+        "neither": 31
+      }
+    }
+  },
+  "export_validation": {
+    "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/REPORTS/EXPORT_VALIDATION.json",
+    "sha256": "7d1926425475ef3ad74edc383652f30c0b06faae1d6a31531121b19fb3154f61",
+    "status": "PASS"
+  },
+  "f04_inference_only": true,
+  "generated_utc": "2026-12-10T12:41:52.403825+00:00",
+  "scientific_computation_run": false,
+  "source_checks": {
+    "all_pass": true,
+    "canonical_release_outputs": [
+      {
+        "actual": "e4716fdf0922f447de8e4311705752fcf8dab98c57217b76b9fc2df54256dc80",
+        "expected": "e4716fdf0922f447de8e4311705752fcf8dab98c57217b76b9fc2df54256dc80",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/ANCHOR_COORDINATES.csv"
+      },
+      {
+        "actual": "41d1b0f709531302f572ff48ca9fbd8bb1817becf5981787fa86166c2e692333",
+        "expected": "41d1b0f709531302f572ff48ca9fbd8bb1817becf5981787fa86166c2e692333",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/MODEL_REGISTRY.csv"
+      },
+      {
+        "actual": "bceb1cafd0d47b18d049a70840d7f8556c929bec33602c2ae8d2c61ff2d08940",
+        "expected": "bceb1cafd0d47b18d049a70840d7f8556c929bec33602c2ae8d2c61ff2d08940",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PINN_SEEDED_CHANGED_1455.csv"
+      },
+      {
+        "actual": "52cbf67ef491cd07d29b8c18e4a303e3a4209edea73bab489752debc4ae4ac83",
+        "expected": "52cbf67ef491cd07d29b8c18e4a303e3a4209edea73bab489752debc4ae4ac83",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PINN_SEEDED_PLAN_6000.csv"
+      },
+      {
+        "actual": "56861d36035bcdb2da7721d91b85be3d133961d57185cb1fb0812eb356b1fbb1",
+        "expected": "56861d36035bcdb2da7721d91b85be3d133961d57185cb1fb0812eb356b1fbb1",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/POINTWISE_REFERENCE_2000.csv"
+      },
+      {
+        "actual": "70f6de7db829f3b664f5531f297df0c84c69d5ec4430e2bbdf9d9da313adc1db",
+        "expected": "70f6de7db829f3b664f5531f297df0c84c69d5ec4430e2bbdf9d9da313adc1db",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/POINTWISE_SEED_2345_2000.csv"
+      },
+      {
+        "actual": "742e7ffc143b00c947fda3a9ed3a8a78ecb465b6555ab0f36a76fccee8913761",
+        "expected": "742e7ffc143b00c947fda3a9ed3a8a78ecb465b6555ab0f36a76fccee8913761",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/POINTWISE_SEED_3456_2000.csv"
+      },
+      {
+        "actual": "9e835131e2123670872951eaaee1c718402807e999a7b30a1e1d6d200074e402",
+        "expected": "9e835131e2123670872951eaaee1c718402807e999a7b30a1e1d6d200074e402",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PROVENANCE/ANCHOR_SOURCES.csv"
+      },
+      {
+        "actual": "0b7a09aa41fe37da1bb1970d9b311872dd7807784314e1ba2efa1ac188489351",
+        "expected": "0b7a09aa41fe37da1bb1970d9b311872dd7807784314e1ba2efa1ac188489351",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PROVENANCE/MANIFEST.json"
+      },
+      {
+        "actual": "3b2212f341f2e9680282b267620363e856f32b518646ea09b1ccef3b1b4d5702",
+        "expected": "3b2212f341f2e9680282b267620363e856f32b518646ea09b1ccef3b1b4d5702",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PROVENANCE/PER_EXPERT.csv"
+      },
+      {
+        "actual": "4989e298ff055867517d19d864185bf8ab2f5bb7c259b43cbde19935a15a1708",
+        "expected": "4989e298ff055867517d19d864185bf8ab2f5bb7c259b43cbde19935a15a1708",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PROVENANCE/POINTWISE_6000.csv"
+      },
+      {
+        "actual": "1c15b6c7de215cdb6aea1058dad41ae136c866e4842de6f951d1445729fb8b0d",
+        "expected": "1c15b6c7de215cdb6aea1058dad41ae136c866e4842de6f951d1445729fb8b0d",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PROVENANCE/ROUTING_2000.csv"
+      },
+      {
+        "actual": "3a42265dafa4c7a14e60bb73a98c06a0b59edf5f882cf8150440905c75e02a1e",
+        "expected": "3a42265dafa4c7a14e60bb73a98c06a0b59edf5f882cf8150440905c75e02a1e",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PROVENANCE/SUMMARY.json"
+      },
+      {
+        "actual": "cdec562056f3f35729793cdc0a8a1a9804c1e5e7f017fa52f249db92bf21518b",
+        "expected": "cdec562056f3f35729793cdc0a8a1a9804c1e5e7f017fa52f249db92bf21518b",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/PROVENANCE/kh_test_two_routers_v2.py"
+      },
+      {
+        "actual": "58db8dd9bb2b30e99a5eafe5eae0b3a47122a4b4c8d9fa3fc3a23d70626d009d",
+        "expected": "58db8dd9bb2b30e99a5eafe5eae0b3a47122a4b4c8d9fa3fc3a23d70626d009d",
+        "pass": true,
+        "path": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/ROUTING_2000.csv"
+      }
+    ],
+    "checkpoint_hashes": [
+      {
+        "actual": "2b49eebeb87b17a85acd76d1bb929fa20457c884f9dd51164ef25d99761de88e",
+        "atlas": "REFERENCE",
+        "expected": "2b49eebeb87b17a85acd76d1bb929fa20457c884f9dd51164ef25d99761de88e",
+        "parent": "PINN_01",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_01/selected_checkpoint.pt"
+      },
+      {
+        "actual": "05553d45142741513e4729c474f7c0bb1433a606fcb9a7039baffa760253b3f0",
+        "atlas": "REFERENCE",
+        "expected": "05553d45142741513e4729c474f7c0bb1433a606fcb9a7039baffa760253b3f0",
+        "parent": "PINN_02",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_02/selected_checkpoint.pt"
+      },
+      {
+        "actual": "4def8656a6d5d0c597e5539b61b5a8222bd02ab872fa830acdfd6075cef0af75",
+        "atlas": "REFERENCE",
+        "expected": "4def8656a6d5d0c597e5539b61b5a8222bd02ab872fa830acdfd6075cef0af75",
+        "parent": "PINN_03",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_03/selected_checkpoint.pt"
+      },
+      {
+        "actual": "d330aed7030d925731874faed42b9305de59a76aa421b9971f57f98f42cb986a",
+        "atlas": "REFERENCE",
+        "expected": "d330aed7030d925731874faed42b9305de59a76aa421b9971f57f98f42cb986a",
+        "parent": "PINN_04",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_04/selected_checkpoint.pt"
+      },
+      {
+        "actual": "9cbc094bfc6339e2605726b0fef1136da45d6d9aa129d49f1647f0d17fe67b47",
+        "atlas": "REFERENCE",
+        "expected": "9cbc094bfc6339e2605726b0fef1136da45d6d9aa129d49f1647f0d17fe67b47",
+        "parent": "PINN_05",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_05/selected_checkpoint.pt"
+      },
+      {
+        "actual": "937d83b4f6437ce7b3296cc97f82ef34cea03990e1b8290676b2d10ae5d64f65",
+        "atlas": "REFERENCE",
+        "expected": "937d83b4f6437ce7b3296cc97f82ef34cea03990e1b8290676b2d10ae5d64f65",
+        "parent": "PINN_06",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_06/selected_checkpoint.pt"
+      },
+      {
+        "actual": "d8fd7f7cb610f43af134b2c2855f78af0622c381ff61df5f93b653b02eacf02e",
+        "atlas": "REFERENCE",
+        "expected": "d8fd7f7cb610f43af134b2c2855f78af0622c381ff61df5f93b653b02eacf02e",
+        "parent": "PINN_07",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_07/selected_checkpoint.pt"
+      },
+      {
+        "actual": "540a5a6c0447c3647b93a609bb91d664fee3c7cc12af089b007543b759c11230",
+        "atlas": "REFERENCE",
+        "expected": "540a5a6c0447c3647b93a609bb91d664fee3c7cc12af089b007543b759c11230",
+        "parent": "PINN_08",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_08/selected_checkpoint.pt"
+      },
+      {
+        "actual": "6ffb47513d4e84c3169d36ebbe921b4aca9f4f9a4997b6e54717c7420881d940",
+        "atlas": "REFERENCE",
+        "expected": "6ffb47513d4e84c3169d36ebbe921b4aca9f4f9a4997b6e54717c7420881d940",
+        "parent": "PINN_09",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_09/selected_checkpoint.pt"
+      },
+      {
+        "actual": "bf06640b463165907c0e26658e87ba02301c385f6eef6157a3061bca69b02bad",
+        "atlas": "REFERENCE",
+        "expected": "bf06640b463165907c0e26658e87ba02301c385f6eef6157a3061bca69b02bad",
+        "parent": "PINN_10",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_10/selected_checkpoint.pt"
+      },
+      {
+        "actual": "9778c423196af9e0bb5a1dbe16acb12b13d41910286fde65b4c216af60350678",
+        "atlas": "REFERENCE",
+        "expected": "9778c423196af9e0bb5a1dbe16acb12b13d41910286fde65b4c216af60350678",
+        "parent": "PINN_11",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_11/selected_checkpoint.pt"
+      },
+      {
+        "actual": "a112ed9929aa5fba558f1cefdf70694e471829b491b0e633ed3eb0a5218fe537",
+        "atlas": "REFERENCE",
+        "expected": "a112ed9929aa5fba558f1cefdf70694e471829b491b0e633ed3eb0a5218fe537",
+        "parent": "PINN_12",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_12/selected_checkpoint.pt"
+      },
+      {
+        "actual": "5a17ed503c529e65b963e68544f0e073f58cd71f9e636641d9178c76f8ebeb1c",
+        "atlas": "REFERENCE",
+        "expected": "5a17ed503c529e65b963e68544f0e073f58cd71f9e636641d9178c76f8ebeb1c",
+        "parent": "PINN_13",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_13/selected_checkpoint.pt"
+      },
+      {
+        "actual": "51a618d1f9f3f2513af3e56dc5514d9749cfb1813156874304859d709294e1d4",
+        "atlas": "REFERENCE",
+        "expected": "51a618d1f9f3f2513af3e56dc5514d9749cfb1813156874304859d709294e1d4",
+        "parent": "PINN_14",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_14/selected_checkpoint.pt"
+      },
+      {
+        "actual": "20915160409d120118ead0ccc20a985fd4d1edeeee73d8df983449ab96d8c9fe",
+        "atlas": "REFERENCE",
+        "expected": "20915160409d120118ead0ccc20a985fd4d1edeeee73d8df983449ab96d8c9fe",
+        "parent": "PINN_15",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_15/selected_checkpoint.pt"
+      },
+      {
+        "actual": "3eff17a064ef1f0c756ac923795702f0e1b536816ec0db9f6417189f76004f5b",
+        "atlas": "REFERENCE",
+        "expected": "3eff17a064ef1f0c756ac923795702f0e1b536816ec0db9f6417189f76004f5b",
+        "parent": "PINN_16",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_16/selected_checkpoint.pt"
+      },
+      {
+        "actual": "e890f7955e6dd6494903a41e34963c05322d5ffde1d32bbdb434207502df88fa",
+        "atlas": "REFERENCE",
+        "expected": "e890f7955e6dd6494903a41e34963c05322d5ffde1d32bbdb434207502df88fa",
+        "parent": "PINN_17",
+        "pass": true,
+        "path": "01_CHECKPOINTS/REFERENCE/PINN_17/selected_checkpoint.pt"
+      },
+      {
+        "actual": "0f7937e08b7403265fdcef71abd7a4d9caf1204cf4cb56f3637d7c4d2c965ea1",
+        "atlas": "SEED_2345",
+        "expected": "0f7937e08b7403265fdcef71abd7a4d9caf1204cf4cb56f3637d7c4d2c965ea1",
+        "parent": "PINN_01",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_01/selected_checkpoint.pt"
+      },
+      {
+        "actual": "4309c6e05e2a50bdc3f478cd9ac71523d56b8d54bc868db58a5d3369ae6dfbbf",
+        "atlas": "SEED_2345",
+        "expected": "4309c6e05e2a50bdc3f478cd9ac71523d56b8d54bc868db58a5d3369ae6dfbbf",
+        "parent": "PINN_02",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_02/selected_checkpoint.pt"
+      },
+      {
+        "actual": "6aa8c7ed7432abab7c0e0ff7d58bdbcfc4b33a81ed7a12f5405a9e65838aeda2",
+        "atlas": "SEED_2345",
+        "expected": "6aa8c7ed7432abab7c0e0ff7d58bdbcfc4b33a81ed7a12f5405a9e65838aeda2",
+        "parent": "PINN_03",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_03/selected_checkpoint.pt"
+      },
+      {
+        "actual": "c21ec6568e7e67b457ba4ada55809c48ab31317b23f50e0c3245941d1a0fbf8b",
+        "atlas": "SEED_2345",
+        "expected": "c21ec6568e7e67b457ba4ada55809c48ab31317b23f50e0c3245941d1a0fbf8b",
+        "parent": "PINN_04",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_04/selected_checkpoint.pt"
+      },
+      {
+        "actual": "ccdcf3d56aa37952dd4325722a658866991a4cfc648a8d19577733f062ff4ec2",
+        "atlas": "SEED_2345",
+        "expected": "ccdcf3d56aa37952dd4325722a658866991a4cfc648a8d19577733f062ff4ec2",
+        "parent": "PINN_05",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_05/selected_checkpoint.pt"
+      },
+      {
+        "actual": "f3197816992a129b9e77eb5467344e6be7dab1c62225689d9d1ce0105aaa24b5",
+        "atlas": "SEED_2345",
+        "expected": "f3197816992a129b9e77eb5467344e6be7dab1c62225689d9d1ce0105aaa24b5",
+        "parent": "PINN_06",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_06/selected_checkpoint.pt"
+      },
+      {
+        "actual": "f63c19e8fd8b07ed91bb19b6ac4ecaaf928889f50086def82f3f225167218ec0",
+        "atlas": "SEED_2345",
+        "expected": "f63c19e8fd8b07ed91bb19b6ac4ecaaf928889f50086def82f3f225167218ec0",
+        "parent": "PINN_07",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_07/selected_checkpoint.pt"
+      },
+      {
+        "actual": "fdad9bd0dafec3a792e699d5ba8711ae237e5de52fb0a5cbb0b60689a8c1e918",
+        "atlas": "SEED_2345",
+        "expected": "fdad9bd0dafec3a792e699d5ba8711ae237e5de52fb0a5cbb0b60689a8c1e918",
+        "parent": "PINN_08",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_08/selected_checkpoint.pt"
+      },
+      {
+        "actual": "6718785794f977396c85987af14e92bb74aa95661b65658211dbf577b64c31e7",
+        "atlas": "SEED_2345",
+        "expected": "6718785794f977396c85987af14e92bb74aa95661b65658211dbf577b64c31e7",
+        "parent": "PINN_09",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_09/selected_checkpoint.pt"
+      },
+      {
+        "actual": "2293b5b36bcefc20ecba8a48eb841d7bd2f862175f5c017710ed321000ca8140",
+        "atlas": "SEED_2345",
+        "expected": "2293b5b36bcefc20ecba8a48eb841d7bd2f862175f5c017710ed321000ca8140",
+        "parent": "PINN_10",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_10/selected_checkpoint.pt"
+      },
+      {
+        "actual": "0f1ade35f9c78a7879188711d3464375e0156faf3c4bc506b95aeefabb024386",
+        "atlas": "SEED_2345",
+        "expected": "0f1ade35f9c78a7879188711d3464375e0156faf3c4bc506b95aeefabb024386",
+        "parent": "PINN_11",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_11/selected_checkpoint.pt"
+      },
+      {
+        "actual": "e113aa46fe70a385533133564dc9ad421d994658af81b390a7b104ef01acbcf0",
+        "atlas": "SEED_2345",
+        "expected": "e113aa46fe70a385533133564dc9ad421d994658af81b390a7b104ef01acbcf0",
+        "parent": "PINN_12",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_12/selected_checkpoint.pt"
+      },
+      {
+        "actual": "e83d71ce3add789c86a2bcdc90a8fe6ee64180ae8197ed369ee0daa9af144ced",
+        "atlas": "SEED_2345",
+        "expected": "e83d71ce3add789c86a2bcdc90a8fe6ee64180ae8197ed369ee0daa9af144ced",
+        "parent": "PINN_13",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_13/selected_checkpoint.pt"
+      },
+      {
+        "actual": "701320c55acb0fce7a2865ee97b965139ff83ccee1cb4446e80dba73401bf7b7",
+        "atlas": "SEED_2345",
+        "expected": "701320c55acb0fce7a2865ee97b965139ff83ccee1cb4446e80dba73401bf7b7",
+        "parent": "PINN_14",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_14/selected_checkpoint.pt"
+      },
+      {
+        "actual": "54a042aa2bbf5e9e239da43bc57682fdbf2dae2b5093755bac7f8ff5d743cd85",
+        "atlas": "SEED_2345",
+        "expected": "54a042aa2bbf5e9e239da43bc57682fdbf2dae2b5093755bac7f8ff5d743cd85",
+        "parent": "PINN_15",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_15/selected_checkpoint.pt"
+      },
+      {
+        "actual": "7b964a631fb664e734e813c322a8abdae4b1cd02edc3d3b76f0810a1623ac28a",
+        "atlas": "SEED_2345",
+        "expected": "7b964a631fb664e734e813c322a8abdae4b1cd02edc3d3b76f0810a1623ac28a",
+        "parent": "PINN_16",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_16/selected_checkpoint.pt"
+      },
+      {
+        "actual": "3540e668d693ffc450ba63da975ba2c14a8abb406646c3378704ade519fd200a",
+        "atlas": "SEED_2345",
+        "expected": "3540e668d693ffc450ba63da975ba2c14a8abb406646c3378704ade519fd200a",
+        "parent": "PINN_17",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_2345/PINN_17/selected_checkpoint.pt"
+      },
+      {
+        "actual": "8b1d39e435c34d1ba1fefa2bde49e53056e1c2017087baea65fecaea7e3aee5f",
+        "atlas": "SEED_3456",
+        "expected": "8b1d39e435c34d1ba1fefa2bde49e53056e1c2017087baea65fecaea7e3aee5f",
+        "parent": "PINN_01",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_01/selected_checkpoint.pt"
+      },
+      {
+        "actual": "3d8bb9190fc5e075d4fd6dc413ca4d6b7cae1da6db51a12b254c5712d0ba3b03",
+        "atlas": "SEED_3456",
+        "expected": "3d8bb9190fc5e075d4fd6dc413ca4d6b7cae1da6db51a12b254c5712d0ba3b03",
+        "parent": "PINN_02",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_02/selected_checkpoint.pt"
+      },
+      {
+        "actual": "bd54a94b72e3f782ace4b12d2fba9a5499723e9a3f704b6ad46ea010099293e5",
+        "atlas": "SEED_3456",
+        "expected": "bd54a94b72e3f782ace4b12d2fba9a5499723e9a3f704b6ad46ea010099293e5",
+        "parent": "PINN_03",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_03/selected_checkpoint.pt"
+      },
+      {
+        "actual": "c9fcb1b08828f440b977186bc82aec5794d2bb7f82f111c662a683b2084de478",
+        "atlas": "SEED_3456",
+        "expected": "c9fcb1b08828f440b977186bc82aec5794d2bb7f82f111c662a683b2084de478",
+        "parent": "PINN_04",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_04/selected_checkpoint.pt"
+      },
+      {
+        "actual": "6462879be35638ca60578c5e45cca48968e1b71c9e8a19bbf1277a718f503a72",
+        "atlas": "SEED_3456",
+        "expected": "6462879be35638ca60578c5e45cca48968e1b71c9e8a19bbf1277a718f503a72",
+        "parent": "PINN_05",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_05/selected_checkpoint.pt"
+      },
+      {
+        "actual": "da3550e5aa2b9eff1dc229ac29b7a281898274c5a1ade663008470de9bda1634",
+        "atlas": "SEED_3456",
+        "expected": "da3550e5aa2b9eff1dc229ac29b7a281898274c5a1ade663008470de9bda1634",
+        "parent": "PINN_06",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_06/selected_checkpoint.pt"
+      },
+      {
+        "actual": "b07c301e427fc45e37881595211d461f75341ec4a6244280400e538c5bcf155e",
+        "atlas": "SEED_3456",
+        "expected": "b07c301e427fc45e37881595211d461f75341ec4a6244280400e538c5bcf155e",
+        "parent": "PINN_07",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_07/selected_checkpoint.pt"
+      },
+      {
+        "actual": "ee0773208cd34f2e227e2a0f6a8a8e5540c67f979e4bbd649d183efa6c174d9b",
+        "atlas": "SEED_3456",
+        "expected": "ee0773208cd34f2e227e2a0f6a8a8e5540c67f979e4bbd649d183efa6c174d9b",
+        "parent": "PINN_08",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_08/selected_checkpoint.pt"
+      },
+      {
+        "actual": "7eefe409e5a917f8ccd47dbee69461268e4cc406c71752a7a0aa290dedec52ab",
+        "atlas": "SEED_3456",
+        "expected": "7eefe409e5a917f8ccd47dbee69461268e4cc406c71752a7a0aa290dedec52ab",
+        "parent": "PINN_09",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_09/selected_checkpoint.pt"
+      },
+      {
+        "actual": "1f9c60732b38f58bb3a31af1d30f2f04136f0b09139d47de008592a9f940dcda",
+        "atlas": "SEED_3456",
+        "expected": "1f9c60732b38f58bb3a31af1d30f2f04136f0b09139d47de008592a9f940dcda",
+        "parent": "PINN_10",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_10/selected_checkpoint.pt"
+      },
+      {
+        "actual": "ebe0b458bcb4a6b072334fdfb568a60efa14677a1b4c7d6af790afba42c7905d",
+        "atlas": "SEED_3456",
+        "expected": "ebe0b458bcb4a6b072334fdfb568a60efa14677a1b4c7d6af790afba42c7905d",
+        "parent": "PINN_11",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_11/selected_checkpoint.pt"
+      },
+      {
+        "actual": "a1a2a923317d8b9316e2c429cc6ed7a5a3146cd92f97e15c8349f538e83b97ea",
+        "atlas": "SEED_3456",
+        "expected": "a1a2a923317d8b9316e2c429cc6ed7a5a3146cd92f97e15c8349f538e83b97ea",
+        "parent": "PINN_12",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_12/selected_checkpoint.pt"
+      },
+      {
+        "actual": "ec32fbb51f1d8441a4d26db0ffa7c070c38f510856fb6bdc27e11a7e09a70c26",
+        "atlas": "SEED_3456",
+        "expected": "ec32fbb51f1d8441a4d26db0ffa7c070c38f510856fb6bdc27e11a7e09a70c26",
+        "parent": "PINN_13",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_13/selected_checkpoint.pt"
+      },
+      {
+        "actual": "55612a83eabc76c188957343fd6a63c992f43b9134467edade0a48b78bfbb0d0",
+        "atlas": "SEED_3456",
+        "expected": "55612a83eabc76c188957343fd6a63c992f43b9134467edade0a48b78bfbb0d0",
+        "parent": "PINN_14",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_14/selected_checkpoint.pt"
+      },
+      {
+        "actual": "ac6b8c0c96697c9cef65c58cef0ed09aba387a4d4dda60950f7cd3fdd5525c3e",
+        "atlas": "SEED_3456",
+        "expected": "ac6b8c0c96697c9cef65c58cef0ed09aba387a4d4dda60950f7cd3fdd5525c3e",
+        "parent": "PINN_15",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_15/selected_checkpoint.pt"
+      },
+      {
+        "actual": "aa56dff08fadf233eb3c81bd8d2911f33c80c973f5d0809a4e7169b823a7180d",
+        "atlas": "SEED_3456",
+        "expected": "aa56dff08fadf233eb3c81bd8d2911f33c80c973f5d0809a4e7169b823a7180d",
+        "parent": "PINN_16",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_16/selected_checkpoint.pt"
+      },
+      {
+        "actual": "5e698dc66263da73b1bf3a8c412e79b05a27641954de03a06fa3733b79e24ce1",
+        "atlas": "SEED_3456",
+        "expected": "5e698dc66263da73b1bf3a8c412e79b05a27641954de03a06fa3733b79e24ce1",
+        "parent": "PINN_17",
+        "pass": true,
+        "path": "01_CHECKPOINTS/SEED_3456/PINN_17/selected_checkpoint.pt"
+      }
+    ],
+    "coordinate_and_route_identity": {
+      "atlases": 3,
+      "pass": true,
+      "targets_each": 2000
+    },
+    "direct_to_hybrid_assignment_identity": {
+      "pass": true,
+      "rows": 6000,
+      "spectral_tolerance_abs": 5e-05
+    },
+    "random_campaign_numeric_invariance": {
+      "fields_compared": [
+        "cr_pred",
+        "ci_pred",
+        "root_residual",
+        "root_converged",
+        "s5_pass",
+        "p_rel_l2",
+        "p_overlap",
+        "dp_overlap",
+        "modal_status",
+        "modal_pass",
+        "joint_pass",
+        "solve_seconds",
+        "total_pipeline_seconds",
+        "n_objective_calls"
+      ],
+      "mismatches_first_20": [],
+      "parent_relabel_excluded": true,
+      "pass": true,
+      "rows": 6000
+    },
+    "reference_catalogue_identity": {
+      "expected_sha256": "c582927eadcf6c66dac6bcfb4c6476aa18683a656a9ec1578a7ace3f0f65fdcf",
+      "pass": true,
+      "path": "03_REFERENCES/REF2000_CLASSICAL_2000.csv",
+      "sha256": "c582927eadcf6c66dac6bcfb4c6476aa18683a656a9ec1578a7ace3f0f65fdcf"
+    },
+    "registry_identity": {
+      "checkpoints": 51,
+      "expected_sha256": "41d1b0f709531302f572ff48ca9fbd8bb1817becf5981787fa86166c2e692333",
+      "new_sha256": "41d1b0f709531302f572ff48ca9fbd8bb1817becf5981787fa86166c2e692333",
+      "pass": true
+    },
+    "shooting_key_uniqueness": {
+      "pass": true,
+      "rows": 12000
+    }
+  },
+  "status": "PASS",
+  "unchanged_copies": [
+    {
+      "destination": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F01",
+      "reason": "classical-only main figure",
+      "source": "09_ARTICLE_ASSETS/FIGURES/F01",
+      "status": "PASS"
+    },
+    {
+      "destination": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/F08",
+      "reason": "training-pipeline main figure",
+      "source": "09_ARTICLE_ASSETS/FIGURES/F08",
+      "status": "PASS"
+    },
+    {
+      "destination": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/S01",
+      "reason": "classical certification figure",
+      "source": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S01",
+      "status": "PASS"
+    },
+    {
+      "destination": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/S01B",
+      "reason": "classical branch diagnostic",
+      "source": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S01B",
+      "status": "PASS"
+    },
+    {
+      "destination": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/FIGURES/S01C",
+      "reason": "classical saved modes",
+      "source": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S01C",
+      "status": "PASS"
+    },
+    {
+      "destination": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/TABLES/T01",
+      "reason": "model configuration unchanged",
+      "source": "09_ARTICLE_ASSETS/TABLES/T01",
+      "status": "PASS"
+    },
+    {
+      "destination": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/SUPPLEMENTARY_TABLES/S02A",
+      "reason": "hyperparameters unchanged",
+      "source": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S02A",
+      "status": "PASS"
+    },
+    {
+      "destination": "09_ARTICLE_ASSETS/NEAREST_ANCHOR_ASSETS_V1/SUPPLEMENTARY_TABLES/S01",
+      "reason": "classical supplementary tables",
+      "source": "09_ARTICLE_ASSETS/SUPPLEMENTARY/S01/tables",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "generated_manifest_entries": 34,
+  "manifest_sha256_checks": 34,
+  "pdf_files": 9,
+  "pdf_pages": {
+    "figures/main/p0_classical_mode_T2000_0000.pdf": 1,
+    "figures/main/p0_classical_spectral_landscape.pdf": 1,
+    "figures/main/p2_best_spectral_branches.pdf": 1,
+    "figures/main/p3_atlas_coverage_and_test_errors.pdf": 1,
+    "figures/main/p3_three_family_mode_comparisons.pdf": 1,
+    "figures/main/p4_method_success_and_spectral_error.pdf": 1,
+    "figures/main/training_schematics_p1_p2_p3.pdf": 1,
+    "figures/supplementary/p0_refinement_error_maps.pdf": 1,
+    "figures/supplementary/p2_best_error_heatmaps.pdf": 1
+  },
+  "svg_files_parsed": 10,
+  "png_files_verified": 10,
+  "png_dimensions": {
+    "figures/main/p0_classical_mode_T2000_0000.png": [
+      2917,
+      1989
+    ],
+    "figures/main/p0_classical_spectral_landscape.png": [
+      3298,
+      1397
+    ],
+    "figures/main/p2_best_spectral_branches.png": [
+      3429,
+      1381
+    ],
+    "figures/main/p3_atlas_coverage_and_test_errors.png": [
+      4612,
+      1445
+    ],
+    "figures/main/p3_three_family_mode_comparisons.png": [
+      3397,
+      2597
+    ],
+    "figures/main/p4_method_success_and_spectral_error.png": [
+      4517,
+      1413
+    ],
+    "figures/main/training_schematics_p1_p2_p3.png": [
+      4555,
+      1542
+    ],
+    "figures/supplementary/p0_refinement_error_maps.png": [
+      4194,
+      1317
+    ],
+    "figures/supplementary/p2_best_error_heatmaps.png": [
+      3556,
+      2181
+    ],
+    "assets/showcase/summary_diagrams/p0_p4_workflow.png": [
+      3822,
+      1006
+    ]
+  },
+  "asset_catalog_rows": 48,
+  "asset_catalog_status": {
+    "GENERATED": 13,
+    "READY": 28,
+    "BLOCKED": 2,
+    "NEEDS_REVIEW": 5
+  },
+  "source_counts": {
+    "classic_train_npz": 720,
+    "classic_test_npz": 2000,
+    "p1_checkpoints": 5,
+    "p2_checkpoints": 10,
+    "p3_atlas_entries": 50,
+    "p3_test_rows": 2000,
+    "p3_joint_pass": 1984,
+    "p4_evaluation_rows": 42000,
+    "p4_rescored": 834,
+    "p4_configurations": 21
+  },
+  "frozen_non_regression": {
+    "status": "PASS",
+    "manifest": "reproducibility/FILE_MANIFEST_SHA256.csv",
+    "expected_frozen_files": 25561,
+    "checked": 25561,
+    "failures": []
+  },
+  "canary_status": "PASS",
+  "failures": []
+}

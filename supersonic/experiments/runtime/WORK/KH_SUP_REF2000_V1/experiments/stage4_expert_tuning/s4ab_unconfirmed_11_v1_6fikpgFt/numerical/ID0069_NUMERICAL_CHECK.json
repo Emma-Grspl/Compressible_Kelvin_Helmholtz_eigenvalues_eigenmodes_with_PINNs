@@ -1,0 +1,136 @@
+{
+  "Mach": 1.025,
+  "alpha": 0.173754863,
+  "branch_Blumen_certified": false,
+  "decision": "NO_REFERENCE_CHANGE",
+  "n_seed_passes": 2,
+  "note": "Spectral/modal convergence at a fixed point alone cannot certify which Blumen branch is correct.",
+  "numerical_diagnostic": "ORIGINAL_REFERENCE_LOCALLY_NUMERICALLY_QUALIFIED",
+  "numerical_seed_trials": [
+    {
+      "L50": {
+        "ci": 0.10978593334205283,
+        "cr": 0.0618392151070506,
+        "residual": 8.799469826468656e-13
+      },
+      "abs_complex_change_from_seed": 2.7755575615628914e-17,
+      "input_seed_ci": 0.1097859333420528,
+      "input_seed_cr": 0.0618392151070506,
+      "modal": {
+        "checks": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 4.371169669299553e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.043844058597534416,
+            "mu_right": 0.06967268313869575,
+            "right_far_amplitude": 1.000000000000002e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 8.257153175733484e-12,
+            "left_far_amplitude": 9.999999999999987e-07,
+            "mu_left": 0.043844058597534416,
+            "mu_right": 0.06967268313869575,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 8.98153427757389e-13,
+            "left_far_amplitude": 1.000000000000004e-06,
+            "mu_left": 0.043844058597534416,
+            "mu_right": 0.06967268313869575,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_rel_l2": 1.5183393211966442e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "numerical_issues": [],
+      "passed": true,
+      "seed": "reference",
+      "strict_box_checks": {
+        "box_L60": {
+          "ci": 0.10978593334205283,
+          "cr": 0.0618392151070506,
+          "delta_ci": 0.0,
+          "delta_cr": 0.0,
+          "residual": 8.799469826468656e-13
+        },
+        "strict_L50_refined": {
+          "ci": 0.10978593334205283,
+          "cr": 0.0618392151070506,
+          "delta_ci": 0.0,
+          "delta_cr": 0.0,
+          "residual": 8.729653651486729e-13
+        }
+      }
+    },
+    {
+      "L50": {
+        "ci": 0.10978593358064014,
+        "cr": 0.06183921480332021,
+        "residual": 5.356832977278222e-11
+      },
+      "abs_complex_change_from_seed": 0.05124296280451918,
+      "input_seed_ci": 0.0690005347132682,
+      "input_seed_cr": 0.03081676363945,
+      "modal": {
+        "checks": {
+          "modal_coarse": {
+            "gamma_mismatch_at_match": 1.5791442670669662e-10,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.043844058716345335,
+            "mu_right": 0.0696726831118519,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_nominal": {
+            "gamma_mismatch_at_match": 6.138298906813638e-11,
+            "left_far_amplitude": 1.000000000000002e-06,
+            "mu_left": 0.043844058716345335,
+            "mu_right": 0.0696726831118519,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "modal_strict": {
+            "gamma_mismatch_at_match": 5.350654715980414e-11,
+            "left_far_amplitude": 1.0000000000000004e-06,
+            "mu_left": 0.043844058716345335,
+            "mu_right": 0.0696726831118519,
+            "right_far_amplitude": 1.0000000000000004e-06
+          },
+          "nominal_vs_strict_core_rel_l2": 1.518339307261276e-06
+        },
+        "issues": [],
+        "pass": true
+      },
+      "numerical_issues": [],
+      "passed": true,
+      "seed": "PINN_SEED_DIAGNOSTIC",
+      "strict_box_checks": {
+        "box_L60": {
+          "ci": 0.10978593358064014,
+          "cr": 0.06183921480332021,
+          "delta_ci": 0.0,
+          "delta_cr": 0.0,
+          "residual": 5.356832977278222e-11
+        },
+        "strict_L50_refined": {
+          "ci": 0.10978593358064014,
+          "cr": 0.06183921480332021,
+          "delta_ci": 0.0,
+          "delta_cr": 0.0,
+          "residual": 5.341560318069717e-11
+        }
+      }
+    }
+  ],
+  "original_reference": {
+    "ci": 0.1097859333420528,
+    "cr": 0.0618392151070506
+  },
+  "pin_pred_for_initialization_only": {
+    "ci": 0.0690005347132682,
+    "cr": 0.03081676363945
+  },
+  "solver_interface_sha256": "a00c1419128f659987ac51e3bc89abd9141155711e63ec99480a0d488d8d1dea",
+  "source_v2_original_status": "UNRESOLVED_SPECTRAL",
+  "target_id": 69
+}

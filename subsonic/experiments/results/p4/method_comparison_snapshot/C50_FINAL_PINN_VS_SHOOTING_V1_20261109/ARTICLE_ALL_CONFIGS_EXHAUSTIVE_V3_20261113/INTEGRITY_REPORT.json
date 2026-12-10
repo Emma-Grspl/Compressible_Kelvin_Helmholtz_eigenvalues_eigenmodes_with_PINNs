@@ -1,0 +1,41 @@
+{
+  "schema": "C50_ARTICLE_ALL_CONFIGS_V3",
+  "n_configurations": 30,
+  "n_reference_rows": 1,
+  "n_evaluations": 60000,
+  "n_direct_configurations": 18,
+  "n_hybrid_configurations": 9,
+  "n_random_configurations": 3,
+  "additional_budgets": [
+    600,
+    650,
+    660,
+    670,
+    690,
+    700,
+    710,
+    750,
+    850
+  ],
+  "additional_seeds": [
+    1234
+  ],
+  "success_counts": {
+    "PINN_direct": 35680,
+    "PINN_seeded_shooting": 17978,
+    "random_seeded_shooting": 5363
+  },
+  "attempt_counts": {
+    "PINN_direct": 36000,
+    "PINN_seeded_shooting": 18000,
+    "random_seeded_shooting": 6000
+  },
+  "extra_gpu_latency_available": false,
+  "classical_reference_latency_available": false,
+  "hybrid_e2e_latency_available": false,
+  "inputs_sha256": {
+    "/lustre/fswork/projects/rech/fdb/usv13rn/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/ARTICLE_ALL_SEEDS_EXHAUSTIVE_V2_20261113/ARTICLE_ALL_SEEDS_FULL.csv": "48ce8c3d1f5e280765397c097e411e79b505d05142e0d57dcfbeb0c9d86469c6",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/ARTICLE_ALL_SEEDS_EXHAUSTIVE_V2_20261113/OTHER_RECORDED_PINN_CONFIGS.csv": "fa2a8d767e060cd8d4cd678bc1202d424d25829d6a6421c234cf5033948866ca",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/C50_FINAL_PINN_VS_SHOOTING_V1_20261109/ARTICLE_ALL_SEEDS_EXHAUSTIVE_V2_20261113/ARTICLE_POOLED_ALL3.csv": "f4b9ae5fd2e00a4ca4a2e3b6a83cb0c2d57cbfc6f08a36e0889b6eeea5776d8e"
+  }
+}

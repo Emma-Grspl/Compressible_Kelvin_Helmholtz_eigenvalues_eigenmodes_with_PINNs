@@ -1,0 +1,322 @@
+{
+  "script": {
+    "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/kh_nearest_shooting_v2.py",
+    "sha256": "fefbf4747f7b1e5f2fab35ca9b758cb76f52469e9b24da918a5233fa06e678e5"
+  },
+  "release": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/RELEASE_MANIFEST.json",
+    "sha256": "d0d3591f5f88f9e324d0a63f6af76143a1d1102592f8270635efd60875a1bc7d"
+  },
+  "old_root_plan": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/MANIFESTS/ROOT_PLAN_V1.json",
+    "sha256": "468cd0bd2154ec363090db33f60f9533fb542bd2e3af09a5507d9e239b4c250f"
+  },
+  "old_modal_plan": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/MANIFESTS/MODAL_PLAN_V1.json",
+    "sha256": "232bb5e3969aae5e094c00ab8b6debeb7fca3bc695ee3420021ec2f31a0e2d58"
+  },
+  "old_roots": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/ROOT_RESULTS_V1/full/ALL_ROOTS.jsonl",
+    "sha256": "77ae243e6720b9c9a6bfe57a4e4530894de6f622e37044b1c6ba7e4f80e0e4ac"
+  },
+  "old_modal": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/MODAL_RESULTS_FIX1_V1/full/ALL_POINTWISE.csv",
+    "sha256": "29ce4a6ff336dc5b46cc300bd62782442614c82f4f94e71bb2eda58914e335c9"
+  },
+  "modal_runtime": {
+    "audit": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/p1_calibration_v1/code/scripts/evaluation/run_dense_supersonic_convergence_audit.py",
+      "sha256": "e56ea6117ce2df835ecfebe00755d3fa79060b1dbd057efb4a42b6b12a63db7f"
+    },
+    "audit_config": {
+      "acceptance_thresholds": {
+        "accuracy_nominal_vs_strict_complex_error_max": 1e-05,
+        "box_L40_vs_L50_complex_error_max": 1e-05,
+        "dense_reference_residual_max": 1e-08,
+        "matching_location_complex_error_max": 1e-05,
+        "modal_nominal_p_rel_l2_max": 0.005,
+        "spectral_run_residual_max": 1e-08
+      },
+      "comparison": {
+        "amplitude_threshold": 0.001,
+        "common_grid_points": 4001,
+        "core_limit": 20.0
+      },
+      "modal_settings": [
+        {
+          "id": "modal_coarse",
+          "modal_atol": 1e-11,
+          "modal_dy": 0.05,
+          "modal_max_step": 0.5,
+          "modal_numerical_extent": 40.0,
+          "modal_rtol": 1e-09
+        },
+        {
+          "id": "modal_nominal",
+          "modal_atol": 1e-12,
+          "modal_dy": 0.025,
+          "modal_max_step": 0.25,
+          "modal_numerical_extent": 40.0,
+          "modal_rtol": 1e-10
+        },
+        {
+          "id": "modal_strict",
+          "modal_atol": 1e-13,
+          "modal_dy": 0.0125,
+          "modal_max_step": 0.125,
+          "modal_numerical_extent": 50.0,
+          "modal_rtol": 1e-11
+        }
+      ],
+      "n_tasks": 4,
+      "provenance": "P1_V1 cloned 8 spectral + 3 modal settings from 2026 historical auditor; do not interpret as 2000-target validation",
+      "spectral_settings": [
+        {
+          "atol": 1e-13,
+          "extent": 20.0,
+          "id": "box_L20",
+          "level": 20.0,
+          "matching_y": 1.0,
+          "max_step": 0.2,
+          "rtol": 1e-11,
+          "sweep": "box"
+        },
+        {
+          "atol": 1e-13,
+          "extent": 30.0,
+          "id": "box_L30",
+          "level": 30.0,
+          "matching_y": 1.0,
+          "max_step": 0.2,
+          "rtol": 1e-11,
+          "sweep": "box"
+        },
+        {
+          "atol": 1e-13,
+          "extent": 40.0,
+          "id": "strict_L40_y1",
+          "level": 40.0,
+          "matching_y": 1.0,
+          "max_step": 0.125,
+          "rtol": 1e-11,
+          "sweep": "shared_reference"
+        },
+        {
+          "atol": 1e-13,
+          "extent": 50.0,
+          "id": "box_L50",
+          "level": 50.0,
+          "matching_y": 1.0,
+          "max_step": 0.125,
+          "rtol": 1e-11,
+          "sweep": "box_reference"
+        },
+        {
+          "atol": 1e-11,
+          "extent": 40.0,
+          "id": "accuracy_coarse",
+          "level": 0.5,
+          "matching_y": 1.0,
+          "max_step": 0.5,
+          "rtol": 1e-09,
+          "sweep": "integration"
+        },
+        {
+          "atol": 1e-12,
+          "extent": 40.0,
+          "id": "accuracy_nominal",
+          "level": 0.25,
+          "matching_y": 1.0,
+          "max_step": 0.25,
+          "rtol": 1e-10,
+          "sweep": "integration"
+        },
+        {
+          "atol": 1e-13,
+          "extent": 40.0,
+          "id": "matching_y0p5",
+          "level": 0.5,
+          "matching_y": 0.5,
+          "max_step": 0.125,
+          "rtol": 1e-11,
+          "sweep": "matching"
+        },
+        {
+          "atol": 1e-13,
+          "extent": 40.0,
+          "id": "matching_y1p5",
+          "level": 1.5,
+          "matching_y": 1.5,
+          "max_step": 0.125,
+          "rtol": 1e-11,
+          "sweep": "matching"
+        }
+      ]
+    },
+    "modal": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/p1_calibration_v1/code/scripts/shooting/solve_reconstruct_dense_supersonic_modes.py",
+      "sha256": "ce5713e67e07e1284eccb2411407289f7a3871b9c55604b404d92afc3cb945c2"
+    },
+    "modal_settings": [
+      {
+        "id": "modal_nominal",
+        "modal_atol": 1e-12,
+        "modal_dy": 0.025,
+        "modal_max_step": 0.25,
+        "modal_numerical_extent": 40.0,
+        "modal_rtol": 1e-10
+      },
+      {
+        "id": "modal_strict",
+        "modal_atol": 1e-13,
+        "modal_dy": 0.0125,
+        "modal_max_step": 0.125,
+        "modal_numerical_extent": 50.0,
+        "modal_rtol": 1e-11
+      }
+    ],
+    "ngrid": 241,
+    "production_config": {
+      "alpha_max": 0.45,
+      "alpha_min": 0.05,
+      "alpha_step": 0.005,
+      "analytic_tail_points": 300,
+      "anchor_candidates": 12,
+      "anchor_mach_max_distance": 0.11,
+      "bridge_growth": 1.5,
+      "ci_factor": 100.0,
+      "ci_floor": 1e-12,
+      "ci_upper": 0.2,
+      "cr_half_width": 0.08,
+      "direct_ci_scale_floor": 0.0001,
+      "direct_ci_switch": 0.001,
+      "fallbacks": [
+        {
+          "atol": 1e-11,
+          "extent": 20.0,
+          "matching_y": 1.0,
+          "max_step": 0.5,
+          "name": "nominal",
+          "rtol": 1e-09
+        },
+        {
+          "atol": 1e-12,
+          "extent": 30.0,
+          "matching_y": 1.0,
+          "max_step": 0.25,
+          "name": "strict_L30",
+          "rtol": 1e-10
+        },
+        {
+          "atol": 1e-13,
+          "extent": 40.0,
+          "matching_y": 1.0,
+          "max_step": 0.2,
+          "name": "strict_L40",
+          "rtol": 1e-11
+        },
+        {
+          "atol": 1e-13,
+          "extent": 30.0,
+          "matching_y": 0.5,
+          "max_step": 0.2,
+          "name": "strict_L30_y0p5",
+          "rtol": 1e-11
+        },
+        {
+          "atol": 1e-13,
+          "extent": 30.0,
+          "matching_y": 1.5,
+          "max_step": 0.2,
+          "name": "strict_L30_y1p5",
+          "rtol": 1e-11
+        }
+      ],
+      "linear_ci_diff_step": 0.001,
+      "log_ci_diff_step": 0.0001,
+      "mach_values": [
+        1.1,
+        1.15,
+        1.2,
+        1.25,
+        1.3,
+        1.35,
+        1.4,
+        1.45,
+        1.5,
+        1.55,
+        1.6,
+        1.65,
+        1.7,
+        1.75,
+        1.8,
+        1.85,
+        1.9
+      ],
+      "max_bridge_attempts_per_target": 120,
+      "max_nfev": 120,
+      "method": "DOP853",
+      "minimum_bridge_step": 1e-05,
+      "modal_atol": 1e-12,
+      "modal_dy": 0.025,
+      "modal_max_step": 0.25,
+      "modal_numerical_extent": 40.0,
+      "modal_rtol": 1e-10,
+      "neutral_fit_ci_max": 0.0005,
+      "neutral_fit_points": 5,
+      "neutral_min_r2": 0.98,
+      "neutral_stop_margin": 0.0,
+      "output_root": "classic_supersonic/reproducibility/results/dense_kappa_q_campaign_v1",
+      "root_tolerance": 1e-08,
+      "tail_tolerance": 1e-06
+    },
+    "s8": {
+      "path": "/lustre/fshomisc/home/rech/gencph01/usv13rn/kh_sup_n120_composite_modal_s8_v1.py",
+      "sha256": "9307c878db0c3b228f8f173036d6fc127be0787cd8a651b5a38505ac57b2344d"
+    },
+    "sr": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_SEEDROBUST_N120_N125_N127_REF2000_V1_20261115/code/s4ab_seedrobust_ref2000_v1.py",
+      "sha256": "66143ba47ce65e0b58bdd4bfa775360da2953eac575b804e9883653cb98abeac"
+    },
+    "v2": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_ABLATION_N130_JOINT_REF2000_V1_20261113/code/s4ab_joint_ref2000_v2.py",
+      "sha256": "d725aeaae8d5576d7ca2a8619e2257e41bc542d923b9e90509712eeeda9f55e9"
+    }
+  },
+  "neural_sources": {
+    "global": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/08_RUNTIME/WORK/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/source/src/models/kh_supersonic_global_kappa_q_logamp.py",
+      "sha256": "3ebb0362c92853c0d7bafcb3bab7a7b2c00c4a471d45765a0d289e1f675556f7"
+    },
+    "direct": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/08_RUNTIME/WORK/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/source/kh_direct_model_v1.py",
+      "sha256": "f98d134c0f81494ddd7ecef06f13cc2047221dbe9157183d60373943f9ad0049"
+    },
+    "mapping": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/08_RUNTIME/WORK/KH_SUP_SUB2SUP_DIRECT_H2A_V1_20261201/source/src/physics/kh_supersonic_riccati_residual.py",
+      "sha256": "0f4c059143191083f13b7cadf4279c609ed8d0a3ddd4d032f7eaf4a2bd8ed2e5"
+    }
+  },
+  "reference": {
+    "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/03_REFERENCES/REF2000_CLASSICAL_2000.csv",
+    "sha256": "c582927eadcf6c66dac6bcfb4c6476aa18683a656a9ec1578a7ace3f0f65fdcf"
+  },
+  "sources": {
+    "shooting_roots.py": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/PIPELINE/shooting_roots.py",
+      "sha256": "293605c950055b71b49198cc04a18fc150466b7bc926b83bd10493d5099e023e"
+    },
+    "score_roots_fix1.py": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/PIPELINE/score_roots_fix1.py",
+      "sha256": "7dd8f586f1f01544dedef0e56342ac1ade82dec90c91fa1caee9fa091343c417"
+    },
+    "shooting_modal_fix1.py": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/PIPELINE/shooting_modal_fix1.py",
+      "sha256": "fe7d181e35e47cc1e6852f5dba0a4a8fd9377b6bd352c08c74d4963cdff196e7"
+    },
+    "time_direct_pinn.py": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/KH_ARTICLE_SUPERSONIC/07_SHOOTING_BENCHMARK/PIPELINE/time_direct_pinn.py",
+      "sha256": "4e72e8a75439b0bab83cc59dd19fea45b35191477187d7fa96dd4bf84ee12009"
+    }
+  }
+}

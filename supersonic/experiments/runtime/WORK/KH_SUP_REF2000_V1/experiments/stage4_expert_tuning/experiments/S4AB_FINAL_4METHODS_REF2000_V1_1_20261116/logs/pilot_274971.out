@@ -1,0 +1,37 @@
+REFERENCE_CR_MIN -5.88253742726871e-10 REFERENCE_CR_NEGATIVE_COUNT 30 REFERENCE_CI_MIN 0.0002529554351487
+REFERENCE_NEAR_ZERO_NEGATIVE_CR_ROUNDOFF 30 most_negative -5.88253742726871e-10 tolerance -1e-07 original_reference_unchanged=True
+PRECHECK_PASS 17 N130 TRAINED, SEALED 1985, ROUTER_SHA OK, REF2000 SHA OK
+CHECKPOINT_POLICY {'FINAL': 14, 'BEST_JOINT': 3}
+ROUTER_REPRODUCTION_2000_PASS; no reference eigenvalue solves
+TRAINED_N130_CHECKPOINT_POLICY_FINAL_14_BEST_JOINT_3 {'FINAL': 14, 'BEST_JOINT': 3}
+RESULTS_DIR /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4AB_ABLATION_N130_JOINT_REF2000_V1_20261113
+STAGE4_PINN_IMPORT_ORIGIN: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4_AB_ANCHOR_DENSITY_V1/payload/code/scripts/pinn_supersonic/modal_n76_supervision_v1.py
+STAGE4_PINN_PACKAGE_PATH: ['/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/stage4_expert_tuning/experiments/S4_AB_ANCHOR_DENSITY_V1/payload/code/scripts/pinn_supersonic']
+P1_CAMPAIGN_MODULE: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/p1_calibration_v1/code/scripts/evaluation/run_dense_supersonic_campaign.py
+P1_CAMPAIGN_IMPORT_ORIGIN: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/baseline/campaign/p1_calibration_v1/code/scripts/evaluation/run_dense_supersonic_campaign.py
+FINAL_4METHODS_PILOT_PASS 2 REF2000 points x 12 scenarios = 24 rows
+         method  seed_idx  target_id root_converged  joint_pass  total_seconds
+      classical         0          1          False       False     326.097757
+pinn_direct_120         0          1           None        True       0.363163
+pinn_direct_127         0          1           None        True       0.022895
+  random_seeded         1          1          False       False      29.995241
+  random_seeded         2          1          False       False      22.760733
+  random_seeded         3          1          False       False      11.808121
+pinn_seeded_120         1          1           True        True       8.993684
+pinn_seeded_120         2          1           True        True       3.431556
+pinn_seeded_120         3          1          False       False      15.179919
+pinn_seeded_127         1          1          False       False      13.724457
+pinn_seeded_127         2          1          False       False      15.018543
+pinn_seeded_127         3          1          False       False      14.584611
+      classical         0       1008           True        True     320.904199
+pinn_direct_120         0       1008           None        True       0.211858
+pinn_direct_127         0       1008           None        True       0.045311
+  random_seeded         1       1008           True        True       2.001743
+  random_seeded         2       1008          False       False      41.457937
+  random_seeded         3       1008           True        True       1.864397
+pinn_seeded_120         1       1008           True        True       1.251371
+pinn_seeded_120         2       1008           True        True       1.599441
+pinn_seeded_120         3       1008           True        True       1.410939
+pinn_seeded_127         1       1008           True        True       1.216027
+pinn_seeded_127         2       1008           True        True       1.586783
+pinn_seeded_127         3       1008           True        True       1.419014

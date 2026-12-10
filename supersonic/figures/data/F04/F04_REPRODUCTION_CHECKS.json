@@ -1,0 +1,237 @@
+{
+  "generated_utc": "2026-12-10T12:24:00.412050+00:00",
+  "no_new_classical_calculation": true,
+  "no_optimization": true,
+  "no_shooting": true,
+  "no_training": true,
+  "protocol": {
+    "alignment": "vdot(p_pred_unaligned[mask], p_ref[mask]) / vdot(p_pred_unaligned[mask], p_pred_unaligned[mask])",
+    "alignment_application": "same unique complex factor applied to pressure and physical derivative",
+    "grid": "linspace(-12, 12, 241)",
+    "mask": "abs(p_ref_grid) >= 0.02 * max(abs(p_full_reference))",
+    "mask_and_pass_classification": "exact",
+    "metric_tolerance_abs": 1e-05,
+    "metric_tolerance_rel": 2e-05,
+    "spectral_tolerance_abs": 5e-05
+  },
+  "source_hashes": {
+    "02_PIPELINES/SHARED_DEPENDENCIES/objects/0f4c059143191083f13b7cadf4279c609ed8d0a3ddd4d032f7eaf4a2bd8ed2e5/kh_supersonic_riccati_residual.py": "0f4c059143191083f13b7cadf4279c609ed8d0a3ddd4d032f7eaf4a2bd8ed2e5",
+    "02_PIPELINES/SHARED_DEPENDENCIES/objects/3ebb0362c92853c0d7bafcb3bab7a7b2c00c4a471d45765a0d289e1f675556f7/kh_supersonic_global_kappa_q_logamp.py": "3ebb0362c92853c0d7bafcb3bab7a7b2c00c4a471d45765a0d289e1f675556f7",
+    "02_PIPELINES/SHARED_DEPENDENCIES/objects/9307c878db0c3b228f8f173036d6fc127be0787cd8a651b5a38505ac57b2344d/kh_sup_n120_composite_modal_s8_v1.py": "9307c878db0c3b228f8f173036d6fc127be0787cd8a651b5a38505ac57b2344d",
+    "02_PIPELINES/SHARED_DEPENDENCIES/objects/e5bafa538ec495cd469977ef345e1ee4f159c6bcdfd56dd5591281d188a4f576/kh_direct_s8_v1.py": "e5bafa538ec495cd469977ef345e1ee4f159c6bcdfd56dd5591281d188a4f576",
+    "02_PIPELINES/SHARED_DEPENDENCIES/objects/f98d134c0f81494ddd7ecef06f13cc2047221dbe9157183d60373943f9ad0049/kh_direct_model_v1.py": "f98d134c0f81494ddd7ecef06f13cc2047221dbe9157183d60373943f9ad0049",
+    "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/MODEL_REGISTRY.csv": "41d1b0f709531302f572ff48ca9fbd8bb1817becf5981787fa86166c2e692333",
+    "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/POINTWISE_REFERENCE_2000.csv": "56861d36035bcdb2da7721d91b85be3d133961d57185cb1fb0812eb356b1fbb1",
+    "09_ARTICLE_ASSETS/NEAREST_ANCHOR_RELEASE_V1/ROUTING_2000.csv": "58db8dd9bb2b30e99a5eafe5eae0b3a47122a4b4c8d9fa3fc3a23d70626d009d"
+  },
+  "status": "PASS",
+  "targets": {
+    "13": {
+      "Mach": 1.0,
+      "alignment_factor": {
+        "imag": 0.018799877121133398,
+        "real": 0.9769931457434543
+      },
+      "alpha": 0.104927683,
+      "archived_metrics": {
+        "dp_overlap": 0.7807563403841032,
+        "mask_n": 241,
+        "modal_pass": 0,
+        "p_overlap": 0.9994639942540406,
+        "p_rel_l2": 0.032737198868554744
+      },
+      "archived_neural_eigenvalue": {
+        "ci": 0.013959993608295918,
+        "cr": 0.0017153024673461914
+      },
+      "candidate": "P04_SPEC",
+      "checkpoint_config_path": "02_PIPELINES/REFERENCE/PINN_04/resolved_config.json",
+      "checkpoint_embedded_config_matches_resolved_config": true,
+      "checkpoint_path": "01_CHECKPOINTS/REFERENCE/PINN_04/selected_checkpoint.pt",
+      "checkpoint_sha256": "d330aed7030d925731874faed42b9305de59a76aa421b9971f57f98f42cb986a",
+      "checks": {
+        "accepted": true,
+        "checkpoint_sha256_pass": true,
+        "classification_reproduction_pass": true,
+        "grid_pass": true,
+        "mask_reproduction_pass": true,
+        "metric_abs_deltas": {
+          "dp_overlap": 0.0,
+          "p_overlap": 0.0,
+          "p_rel_l2": 0.0
+        },
+        "metric_tolerance_abs": 1e-05,
+        "metric_tolerance_rel": 2e-05,
+        "metrics_reproduction_pass": true,
+        "mode_sha256_pass": true,
+        "single_alignment_factor_for_pressure_and_derivative": true,
+        "spectral_max_abs_delta": 0.0,
+        "spectral_reproduction_pass": true,
+        "spectral_tolerance_abs": 5e-05
+      },
+      "classical_eigenvalue": {
+        "ci": 0.0127397777225672,
+        "cr": 1.3349241649773088e-10
+      },
+      "device": "cpu",
+      "dtype": "torch.float32",
+      "inference_only": true,
+      "mode_sha256": "8d0bc25d0bd3a8818acaa3efce9a4ea8c818e9bd4a0c8d402de98c13a9dc66f4",
+      "parent": "PINN_04",
+      "reason": "minimum dp_overlap among REFERENCE modal failures with S5 pass",
+      "reference_mode_path": "08_RUNTIME/WORK/KH_SUP_REF2000_V1/references/CLASSICAL_REF2000_REBUILD_FIX1_20261205/points/ID0013/mode_strict.npz",
+      "representation": "Riccati (kappa, q, centered log-amplitude)",
+      "reproduced_metrics": {
+        "dp_overlap": 0.7807563403841032,
+        "mask_n": 241,
+        "modal_pass": 0,
+        "p_overlap": 0.9994639942540406,
+        "p_rel_l2": 0.032737198868554744
+      },
+      "reproduced_neural_eigenvalue": {
+        "ci": 0.013959993608295918,
+        "cr": 0.0017153024673461914
+      },
+      "role": "difficult",
+      "target_id": 13
+    },
+    "250": {
+      "Mach": 1.125,
+      "alignment_factor": {
+        "imag": 0.011087950419417507,
+        "real": 1.0060339088036672
+      },
+      "alpha": 0.090315515,
+      "archived_metrics": {
+        "dp_overlap": 0.9986448143591917,
+        "mask_n": 241,
+        "modal_pass": 1,
+        "p_overlap": 0.9999646125807581,
+        "p_rel_l2": 0.008408634905392388
+      },
+      "archived_neural_eigenvalue": {
+        "ci": 0.14785033464431763,
+        "cr": 0.06923601031303406
+      },
+      "candidate": "P02_DIRECT_P_SCALED",
+      "checkpoint_config_path": "02_PIPELINES/REFERENCE/PINN_02/resolved_config.json",
+      "checkpoint_embedded_config_matches_resolved_config": true,
+      "checkpoint_path": "01_CHECKPOINTS/REFERENCE/PINN_02/selected_checkpoint.pt",
+      "checkpoint_sha256": "05553d45142741513e4729c474f7c0bb1433a606fcb9a7039baffa760253b3f0",
+      "checks": {
+        "accepted": true,
+        "checkpoint_sha256_pass": true,
+        "classification_reproduction_pass": true,
+        "grid_pass": true,
+        "mask_reproduction_pass": true,
+        "metric_abs_deltas": {
+          "dp_overlap": 2.828032508173095e-08,
+          "p_overlap": 2.851086811084258e-09,
+          "p_rel_l2": 8.500041656644974e-09
+        },
+        "metric_tolerance_abs": 1e-05,
+        "metric_tolerance_rel": 2e-05,
+        "metrics_reproduction_pass": true,
+        "mode_sha256_pass": true,
+        "single_alignment_factor_for_pressure_and_derivative": true,
+        "spectral_max_abs_delta": 2.9802322387695312e-08,
+        "spectral_reproduction_pass": true,
+        "spectral_tolerance_abs": 5e-05
+      },
+      "classical_eigenvalue": {
+        "ci": 0.1401219146376404,
+        "cr": 0.0669969544070534
+      },
+      "device": "cpu",
+      "dtype": "torch.float32",
+      "inference_only": true,
+      "mode_sha256": "7ca5f0192cde92396000f9cd7fa10d113c05ff48f2177cfb24537e1c75e1bc7a",
+      "parent": "PINN_02",
+      "reason": "nearest median p_rel_l2 among PINN_02 joint successes",
+      "reference_mode_path": "08_RUNTIME/WORK/KH_SUP_REF2000_V1/references/CLASSICAL_REF2000_REBUILD_FIX1_20261205/points/ID0250/mode_strict.npz",
+      "representation": "direct p_scaled (Re p, Im p, Re p_y, Im p_y)",
+      "reproduced_metrics": {
+        "dp_overlap": 0.9986447860788666,
+        "mask_n": 241,
+        "modal_pass": 1,
+        "p_overlap": 0.9999646097296713,
+        "p_rel_l2": 0.008408643405434044
+      },
+      "reproduced_neural_eigenvalue": {
+        "ci": 0.14785033464431763,
+        "cr": 0.06923604011535645
+      },
+      "role": "direct representation",
+      "target_id": 250
+    },
+    "252": {
+      "Mach": 1.125,
+      "alignment_factor": {
+        "imag": 0.011385885781812259,
+        "real": 1.0090005744988737
+      },
+      "alpha": 0.098147795,
+      "archived_metrics": {
+        "dp_overlap": 0.9964677192988212,
+        "mask_n": 241,
+        "modal_pass": 1,
+        "p_overlap": 0.9999401925187402,
+        "p_rel_l2": 0.010936699025971166
+      },
+      "archived_neural_eigenvalue": {
+        "ci": 0.1349581778049469,
+        "cr": 0.08545486629009247
+      },
+      "candidate": "P01_WIDTH_X1P5",
+      "checkpoint_config_path": "02_PIPELINES/REFERENCE/PINN_01/resolved_config.json",
+      "checkpoint_embedded_config_matches_resolved_config": true,
+      "checkpoint_path": "01_CHECKPOINTS/REFERENCE/PINN_01/selected_checkpoint.pt",
+      "checkpoint_sha256": "2b49eebeb87b17a85acd76d1bb929fa20457c884f9dd51164ef25d99761de88e",
+      "checks": {
+        "accepted": true,
+        "checkpoint_sha256_pass": true,
+        "classification_reproduction_pass": true,
+        "grid_pass": true,
+        "mask_reproduction_pass": true,
+        "metric_abs_deltas": {
+          "dp_overlap": 0.0,
+          "p_overlap": 0.0,
+          "p_rel_l2": 0.0
+        },
+        "metric_tolerance_abs": 1e-05,
+        "metric_tolerance_rel": 2e-05,
+        "metrics_reproduction_pass": true,
+        "mode_sha256_pass": true,
+        "single_alignment_factor_for_pressure_and_derivative": true,
+        "spectral_max_abs_delta": 0.0,
+        "spectral_reproduction_pass": true,
+        "spectral_tolerance_abs": 5e-05
+      },
+      "classical_eigenvalue": {
+        "ci": 0.1354270049840478,
+        "cr": 0.0857850701165692
+      },
+      "device": "cpu",
+      "dtype": "torch.float32",
+      "inference_only": true,
+      "mode_sha256": "c17fd73db7c16b915525f107f9d756b6b2a1392454916526449e3059b940b98d",
+      "parent": "PINN_01",
+      "reason": "nearest median p_rel_l2 among REFERENCE joint successes excluding PINN_02",
+      "reference_mode_path": "08_RUNTIME/WORK/KH_SUP_REF2000_V1/references/CLASSICAL_REF2000_REBUILD_FIX1_20261205/points/ID0252/mode_strict.npz",
+      "representation": "Riccati (kappa, q, centered log-amplitude)",
+      "reproduced_metrics": {
+        "dp_overlap": 0.9964677192988212,
+        "mask_n": 241,
+        "modal_pass": 1,
+        "p_overlap": 0.9999401925187402,
+        "p_rel_l2": 0.010936699025971166
+      },
+      "reproduced_neural_eigenvalue": {
+        "ci": 0.1349581778049469,
+        "cr": 0.08545486629009247
+      },
+      "role": "typical",
+      "target_id": 252
+    }
+  }
+}

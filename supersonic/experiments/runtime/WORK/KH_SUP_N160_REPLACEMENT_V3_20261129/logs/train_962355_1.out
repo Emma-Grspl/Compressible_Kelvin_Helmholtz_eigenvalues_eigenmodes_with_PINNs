@@ -1,0 +1,50 @@
+train Mach: 1.00 1.01 1.03 1.03 1.04 1.05 1.05 1.05 1.05 1.09 1.10 1.10 1.15 1.15 1.15 1.20 1.20 1.20 1.22 1.22 1.24 1.25
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/2000 M=1.20 loss=3.895890e+01
+[spectral_prefit] 500/2000 M=1.15 loss=6.195394e-01
+[spectral_prefit] 1000/2000 M=1.09 loss=4.152041e-03
+[spectral_prefit] 1500/2000 M=1.05 loss=1.497210e-02
+[spectral_prefit] 2000/2000 M=1.15 loss=1.058693e-01
+[modal_frozen] 1/4000 M=1.14 loss=2.046870e+01 rk=7.709e-02 rq=7.932e-02
+[modal_frozen] 500/4000 M=1.22 loss=1.707767e-01 rk=8.576e-03 rq=9.478e-03
+[modal_frozen] 1000/4000 M=1.14 loss=1.402618e-01 rk=2.543e-03 rq=2.737e-03
+[modal_frozen] 1500/4000 M=1.24 loss=8.228524e-02 rk=3.789e-03 rq=3.607e-03
+[modal_frozen] 2000/4000 M=1.22 loss=5.033310e-02 rk=2.539e-03 rq=2.350e-03
+[modal_frozen] 2500/4000 M=1.22 loss=1.062131e-01 rk=1.587e-03 rq=1.439e-03
+[modal_frozen] 3000/4000 M=1.03 loss=1.878682e-02 rk=1.232e-03 rq=9.806e-04
+[modal_frozen] 3500/4000 M=1.23 loss=1.340334e-02 rk=1.276e-03 rq=1.060e-03
+[modal_frozen] 4000/4000 M=1.02 loss=5.959356e-02 rk=1.001e-03 rq=9.832e-04
+[joint] 1/4000 Mphys=1.196 Manchor=1.05 loss=5.051963e-01 spec=9.085e-03
+[joint] 500/4000 Mphys=1.143 Manchor=1.03 loss=2.277419e-01 spec=4.385e-03
+[joint] 1000/4000 Mphys=1.142 Manchor=1.24 loss=3.473037e-02 spec=9.793e-05
+[joint] 1500/4000 Mphys=1.084 Manchor=1.20 loss=1.379791e+00 spec=2.744e-02
+[joint] 2000/4000 Mphys=1.178 Manchor=1.25 loss=3.798335e+00 spec=7.498e-02
+[joint] 2500/4000 Mphys=1.124 Manchor=1.01 loss=1.064771e+00 spec=2.118e-02
+[joint] 3000/4000 Mphys=1.109 Manchor=1.10 loss=8.361136e-01 spec=1.663e-02
+[joint] 3500/4000 Mphys=1.046 Manchor=1.03 loss=2.823598e-01 spec=5.473e-03
+[joint] 4000/4000 Mphys=1.170 Manchor=1.09 loss=1.453123e-01 spec=2.825e-03
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/runs/PINN_06/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 31,
+    "n_mach": 22,
+    "cr_mae": 0.0020494939754136634,
+    "cr_max_abs": 0.015121548299202106,
+    "ci_mae": 0.0017789336090783957,
+    "ci_max_abs": 0.004835547987636255,
+    "omega_i_mae": 0.0004968291510356627,
+    "spectral_error_mean": 0.0030181022650116835,
+    "spectral_error_max": 0.01563424541471141
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_N160_REPLACEMENT_V3_20261129/runs/PINN_06
+N160_JOINT_TRAIN_PASS PINN_06 ANCHORED 31 SHA_PASS

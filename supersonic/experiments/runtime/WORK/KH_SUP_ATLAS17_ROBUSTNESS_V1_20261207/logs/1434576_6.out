@@ -1,0 +1,117 @@
+========== GPU RUNTIME ==========
+r6i2n3
+Mon Dec  7 16:51:28 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100-SXM2-32GB           On  |   00000000:8A:00.0 Off |                    0 |
+| N/A   44C    P0             46W /  300W |       0MiB /  32768MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+INDEX=6
+PYTHON=/gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/bin/python3
+========== ROBUSTNESS PILOT ==========
+ROBUSTNESS_START 6 PINN_07 SEED 2345 PHASE pilot STEPS [3, 3, 3] ANCHORS 40
+TRAINING_COMMAND ['/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_07/trainer.py', '--config', '/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/configs/pilot/SEED_2345/PINN_07.json', '--output-dir', '/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/pilot_runs/SEED_2345/PINN_07', '--device', 'cuda', '--prefit-steps', '3', '--modal-steps', '3', '--joint-steps', '3', '--spectral-lr', '0.0002', '--modal-lr', '0.0001', '--joint-spectral-lr', '3.7500000000000003e-05', '--joint-modal-lr', '3.7500000000000003e-05', '--n-interior', '1024', '--n-boundary', '96', '--print-every', '1']
+train Mach: 1.15 1.15 1.15 1.17 1.18 1.19 1.19 1.19 1.20 1.20 1.20 1.21 1.21 1.22 1.22 1.22 1.23 1.25 1.25 1.28 1.30 1.30 1.30 1.31 1.33 1.35 1.35 1.36 1.38 1.40 1.40 1.40 1.41 1.45
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/3 M=1.40 loss=2.283461e+01
+[spectral_prefit] 2/3 M=1.20 loss=3.249968e+01
+[spectral_prefit] 3/3 M=1.40 loss=1.477775e+01
+[modal_frozen] 1/3 M=1.38 loss=1.707724e+02 rk=1.358e-01 rq=6.818e-02
+[modal_frozen] 2/3 M=1.37 loss=7.832124e+01 rk=1.213e-01 rq=7.153e-02
+[modal_frozen] 3/3 M=1.18 loss=8.435979e+01 rk=1.054e-01 rq=7.086e-02
+[joint] 1/3 Mphys=1.361 Manchor=1.22 loss=3.457028e+02 spec=6.186e+00
+[joint] 2/3 Mphys=1.384 Manchor=1.20 loss=1.438555e+03 spec=2.779e+01
+[joint] 3/3 Mphys=1.445 Manchor=1.35 loss=3.114808e+02 spec=5.218e+00
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/pilot_runs/SEED_2345/PINN_07/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 40,
+    "n_mach": 34,
+    "cr_mae": 0.14448432160020933,
+    "cr_max_abs": 0.2687322676750465,
+    "ci_mae": 0.04012680432434917,
+    "ci_max_abs": 0.08186890094499558,
+    "omega_i_mae": 0.0032189878150409835,
+    "spectral_error_mean": 0.1556136316895039,
+    "spectral_error_max": 0.27365501746178006
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/pilot_runs/SEED_2345/PINN_07
+ROBUSTNESS_TRAINING_PASS PINN_07 2345 pilot 9
+========== ROBUSTNESS FULL ==========
+ROBUSTNESS_START 6 PINN_07 SEED 2345 PHASE full STEPS [2000, 4000, 4000] ANCHORS 40
+TRAINING_COMMAND ['/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_MEGA_ADAPTIVE_V1_20261129/tasks/D_PINN_07/trainer.py', '--config', '/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/configs/full/SEED_2345/PINN_07.json', '--output-dir', '/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_07', '--device', 'cuda', '--prefit-steps', '2000', '--modal-steps', '4000', '--joint-steps', '4000', '--spectral-lr', '0.0002', '--modal-lr', '0.0001', '--joint-spectral-lr', '3.7500000000000003e-05', '--joint-modal-lr', '3.7500000000000003e-05', '--n-interior', '1024', '--n-boundary', '96', '--print-every', '500']
+train Mach: 1.15 1.15 1.15 1.17 1.18 1.19 1.19 1.19 1.20 1.20 1.20 1.21 1.21 1.22 1.22 1.22 1.23 1.25 1.25 1.28 1.30 1.30 1.30 1.31 1.33 1.35 1.35 1.36 1.38 1.40 1.40 1.40 1.41 1.45
+validation Mach: 
+test Mach (sealed): 
+[spectral_prefit] 1/2000 M=1.40 loss=2.283461e+01
+[spectral_prefit] 500/2000 M=1.38 loss=4.075489e-03
+[spectral_prefit] 1000/2000 M=1.25 loss=1.089483e-01
+[spectral_prefit] 1500/2000 M=1.40 loss=1.022782e-02
+[spectral_prefit] 2000/2000 M=1.38 loss=1.035893e-02
+[modal_frozen] 1/4000 M=1.38 loss=1.705175e+02 rk=1.292e-01 rq=6.278e-02
+[modal_frozen] 500/4000 M=1.34 loss=1.026219e+00 rk=4.127e-02 rq=3.669e-02
+[modal_frozen] 1000/4000 M=1.44 loss=4.895771e-01 rk=2.771e-02 rq=3.020e-02
+[modal_frozen] 1500/4000 M=1.24 loss=1.537372e-01 rk=1.297e-02 rq=9.147e-03
+[modal_frozen] 2000/4000 M=1.20 loss=4.049265e-01 rk=1.029e-02 rq=8.355e-03
+[modal_frozen] 2500/4000 M=1.33 loss=2.885686e-02 rk=5.571e-03 rq=5.553e-03
+[modal_frozen] 3000/4000 M=1.42 loss=5.112480e-02 rk=5.828e-03 rq=6.065e-03
+[modal_frozen] 3500/4000 M=1.32 loss=4.076678e-02 rk=2.964e-03 rq=3.065e-03
+[modal_frozen] 4000/4000 M=1.18 loss=6.835102e-02 rk=3.462e-03 rq=3.450e-03
+[joint] 1/4000 Mphys=1.434 Manchor=1.22 loss=2.348956e-01 spec=3.984e-03
+[joint] 500/4000 Mphys=1.308 Manchor=1.31 loss=8.987385e-02 spec=1.122e-03
+[joint] 1000/4000 Mphys=1.310 Manchor=1.30 loss=6.405903e-01 spec=1.223e-02
+[joint] 1500/4000 Mphys=1.262 Manchor=1.25 loss=1.906411e-01 spec=3.496e-03
+[joint] 2000/4000 Mphys=1.292 Manchor=1.45 loss=3.080220e-01 spec=5.684e-03
+[joint] 2500/4000 Mphys=1.450 Manchor=1.22 loss=8.251745e-02 spec=5.360e-04
+[joint] 3000/4000 Mphys=1.200 Manchor=1.33 loss=1.017906e-01 spec=1.075e-03
+[joint] 3500/4000 Mphys=1.401 Manchor=1.19 loss=1.257486e-01 spec=7.888e-04
+[joint] 4000/4000 Mphys=1.303 Manchor=1.20 loss=8.835563e-02 spec=6.424e-04
+
+================================================================================
+GLOBAL S4M0 TRAINING COMPLETE
+================================================================================
+selected: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_07/best_joint_checkpoint.pt
+
+{
+  "train": {
+    "n": 40,
+    "n_mach": 34,
+    "cr_mae": 0.001874328503794699,
+    "cr_max_abs": 0.00512020132068397,
+    "ci_mae": 0.0003218151793700297,
+    "ci_max_abs": 0.001349746277141274,
+    "omega_i_mae": 2.7541563753837418e-05,
+    "spectral_error_mean": 0.001982415970010358,
+    "spectral_error_max": 0.005131240921447818
+  }
+}
+
+TEST SPLIT REMAINS SEALED.
+
+output: /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_ATLAS17_ROBUSTNESS_V1_20261207/runs/SEED_2345/PINN_07
+ROBUSTNESS_TRAINING_PASS PINN_07 2345 full 10000
+ROBUSTNESS_WORKER_COMPLETE 6

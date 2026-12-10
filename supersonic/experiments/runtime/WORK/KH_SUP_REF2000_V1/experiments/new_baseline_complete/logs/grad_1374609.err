@@ -1,0 +1,11 @@
+Loading pytorch-gpu/py3/2.1.1
+  Loading requirement: cuda/11.8.0 nccl/2.18.5-1-cuda cudnn/8.7.0.84-cuda
+    gcc/8.5.0 openmpi/4.1.5-cuda intel-mkl/2020.4 magma/2.7.1-cuda sox/14.4.2
+    sparsehash/2.0.3 libjpeg-turbo/2.1.3 ffmpeg/4.4.4
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/new_baseline_complete/tools/check_new2_gradients_v1.py", line 36, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/experiments/new_baseline_complete/tools/check_new2_gradients_v1.py", line 12, in main
+    from scripts.pinn_supersonic.modal_n76_supervision_v1 import load_all_modal_targets,compute_modal_supervision
+ModuleNotFoundError: No module named 'scripts.pinn_supersonic.modal_n76_supervision_v1'

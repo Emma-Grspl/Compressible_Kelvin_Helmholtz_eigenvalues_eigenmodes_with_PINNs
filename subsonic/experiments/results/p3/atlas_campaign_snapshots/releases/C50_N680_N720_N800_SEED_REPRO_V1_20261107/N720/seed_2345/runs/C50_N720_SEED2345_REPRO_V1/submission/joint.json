@@ -1,0 +1,12 @@
+{
+  "stage": "joint",
+  "job_id": "2111390",
+  "argv": [
+    "sbatch",
+    "--parsable",
+    "--output=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_2345/runs/C50_N720_SEED2345_REPRO_V1/submission/joint_%A_%a.out",
+    "--error=/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_2345/runs/C50_N720_SEED2345_REPRO_V1/submission/joint_%A_%a.err",
+    "--dependency=afterok:2111389",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_2345/slurm/joint.slurm"
+  ]
+}

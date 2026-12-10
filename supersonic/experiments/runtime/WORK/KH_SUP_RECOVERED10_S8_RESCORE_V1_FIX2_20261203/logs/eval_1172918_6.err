@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_RECOVERED10_S8_RESCORE_V1_FIX2/kh_sup_recovered10_s8_rescore_v1.py", line 610, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_RECOVERED10_S8_RESCORE_V1_FIX2/kh_sup_recovered10_s8_rescore_v1.py", line 606, in main
+    elif a.stage=='worker':worker(a)
+                           ^^^^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_RECOVERED10_S8_RESCORE_V1_FIX2/kh_sup_recovered10_s8_rescore_v1.py", line 427, in worker
+    model,scorer,fn=build_model(task,plan,a.index)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUP_RECOVERED10_S8_RESCORE_V1_FIX2/kh_sup_recovered10_s8_rescore_v1.py", line 408, in build_model
+    _adapter,hist,_pkg=mega.runtime(root,t)
+                       ^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fshomisc/home/rech/gencph01/usv13rn/KH_SUP_MEGA_PARALLEL_V1.py", line 631, in runtime
+    p=check(out);n=module('mega_n160_v5runtime',p['adapter']);hist=n.get_hist()
+                                                                   ^^^^^^^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/kh_sup_n160_joint_v5.py", line 55, in get_hist
+    import kh_sup_n120_multisplit_train_v1 as hist
+ModuleNotFoundError: No module named 'kh_sup_n120_multisplit_train_v1'

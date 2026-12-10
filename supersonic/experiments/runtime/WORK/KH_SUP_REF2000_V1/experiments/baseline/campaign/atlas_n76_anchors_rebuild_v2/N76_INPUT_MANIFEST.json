@@ -1,0 +1,286 @@
+{
+  "expected_anchor_rows": 76,
+  "explanation": "Historical N76 coordinates (train/validation/test flags are preserved); modes are NOT used by old trainer",
+  "input_sha256": {
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/atlas_n76_anchors_rebuild_v2/inputs/table_anchors_N76.csv": "2c72f7ed757e8eb767914fa4868c20723b63ed9a25d3a5d0b7f5931e077ea0ab",
+    "/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUP_REF2000_V1/ref2000_branch_audit_v1/results/01_ALL_2000_NUMERIC_CANDIDATES.csv": "8efa61138623e57a4ae649262486e5653a44ccd54d1e4cc7dfb029c6856a3ae7"
+  },
+  "old_train_inventory": {
+    "configs": [
+      {
+        "chart": "C00",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C00_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 10,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C00.json",
+        "seed": 12345,
+        "sha256": "f185df124734f4fdd8fbbbd6ad9ff610752431250d48e072a78a35c924a862ff",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C01",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C01_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 15,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C01.json",
+        "seed": 12346,
+        "sha256": "7095ab069a02aea975374c4f35b896117b3d92c71884de507f8c30bfb1f0eec5",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C02",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C02_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 15,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C02.json",
+        "seed": 12347,
+        "sha256": "45b3a4da424189bdb0768c75a346220c7612c06fd8854352fb1e0d614693de6c",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C10",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C10_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 12,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C10.json",
+        "seed": 12348,
+        "sha256": "5afbcc5febd81be53e02f334c0849f83a86325958ac6b6db6a532cafce15e133",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C11",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C11_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 17,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C11.json",
+        "seed": 12349,
+        "sha256": "a4d00689a397a169c3349937aa26bc08b5e5bc4f702e60bce5c98c3fb535c636",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C12",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C12_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 14,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C12.json",
+        "seed": 12350,
+        "sha256": "a6313275565992ab5ff54a8f9c055ea3ecdd43eb038269a134b4243fa5198d85",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C20",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C20_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 12,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C20.json",
+        "seed": 12351,
+        "sha256": "22deb57703382926cfbf7a2a9ebd7ad8f8f60b77600545d517864ac65d853699",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C21",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C21_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 14,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C21.json",
+        "seed": 12352,
+        "sha256": "f410dc109605afdabc22e7f442d1e16fff58b8d999fd9ed6b2e8f913369cadec",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C22",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C22_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 9,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C22.json",
+        "seed": 12353,
+        "sha256": "c3a0991c206ad42c080b15fced5c13fc38ee03893c423f40bf8ab4f9690d5a52",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C30",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C30_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 13,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C30.json",
+        "seed": 12354,
+        "sha256": "f552edaf5179117501077b0568f0302fadb2fc70b63da2bb5797babf30c75771",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C31",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C31_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 14,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C31.json",
+        "seed": 12355,
+        "sha256": "7eb3740a2f6d4a98173461aedd756707e4e814e782644060e7749f2fa141b861",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      },
+      {
+        "chart": "C32",
+        "dataset_file": "assets/pinn_supersonic/datasets/atlas2d_v1/generated/N76/C32_anchors.csv",
+        "loss_weights": {
+          "boundary_kappa": 10.0,
+          "boundary_q": 10.0,
+          "log_amp_compatibility": 5.0,
+          "modal_kappa": 1.0,
+          "modal_log_amp": 1.0,
+          "modal_q": 1.0,
+          "riccati_kappa": 1.0,
+          "riccati_q": 1.0,
+          "spectral": 50.0
+        },
+        "n_modal_anchors": 0,
+        "n_spectral_anchors": 7,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/configs/pinn_supersonic/atlas2d_v1_continuousM_fullc_v1/N76/C32.json",
+        "seed": 12356,
+        "sha256": "340da50b5c2d9856028c749ad545bf9b8f552d85406065bc66bb3a15f54929d3",
+        "use_modal_supervision": false,
+        "use_spectral_supervision": true
+      }
+    ],
+    "trainers": [
+      {
+        "modal_disabled_count": 2,
+        "null_modal_targets_count": 2,
+        "path": "/lustre/fswork/projects/rech/fdb/usv13rn/These_PINN_KH_RT/scripts/pinn_supersonic/train_global_supersonic_kappa_q_logamp_continuousM.py",
+        "sha256": "03a10f13c77fbdb18487eddd56a639ccfc1cf4cb919d686e67b2de4f43d216b9"
+      }
+    ],
+    "warnings": []
+  },
+  "version": "KH_SUP_ATLAS_N76_ANCHOR_REBUILD_V2"
+}

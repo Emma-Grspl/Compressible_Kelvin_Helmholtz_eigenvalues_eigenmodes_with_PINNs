@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "manifest_counts": {
+    "GENERATED_CORE_ASSET_MANIFEST.csv": 34,
+    "GENERATED_FINAL_SCIENTIFIC_ASSET_MANIFEST.csv": 58,
+    "GENERATED_SHOWCASE_ASSET_MANIFEST.csv": 14
+  },
+  "checks": [
+    {
+      "check": "manifest:GENERATED_CORE_ASSET_MANIFEST.csv",
+      "status": "PASS",
+      "detail": "34 entries; 0 mismatches"
+    },
+    {
+      "check": "manifest:GENERATED_FINAL_SCIENTIFIC_ASSET_MANIFEST.csv",
+      "status": "PASS",
+      "detail": "58 entries; 0 mismatches"
+    },
+    {
+      "check": "manifest:GENERATED_SHOWCASE_ASSET_MANIFEST.csv",
+      "status": "PASS",
+      "detail": "14 entries; 0 mismatches"
+    },
+    {
+      "check": "final scientific PDFs",
+      "status": "PASS",
+      "detail": "16 single-page PDFs parsed by pdfinfo"
+    },
+    {
+      "check": "final scientific SVGs",
+      "status": "PASS",
+      "detail": "16 SVGs; 0 invalid viewBoxes"
+    },
+    {
+      "check": "final scientific PNGs",
+      "status": "PASS",
+      "detail": "16 PNGs; minimum short dimension 1797px"
+    },
+    {
+      "check": "frozen cardinalities",
+      "status": "PASS",
+      "detail": "{\"classical_test_npz\": 2000, \"classical_train_npz\": 720, \"p1_checkpoints\": 5, \"p2_checkpoints\": 10, \"p3_joint_checkpoints\": 50}"
+    },
+    {
+      "check": "frozen scientific controls",
+      "status": "PASS",
+      "detail": "{\"p3_joint_pass\": 1984, \"p3_rows\": 2000, \"p4_configurations\": 21, \"p4_rescoring_promoted\": 834, \"p4_rows\": 42000}"
+    },
+    {
+      "check": "asset catalogue",
+      "status": "PASS",
+      "detail": "50 rows expected; {'GENERATED': 37, 'READY': 5, 'BLOCKED': 2, 'NEEDS_REVIEW': 6}"
+    }
+  ],
+  "errors": []
+}
