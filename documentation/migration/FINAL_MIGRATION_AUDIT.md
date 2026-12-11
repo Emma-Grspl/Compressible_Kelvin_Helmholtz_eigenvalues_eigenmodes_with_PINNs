@@ -2,9 +2,11 @@
 
 ## Executive outcome
 
-The two Kelvin–Helmholtz source workspaces were inventoried read-only, copied into `/Users/emma.grospellier/Documents/ARTICLE_KH`, reorganized by scientific role, and verified byte-for-byte. The original source directories were then independently re-read and found unchanged.
+The two Kelvin–Helmholtz source workspaces were inventoried read-only, copied into `/Users/emma.grospellier/Documents/ARTICLE_KH`, reorganized by scientific role, and verified byte-for-byte. The original source directories were independently re-read and found unchanged.
 
-The unified repository is complete locally and committed on branch `main`. Remote publication is incomplete because no usable GitHub HTTPS credential or SSH key is available in this session. The normal push failed before any Git or Git LFS object was transferred. The local repository is ready to push after authentication.
+The unified repository was published to the planned GitHub repository on branch `main` with normal, non-force pushes. The pre-attestation repository commit `9e7f30f982975a41a944569bdb8623cb94f1a62c` was read back identically through both Git transport and the GitHub API. A fresh clone with an initially empty LFS store then downloaded every LFS object referenced by `origin/main`; pointer, object, count, size, and cryptographic integrity checks all passed. This report and its updated status registers are committed and pushed in a subsequent normal attestation commit.
+
+No billing or quota change was made, and no additional expenditure was authorized or incurred by this migration procedure.
 
 ## Source and copy counts
 
@@ -36,7 +38,7 @@ No regular historical file was altered for portability. One symlink target was a
 
 Portability status: `PORTABILITY_PARTIAL`.
 
-## Validation results
+## Local validation results
 
 - Source-to-destination SHA verification: 52,137/52,137 regular files passed.
 - Source-directory recheck: 101,608/101,608 inventoried entries passed with no hash, size, type, mtime, or symlink-target change.
@@ -48,40 +50,47 @@ Portability status: `PORTABILITY_PARTIAL`.
 
 No training, inference, shooting, optimization, classical reconstruction, modal reconstruction, figure generation, or numerical benchmark was executed.
 
-## Git and Git LFS
+## Git and Git LFS inventory
 
 | Measure | Result |
 |---|---:|
-| Final tracked paths after the audit commit | 52,173 |
-| Git LFS paths | 10,754 |
+| Tracked paths in verified pre-attestation commit | 52,173 |
+| Git LFS pointer paths in that commit | 10,754 |
 | Unique current LFS objects | 9,881 |
 | Unique current LFS object volume | 5,672,643,428 bytes (5.283 GiB) |
 | Missing local LFS objects | 0 |
-| LFS pointer verification | PASS |
+| Local LFS pointer verification | PASS |
 | Local `git lfs fsck` | PASS |
 | Files at or above 100 MiB outside LFS | 0 |
 
 Exact duplicates remain as separate scientific paths, while Git LFS content-addressing stores identical bytes once. This storage-level deduplication does not remove any repository path.
 
-The GitHub/LFS account quota could not be inspected without authenticated billing access. No purchase or billing change was attempted.
+## Remote publication and independent verification
 
-## Remote state and push attempt
-
-- Remote URL: `https://github.com/Emma-Grspl/Compressible_Kelvin_Helmholtz_eigenvalues_eigenmodes_with_PINNs.git`
-- Visibility observed through the public API: public.
-- Default branch observed: `main`.
+- Remote URL: `https://github.com/Emma-Grspl/Compressible_Kelvin_Helmholtz_eigenvalues_eigenmodes_with_PINNs.git`.
+- Published branch: `main`.
 - Preserved initial remote commit: `deb407d85d84774b153f7ae9abc5020ee089dbc8d`.
-- Local migration-content commit: `6a95b3393af7960e85897a0733d67d4a0eb66691`.
-- Audit commit: the commit containing this report is the current local `HEAD`; a commit cannot embed its own hash without changing that hash.
-- Push mode attempted: normal `git push origin main`, never force.
-- HTTPS dry-run result: invalid username or token.
-- SSH authentication result: permission denied (public key).
-- Final normal push result: `could not read Username for 'https://github.com': Device not configured`.
-- Remote Git transfer: not started.
-- Remote Git LFS transfer: not started.
-- Branch-protection state: not confirmed without authenticated repository access.
+- Migration-content commit: `6a95b3393af7960e85897a0733d67d4a0eb66691`.
+- Verified pre-attestation commit: `9e7f30f982975a41a944569bdb8623cb94f1a62c`.
+- Push mode: normal `git push origin main`; no force push was used.
+- First LFS transfer: `9,882/9,882` reachable objects, 5.7 GB, completed.
+- Explicit completeness pass: `git lfs push --all origin main`, `9,882/9,882`, 0 B/s, confirming all enumerated objects were already present.
+- Git transport SHA for `refs/heads/main`: `9e7f30f982975a41a944569bdb8623cb94f1a62c`.
+- GitHub API SHA for `main`: `9e7f30f982975a41a944569bdb8623cb94f1a62c`.
+- Local and independent-clone tree SHA: `19fb8b8d013b1bda1fce332184dfb0db183c7818`.
+- Local and independent-clone tracked path count: `52,173`.
+- Local and independent-clone LFS pointer path count: `10,754`.
+- Local and independent-clone unique current LFS OID count: `9,881`.
+- Independent fetch: `git lfs fetch --all origin`, exit 0, from an initially empty temporary clone store.
+- Independent `git lfs fsck --objects --pointers origin/main`: PASS.
+- Independently downloaded current-main LFS bytes: `5,672,643,428`, exactly matching the local inventory.
+- Missing current-main LFS objects after independent fetch: `0`.
 
-All 52,173 paths that remain local-only are listed exhaustively in `GITHUB_UNSAVED_FILES.csv`, with storage class and reason. No file is represented as remotely backed up.
+The all-reference transfer contains one additional historical object beyond the 9,881 unique OIDs in the current `main` tree. The independent physical store contained 9,882 unique objects totaling 5,674,913,978 bytes; subtracting the historical object of 2,270,550 bytes gives the exact current-main total above. Git LFS printed `9883 objects found` while enumerating all remote references, then materialized 9,882 unique physical objects. This auxiliary all-reference progress count does not affect the exact current-main verification, which was performed from the Git tree and passed `fsck` for all 9,881 current OIDs.
+
+Commit equality, tree equality, path-count equality, complete LFS fetch, and LFS `fsck` jointly establish that no tracked scientific artifact from the verified local commit is absent from the remote repository. Detailed machine-readable evidence is stored in `REMOTE_BACKUP_VERIFICATION.json`. `GITHUB_UNSAVED_FILES.csv` now records every tracked path as remotely uploaded and verified; it is retained as a complete path-level attestation rather than an outstanding-files list.
+
+The attestation update itself changes documentary files only. It is committed and pushed normally after the independent verification above, then the final local and remote `main` SHA and tree are compared again. Because a commit cannot embed its own hash without changing that hash, the final attestation commit SHA is reported by Git and in the completion handoff rather than self-embedded here.
 
 ## Required status declarations
 
@@ -89,12 +98,12 @@ All 52,173 paths that remain local-only are listed exhaustively in `GITHUB_UNSAV
 - `SCIENTIFIC_ARTIFACT_INTEGRITY_PASS`
 - `SOURCE_DIRECTORIES_UNCHANGED`
 - `PORTABILITY_PARTIAL`
-- `GITHUB_PUSH_PARTIAL`
-- `GIT_LFS_PARTIAL`
+- `GITHUB_PUSH_PASS`
+- `GIT_LFS_VERIFIED`
 - `NUMERICAL_REPRODUCIBILITY_NOT_RETESTED`
 - `SUBSONIC_HARMONIZATION_PENDING`
 
-`GIT_LFS_PARTIAL` means local pointer preparation, object presence, and fsck passed, but no remote LFS object was transferred or independently retrieved. `GITHUB_PUSH_PARTIAL` means the complete verified repository exists and is committed locally, but the remote still contains only its preserved initial state.
+`GITHUB_PUSH_PASS` means the complete verified Git tree was published by a normal push, read back with the same commit and tree IDs, and found to contain the same 52,173 tracked paths before the documentary attestation update. `GIT_LFS_VERIFIED` means all 9,881 current LFS OIDs were fetched into an independent empty store, their aggregate byte count matched, and `git lfs fsck --objects --pointers origin/main` passed.
 
 ## Canonical and pending scientific status
 
@@ -102,6 +111,9 @@ The supersonic `NEAREST_ANCHOR_ASSETS_V1` release remains the current publicatio
 
 The available subsonic P0–P4 state is preserved, but historical P4 outputs are not promoted to final common-protocol results. External harmonization campaigns remain pending and must be imported in a later separately inventoried commit.
 
-## Remaining blocker
+## Remaining limitations
 
-Authenticate GitHub for this exact repository, then run a normal push from `/Users/emma.grospellier/Documents/ARTICLE_KH`. After transfer, verify the remote commit, upload every LFS object, run remote-aware `git lfs fsck`, and perform an independent clone or fetch check before upgrading the GitHub and LFS statuses to PASS.
+- Scientific numerical reproducibility was not re-executed during migration.
+- Portability remains partial because preserved historical scripts contain environment-specific paths and dependencies.
+- The malformed historical `MANIFEST_S8.json` remains preserved rather than silently corrected.
+- The attestation verifies repository backup integrity; it does not certify future GitHub service availability or alter repository billing settings.
