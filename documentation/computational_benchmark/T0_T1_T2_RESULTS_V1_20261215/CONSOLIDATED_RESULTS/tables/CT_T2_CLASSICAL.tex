@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Classical timings in ms. Root search includes all attempts. Fixed-root timings are conditional on certified subsonic roots (seven repetitions per selected root) or converged supersonic roots (historical single measurements, including uncertified reconstructions). Supersonic cumulative latency is the sum of archived spectral pipeline and modal timings, not continuous wall time. Historical subsonic CPU identity is unverified.}
+\label{tab:classical_timing}
+\begin{tabular}{llrrrr}
+\hline
+Regime & Operation & $n$ & Mean & Median & P95 \\
+\hline
+Subsonic & PINN-seeded search & 18000 & 312.991 & 286.928 & 438.648 \\
+Subsonic & PINN-seeded fixed-root & 576 & 434.415 & 432.348 & 462.836 \\
+Subsonic & Random-seeded search & 6000 & 6200.255 & 687.156 & 26988.126 \\
+Subsonic & Random-seeded fixed-root & 192 & 463.476 & 461.035 & 516.521 \\
+Supersonic & PINN-seeded search & 6000 & 1212.909 & 737.954 & 1406.647 \\
+Supersonic & PINN-seeded fixed-root & 5871 & 489.007 & 469.117 & 626.696 \\
+Supersonic & PINN-seeded cumulative & 6000 & 1691.795 & 1216.711 & 1911.519 \\
+Supersonic & Random-seeded search & 6000 & 19294.245 & 17153.307 & 62735.845 \\
+Supersonic & Random-seeded fixed-root & 3095 & 496.770 & 473.196 & 610.386 \\
+Supersonic & Random-seeded cumulative & 6000 & 19557.314 & 17181.809 & 62736.012 \\
+\hline
+\end{tabular}
+\end{table}

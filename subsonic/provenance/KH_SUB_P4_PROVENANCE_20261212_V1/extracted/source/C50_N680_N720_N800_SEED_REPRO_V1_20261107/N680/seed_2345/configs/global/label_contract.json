@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "note": "Producer schema inspected from archived source. Original statuses are preserved; explicit per-ID hash-bound scientific decisions are required independently of numerical agreement.",
+  "status": "SCIENTIFICALLY_ACCEPTED",
+  "mode_convention": "p_complex_q_equals_dpdy_same_eigenpair",
+  "metadata_required": [
+    "anchor_id",
+    "Mach",
+    "eta",
+    "alpha",
+    "ci",
+    "status",
+    "mode_convention"
+  ],
+  "npz_required": [
+    "anchor_id",
+    "Mach",
+    "eta",
+    "alpha",
+    "ci",
+    "y",
+    "p",
+    "q"
+  ],
+  "manifest_required": [
+    "coordinate_sha256",
+    "mode_convention",
+    "accepted_by",
+    "scientific_evidence",
+    "labels"
+  ],
+  "label_entry_required": [
+    "anchor_id",
+    "json",
+    "npz",
+    "json_sha256",
+    "npz_sha256"
+  ],
+  "coordinate_atol": 1e-10,
+  "source_for_atol": "Historical coordinate audit tolerance; integrity check, not physical acceptance threshold",
+  "producer_mapping": {
+    "point_id": "anchor_id (TRAIN), test_id (sealed final evaluation)",
+    "ci_modal_solver": "ci",
+    "mode_npz_sha256": "verified original NPZ hash",
+    "arrays": "y,p,q,rho,u,v preserved exactly"
+  },
+  "acceptance_manifest_status": "EXPLICITLY_REVIEWED_ACCEPTANCE",
+  "original_status_preserved": true
+}

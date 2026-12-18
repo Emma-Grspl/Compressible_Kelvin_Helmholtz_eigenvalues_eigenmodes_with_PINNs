@@ -1,0 +1,92 @@
+01_PREFLIGHT COMPLETE {"status": "PREFLIGHT_PASS", "pointwise": {"direct": 18000, "pinn_seeded": 18000, "random": 6000}, "score_output_files_verified": 10, "score_report_sha256": "c382f2f95b3aa56a63bc79bbb1e5ea33ac74b2d94a018a28fdd839b9daf162a2", "random_plan_sha256": "3d95fc6926d8358c4b13d51790888fc06a5808c820a6f097990cd76319f1ea4b", "code_files_sha256_recorded": 9, "random_generator_is_numeric_TEST_index_SHA": true, "alternate_point_id_textual_seed_generator": "NOT_USED", "random_initializations_match_all_6000": true, "pinn_initializations_match_all_18000": true, "legacy_modal_direct_recomputed": false, "note": "Checkpoint, frozen references, raw modes, and shooting outputs are never modified."}
+MODAL_COMMON 0 /24000
+MODAL_COMMON 1000 /24000
+MODAL_COMMON 2000 /24000
+MODAL_COMMON 3000 /24000
+MODAL_COMMON 4000 /24000
+MODAL_COMMON 5000 /24000
+MODAL_COMMON 6000 /24000
+MODAL_COMMON 7000 /24000
+MODAL_COMMON 8000 /24000
+MODAL_COMMON 9000 /24000
+MODAL_COMMON 10000 /24000
+MODAL_COMMON 11000 /24000
+MODAL_COMMON 12000 /24000
+MODAL_COMMON 13000 /24000
+MODAL_COMMON 14000 /24000
+MODAL_COMMON 15000 /24000
+MODAL_COMMON 16000 /24000
+MODAL_COMMON 17000 /24000
+MODAL_COMMON 18000 /24000
+MODAL_COMMON 19000 /24000
+MODAL_COMMON 20000 /24000
+MODAL_COMMON 21000 /24000
+MODAL_COMMON 22000 /24000
+MODAL_COMMON 23000 /24000
+02_MODAL_COMMON COMPLETE {"status": "UNSCORABLE_REFERENCE_OR_MODE_CASES", "n_attempts": 24000, "n_differences": 0, "n_unscorable": 10257, "n_scored_modes": 12324, "definition": "241 equispaced points [-12,12]; pressure amplitude reference mask 2% of full native p maximum, >=32 points; numpy vdot/L2 unweighted, reference q=physical derivative", "direct_pinn_modes_rescored": false, "interpretation": "New joint scores use saved C1 numeric flags. This does not independently replay all boundary certifier checks.", "per_config": [{"configuration": "11939", "n_points": 2000, "previous_joint": 1534, "joint_common": 775, "unscorable": 759, "changes": 0}, {"configuration": "24471", "n_points": 2000, "previous_joint": 1548, "joint_common": 796, "unscorable": 752, "changes": 0}, {"configuration": "39077", "n_points": 2000, "previous_joint": 1498, "joint_common": 762, "unscorable": 736, "changes": 0}, {"configuration": "N680_seed1234", "n_points": 2000, "previous_joint": 1999, "joint_common": 1109, "unscorable": 890, "changes": 0}, {"configuration": "N680_seed2345", "n_points": 2000, "previous_joint": 1999, "joint_common": 1109, "unscorable": 890, "changes": 0}, {"configuration": "N680_seed3456", "n_points": 2000, "pre
+FIXED_ROOT_WITNESS 1 / 60 N680_seed1234 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 2 / 60 N680_seed1234 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 3 / 60 N680_seed1234 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 4 / 60 N680_seed1234 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 5 / 60 N680_seed1234 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 6 / 60 N680_seed2345 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 7 / 60 N680_seed2345 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 8 / 60 N680_seed2345 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 9 / 60 N680_seed2345 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 10 / 60 N680_seed2345 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 11 / 60 N680_seed3456 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 12 / 60 N680_seed3456 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 13 / 60 N680_seed3456 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 14 / 60 N680_seed3456 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 15 / 60 N680_seed3456 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 16 / 60 N720_seed1234 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 17 / 60 N720_seed1234 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 18 / 60 N720_seed1234 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 19 / 60 N720_seed1234 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 20 / 60 N720_seed1234 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 21 / 60 N720_seed2345 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 22 / 60 N720_seed2345 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 23 / 60 N720_seed2345 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 24 / 60 N720_seed2345 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 25 / 60 N720_seed2345 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 26 / 60 N720_seed3456 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 27 / 60 N720_seed3456 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 28 / 60 N720_seed3456 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 29 / 60 N720_seed3456 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 30 / 60 N720_seed3456 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 31 / 60 N800_seed1234 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 32 / 60 N800_seed1234 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 33 / 60 N800_seed1234 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 34 / 60 N800_seed1234 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 35 / 60 N800_seed1234 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 36 / 60 N800_seed2345 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 37 / 60 N800_seed2345 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 38 / 60 N800_seed2345 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 39 / 60 N800_seed2345 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 40 / 60 N800_seed2345 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 41 / 60 N800_seed3456 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 42 / 60 N800_seed3456 T2000_0500 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 43 / 60 N800_seed3456 T2000_1000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 44 / 60 N800_seed3456 T2000_1499 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 45 / 60 N800_seed3456 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 46 / 60 11939 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 47 / 60 11939 T2000_0487 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 48 / 60 11939 T2000_0996 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 49 / 60 11939 T2000_1493 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 50 / 60 11939 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 51 / 60 24471 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 52 / 60 24471 T2000_0489 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 53 / 60 24471 T2000_0994 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 54 / 60 24471 T2000_1488 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 55 / 60 24471 T2000_1999 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 56 / 60 39077 T2000_0000 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 57 / 60 39077 T2000_0505 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 58 / 60 39077 T2000_0994 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 59 / 60 39077 T2000_1491 NUMERIC_FLAGS_MATCH True
+FIXED_ROOT_WITNESS 60 / 60 39077 T2000_1997 NUMERIC_FLAGS_MATCH True
+SAMPLE_WITNESS_COMPLETE {'status': 'SAMPLE_PASS', 'n_samples': 60, 'n_flag_discrepancies': 0, 'median_two_mode_elapsed_s': 0.4295912990346551, 'strictness': 'Deterministic sampled re-integrations at FROZEN eigenvalues, no shooting, no TEST reference labels', 'limit': 'Sample validates numeric checks only on sampled modes; does not establish all 22581 raw checks nor the historical full certifier equivalence; timing is sampling only.'}
+03_MULTISTART COMPLETE {"status": "COMPLETE", "summary": [{"order": "11939-24471-39077", "budget": 1, "success": 1534, "n_points": 2000, "success_pct": 76.7, "n_at_least_one_certified_root": 1535, "spectral_time_mean_s": 6.058113889587345, "spectral_time_median_s": 0.6927482895553112, "objective_calls_mean": 85.3495}, {"order": "11939-24471-39077", "budget": 2, "success": 1862, "n_points": 2000, "success_pct": 93.1, "n_at_least_one_certified_root": 1863, "spectral_time_mean_s": 12.129163899302016, "spectral_time_median_s": 1.5972517714835703, "objective_calls_mean": 170.933}, {"order": "11939-24471-39077", "budget": 3, "success": 1953, "n_points": 2000, "success_pct": 97.65, "n_at_least_one_certified_root": 1954, "spectral_time_mean_s": 18.60076516334177, "spectral_time_median_s": 14.967735277488828, "objective_calls_mean": 261.626}, {"order": "11939-39077-24471", "budget": 1, "success": 1534, "n_points": 2000, "success_pct": 76.7, "n_at_least_one_certified_root": 1535, "spectral_time_mean_s": 6.058113889587345, "spectral_time_median_s": 0.6927482895553112, "objective_calls_mean": 85.3495}, {"order": "11939-39077-24471", "budget": 2, "success": 1837, "n_points": 2000, "success_pct": 91.85, "n_at_least_on
+04_UNCERTAINTY COMPLETE {"status": "COMPLETE", "source_refinement_file": "/lustre/fsn1/projects/rech/fdb/usv13rn/KH_SUB_FINAL_V1_wBqD1X9g/CLASSICAL_CONVERGENCE_TEST_P12_V1/FINAL/CLASSICAL_REFINEMENT_ALL_2012.csv", "source_refinement_sha256": "f335cbe587a0eb317cf473e594fdd11692bbfddc4d5680d5c0cd3ab9233b450d", "n_test_references": 2000, "n_predictions": 42000, "n_spectral_threshold_sensitive": 0, "note": "Empirical refinement errors, not statistical confidence intervals or rigorous bounds. Modal margins not propagated."}
+05_TARGET_POINT COMPLETE {"status": "TARGET_RECORDS_COLLECTED_BRANCH_INTERPRETATION_PENDING", "test_id": "T2000_0159", "n_method_records": 21, "classical_refinement_rows": 1, "continuity": {"status": "SCHEMA_NEEDS_REVIEW", "path": "/lustre/fsn1/projects/rech/fdb/usv13rn/KH_SUB_FINAL_V1_wBqD1X9g/CLASSICAL_CONTINUITY_V1/RESULTS/TEST_LOCAL_CONTINUITY_2000.csv"}, "note": "Distinct certified root ≠ automatically wrong or physically spurious branch. Do not select by TEST."}
+DIRECT_MODE_CANDIDATES 22 OUTPUT /lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC/02_P4/P4_PROTOCOL_CLOSEOUT_V1_20261211/08_DIRECT_MODE_DISCOVERY
+06_VERDICT COMPLETE {"subsonic_historical_six_results_freezeable": false, "strict_cross_regime_metric_and_certifier_parity_proven": false, "status": "REVIEW_REQUIRED", "blocking_findings": ["02_MODAL_COMMON: UNSCORABLE_REFERENCE_OR_MODE_CASES"], "strict_protocol_limitations": ["PINN_DIRECT_MODES_NOT_INDEPENDENTLY_RESCORED_ON_COMMON_GRID", "C1_FAR_FIELD_AND_DECAY_RAW_NUMERIC_VALUES_NOT_RETAINED_FOR_ALL_MODES", "HISTORICAL_FULL_NUMERIC_MODAL_CERTIFIER_NOT_REPLAYED", "FULL_END_TO_END_TIMING_NOT_MEASURED: restrict timing claims to spectral phase", "POINT_T2000_0159_OTHER_CERTIFIED_ROOT_BRANCH_IDENTITY_NOT_PROVEN"], "completed_stages": {"01_PREFLIGHT": "PREFLIGHT_PASS", "02_MODAL_COMMON": "UNSCORABLE_REFERENCE_OR_MODE_CASES", "03_MULTISTART": "COMPLETE", "04_UNCERTAINTY": "COMPLETE", "05_TARGET_POINT": "TARGET_RECORDS_COLLECTED_BRANCH_INTERPRETATION_PENDING", "07_NUMERIC_WITNESSES": "SAMPLE_PASS"}, "recommended_next_action": "If new common modal classifications differ, revise the shooting comparative tables. For full strict parity, locate/re-evaluate direct PINN modes and independently reconcile full numerical modal checks. No new spectral shooting.", "safe_now": "Preserve original C1 subsonic tables and o

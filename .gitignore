@@ -32,3 +32,7 @@ credentials.json
 .git/lfs/tmp/
 
 # Scientific data, results, logs, checkpoints, figures, and archives are intentionally not ignored.
+
+# The 5.25 GB provenance tar exceeds GitHub's 2 GiB LFS object limit.
+# Its lossless, checksummed chunks are tracked in the adjacent .tar.parts directory.
+/subsonic/provenance/KH_SUB_P4_PROVENANCE_20261212_V1/KH_SUB_P4_PROVENANCE_20261212_V1.tar

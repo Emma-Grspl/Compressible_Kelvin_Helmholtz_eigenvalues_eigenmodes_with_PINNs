@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "SUB": {
+      "HISTORICAL_GUARD": 1000
+    },
+    "SUP": {
+      "EXTENDED_CONTINUATION": 11,
+      "HISTORICAL_GUARD": 988,
+      "UNRESOLVED_MULTIPLE_ROOTS": 1
+    }
+  },
+  "global_branch_identity_proven": false,
+  "input_archive_sha256": {
+    "KH_P2_COORDINATE_FREEZE_V1_REVIEW.tar.gz": "9577af4e48b9b17f633b2826b8d8ce65dc1be6b8824f2ba9daf551c27942d192",
+    "KH_P2_PREFLIGHT_V1_20261215_113747_REVIEW.tar.gz": "af6b436709ea6ace6939dce65277785dd8d4d40dbf09c7efccb1578f386f8de3",
+    "KH_P2_REFERENCE_REVIEW_V2.tar.gz": "9534daacbb975db66f15ac37a07796dc389b95840b8264746f8fa4f2769fd387",
+    "KH_P2_SUP_COMPACT_V1_20261215_135148_REVIEW.tar.gz": "6c209dbf6bcfd88ad9e905973e6c82fa72f099586e818867b4e4e4a0048e1d0f",
+    "RECOVERY_REVIEW.tar.gz": "8170fd941fac98df27488a9b27598eb8ece3e9884ec5b9b6de93adbed4b66982",
+    "SUB_COMPACT_V2_REVIEW.tar.gz": "4c4e6f243142a748775002e099b683c5724dae826ced44e99d8a3295ba50d3de"
+  },
+  "model_registry_sha256": "97bbc1e2e9f7cbfed9a6e234dce402c1f151c857c0756ec032a30410e9a6a7cb",
+  "n_conservative": 1988,
+  "n_coordinates": 2000,
+  "n_primary": 1999,
+  "neural_inferences": 0,
+  "no_replacement": true,
+  "policy": "Primary: local continuation supported, including 11 SUP guard extensions; conservative: exclude 11 SUP extensions. Multiple-root case excluded from scientific scoring, retained for inference and diagnostics. All 2000 coordinates stay frozen.",
+  "recovery_manifest_sha256": "50765af747c690e0b8dff859bb19f2ed2a64dd014725cdb1f66d1996ddd41f26",
+  "review_plan_sha256": "ea0bdfcc873cefd713989f5550dbe35ff5ac2719699da1c399192c524a4b15e6",
+  "scientific_solver_calls": 0,
+  "source_manifests": {
+    "SUB": {
+      "compact_manifest_sha256": "e39ecbd679008c3da91c3f3d20661c770a7aa3e11b6f902185702c7b44da6200",
+      "original_manifest_sha256": "3d4c25cf060761136561376c49a30e8ceed2a7f241db1e9b2fe43d940523451a",
+      "original_plan_sha256": "40f108b146758c9f63d3ff22af91cee28ef9787d34f83a017eb4bc1e949ca3be",
+      "receipts_sha256": "90955212d7c4855e1f360c3860fbfeb2e6ea443965156bc37fdd8436c23fcd6b"
+    },
+    "SUP": {
+      "compact_manifest_sha256": "7426c3b3eb1a18f161277b89f68f31b37f2749cc787157895fb179e3e82a70af",
+      "original_manifest_sha256": "e37b53157b9b446e605541fdb05056ac42ae60b282b62ca6efdb8164a476b5be",
+      "original_plan_sha256": "f9448450f5f176d7b929836609b5d0ee5a94c19f21787f1f709a53836759f1d1",
+      "receipts_sha256": "85784c7db89bc69da7d892ae84c0b79fb7ffa90b272b7fbb4d318cefd456ea82"
+    }
+  },
+  "status": "FROZEN_LOCAL_BRANCH_SCREEN_REFERENCE_SUITE",
+  "unresolved": [
+    "P2_SUP_0571"
+  ]
+}

@@ -1,0 +1,58 @@
+% ARTICLE_KH manuscript integration patch
+% Target: /Users/emma.grospellier/Downloads/ARTICLE_KH_PNG_VERIFIE/main.tex
+% This is a set of replacement snippets, not a standalone manuscript.
+
+% MAIN FIGURE 4: replace the old light composition path and caption.
+\includegraphics[width=\linewidth]{figures/section_5_results/complex_eigenmode_reconstruction.png}
+\caption{Representative complex eigenmode reconstructions compared with
+classical references. Panels (a,b), (c,d), and (e,f) show pressure $\hat p$
+and transverse velocity $\hat v$ for the enriched $\eta$-aware, scaled-gradient,
+and standard subsonic representations, respectively. Panels (g,h), (i,j), and
+(k,l) show pressure and the physical pressure derivative for a successful
+supersonic Riccati prediction at $(M,\alpha)=(1.325,0.244446279)$, the retained
+derivative-overlap failure at $(1.025,0.05)$, and a successful direct-pressure
+prediction at $(1,0.062299268)$, respectively. A single complex factor obtained
+from pressure is applied to both fields for each comparison. The displayed
+amplitudes retain the archived gauges; no common unit-maximum normalization is
+asserted.}
+
+% SUPPLEMENT: representative classical mode caption replacement.
+\caption{Representative classical subsonic eigenmode from the frozen TEST case
+T2000\_0000 at $M=0.926584773064$, $\eta=0.862322956622$,
+$\alpha=0.3243075673084951$, and $c_i=0.06478840401074258$. Real and imaginary
+components of pressure $\hat p$, density $\hat\rho$, streamwise velocity
+$\hat u$, and transverse velocity $\hat v$ are shown in panels (a--d). The
+plot reads the archived fields directly on $|y|\leq12$ and applies no additional
+display normalization; the absolute amplitude follows the archived solver
+gauge and must not be interpreted as unit maximum or unit norm.}
+
+% SUPPLEMENT: neural-atlas error-distribution caption replacement.
+\caption{Archived error distributions for the canonical subsonic atlas,
+separated into 1,984 joint successes and 16 joint failures. Panels (a--c) show
+absolute $c_i$ error, pressure error, and the archived Riccati-field diagnostic
+$e_\gamma=\|\gamma_{\rm pred}-\gamma_{\rm ref}\|_2/
+\|\gamma_{\rm ref}\|_2$ on the shared finite physical grid, where
+$\gamma=p_y/p$. This unweighted discrete relative norm is a supplementary
+Riccati diagnostic and is not the canonical acceptance criterion on the
+physical pressure derivative.}
+
+% SUPPLEMENT: local-continuity caption replacement.
+\caption{Local comparisons on 6,789 unique edges of the six-nearest-neighbour
+graph of the 2,000 historical subsonic references. Distances in panel (a,b)
+are Euclidean distances after independent min--max scaling of $(M,\eta)$ over
+the sampled set. Panel (a) shows $|\Delta c_i|$. Panel (b) shows the archived
+pressure shape distance $\sqrt{1-O_p^2}$, where $O_p$ is the absolute normalized
+complex pressure inner product on the common physical domain. These
+finite-distance classical comparisons neither prove global branch continuity
+nor measure neural routing-boundary jumps.}
+
+% SUPPLEMENT: repeated timing caption replacement.
+\caption{Empirical distributions of direct inference and classical modal
+reconstruction durations. Panel (a) compares 576 subsonic
+configuration--coordinate timing summaries with 768 fixed-root reconstruction
+cases. Panel (b) compares 192 supersonic direct timing summaries with 8,928
+historically certified modal reconstructions. The supersonic modal curve is
+conditional on certification; the corresponding all-reconstruction table
+contains 8,966 attempts, including failures. These populations are different
+and do not define paired end-to-end speedups.}
+

@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "scientific_computation_performed": false,
+  "panel_mapping": {
+    "a-b": "subsonic M=0.9266, eta=0.8623, alpha=0.3243; pressure and transverse velocity; eta-aware (p,q)",
+    "c-d": "subsonic M=0.3937, eta=0.1512, alpha=0.1390; pressure and transverse velocity; scaled derivative",
+    "e-f": "subsonic M=0.2293, eta=0.5953, alpha=0.5794; pressure and transverse velocity; legacy (p,q)",
+    "g-h": "supersonic typical Riccati case M=1.325, alpha=0.244446279; pressure and physical p_y",
+    "i-j": "supersonic difficult Riccati case M=1.025, alpha=0.05; derivative overlap 0.6521129 retained",
+    "k-l": "supersonic direct p_scaled case M=1.0, alpha=0.062299268; pressure and physical p_y"
+  },
+  "alignment": {
+    "subsonic": "weighted complex least-squares factor from pressure on |y|<=12 and |p_ref|>=0.02 max|p_ref|; same factor applied to p and q before transverse-velocity reconstruction",
+    "supersonic": "one complex pressure-derived factor per target, applied unchanged to pressure and physical dp/dy"
+  },
+  "display_normalization": "The composition preserves archived plotted amplitudes; it does not assert an additional max-amplitude-one normalization.",
+  "sources": [
+    {
+      "path": "subsonic/figures/article/three_family_eigenmode_comparison.svg",
+      "sha256": "d4734ba95b27edf727add8472c75e5f1f694e452db3b83787eeb89635440ee48"
+    },
+    {
+      "path": "supersonic/figures/article/complex_eigenmode_reconstruction.svg",
+      "sha256": "17cec1621415084045d2ba96528ae77411ef8e11401d4240020cacb1aee0ab0c"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "figures/article/complex_eigenmode_reconstruction.pdf",
+      "sha256": "9b3daa0e041620b7eb6781f0e0181d98e81d738ae899b089327f503ee75d6371"
+    },
+    {
+      "path": "figures/article/complex_eigenmode_reconstruction.png",
+      "sha256": "9d32b883e192c2d1bd6fba54e469fa3567fbc90b20074c345dde979634f7f792"
+    },
+    {
+      "path": "figures/article/complex_eigenmode_reconstruction.svg",
+      "sha256": "54f1c29dc818d86344025cba2e0dabd27ee41c8cd11b5a72b039db4a40dfb7e6"
+    },
+    {
+      "path": "assets_article/main/section_05_results/subsection_05_02_atlas_accuracy_robustness_and_continuity/complex_eigenmode_reconstruction.pdf",
+      "sha256": "9b3daa0e041620b7eb6781f0e0181d98e81d738ae899b089327f503ee75d6371"
+    },
+    {
+      "path": "assets_article/main/section_05_results/subsection_05_02_atlas_accuracy_robustness_and_continuity/complex_eigenmode_reconstruction.png",
+      "sha256": "9d32b883e192c2d1bd6fba54e469fa3567fbc90b20074c345dde979634f7f792"
+    },
+    {
+      "path": "assets_article/main/section_05_results/subsection_05_02_atlas_accuracy_robustness_and_continuity/complex_eigenmode_reconstruction.svg",
+      "sha256": "54f1c29dc818d86344025cba2e0dabd27ee41c8cd11b5a72b039db4a40dfb7e6"
+    }
+  ]
+}

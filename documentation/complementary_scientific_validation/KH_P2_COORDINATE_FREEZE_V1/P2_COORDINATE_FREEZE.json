@@ -1,0 +1,85 @@
+{
+  "design": "Scrambled Sobol, uniform in native parameter plane conditional on geometric support and exclusion; supersonic support is piecewise-linear envelope of 41 dense historical TEST coordinate slices intersected with frozen chart boxes. No eigenvalue labels or success rates used in sampling.",
+  "limitations": [
+    "Historical development data outside the supplied TRAIN snapshots and TEST geometry have not yet been exhaustively checked. Verify validation/development/labelled preliminary coordinates before authorizing any reference solve.",
+    "Unlabelled physics collocations are not classical supervised TRAIN anchors; independence claim concerns new labelled evaluation coordinates and no adaptive model development.",
+    "The supersonic envelope does not prove instability or branch identity. Every reference failure must be retained and reported; reserve is optional and separately identified, not a silent replacement.",
+    "No PINN predictions or EVAL labels used to construct the coordinate set. Reference generation must use classical continuation/branch tracking independent of neural predictions."
+  ],
+  "minimum_normalized_distance_to_known_train_and_old_test": 0.001,
+  "model_count": 501,
+  "n_primary_total": 2000,
+  "n_reserve_total": 400,
+  "neural_inferences": 0,
+  "numpy": "2.3.5",
+  "reference_generation_authorized": false,
+  "reserve_authorized": false,
+  "scientific_solver_calls": 0,
+  "scipy": "1.17.0",
+  "slurm_jobs": 0,
+  "sobol_seeds": {
+    "subsonic": 2026121501,
+    "supersonic": 2026121502
+  },
+  "source_archives": {
+    "old_test": "97af18291c93408737d47278815bd81bad9f22e5b746d9919ac5f649d7e2f9f3",
+    "train": "f4d4e779e9431347f155dd606fce1eca25def1baae30e2d9d10648e98629a6ff"
+  },
+  "stats": {
+    "subsonic": {
+      "charts_geometrically_sampled": 50,
+      "coordinate_names": [
+        "Mach",
+        "eta"
+      ],
+      "domain_min": [
+        0.02,
+        0.02
+      ],
+      "domain_scales": [
+        0.96,
+        0.96
+      ],
+      "known_train_coordinate_tuples": 850,
+      "min_primary_old_test_distance_normalized": 0.0010985400828728215,
+      "min_primary_reserve_pairwise_normalized": 0.005433025748090078,
+      "min_primary_train_distance_normalized": 0.0012862886946000119,
+      "old_test_coordinates": 2000,
+      "primary": 1000,
+      "rejections_before_filling": {
+        "near_known_train_or_test": 13
+      },
+      "reserve_not_authorized": 200,
+      "total_charts": 50
+    },
+    "supersonic": {
+      "charts_geometrically_sampled": 17,
+      "coordinate_names": [
+        "Mach",
+        "alpha"
+      ],
+      "domain_min": [
+        1.0,
+        0.04695
+      ],
+      "domain_scales": [
+        1.0,
+        0.31305
+      ],
+      "known_train_coordinate_tuples": 370,
+      "min_primary_old_test_distance_normalized": 0.0010624715450655944,
+      "min_primary_reserve_pairwise_normalized": 0.00540730652176314,
+      "min_primary_train_distance_normalized": 0.0015370233077694623,
+      "old_test_coordinates": 2000,
+      "primary": 1000,
+      "rejections_before_filling": {
+        "near_known_train_or_test": 8,
+        "outside_frozen_chart_coverage": 1,
+        "outside_historical_geometry_envelope": 505
+      },
+      "reserve_not_authorized": 200,
+      "total_charts": 17
+    }
+  },
+  "status": "COORDINATES_FROZEN_PENDING_FULL_DEVELOPMENT_EXCLUSION_AND_REFERENCE_PROTOCOL"
+}

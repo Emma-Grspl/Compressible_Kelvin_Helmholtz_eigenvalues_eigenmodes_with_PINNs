@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RESTORE_CPU_ACCESS_V2/restore_v2.py", line 202, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RESTORE_CPU_ACCESS_V2/restore_v2.py", line 200, in main
+    do_restore(Path(args.archive),Path(args.work),Path(args.out),Path(args.original_archive),args.source_sha256)
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RESTORE_CPU_ACCESS_V2/restore_v2.py", line 119, in do_restore
+    with dst.open('xb') as f:
+         ^^^^^^^^^^^^^^
+  File "/gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded: '/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC/01_FROZEN/ARTICLE_P4_RESTORED_ATLASES_20261211/.incomplete_restore/C50_N680_N720_N800_SEED_REPRO_V1_20261107/N720/seed_2345/runs/C50_N720_SEED2345_REPRO_V1/sealed_references/sealed_test2000_v1/labels/T2000_1092.npz'

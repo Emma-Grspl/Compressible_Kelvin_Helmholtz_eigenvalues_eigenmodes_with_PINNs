@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_INFERENCE_REPRISE_V4/direct_common.py", line 183, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_INFERENCE_REPRISE_V4/direct_common.py", line 119, in main
+    predict=predictor(campaign,chart,device='cpu')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fsn1/projects/rech/fdb/usv13rn/KH_SUB_P4_INFERENCE_MINIMAL_20261211/overlay/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N680/scripts/evaluation_core.py", line 17, in predictor
+    value,_=safe_stage_load(campaign,chart,'joint',device);cfg=get_config(chart);field=make_field(cfg,'joint',device);field.load_state_dict(value['field_state_dict'],strict=True);_,j=modules(cfg['family']);p=cfg['joint']
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fsn1/projects/rech/fdb/usv13rn/KH_SUB_P4_INFERENCE_MINIMAL_20261211/overlay/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N680/scripts/train_stage.py", line 38, in safe_stage_load
+    p,r=verify_stage(campaign,chart,stage);v=torch.load(p,map_location=device,weights_only=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fsn1/projects/rech/fdb/usv13rn/KH_SUB_P4_INFERENCE_MINIMAL_20261211/overlay/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N680/scripts/common.py", line 98, in verify_stage
+    for relative,digest in receipt.get('outputs',{}).items():require(sha(contained(p,relative))==digest,'Stage output changed')
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fsn1/projects/rech/fdb/usv13rn/KH_SUB_P4_INFERENCE_MINIMAL_20261211/overlay/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N680/scripts/common.py", line 12, in sha
+    with Path(path).open('rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/lustre/fsn1/projects/rech/fdb/usv13rn/KH_SUB_P4_INFERENCE_MINIMAL_20261211/source/C50_N720_ANCHOR_THRESHOLD_ABLATION_V2_20261106/N680/runs/C50_N680_ANCHOR_THRESHOLD_V2/HM2_NEUTRAL2/joint/history.csv'
+PIPELINE_FAILED at line 12; traceback in .err, progress in .out

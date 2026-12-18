@@ -1,0 +1,213 @@
+{
+  "campaigns": [
+    {
+      "anchor_budgets": [
+        680,
+        720,
+        800
+      ],
+      "campaign": "P4 direct common-grid final",
+      "canonical_files": [
+        {
+          "path": "subsonic/experiments/results/p4/KH_SUB_P4_HARMONIZED_20261212_V1/02_P4/P4_SCIENTIFIC_SCORING_C1_V1_20261210/PINN_DIRECT_FROZEN_BY_POINT.csv",
+          "sha256": "a5e750df38af5a13ba21f47a5f811dad0e3d14fbe48204963c43b339291587e7"
+        }
+      ],
+      "evaluation_protocol": "common 241-point scientific modal score; frozen spectral score",
+      "joint_success": 17878,
+      "method": "Direct PINN",
+      "n": 18000,
+      "neural_configuration": "C50 atlas; 9 budget-by-seed configurations",
+      "neural_seeds": [
+        1234,
+        2345,
+        3456
+      ],
+      "numerical_certifier": "direct output finite/evaluation checks; no classical root certificate",
+      "population": "sealed TEST2000 repeated across 9 configurations",
+      "random_seed": null,
+      "regime": "subsonic",
+      "release": "KH_SUB_P4_HARMONIZED_20261212_V1",
+      "status": "CANONICAL"
+    },
+    {
+      "anchor_budgets": [
+        680,
+        720,
+        800
+      ],
+      "campaign": "P4 C1 PINN-seeded shooting",
+      "canonical_files": [
+        {
+          "path": "subsonic/experiments/results/p4/KH_SUB_P4_HARMONIZED_20261212_V1/02_P4/P4_SCIENTIFIC_SCORING_C1_V1_20261210/PINN_SEEDED_SHOOTING_BY_POINT.csv",
+          "sha256": "e7fc9f68dc42b50667dea956c3b2f9679d9a05a9865eb7c8040ce06b325c4e6c"
+        }
+      ],
+      "evaluation_protocol": "fixed-root extension where needed; common 241-point score",
+      "joint_success": 17991,
+      "method": "PINN-seeded shooting",
+      "n": 18000,
+      "neural_configuration": "same 9 configurations",
+      "neural_seeds": [
+        1234,
+        2345,
+        3456
+      ],
+      "numerical_certifier": "scalar cr=0 root residual <=1e-8 plus eight C1 fixed-root checks",
+      "population": "sealed TEST2000 repeated across 9 configurations",
+      "regime": "subsonic",
+      "release": "KH_SUB_P4_HARMONIZED_20261212_V1",
+      "status": "CANONICAL"
+    },
+    {
+      "anchor_budgets": null,
+      "campaign": "P4 random shooting",
+      "canonical_files": [
+        {
+          "path": "subsonic/experiments/results/p4/KH_SUB_P4_HARMONIZED_20261212_V1/02_P4/P4_SCIENTIFIC_SCORING_C1_V1_20261210/RANDOM_SEEDED_SHOOTING_BY_POINT.csv",
+          "sha256": "555e596e0e9bd8a9b1cd65f48cdd103ee492621a6eafd0e485345713702d460f"
+        }
+      ],
+      "evaluation_protocol": "same scientific score after numerical selection",
+      "joint_success": 4580,
+      "method": "Random shooting",
+      "n": 6000,
+      "neural_configuration": "none",
+      "numerical_certifier": "scalar root and C1 mode certificate",
+      "population": "sealed TEST2000 x 3 starts",
+      "random_seeds": [
+        11939,
+        24471,
+        39077
+      ],
+      "regime": "subsonic",
+      "release": "KH_SUB_P4_HARMONIZED_20261212_V1",
+      "status": "CANONICAL_BASELINE"
+    },
+    {
+      "attempts_range": [
+        2589,
+        2664
+      ],
+      "campaign": "sequential random multistart numeric-stop V2",
+      "canonical_files": [
+        {
+          "path": "documentation/cross_regime_audit/P4_RANDOM_MULTISTART_NUMERIC_STOP_V2/NUMERIC_STOP_SUMMARY_6_PERMUTATIONS.csv",
+          "sha256": "f0cb3fafc0c6fb7d1f93f316937ab52cd3ee154ad898e79e1d5e4cb1b6451121"
+        }
+      ],
+      "evaluation_protocol": "stop at first root_certified AND modal_numeric_C1_pass; TEST labels applied after stop",
+      "joint_success": 1953,
+      "method": "Random multistart",
+      "n": 2000,
+      "numerical_certifier": "same archived root/mode flags; no new solve",
+      "numerically_accepted": 1954,
+      "population": "TEST2000; six correlated orders",
+      "random_seeds": [
+        11939,
+        24471,
+        39077
+      ],
+      "regime": "subsonic",
+      "release": "P4_RANDOM_MULTISTART_NUMERIC_STOP_V2",
+      "status": "CANONICAL_POSTPROCESSING"
+    },
+    {
+      "anchor_budget": "246 unique TRAIN anchors; 358 local allocations",
+      "campaign": "nearest-anchor direct",
+      "canonical_files": [
+        {
+          "path": "supersonic/figures/historical/NEAREST_ANCHOR_RELEASE_V1/POINTWISE_REFERENCE_2000.csv",
+          "sha256": "56861d36035bcdb2da7721d91b85be3d133961d57185cb1fb0812eb356b1fbb1"
+        },
+        {
+          "path": "supersonic/figures/historical/NEAREST_ANCHOR_RELEASE_V1/POINTWISE_SEED_2345_2000.csv",
+          "sha256": "70f6de7db829f3b664f5531f297df0c84c69d5ec4430e2bbdf9d9da313adc1db"
+        },
+        {
+          "path": "supersonic/figures/historical/NEAREST_ANCHOR_RELEASE_V1/POINTWISE_SEED_3456_2000.csv",
+          "sha256": "742e7ffc143b00c947fda3a9ed3a8a78ecb465b6555ab0f36a76fccee8913761"
+        }
+      ],
+      "evaluation_protocol": "S5 spectral + S8 modal on 241 points",
+      "joint_success": 5602,
+      "method": "Direct PINN",
+      "n": 6000,
+      "neural_configuration": "17 experts x 3 realizations; 51 selected checkpoints",
+      "neural_realizations": [
+        "REFERENCE",
+        "SEED_2345",
+        "SEED_3456"
+      ],
+      "numerical_certifier": "direct evaluation only; no classical root certificate",
+      "population": "FIX1/REF2000 repeated across realizations",
+      "regime": "supersonic",
+      "release": "NEAREST_ANCHOR_RELEASE_V1",
+      "status": "CANONICAL"
+    },
+    {
+      "campaign": "nearest-anchor PINN-seeded shooting",
+      "canonical_files": [
+        {
+          "path": "supersonic/benchmarks/shooting/NEAREST_ANCHOR_V1/MODAL_RESULTS_FIX1_V1/full/ALL_POINTWISE.csv",
+          "sha256": "e92b80bc2ff3454d76703426ecbcf14151299fa1829e4416790b0b52b3aea59d"
+        }
+      ],
+      "evaluation_protocol": "S5 + S8 after reference-free root/mode certificate",
+      "joint_success": 5847,
+      "method": "PINN-seeded shooting",
+      "n": 6000,
+      "neural_configuration": "frozen nearest-anchor routing and 51 checkpoints",
+      "numerical_certifier": "2D (cr,ci) root residual <=1e-8 plus nominal/strict mode checks",
+      "population": "FIX1/REF2000 x 3 realizations",
+      "regime": "supersonic",
+      "release": "NEAREST_ANCHOR_V1/MODAL_RESULTS_FIX1_V1",
+      "status": "CANONICAL"
+    },
+    {
+      "campaign": "nearest-anchor random shooting",
+      "canonical_files": [
+        {
+          "path": "supersonic/benchmarks/shooting/NEAREST_ANCHOR_V1/MODAL_RESULTS_FIX1_V1/full/ALL_POINTWISE.csv",
+          "sha256": "e92b80bc2ff3454d76703426ecbcf14151299fa1829e4416790b0b52b3aea59d"
+        }
+      ],
+      "evaluation_protocol": "S5 + S8",
+      "joint_success": 3079,
+      "method": "Random shooting",
+      "n": 6000,
+      "numerical_certifier": "same 2D classical root/mode protocol",
+      "population": "FIX1/REF2000 x 3 starts",
+      "random_seeds": [
+        11939,
+        24471,
+        39077
+      ],
+      "regime": "supersonic",
+      "release": "NEAREST_ANCHOR_V1/MODAL_RESULTS_FIX1_V1",
+      "status": "CANONICAL_BASELINE"
+    },
+    {
+      "campaign": "FIX1 historical routing",
+      "joint_success": 5659,
+      "method": "Direct PINN",
+      "n": 6000,
+      "regime": "supersonic",
+      "release": "historical FIX1",
+      "status": "HISTORICAL_ONLY"
+    },
+    {
+      "campaign": "FIX1 historical routing",
+      "joint_success": 5854,
+      "method": "PINN-seeded shooting",
+      "n": 6000,
+      "regime": "supersonic",
+      "release": "historical FIX1",
+      "status": "HISTORICAL_ONLY"
+    }
+  ],
+  "computational_benchmark_status": "PARTIAL",
+  "date": "2026-12-12",
+  "schema": "KH_CROSS_REGIME_FROZEN_RESULTS_V1",
+  "scientific_results_status": "FROZEN"
+}

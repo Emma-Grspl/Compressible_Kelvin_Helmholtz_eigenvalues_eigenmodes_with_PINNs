@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Direct inference latencies in ms on a single logical CPU (Xeon Gold 6248), with preloaded models and a 241-point grid. Statistics use the per-point median of seven repetitions. Loading, warmup and reference scoring are excluded. Operations are timed independently; their medians are not additive.}
+\label{tab:direct_timing}
+\begin{tabular}{llrrrr}
+\hline
+Regime & Operation & $n$ & Mean & Median & P95 \\
+\hline
+Subsonic & Routing & 576 & 0.033 & 0.033 & 0.037 \\
+Subsonic & Spectrum & 576 & 0.239 & 0.235 & 0.268 \\
+Subsonic & Modal prediction & 576 & 7.424 & 6.270 & 12.963 \\
+Subsonic & Routed spectral prediction & 576 & 0.338 & 0.334 & 0.388 \\
+Subsonic & Full direct inference & 576 & 7.892 & 6.731 & 13.346 \\
+Supersonic & Routing & 192 & 0.071 & 0.070 & 0.097 \\
+Supersonic & Spectrum & 192 & 0.289 & 0.283 & 0.325 \\
+Supersonic & Modal prediction & 192 & 10.702 & 10.802 & 11.761 \\
+Supersonic & Routed spectral prediction & 192 & 0.435 & 0.442 & 0.500 \\
+Supersonic & Full direct inference & 192 & 11.215 & 11.292 & 12.371 \\
+\hline
+\end{tabular}
+\end{table}

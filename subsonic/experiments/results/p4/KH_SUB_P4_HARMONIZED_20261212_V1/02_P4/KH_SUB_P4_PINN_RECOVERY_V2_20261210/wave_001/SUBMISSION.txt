@@ -1,0 +1,2 @@
+sbatch --parsable --account=fdb@cpu --job-name=KH_SUB_P4_RECOVER --array=43,44,45,77%4 --cpus-per-task=1 --time=04:00:00 --output=/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC/02_P4/KH_SUB_P4_PINN_RECOVERY_V2_20261210/wave_001/logs/%A_%a.out --error=/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC/02_P4/KH_SUB_P4_PINN_RECOVERY_V2_20261210/wave_001/logs/%A_%a.err --export=ALL /linkhome/rech/gencph01/usv13rn/KH_SUB_P4_REPRISE_CIBLEE_V2/rescue_worker.sbatch
+1650415

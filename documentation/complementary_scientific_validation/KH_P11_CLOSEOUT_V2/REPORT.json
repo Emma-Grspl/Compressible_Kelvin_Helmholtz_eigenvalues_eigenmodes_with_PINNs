@@ -1,0 +1,37 @@
+{
+  "status": "P11_HISTORICAL_ACCOUNTING_CLOSEOUT_WITH_LIMITATIONS",
+  "p11_input_archive_sha256": "19a0c8cd34e0705b3d559e007a97186eabe322af5bdc7e045f1c036344010cba",
+  "p11_input_manifest_entries": 1469,
+  "local_input_archive_sha256": "308f03ab515e5b4b53dca142cc309ecd019352d64298e22b97f5c76f15707d98",
+  "sub_training_jobs": 150,
+  "sub_gpu_hours": 76.18305555555555,
+  "sub_training_cpu_allocated_hours": 609.4644444444444,
+  "sub_classical_label_count": 720,
+  "sub_classical_elapsed_sum_seconds": 9455.319,
+  "sub_classical_completed_allocation_cpu_hours": 5.726111111111111,
+  "sub_classical_requeue_cpu_hours": 0.10166666666666667,
+  "sup_training_jobs_attributed": 17,
+  "sup_modal_unique_hashes": 246,
+  "missing": [
+    "159 SUP retained modal profiles without individually attributed historical classical costs",
+    "full construction overhead and R&D accounting"
+  ],
+  "notes": [
+    "Allocation hours are not measured utilization or parallel wall-clock time.",
+    "PINN_16 schedule verified by terminal training log; final checkpoint linked through original run path, not a checkpoint SHA in stdout.",
+    "Classical label elapsed times not added to SLURM allocation.",
+    "87 SUP classical profiles matched by exact mode SHA in successful generation logs and distinct completed job records. Campaign context rows are not additive to attributed costs.",
+    "Partial amortization scenarios use all 1000 paired P2 coordinate attempts of canonical direct PINN versus nearest-anchor shooting, not equal accuracy. Seed generation excluded. GPU/CPU unit cost ratios are illustrative, not IDRIS tariffs. No full break-even asserted.",
+    "No retrospective P9 changes. No new solver or training calls."
+  ],
+  "sup_training_gpu_hours": 2.602777777777778,
+  "sup_training_cpu_allocated_hours": 45.03888888888889,
+  "sup_training_configured_steps": 174000,
+  "sup_pinn16_failed_gpu_hours": 0.025277777777777777,
+  "sup_pinn16_failed_cpu_hours": 0.5055555555555555,
+  "sup_classical_hash_matched_profiles": 87,
+  "sup_classical_unattributed_profiles": 159,
+  "sup_classical_matched_cpu_hours": 4.026666666666666,
+  "closeout_raw_sha256": "5d96e5f276efdd2565392abef5373925ac4c3432066af2f0b126c2cb51ddd876",
+  "closeout_rows": 4597
+}

@@ -1,0 +1,1 @@
+Geometry-only blind inference inputs. No eigenvalues, modes, reference success labels, scoring masks or branch-selection results. Evaluate all 1,000 queries in each regime. Use exact 501 frozen checkpoints/configs; no model optimization.

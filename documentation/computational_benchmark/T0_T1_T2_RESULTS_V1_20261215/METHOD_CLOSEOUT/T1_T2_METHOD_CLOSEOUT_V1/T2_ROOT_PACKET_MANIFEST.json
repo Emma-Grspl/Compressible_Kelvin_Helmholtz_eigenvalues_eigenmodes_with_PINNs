@@ -1,0 +1,34 @@
+{
+  "available_sources": [
+    {
+      "path": "subsonic/experiments/results/p4/KH_SUB_P4_HARMONIZED_20261212_V1/02_P4/P4_SCIENTIFIC_SCORING_C1_V1_20261210/PINN_SEEDED_SHOOTING_BY_POINT.csv",
+      "rows": 18000,
+      "sha256": "e7fc9f68dc42b50667dea956c3b2f9679d9a05a9865eb7c8040ce06b325c4e6c"
+    },
+    {
+      "path": "subsonic/experiments/results/p4/KH_SUB_P4_HARMONIZED_20261212_V1/02_P4/P4_SCIENTIFIC_SCORING_C1_V1_20261210/RANDOM_SEEDED_SHOOTING_BY_POINT.csv",
+      "rows": 6000,
+      "sha256": "555e596e0e9bd8a9b1cd65f48cdd103ee492621a6eafd0e485345713702d460f"
+    }
+  ],
+  "generated_date": "2026-12-14",
+  "integrity_status": "UNVERIFIED",
+  "population": {
+    "attempts": 24000,
+    "certified_roots": 22581,
+    "hybrid_attempts": 18000,
+    "hybrid_roots": 18000,
+    "random_attempts": 6000,
+    "random_roots": 4581
+  },
+  "prohibition": "Do not infer missing matching_y or fallback settings from condensed CSVs; do not reconstruct roots.",
+  "ready_for_execution": false,
+  "reason": "Condensed 24,000-row tables preserve accepted ci for 22,581 roots but omit accepted root objects, matching_y, accepted fallback/parameterization, residual components and detailed C1 receipts.",
+  "required_primary_packet_patterns": [
+    "02_P4/KH_SUB_P4_PINN_TRF_MODAL_V1_20261210/SPECTRAL/chunks/<N{680,720,800}_seed{1234,2345,3456}>/chunk_<00..19>/SPECTRAL_RESULTS.jsonl",
+    "02_P4/KH_SUB_P4_RANDOM_LOG_TRF_V1_20261210/chunks/<11939|24471|39077>/chunk_<00..19>/SPECTRAL_RESULTS.jsonl",
+    "corresponding MODAL_DIAGNOSTICS.json and mode SHA receipts for integrity reconciliation"
+  ],
+  "schema_version": "1.0",
+  "status": "INCOMPLETE"
+}

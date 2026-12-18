@@ -1,0 +1,3 @@
+# Figures editorial review
+
+Six publication figures were regenerated without general titles, with Helvetica typography, external panel labels, explicit axes, consistent method colors, and separate English captions. CF01 uses all 2,000 coordinates in each support. CF02 uses all 720 subsonic anchors and all 358 supersonic local allocations. CF03 makes the random baseline independent of routing/PINN input and states that the hybrid transfers only an eigenvalue. CF04 uses exact percentages and true 2x2 paired matrices. CF05 is split into configuration sensitivity and random multistart. The former V1 timing plot is withdrawn; only a future-figure template is retained.

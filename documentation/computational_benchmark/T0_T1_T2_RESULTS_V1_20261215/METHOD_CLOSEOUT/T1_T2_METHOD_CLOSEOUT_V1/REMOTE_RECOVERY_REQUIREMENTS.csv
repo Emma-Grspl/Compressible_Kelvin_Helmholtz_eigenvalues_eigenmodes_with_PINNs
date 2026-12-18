@@ -1,0 +1,5 @@
+priority,scope,artifact,remote_path,pattern,expected_count,expected_sha256,action,status
+1,T1,exact nearest-anchor wrapper,/lustre/fshomisc/scratch/fdb/commun/KH_PINN_SUPERSONIC/benchmarks/shooting/PIPELINE/kh_nearest_shooting_v2.py,exact file,1,fefbf474f222635e292111a18d5709cb2960922fc3691b243e3f04a6116f4105,hash and copy only after separate authorization; current task read-only search only,UNVERIFIED
+2,T2,PINN-seeded root JSONL chunks,/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC/02_P4/KH_SUB_P4_PINN_TRF_MODAL_V1_20261210/SPECTRAL,chunks/N*_seed*/chunk_*/SPECTRAL_RESULTS.jsonl,180,UNKNOWN_PER_FILE,enumerate/count/hash read-only,UNVERIFIED
+3,T2,random root JSONL chunks,/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC/02_P4/KH_SUB_P4_RANDOM_LOG_TRF_V1_20261210,"chunks/{11939,24471,39077}/chunk_*/SPECTRAL_RESULTS.jsonl",60,UNKNOWN_PER_FILE,enumerate/count/hash read-only,UNVERIFIED
+4,T2,modal receipts,/lustre/fswork/projects/rech/fdb/usv13rn/KH_SUBSONIC/02_P4,KH_SUB_P4_*MODAL*/chunks/*/chunk_*/MODAL_DIAGNOSTICS.json,240,UNKNOWN_PER_FILE,enumerate/count/hash read-only; modes themselves not needed in review archive,UNVERIFIED

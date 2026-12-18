@@ -32,16 +32,16 @@ import torch
 
 
 ROOT = Path(__file__).resolve().parents[2]
-RELEASE = ROOT / "results/p3/atlas_campaign_snapshots/releases/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1"
+RELEASE = ROOT / "experiments/results/p3/atlas_campaign_snapshots/releases/C50_N720_BASELINE_FULL_MODAL_RELEASE_v1"
 RUN = RELEASE / "runs/C50_N720_SPECTRAL_MODAL_FULL_01"
 ATLAS_PATH = RUN / "atlas/ATLAS.json"
 SEALED_RESULTS = RUN / "final_evaluation/SEALED_RESULTS.csv"
 P12_FROZEN = ROOT / (
-    "results/uncertainty/jean_zay_final_run/P12_MODAL_INDEPENDENT_V2/"
+    "evaluation/uncertainty/jean_zay_final_run/P12_MODAL_INDEPENDENT_V2/"
     "FULL/P12_BEST_MODAL_INDEPENDENT_115.csv"
 )
-P12_MODEL_SOURCE = ROOT / "src/pinn/reconstruction/P12_PINN_TRAINER_V1"
-DEFAULT_OUTPUT = ROOT / "validation/local_inference_20261122"
+P12_MODEL_SOURCE = ROOT / "scripts/source/pinn/reconstruction/P12_PINN_TRAINER_V1"
+DEFAULT_OUTPUT = ROOT / "evaluation/validation/local_inference_20261122"
 P3_CANARIES = ("T2000_0000", "T2000_0001", "T2000_0002")
 P3_METRIC_KEYS = (
     "ci_pred", "ci_ref", "ci_abs_err", "ci_rel_err_reg", "omega_abs_err",
@@ -233,7 +233,7 @@ def load_p3_model(entry: dict[str, Any]):
     ci = joint.CiAtlasNet(
         **domain, ci_init=1.0, width=params["ci_width"], depth=params["ci_depth"]
     ).to(dtype=torch.float64)
-    checkpoint = ROOT / "models/p3_atlas/checkpoints" / entry["checkpoint"]
+    checkpoint = ROOT / "atlas/models/p3_atlas/checkpoints" / entry["checkpoint"]
     payload = torch.load(checkpoint, map_location="cpu", weights_only=True)
     field.load_state_dict(payload["field_state_dict"], strict=True)
     ci.load_state_dict(payload["ci_state_dict"], strict=True)
@@ -262,9 +262,9 @@ def checkpoint_inventory() -> tuple[list[dict[str, Any]], dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     counts = {"P1": 0, "P2": 0, "P3": 0}
     failures: list[dict[str, str]] = []
-    for record in read_csv(ROOT / "models/MODEL_REGISTRY.csv"):
+    for record in read_csv(ROOT / "atlas/models/MODEL_REGISTRY.csv"):
         part = record["scientific_part"]
-        path = ROOT / record["relative_path"]
+        path = ROOT / "atlas" / record["relative_path"]
         row: dict[str, Any] = {
             "scientific_part": part, "model_role": record["model_role"],
             "seed_or_chart": record["seed_or_chart"], "relative_path": record["relative_path"],
@@ -290,7 +290,7 @@ def checkpoint_inventory() -> tuple[list[dict[str, Any]], dict[str, Any]]:
                 row["finite_smoke_status"] = "PASS" if finite else "FAIL"
                 row["parameter_count"] = sum(t.numel() for t in model.parameters())
             else:
-                relative = path.relative_to(ROOT / "models/p3_atlas/checkpoints").as_posix()
+                relative = path.relative_to(ROOT / "atlas/models/p3_atlas/checkpoints").as_posix()
                 entry = atlas_by_path[relative]
                 if sha256(path) != entry["sha256"]:
                     raise RuntimeError("Checkpoint SHA differs from ATLAS.json")
@@ -329,7 +329,7 @@ def checkpoint_inventory() -> tuple[list[dict[str, Any]], dict[str, Any]]:
 
 def p12_canaries() -> list[dict[str, Any]]:
     references = read_csv(P12_FROZEN)
-    registry = read_csv(ROOT / "models/MODEL_REGISTRY.csv")
+    registry = read_csv(ROOT / "atlas/models/MODEL_REGISTRY.csv")
     specifications = (("P1", "physics_only", 1234, 0.5), ("P2", "physics_only", 1234, 0.52), ("P2", "hybrid", 1234, 0.52))
     rows: list[dict[str, Any]] = []
     for part, variant, seed, alpha_value in specifications:
@@ -344,7 +344,7 @@ def p12_canaries() -> list[dict[str, Any]]:
         ]
         if len(ref) != 1 or len(match) != 1:
             raise RuntimeError(f"Non-unique frozen P1/P2 canary source: {part}/{variant}/{seed}/{alpha_value}")
-        checkpoint = ROOT / match[0]["relative_path"]
+        checkpoint = ROOT / "atlas" / match[0]["relative_path"]
         model = build_p12(part, checkpoint, normalized_p1_adapter=(part == "P1"))
         alpha = torch.tensor([[alpha_value]], dtype=torch.float32)
         xi = torch.tensor([[-0.2], [0.0], [0.2]], dtype=torch.float32)
@@ -429,7 +429,7 @@ def p3_canaries() -> list[dict[str, Any]]:
 
 
 def frozen_non_regression(verify_all: bool) -> dict[str, Any]:
-    manifest_path = ROOT / "reproducibility/FILE_MANIFEST_SHA256.csv"
+    manifest_path = ROOT / "evaluation/reproducibility/FILE_MANIFEST_SHA256.csv"
     frozen = [row for row in read_csv(manifest_path) if row["freeze_status"].startswith("FROZEN")]
     if not verify_all:
         return {
@@ -460,10 +460,10 @@ def frozen_non_regression(verify_all: bool) -> dict[str, Any]:
 
 def scientific_count_controls() -> dict[str, Any]:
     p3_summary = json.loads((RUN / "final_evaluation/SUMMARY.json").read_text(encoding="utf-8"))
-    p4_rows = read_csv(ROOT / "results/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_POINTWISE_SPECTRAL_ERROR_BOUNDS_42000.csv")
-    p4_configs = read_csv(ROOT / "results/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_ORIGINAL_VS_RESCORED_JOINT_SUCCESS_21.csv")
+    p4_rows = read_csv(ROOT / "evaluation/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_POINTWISE_SPECTRAL_ERROR_BOUNDS_42000.csv")
+    p4_configs = read_csv(ROOT / "evaluation/uncertainty/jean_zay_final_run/FINAL_UNCERTAINTY_V3/P4_ORIGINAL_VS_RESCORED_JOINT_SUCCESS_21.csv")
     checks = {
-        "P1_P2_checkpoints_15": len([row for row in read_csv(ROOT / "models/MODEL_REGISTRY.csv") if row["scientific_part"] in {"P1", "P2"}]) == 15,
+        "P1_P2_checkpoints_15": len([row for row in read_csv(ROOT / "atlas/models/MODEL_REGISTRY.csv") if row["scientific_part"] in {"P1", "P2"}]) == 15,
         "P3_checkpoints_50": len(json.loads(ATLAS_PATH.read_text(encoding="utf-8"))["models"]) == 50,
         "P3_joint_success_1984_of_2000": p3_summary.get("n_total") == 2000 and p3_summary.get("passes") == 1984,
         "P4_evaluations_42000": len(p4_rows) == 42000,
@@ -476,7 +476,7 @@ def scientific_count_controls() -> dict[str, Any]:
 
 
 def absolute_path_audit() -> dict[str, Any]:
-    roots = (ROOT / "scripts", ROOT / "results", ROOT / "models", ROOT / "reproducibility", ROOT / "validation")
+    roots = (ROOT / "scripts", ROOT / "experiments", ROOT / "atlas", ROOT / "evaluation/reproducibility", ROOT / "evaluation/validation")
     patterns = re.compile(r"/(?:lustre|gpfs|ccc|home)/[^\s\"']+")
     matches: list[dict[str, Any]] = []
     scanned = 0
@@ -505,18 +505,18 @@ def native_test_suites() -> dict[str, Any]:
     base_env = os.environ.copy()
     base_env["PYTHONDONTWRITEBYTECODE"] = "1"
     base_env.update({
-        "P12_P1_CHECKPOINT": "models/p1_best/seed_1234/model_best.pt",
-        "P12_P2_PHYSICS_CHECKPOINT": "models/p2_best/physics_only/seed_1234/model_best.pt",
-        "P12_P2_HYBRID_CHECKPOINT": "models/p2_best/hybrid/seed_1234/model_best.pt",
+        "P12_P1_CHECKPOINT": "atlas/models/p1_best/seed_1234/model_best.pt",
+        "P12_P2_PHYSICS_CHECKPOINT": "atlas/models/p2_best/physics_only/seed_1234/model_best.pt",
+        "P12_P2_HYBRID_CHECKPOINT": "atlas/models/p2_best/hybrid/seed_1234/model_best.pt",
     })
     commands = {
         "p12_reconstruction": [
             sys.executable, "-m", "pytest", "-q", "-rs",
-            "src/pinn/reconstruction/P12_PINN_TRAINER_V1/tests",
+            "scripts/source/pinn/reconstruction/P12_PINN_TRAINER_V1/tests",
         ],
         "p3_release_snapshot": [
             sys.executable, "-m", "pytest", "-q", "-rs",
-            "results/p3/atlas_campaign_snapshots/releases/"
+            "experiments/results/p3/atlas_campaign_snapshots/releases/"
             "C50_N720_BASELINE_FULL_MODAL_RELEASE_v1/tests",
         ],
     }

@@ -1,55 +1,161 @@
 # Compressible Kelvin–Helmholtz eigenvalues and eigenmodes with PINNs
 
-This repository is the unified scientific record for a study of compressible Kelvin–Helmholtz shear-layer instability in subsonic and supersonic regimes. It preserves classical spectral references, complex eigenmodes, physics-informed neural-network (PINN) atlases, direct neural predictions, shooting-based comparisons, frozen article assets, and their provenance.
+This repository is the unified, provenance-preserving record of numerical work
+on the spectral instability of compressible shear layers in subsonic and
+supersonic regimes. It combines certified classical references, local
+physics-informed neural-network experts, deterministic atlas routing, direct
+neural inference, PINN-seeded classical shooting, independent validation,
+computational timing, and publication assets.
 
-The repository unifies organization, not physics. Subsonic and supersonic models, datasets, classical references, routing rules, and results remain separate scientific contracts. Files migrated from the two source workspaces are byte-identical unless a documented portability adaptation explicitly states otherwise.
+The repository is a scientific archive as well as an executable code base.
+Frozen datasets, checkpoints, historical releases, and their manifests are not
+silently recomputed. Active navigation uses descriptive English names; original
+campaign identifiers remain available in provenance records and immutable
+historical trees.
 
 ## Scientific scope
 
-The project studies complex phase speeds and eigenmodes of a compressible shear layer. Classical solvers provide reference eigenpairs. PINNs enforce governing equations and boundary or matching conditions while learning spectral quantities and, where available, complex modal fields. Frozen evaluations compare direct PINN inference with PINN-seeded shooting and random shooting under regime-specific protocols.
+The two regimes share a compressible shear-layer eigenvalue problem but use
+separately validated classical and neural implementations. `subsonic/` contains
+the historical fixed-Mach and atlas studies below the sonic transition;
+`supersonic/` contains the seventeen-expert supersonic atlas, FIX1 classical
+references, modal reconstruction, and shooting benchmarks. The repository does
+not infer a global stability boundary from sampled reference supports.
 
-The subsonic branch retains the P0–P4 progression, including fixed-point and parametric PINNs, the deterministic 50-expert C50/N720 atlas, classical TRAIN and sealed TEST references, ablations, and historical method comparisons. The supersonic branch retains 17 local experts in the `REFERENCE`, `SEED_2345`, and `SEED_3456` atlas realizations, 51 selected checkpoints, REF2000 FIX1 references and modes, autonomous nearest-anchor routing, shooting campaigns, ablations, timings, and publication assets.
+Classical solvers integrate the governing pressure formulation and determine a
+complex phase speed through shooting or fixed-root evaluation. Neural experts
+approximate spectral quantities and modal fields over local parameter domains.
+A frozen router assigns coordinates to experts. Direct inference evaluates the
+selected expert; hybrid inference uses a neural or classical anchor as the
+initialization of the historical classical solver. Numerical convergence,
+spectral acceptance, and modal certification remain distinct gates.
 
-## Current publication record
+## Repository map
 
-`supersonic/figures/` contains the current supersonic publication release migrated from `NEAREST_ANCHOR_ASSETS_V1`. The release includes F01–F08, S01/S01B/S01C, main and supplementary tables, captions, source data, generators, and validation reports. Its retained headline joint-success counts are 5,602/6,000 for direct PINN, 5,847/6,000 for PINN-seeded shooting, and 3,079/6,000 for random shooting. Older router results and other historical assets remain available but are not substituted for this release.
+- `subsonic/`: subsonic classical data, 50-expert canonical atlas, retained P1/P2
+  models, evaluation, source implementations, and provenance.
+- `supersonic/`: supersonic classical references, 17-expert REFERENCE atlas plus
+  replicated atlases, shooting benchmarks, evaluations, and provenance.
+- `documentation/`: methodology, audits, validation releases, migration records,
+  and restructuring evidence.
+- `data/figure_sources/`: machine-readable figure provenance.
+- `scripts/`: active repository and publication-asset utilities.
+- `figures/`, `subsonic/figures/`, `supersonic/figures/`: graphical outputs only.
+- `assets_article/`: title-free manuscript-integration copies generated from the
+  active article collections.
+- `test/`: lightweight repository checks and exhaustive local integrity checks.
 
-Subsonic harmonization campaigns are still running externally. The repository preserves the complete local subsonic state available at migration time, but historical P4 outputs are not declared to be the final common-article comparison. See [PENDING_SUBSONIC_HARMONIZATION.md](documentation/publication/PENDING_SUBSONIC_HARMONIZATION.md).
+See [`REPOSITORY_STRUCTURE.md`](REPOSITORY_STRUCTURE.md) for the exact layout.
 
-## Navigation
+## Models and data
 
-- `subsonic/`: classical data and code, datasets, PINN atlas, P1–P4 experiments, evaluations, figures, scripts, reports, and provenance.
-- `supersonic/`: REF2000 FIX1 references, checkpoint atlases, pipelines, evaluations, shooting benchmarks, ablations, figures, reports, and provenance.
-- `manuscript/`: workspace reserved for the future common manuscript, supplementary material, and bibliography.
-- `documentation/`: migration, reproducibility, methodology, and publication status.
-- [STRUCTURE.md](STRUCTURE.md): directory conventions and detailed map.
-- [CANONICAL_ASSETS.md](CANONICAL_ASSETS.md): current article-facing assets and their status.
-- [REPRODUCIBILITY.md](REPRODUCIBILITY.md): what can and cannot currently be reproduced.
-- [METHODOLOGICAL_DIFFERENCES.md](METHODOLOGICAL_DIFFERENCES.md): factual separation of the two regimes.
-- [MANIFEST.json](MANIFEST.json): source-to-destination scientific manifest with SHA-256 verification status.
+Canonical subsonic model identities and hashes are listed in
+`subsonic/atlas/models/MODEL_REGISTRY.csv`. The registry covers 50 canonical
+atlas experts and 15 earlier P1/P2 canonical models. Supersonic model identities,
+configurations, routing domains, and hashes are listed in
+`supersonic/provenance/manifests/MODEL_REGISTRY.csv`; the REFERENCE atlas contains
+17 canonical experts.
 
-## Reproducibility status
+Classical TRAIN and sealed TEST data remain in the regime-specific scientific
+trees. Large binary objects are managed by Git LFS. Run `git lfs pull` before
+exhaustive validation.
 
-The migration provides documentary and artifact-level integrity: every copied source file was checked against its inventoried SHA-256. It does not claim that every historical script is directly executable from its new path. Original files retain macOS and Jean Zay paths for provenance, and only the verified internal supersonic reference symlink was rewritten. The portability map and unresolved dependency register are under `documentation/migration/`.
+## Software environments
 
-No training, inference, shooting, classical reconstruction, figure generation, or numerical benchmark was executed during the repository fusion. Numerical reproducibility was not retested.
-
-The reconstructed subsonic environment specification is retained at `subsonic/reports/source_repository/environment.yml`. There is no single certified environment for both regimes. Historical validators and run scripts are preserved, but their new-location execution must first be reviewed against `PORTABLE_PATH_MAP.json` and the regime-specific audit reports.
-
-## Large scientific files
-
-Git LFS is required. After cloning, run:
+There is no single historically certified environment for both regimes. Do not
+replace the preserved regime-specific specifications with a newly invented lock.
+The reconstructed subsonic environment is
+`subsonic/reports/source_repository/environment.yml`; supersonic dependencies and
+executed configurations are preserved beside the pipeline trainers and release
+manifests. A practical local setup is:
 
 ```bash
-git lfs install
+python3 -m venv .venv
+source .venv/bin/activate
+# Install only a reviewed regime-specific dependency specification.
 git lfs pull
-git lfs fsck
 ```
 
-LFS stores checkpoints, NumPy archives, compressed scientific datasets, and binary publication assets. A successful Git checkout without a successful LFS transfer is not a complete scientific backup.
+No repository command automatically installs dependencies.
 
-## Migration provenance
+## Publication assets
 
-The complete source inventories, mapping, duplicate register, collision resolution, dependency audit, copy verification, and final migration report are stored in `documentation/migration/`. The source workspaces were treated as read-only inputs.
+```bash
+python scripts/generate_assets.py --scope all --verify-only
+python scripts/generate_assets.py --scope publication
+python scripts/generate_assets.py --scope subsonic
+python scripts/generate_assets.py --scope supersonic
+python scripts/generate_assets.py --scope cross-regime
+python scripts/generate_assets.py --scope supplementary
+python scripts/generate_assets.py --figure complex_eigenmode_reconstruction
+```
 
-No DOI, publication status, authorship list, affiliation, ORCID record, or license is inferred here. Those items must be supplied by the authors before formal public release or reuse terms can be stated.
+The active materializer copies frozen validated exports byte-for-byte and checks
+their SHA-256 values. It never trains, shoots, or regenerates a reference. The
+original plotting implementations and numerical inputs are preserved beside the
+historical release manifests referenced by
+`data/figure_sources/figure_provenance_registry.csv`.
+
+All new or actively maintained plotting code must use
+`scripts/figure_generation/kh_publication_style.py` or the matching `.mplstyle`.
+Publication figures are title-free, use DejaVu Sans, 20 pt legends, semantic
+method colors, and PDF/PNG/SVG exports.
+
+The targeted closeout generators avoid a global regeneration:
+
+```bash
+python3 -B scripts/figure_generation/regenerate_critical_figures_svg.py \
+  --output /private/tmp/kh_critical_fast --synchronize
+python3 -B scripts/figure_generation/compose_complex_eigenmode_publication.py
+```
+
+They consume frozen data or validated SVG sources and do not run scientific
+models or solvers. See `documentation/publication/FINAL_PUBLICATION_CLOSEOUT_REPORT.md`.
+
+## Representative read-only workflows
+
+Subsonic strict-loading and CPU-inference canaries are implemented by
+`subsonic/scripts/verify/validate_local_inference.py`. Supersonic trainers and
+resolved configurations are under `supersonic/scripts/pipelines/`; canonical
+checkpoint paths are resolved through the model registry. Always use strict
+state-dictionary loading and the architecture paired with the checkpoint.
+
+```bash
+python subsonic/scripts/verify/validate_local_inference.py --skip-all-frozen
+python -m pytest -m "not exhaustive" -q
+```
+
+Classical and shooting entry points are preserved in `subsonic/classical/`,
+`subsonic/scripts/source/`, `supersonic/classical/`, and
+`supersonic/benchmarks/shooting/`. Their exact inputs, tolerances, seeds, and
+fallback policies are documented in the corresponding release manifests and in
+`documentation/methodology/`. No generic wrapper is advertised because the two
+regimes do not share one certified command-line contract. Use the existing
+certified canary commands referenced by the regime reports rather than changing
+defaults or recomputing a dataset.
+
+## Validation modes
+
+```bash
+# CPU-only CI/smoke checks; no scientific recomputation
+python -m pytest -m "not exhaustive" -q
+
+# Full local integrity pass; requires all Git LFS objects
+python -m pytest -q
+```
+
+Missing large artifacts are failures in exhaustive mode, not silent skips.
+Historical solver and inference canaries retain their original tolerances.
+
+Start with [`documentation/README.md`](documentation/README.md), then consult
+the regime README files and the final handover report under
+`documentation/repository_restructuring/`.
+
+## Licence status
+
+No project licence has been approved or found in the repository history. The
+repository is therefore currently unlicensed. Do not assume that public access
+grants reuse rights. A concrete code/documentation/data split and the decisions
+still required from the rights holders are documented in
+`documentation/publication/LICENSING_PROPOSAL.md`. Publication metadata,
+authorship, affiliations, DOI, and citation records are likewise not invented.

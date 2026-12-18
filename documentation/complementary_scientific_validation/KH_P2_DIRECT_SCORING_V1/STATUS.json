@@ -1,0 +1,33 @@
+{
+  "status": "DIRECT_SCORING_COMPLETE",
+  "input_archive_sha256": {
+    "direct": "7b161404aefaa5700051f66f42b79e69cd8b747fa68e961b2c6e366b4fcf098f",
+    "reference": "c10377ad449b23306bbba902ab0291850d2b371068a274b2433c80c388357d27",
+    "historical": "97af18291c93408737d47278815bd81bad9f22e5b746d9919ac5f649d7e2f9f3"
+  },
+  "n_predictions": 12000,
+  "n_primary": 11997,
+  "n_conservative": 11964,
+  "n_canaries": 501,
+  "max_canary_ci_difference": 1.4901161193847656e-08,
+  "max_canary_cr_difference": 5.960464477539064e-08,
+  "n_native_mask_joint_changes": 0,
+  "n_training_calls": 0,
+  "n_solver_calls": 0,
+  "thresholds": {
+    "ci_abs_max": 0.01,
+    "ci_reg_max": 0.1,
+    "omega_abs_max": 0.002,
+    "cr_abs_max_sup": 0.01,
+    "cr_reg_max_sup": 0.1,
+    "p_rel_max": 0.35,
+    "p_overlap_min": 0.9,
+    "q_overlap_min": 0.8
+  },
+  "notes": [
+    "Sub direct mask uses common-grid reference maximum; SUP uses native reference maximum.",
+    "Use pressure-derived complex alignment for both p and q.",
+    "Ambiguous point remains unscored.",
+    "Comparison to historical test is descriptive; distributions and SUB reference generation differ."
+  ]
+}

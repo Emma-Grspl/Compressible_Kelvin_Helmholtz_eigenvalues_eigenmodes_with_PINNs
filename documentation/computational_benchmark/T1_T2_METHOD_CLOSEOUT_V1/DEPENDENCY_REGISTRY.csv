@@ -1,0 +1,12 @@
+scope,component,required,observed,status,blocking_for
+LOCAL_MAC,Python,3.10+ compatible historical stack,3.14.0,PARTIAL,runtime only; documentary preflight works
+LOCAL_MAC,numpy,required for scientific runtime,not installed in active python3,BLOCKED,T1/T2 scientific pilot
+LOCAL_MAC,scipy,required for root/modal runtime,not installed in active python3,BLOCKED,T2 scientific pilot
+LOCAL_MAC,pandas,historical modal adapter imports pandas,not installed in active python3,BLOCKED,T2 scientific pilot
+LOCAL_MAC,torch,required for checkpoint loading/inference,not installed in active python3,BLOCKED,T1 scientific pilot
+LOCAL_MAC,exact supersonic nearest-anchor wrapper,SHA fefbf474f222635e292111a18d5709cb2960922fc3691b243e3f04a6116f4105,absent locally; manifest only,BLOCKED,exact T1 driver provenance
+LOCAL_MAC,subsonic checkpoints/configs,450/450,450/450 SHA verified,PASS,
+LOCAL_MAC,supersonic checkpoints/configs,51/51,51/51 SHA and pipeline link verified,PASS,
+JEAN_ZAY,compute-node CPU identity and affinity,same reserved compute node class; 1 thread; explicit affinity,not checked; login-node evidence is inadmissible,UNVERIFIED,T1/T2 pilot authorization
+JEAN_ZAY,exact supersonic wrapper,declared Lustre path and exact SHA,requires read-only remote preflight,UNVERIFIED,T1 pilot
+JEAN_ZAY,subsonic root packets,all 240 chunk JSONL packets plus modal receipts,requires targeted read-only search,UNVERIFIED,T2 replay

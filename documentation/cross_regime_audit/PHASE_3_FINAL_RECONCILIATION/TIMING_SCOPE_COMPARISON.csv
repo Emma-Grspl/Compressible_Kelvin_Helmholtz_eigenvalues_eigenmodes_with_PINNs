@@ -1,0 +1,6 @@
+regime,method,spectral_scope,modal_scope,threads,scoring,status
+subsonic,direct historical,routing + spectral inference,routing + native-grid field inference,4 Torch; 1 interop,excluded,PARTIAL_NOT_COMPARABLE
+subsonic,PINN-seeded shooting,solve_total_s root phase,not archived,historical environment,excluded,MODAL_TIMING_MISSING
+subsonic,random multistart,sum archived solve_total_s,not archived,historical environment,excluded,SPECTRAL_COST_ONLY
+supersonic,direct nearest-anchor,warm inference; route preassigned,241-grid inference,archived CPU protocol,excluded,VALID_WITHIN_SCOPE
+supersonic,shooting,init/PINN/solve separated,fixed-root reconstruction timed,Xeon Gold 6248,excluded,VALID_WITHIN_SCOPE

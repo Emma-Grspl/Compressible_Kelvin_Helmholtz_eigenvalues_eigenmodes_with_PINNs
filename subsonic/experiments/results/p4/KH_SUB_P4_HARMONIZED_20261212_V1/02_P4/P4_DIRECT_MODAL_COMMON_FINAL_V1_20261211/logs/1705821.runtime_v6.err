@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RUNTIME_REPAIR_V6/repair_runtime_metadata.py", line 186, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RUNTIME_REPAIR_V6/repair_runtime_metadata.py", line 122, in main
+    fail(f'Run metadata selection unexpectedly large: files={len(index)} bytes={total}; refusing bulk extract')
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RUNTIME_REPAIR_V6/repair_runtime_metadata.py", line 32, in fail
+    def fail(msg): raise RuntimeError('STOP: '+str(msg))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: STOP: Run metadata selection unexpectedly large: files=453 bytes=530590576; refusing bulk extract
+KH_SUB_V6_STOP code=1 line=10; inspect 1705821.runtime_v6.err

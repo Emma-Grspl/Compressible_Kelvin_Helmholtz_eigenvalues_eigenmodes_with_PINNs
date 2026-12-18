@@ -1,0 +1,91 @@
+subsonic nearest_anchor 18000 7539 41.88333333333333 0.006522600065346787
+subsonic idw 18000 10083 56.016666666666666 0.004546911539419218
+subsonic direct_pinn 18000 17878 99.32222222222222 9.950689698084991e-05
+supersonic nearest_anchor 6000 3507 58.45 0.0019431951192014293
+supersonic idw 6000 4677 77.95 0.001372076504160536
+supersonic direct_pinn 6000 5611 93.51666666666667 0.0008852915799187483
+{
+  "status": "CANDIDATE_ONLY_NOT_AUTHORIZED_FOR_SHOOTING",
+  "review_archive_sha256": "97af18291c93408737d47278815bd81bad9f22e5b746d9919ac5f649d7e2f9f3",
+  "train_archive_sha256": "f4d4e779e9431347f155dd606fce1eca25def1baae30e2d9d10648e98629a6ff",
+  "verified_internal_files": [
+    26,
+    749
+  ],
+  "unlisted_appledouble": [
+    "source_evidence/supersonic/figures/historical/NEAREST_ANCHOR_RELEASE_V1/PROVENANCE/._kh_test_two_routers_v2.py"
+  ],
+  "subsonic": [
+    {
+      "budget": 680,
+      "unique_anchors": 680,
+      "local_assignments": 823,
+      "same_spectral_snapshot_across_realizations": true,
+      "canonical_train_metrics_crosscheck": 0
+    },
+    {
+      "budget": 720,
+      "unique_anchors": 720,
+      "local_assignments": 864,
+      "same_spectral_snapshot_across_realizations": true,
+      "canonical_train_metrics_crosscheck": 864
+    },
+    {
+      "budget": 800,
+      "unique_anchors": 800,
+      "local_assignments": 956,
+      "same_spectral_snapshot_across_realizations": true,
+      "canonical_train_metrics_crosscheck": 0
+    }
+  ],
+  "supersonic": {
+    "n_packets": 51,
+    "local_assignments_per_atlas": 358,
+    "identical_train_spectral_tuples": true,
+    "max_coordinate_rounding_delta": 5.000000413701855e-10,
+    "negative_cr_train_rows_all_realizations": 39
+  },
+  "routes_reproduced": 24000,
+  "min_train_eval_distance": {
+    "N680_seed1234": 0.0020747698428634385,
+    "N680_seed2345": 0.0020747698428634385,
+    "N680_seed3456": 0.0020747698428634385,
+    "N720_seed1234": 0.0020747698428634385,
+    "N720_seed2345": 0.0020747698428634385,
+    "N720_seed3456": 0.0020747698428634385,
+    "N800_seed1234": 0.0019820776588011556,
+    "N800_seed2345": 0.0019820776588011556,
+    "N800_seed3456": 0.0019820776588011556,
+    "REFERENCE": 2.6866999999985985e-05,
+    "SEED_2345": 2.6866999999985985e-05,
+    "SEED_3456": 2.6866999999985985e-05
+  },
+  "plan_sha256": "a2d40936d1cba7e10071e9ca895f05e4e42815371f35f9523cb9100b04fe2265",
+  "counts": {
+    "subsonic": {
+      "logical_rows": 36000,
+      "unique_raw_inputs": 6477,
+      "unique_raw_inputs_by_method": {
+        "nearest_anchor": 2237,
+        "idw": 4240
+      }
+    },
+    "supersonic": {
+      "logical_rows": 12000,
+      "unique_raw_inputs": 4000,
+      "unique_raw_inputs_by_method": {
+        "nearest_anchor": 2000,
+        "idw": 2000
+      }
+    }
+  },
+  "solver_calls": 0,
+  "slurm_jobs": 0,
+  "notes": [
+    "Raw candidates only, no projection onto solver bounds.",
+    "Distance tie broken by anchor ID in subsonic and exact coordinate key in supersonic; no EVAL labels used to construct initializations.",
+    "Subsonic IDW scales from exact atlas-linked configs; supersonic scales from frozen router manifest.",
+    "Supersonic original dataset content hashes were checked by Mac evidence collector; archive contains extracted TRAIN rows only.",
+    "102 pipeline/configuration lookup issues unresolved; production replay requires further verification."
+  ]
+}

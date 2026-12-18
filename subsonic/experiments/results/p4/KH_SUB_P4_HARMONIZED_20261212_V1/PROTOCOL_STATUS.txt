@@ -1,0 +1,33 @@
+KH SUBSONIC P4 — Harmonized benchmark
+Archive date: 2026-12-12
+
+Direct PINN:
+18000 evaluations; 17878 joint successes.
+Nine configurations; zero changed classifications.
+Common modal grid: 241 points in [-12,12].
+
+PINN-seeded shooting:
+17991 / 18000 joint successes.
+
+Random shooting:
+4580 / 6000 joint successes.
+
+Classical reference extension:
+890 fixed-root extended references.
+
+Final read-only audit:
+107 PASS, 6 REVIEW.
+Precision harmonization supported.
+Full protocol requires evidence review.
+
+Outstanding review topics include:
+- numerical solver certification details;
+- common scoring definitions;
+- random multistart stopping rule;
+- homogeneous full end-to-end CPU timings;
+- archival absence of raw direct PINN modes.
+
+Original P3 checkpoint archive remains separately
+on STORE and is not duplicated here.
+
+No retraining or new shooting was performed.

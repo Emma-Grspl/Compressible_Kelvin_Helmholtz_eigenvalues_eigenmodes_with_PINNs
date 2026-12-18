@@ -1,0 +1,66 @@
+{
+  "status": "FROZEN_DIRECT_ATLAS",
+  "router": "NEAREST_ANCHOR",
+  "routing_uses_reference_labels": false,
+  "eligibility_tolerance": 5e-10,
+  "distance_scales": [
+    1.0,
+    0.31305
+  ],
+  "tie_break": [
+    "nearest_anchor_distance_squared",
+    "normalized_center_distance_squared",
+    "chart_id"
+  ],
+  "n_charts": 17,
+  "n_checkpoints": 51,
+  "n_distinct_classical_anchors": 246,
+  "n_local_anchor_allocations": 358,
+  "n_reference_coordinates": 2000,
+  "n_direct_predictions": 6000,
+  "n_changed_coordinates": 485,
+  "n_changed_shooting_attempts": 1455,
+  "direct_counts_s5_s8_joint": {
+    "REFERENCE": [
+      1880,
+      1991,
+      1879
+    ],
+    "SEED_2345": [
+      1841,
+      1991,
+      1837
+    ],
+    "SEED_3456": [
+      1890,
+      1991,
+      1886
+    ]
+  },
+  "pooled_counts_s5_s8_joint": [
+    5611,
+    5973,
+    5602
+  ],
+  "ref2000_sha256": "c582927eadcf6c66dac6bcfb4c6476aa18683a656a9ec1578a7ace3f0f65fdcf",
+  "registry_sha256": "41d1b0f709531302f572ff48ca9fbd8bb1817becf5981787fa86166c2e692333",
+  "shooting_recomputed": false,
+  "assets_regenerated": false,
+  "outputs": {
+    "ANCHOR_COORDINATES.csv": "e4716fdf0922f447de8e4311705752fcf8dab98c57217b76b9fc2df54256dc80",
+    "MODEL_REGISTRY.csv": "41d1b0f709531302f572ff48ca9fbd8bb1817becf5981787fa86166c2e692333",
+    "PINN_SEEDED_CHANGED_1455.csv": "bceb1cafd0d47b18d049a70840d7f8556c929bec33602c2ae8d2c61ff2d08940",
+    "PINN_SEEDED_PLAN_6000.csv": "52cbf67ef491cd07d29b8c18e4a303e3a4209edea73bab489752debc4ae4ac83",
+    "POINTWISE_REFERENCE_2000.csv": "56861d36035bcdb2da7721d91b85be3d133961d57185cb1fb0812eb356b1fbb1",
+    "POINTWISE_SEED_2345_2000.csv": "70f6de7db829f3b664f5531f297df0c84c69d5ec4430e2bbdf9d9da313adc1db",
+    "POINTWISE_SEED_3456_2000.csv": "742e7ffc143b00c947fda3a9ed3a8a78ecb465b6555ab0f36a76fccee8913761",
+    "PROVENANCE/ANCHOR_SOURCES.csv": "9e835131e2123670872951eaaee1c718402807e999a7b30a1e1d6d200074e402",
+    "PROVENANCE/MANIFEST.json": "0b7a09aa41fe37da1bb1970d9b311872dd7807784314e1ba2efa1ac188489351",
+    "PROVENANCE/PER_EXPERT.csv": "3b2212f341f2e9680282b267620363e856f32b518646ea09b1ccef3b1b4d5702",
+    "PROVENANCE/POINTWISE_6000.csv": "4989e298ff055867517d19d864185bf8ab2f5bb7c259b43cbde19935a15a1708",
+    "PROVENANCE/ROUTING_2000.csv": "1c15b6c7de215cdb6aea1058dad41ae136c866e4842de6f951d1445729fb8b0d",
+    "PROVENANCE/SUMMARY.json": "3a42265dafa4c7a14e60bb73a98c06a0b59edf5f882cf8150440905c75e02a1e",
+    "PROVENANCE/kh_test_two_routers_v2.py": "cdec562056f3f35729793cdc0a8a1a9804c1e5e7f017fa52f249db92bf21518b",
+    "ROUTING_2000.csv": "58db8dd9bb2b30e99a5eafe5eae0b3a47122a4b4c8d9fa3fc3a23d70626d009d"
+  }
+}

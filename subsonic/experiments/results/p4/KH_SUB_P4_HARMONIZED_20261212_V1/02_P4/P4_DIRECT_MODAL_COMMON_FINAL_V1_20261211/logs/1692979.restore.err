@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RESTORE_FROM_RETAINED_V1/restore.py", line 202, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RESTORE_FROM_RETAINED_V1/restore.py", line 200, in main
+    do_restore(Path(args.archive),Path(args.work),Path(args.store),Path(args.out))
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RESTORE_FROM_RETAINED_V1/restore.py", line 65, in do_restore
+    stop(f'Retained TAR missing/suspicious: {archive}')
+  File "/linkhome/rech/gencph01/usv13rn/KH_SUB_P4_RESTORE_FROM_RETAINED_V1/restore.py", line 20, in stop
+    raise RuntimeError('STOP: '+message)
+RuntimeError: STOP: Retained TAR missing/suspicious: /lustre/fsstor/projects/rech/fdb/usv13rn/KH_SUBSONIC_P3_FULL_ARCHIVES_20261117/P3_ALL17_ARTICLE_RETAINED_20261209.tar

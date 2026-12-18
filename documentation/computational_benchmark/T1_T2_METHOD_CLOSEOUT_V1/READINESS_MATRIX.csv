@@ -1,0 +1,17 @@
+verdict,status,evidence
+T1_LOCAL_DEPENDENCIES,BLOCKED,active Python lacks numpy/scipy/pandas/torch; exact sup wrapper absent
+T1_CHECKPOINT_INTEGRITY,PASS,501/501 checkpoint rows SHA verified
+T1_DRIVER_PROVENANCE,PARTIAL,sub exact driver present; sup exact final wrapper only manifest-pinned
+T1_REMOTE_DEPENDENCIES,UNVERIFIED,Jean Zay preflight not executed
+T1_ROUTING_PROVENANCE,PASS,sub route() and sup 51-job nearest-anchor assignment are pinned
+T1_ENVIRONMENT_READINESS,BLOCKED,documentary tools pass; scientific runtime incomplete locally
+T1_COMPUTE_NODE_VALIDATION,UNVERIFIED,login node cannot validate compute node
+T1_PILOT_READINESS,BLOCKED,remote wrapper/environment/compute-node checks remain
+T2_ROOT_PACKET_AVAILABILITY,PARTIAL,24k condensed rows available; raw accepted-root packets absent locally
+T2_ROOT_PACKET_INTEGRITY,UNVERIFIED,per-chunk SHA inventory unavailable locally
+T2_ROOT_PACKET_COVERAGE,PARTIAL,coordinates/seeds/ci/timing present; replay-critical fields absent
+T2_FIXED_ROOT_REPLAY_FEASIBILITY,BLOCKED,matching_y and accepted root objects not recoverable from condensed tables
+T2_CERTIFIER_PROVENANCE,PASS,exact source hashes and fixed-root C1 implementation verified
+T2_PILOT_READINESS,BLOCKED,raw root packet and remote runtime not validated
+HISTORICAL_TIMING_REUSE,PARTIAL,intra-regime reuse only; inter-regime comparability not closed
+COMPUTATIONAL_BENCHMARK,BLOCKED,T1 and T2 pilots are not authorized/ready

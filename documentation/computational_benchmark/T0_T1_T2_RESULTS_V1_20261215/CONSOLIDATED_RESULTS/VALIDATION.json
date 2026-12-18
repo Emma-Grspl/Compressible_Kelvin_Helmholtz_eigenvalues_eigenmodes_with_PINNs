@@ -1,0 +1,32 @@
+{
+  "status": "PASS_POSTPROCESSING",
+  "input_archive_sha256": {
+    "KH_COMPUTATIONAL_TIMING_RESULTS_20261215_V2.tar.gz": "f3998707341965e197aeacb407e4957412e6c61d921fb3cb9d96f56c8334a733",
+    "KH_HISTORICAL_TIMINGS_V1.tar.gz": "108c4b0089dfcfc178d6c7ecb833fb8c73e11bf61552c197d4d1b35b3d12658e",
+    "kh_t2_pilot.py": "e0d3fd57e0800ef1aaf266c93a426285e827fab07538451c8b694e59d78ec342"
+  },
+  "historical_member_sha256": {
+    "SUB_PINN_SEEDED.csv": "e7fc9f68dc42b50667dea956c3b2f9679d9a05a9865eb7c8040ce06b325c4e6c",
+    "SUB_RANDOM_SEEDED.csv": "555e596e0e9bd8a9b1cd65f48cdd103ee492621a6eafd0e485345713702d460f",
+    "SUP_ALL_POINTWISE.csv": "e92b80bc2ff3454d76703426ecbcf14151299fa1829e4416790b0b52b3aea59d"
+  },
+  "T1_points": 768,
+  "T1_repetitions": 5376,
+  "T2_sub_roots": 768,
+  "T2_sub_repetitions": 5376,
+  "T1_T2_sub_overlap": 24,
+  "sup_reconstruction_source_counts": {
+    "REUSED_IDENTICAL_ROOT": 10545,
+    "NEW": 1455
+  },
+  "new_scientific_computations": 0,
+  "new_slurm_jobs": 0,
+  "limits": [
+    "T1 and T2 selection deterministic, not representative",
+    "Historical subsonic solve CPU identity unverified",
+    "Sup historical single timing; no continuous end-to-end wall time",
+    "T2 sub is cached replay C1, not full historical S8-v2 certification",
+    "No full-population subsonic modal or total latency available",
+    "Matched subsonic recomposition excludes seed generation and failures without roots; not wall time"
+  ]
+}

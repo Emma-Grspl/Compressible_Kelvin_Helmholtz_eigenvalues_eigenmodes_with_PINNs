@@ -1,0 +1,29 @@
+{
+  "status": "PARTIAL_VERIFIED_COST_LEDGER",
+  "p11_input_archive_sha256": "19a0c8cd34e0705b3d559e007a97186eabe322af5bdc7e045f1c036344010cba",
+  "p11_input_manifest_entries": 1469,
+  "local_input_archive_sha256": "308f03ab515e5b4b53dca142cc309ecd019352d64298e22b97f5c76f15707d98",
+  "sub_training_jobs": 150,
+  "sub_gpu_hours": 76.18305555555555,
+  "sub_training_cpu_allocated_hours": 609.4644444444444,
+  "sub_classical_label_count": 720,
+  "sub_classical_elapsed_sum_seconds": 9455.319,
+  "sub_classical_completed_allocation_cpu_hours": 5.726111111111111,
+  "sub_classical_requeue_cpu_hours": 0.10166666666666667,
+  "sup_training_jobs_attributed": 16,
+  "sup_training_gpu_hours_partial": 2.4369444444444444,
+  "sup_training_cpu_allocated_hours_partial": 41.72222222222222,
+  "sup_modal_unique_hashes": 246,
+  "missing": [
+    "PINN_16 actual job accounting",
+    "SUP classical generation cost",
+    "full construction overhead and R&D accounting"
+  ],
+  "notes": [
+    "Allocation hours are not measured utilization.",
+    "Classical label elapsed times not added to SLURM allocation.",
+    "PINN_16 steps documented by driver only; execution not independently verified.",
+    "No retrospective P9 changes.",
+    "No new solver or training calls."
+  ]
+}

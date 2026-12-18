@@ -1,0 +1,21 @@
+item_id,family,regime_or_release,timed_or_audited_component,population,repeat_policy,grid_or_domain,cpu_threads,hardware_evidence,status,qualification_or_gap
+D01,direct,subsonic,routing + neural spectrum,18000,3-repeat per-point median,native 4772-4969,4,cluster/partition declared; CPU model unknown,REUSABLE_WITH_QUALIFICATION,"Same logical component, incompatible grid/thread/hardware contract with target"
+D02,direct,subsonic,routing + neural spectrum + neural modal,18000,3-repeat per-point median,native 4772-4969,4,cluster/partition declared; CPU model unknown,PARTIAL_ONLY,Modal included only in combined full timer; cannot isolate modal
+D03,direct,subsonic,model load,9 charts,printed only,N/A,4,cluster/partition declared,MISSING,Load timing not persisted
+D04,direct,supersonic nearest-anchor,preassigned route + neural spectrum,6000,single pointwise timing after 5 warmups,241,1,Intel Xeon Gold 6248 proven,REUSABLE_EXACT,Scoring and model load excluded
+D05,direct,supersonic nearest-anchor,neural modal,6000,single pointwise timing after 5 warmups,241,1,Intel Xeon Gold 6248 proven,REUSABLE_EXACT,Separately persisted
+D06,direct,supersonic nearest-anchor,total neural direct,6000,single pointwise timing,241,1,Intel Xeon Gold 6248 proven,REUSABLE_EXACT,spectral + modal; preassigned route
+D07,direct,cross-regime,common 241-point CPU preloaded contract,24000 target,not yet executed,241,1 target,same CPU required,MISSING,T1 required for fair cross-regime claim
+S01,hybrid shooting,subsonic,spectral solve/root and fallbacks,18000,single executed solve,ODE adaptive,1 declared,cluster/partition declared; CPU model unknown,REUSABLE_WITH_QUALIFICATION,"PINN seed, modal and scoring excluded"
+S02,random shooting,subsonic,spectral solve/root and fallbacks,6000,single executed solve,ODE adaptive,1 declared,cluster/partition declared; CPU model unknown,REUSABLE_WITH_QUALIFICATION,Sampled starts and seeds known; generating law source absent
+S03,hybrid shooting,supersonic nearest-anchor,initialization + PINN inference + solve,6000,single executed solve,ODE adaptive,1,Intel Xeon Gold 6248 proven,REUSABLE_EXACT,Three 2000-point atlases; final routing
+S04,random shooting,supersonic nearest-anchor,random initialization + solve,6000,single executed solve,ODE adaptive,1,Intel Xeon Gold 6248 proven,REUSABLE_EXACT,Three random realizations; PINN inference zero
+S05,shooting,cross-regime,same-hardware end-to-end spectral,36000 target,not yet executed,physical adaptations differ,1 target,same CPU required,MISSING,Historical spectral timing is descriptively comparable only
+M01,modal reconstruction,subsonic certified roots,fixed-root reconstruction + numeric C1,22581,scientifically rechecked,241,unknown,not recorded,MISSING,No per-point modal duration; exact raw root metadata not fully local
+M02,modal reconstruction,supersonic nearest-anchor,fixed-root reconstruction,12000 attempted; 8928 roots reconstructed or evaluated states,single pointwise timing,241,1,Intel Xeon Gold 6248 proven,REUSABLE_WITH_QUALIFICATION,Zero modal time for no-root; scoring excluded
+M03,modal reconstruction,cross-regime,same fixed-root timer and 241 grid,34581 maximum source population,not yet executed,241,1 target,same CPU required,MISSING,T2 pilot and raw-root preflight required
+R01,residual,both,matching residual vector,code,raw delta_kappa and delta_q; L2 norm,N/A,N/A,software,REUSABLE_EXACT,No per-component normalization denominators; gamma=p'/p is amplitude-scale invariant
+C01,certification,both,spectral first-certified,code/docs,fresh residual after TRF; root threshold 1e-8; five fallbacks,N/A,N/A,software,REUSABLE_WITH_QUALIFICATION,"Physical bounds differ: sub cr=0, ci<=1; sup cr>=0, ci<=0.2"
+R02,random reproducibility,subsonic,final random seed law,6000 starts,seed_ci and RNG seeds persisted,N/A,N/A,source absent,UNVERIFIED,Do not infer law from empirical range or restored proposed helper
+R03,random multistart,both,first numeric certificate,retrospective permutations,cumulative single-start time,N/A,N/A,inherited,REUSABLE_WITH_QUALIFICATION,Orders correlated; TEST scientific success is never stop criterion
+H01,hardware,cross-regime,historical equality,N/A,sub CPU model unknown; sup Gold 6248,N/A,4 vs 1,not equal/proven,INCOMPATIBLE,Within-regime primary; cross-regime historical results descriptive only

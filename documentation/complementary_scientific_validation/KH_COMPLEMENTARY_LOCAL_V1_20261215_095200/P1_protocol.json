@@ -1,0 +1,8 @@
+{
+  "status": "PREPARATION_ONLY",
+  "seed_generation_authorized": false,
+  "scope": "Same frozen routed chart, same complete TRAIN anchors and same spectral reference labels as each neural configuration. No TEST labels in routing/interpolation. Primary candidate protocol: nearest neighbor and IDW using all TRAIN anchors assigned to the frozen routed chart, distance scales from chart-specific training configuration in subsonic and global routing scales in supersonic; w=max(d_squared,1e-18)^(-2), exact-anchor shortcut at d_squared<1e-20, deterministic tie by stable anchor ID. Freeze the final scales and tie rules before scoring; do not tune on EVAL. These are proposed baseline settings, not yet verified source facts. Report duplicate effective seed plans, reuse identical solver inputs only after equality verification. No new shooting or training.",
+  "subsonic": "9 configurations, M/eta, ci only; canonical release and per-budget labels must be reconciled, filenames not sufficient",
+  "supersonic": "3 realizations, M/alpha, cr and ci; TRAIN allocation and eigenvalue provenance must be joined for each expert; do not use REF2000 values as anchors",
+  "blockers": "Verify TRAIN label coordinates, eigenvalues, anchor membership, configuration identity and disjointness with evaluation coordinates; verify solver replay provenance separately."
+}
