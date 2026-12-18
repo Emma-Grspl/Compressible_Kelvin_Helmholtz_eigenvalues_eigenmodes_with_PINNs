@@ -1,5 +1,47 @@
 # Final migration audit
 
+## Publication closeout attestation — 2026-12-18
+
+This addendum supersedes the publication identifiers and LFS inventory counts
+below for the current reorganized repository state; the earlier migration
+figures remain the verified baseline for the original two-source migration.
+
+- Verified pre-attestation local and GitHub `main` commit:
+  `02cf581f40cbd2f9ee76c9ce78ee3cccc427ae74`.
+- Corresponding tree: `f22b4577a024fa962824f98040add708b880e0c4`.
+- Tracked paths: `62,354`.
+- Current-tree LFS pointer paths: `11,647`.
+- Unique current-tree LFS OIDs: `10,571`.
+- Exhaustive all-reference LFS synchronization:
+  `10,574/10,574`, `17 GB`, `0 B/s`, exit 0. The zero-byte transfer confirms
+  that every enumerated object was already available remotely.
+- Post-push `git lfs status`: no objects to push, commit, or stage.
+- Post-push local `git lfs fsck`: PASS.
+- `git rev-list --left-right --count HEAD...origin/main`: `0 0` before this
+  documentary attestation update.
+- Push mode: normal, non-force push to `origin/main`.
+
+GitHub's hard 2 GiB limit for one LFS object required a transport-only change
+for `KH_SUB_P4_PROVENANCE_20261212_V1.tar` (5,255,772,160 bytes). The original
+archive remains intact locally and its remote representation consists of three
+ordered LFS chunks below 2 GiB. Concatenation reproduces the original SHA-256
+exactly:
+`b30841cb6a9549502c58192366b32837f0b9a85f00da2b5354644eb040f8a874`.
+Chunk hashes, sizes, and the reconstruction command are versioned in the
+adjacent `KH_SUB_P4_PROVENANCE_20261212_V1.tar.parts/README.md`. No scientific
+payload was changed or omitted.
+
+The final attestation commit necessarily changes the commit and tree IDs. Its
+post-push local/remote equality is reported in the completion handoff rather
+than embedded recursively in this file.
+
+Current closeout statuses:
+
+- `GITHUB_PUSH_PASS`
+- `GIT_LFS_VERIFIED`
+- `SCIENTIFIC_ARTIFACT_INTEGRITY_PASS`
+- `SOURCE_DIRECTORIES_UNCHANGED`
+
 ## Executive outcome
 
 The two Kelvin–Helmholtz source workspaces were inventoried read-only, copied into `/Users/emma.grospellier/Documents/ARTICLE_KH`, reorganized by scientific role, and verified byte-for-byte. The original source directories were independently re-read and found unchanged.
