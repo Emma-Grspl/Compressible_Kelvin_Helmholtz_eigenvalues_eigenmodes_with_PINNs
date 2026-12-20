@@ -85,11 +85,11 @@ def test_publication_png_resolution(repository_root: Path) -> None:
                 dpi = image.info.get("dpi")
             assert dpi is not None, path
             # Preserved legacy publication assets include validated 300 dpi
-            # exports. Newly regenerated figures are checked at 320 dpi below.
+            # exports. Newly regenerated figures are checked at 360 dpi below.
             assert min(dpi) >= 299.5, (path, dpi)
 
 
-def test_corrected_publication_pngs_are_320_dpi(repository_root: Path) -> None:
+def test_corrected_publication_pngs_are_360_dpi(repository_root: Path) -> None:
     names = {
         "subsonic_method_success_and_spectral_error.png",
         "subsonic_acceptance_rescoring_transitions.png",
@@ -103,7 +103,7 @@ def test_corrected_publication_pngs_are_320_dpi(repository_root: Path) -> None:
         with Image.open(path) as image:
             dpi = image.info.get("dpi")
         assert dpi is not None, path
-        assert min(dpi) >= 319.5, (path, dpi)
+        assert min(dpi) >= 359.5, (path, dpi)
 
 
 def test_active_scripts_do_not_require_personal_absolute_paths(repository_root: Path) -> None:

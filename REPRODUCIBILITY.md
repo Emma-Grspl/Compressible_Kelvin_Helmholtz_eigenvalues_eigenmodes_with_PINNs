@@ -1,59 +1,116 @@
 # Reproducibility status
 
-## What this repository verifies
+## Current repository state
 
-The migration verifies documentary and artifact integrity. Every migrated regular file was copied byte-for-byte and its destination SHA-256 was compared with the source inventory. The scientific supersonic symlink was recreated as a relative internal link and checked against its copied target. Exact duplicates and historical variants were preserved.
+The repository is a byte-preserving scientific archive plus a small tested
+execution path. The original migration verified source-to-destination hashes;
+the later restructuring and publication closeout added active navigation,
+harmonized subsonic C1 results, the final supersonic nearest-anchor release,
+publication figures, and complementary validation. The migration-era statement
+`SUBSONIC_HARMONIZATION_PENDING` is therefore historical and no longer describes
+the active repository. The imported harmonized release is under
+`subsonic/experiments/results/p4/KH_SUB_P4_HARMONIZED_20261212_V1/`.
 
-The complete evidence is under `documentation/migration/`, especially `SOURCE_BASELINE.json`, `SOURCE_TO_DESTINATION_MAPPING.csv`, `COPY_VERIFICATION.csv`, and `MANIFEST.json`.
+Historical audits are preserved rather than rewritten. In particular,
+`documentation/migration/FINAL_MIGRATION_AUDIT.md` accurately describes what
+was and was not executed during the initial fusion. Current publication status
+is recorded in `documentation/publication/FINAL_PUBLICATION_CLOSEOUT_REPORT.md`
+and the professional finishing report in the same directory.
 
-## What was not rerun
+## Newly tested minimal CPU path
 
-No training, neural inference, optimization, shooting, classical reconstruction, modal reconstruction, figure generation, or benchmark was run during fusion. The migration therefore carries the explicit status `NUMERICAL_REPRODUCIBILITY_NOT_RETESTED`.
+On 2026-12-19, a fresh virtual environment under `/private/tmp` was created
+with Python 3.11.14 on macOS/arm64 and installed from
+`requirements/cpu-canary-py311.txt`. The environment used PyTorch 2.1.1 and
+NumPy 1.26.4. No historical environment, checkpoint, reference, or result file
+was changed.
 
-The repository does not claim a single environment that reproduces both regimes. It also does not claim that every historical script can be executed directly from its relocated path.
-
-## Subsonic
-
-The reconstructed source environment file is available at `subsonic/reports/source_repository/environment.yml`. It requests Python 3.10–3.12 with NumPy, SciPy, pandas, Matplotlib, PyYAML, PyTorch, h5py, and pytest. This is not a historical lock file.
-
-The original source repository records prior strict checkpoint-loading and limited CPU-canary validation. Those reports and validators are preserved under `subsonic/evaluation/validation/` and `subsonic/scripts/`. They were not rerun after structural relocation. Before executing one, resolve its old paths through `documentation/migration/PORTABLE_PATH_MAP.json` or run it from a deliberately reconstructed compatible layout.
-
-## Supersonic
-
-Supersonic documentary integrity, checkpoint registries, FIX1 reference data, archived evaluations, and the narrowly scoped historical F04 reproduction evidence are preserved. The original source reports explicitly classify general script portability as partial and do not certify a standalone macOS classical replay or full-atlas retraining environment.
-
-The nearest-anchor release, checkpoints, pipelines, REF2000 modes, direct outputs, shooting roots, modal scores, and timing exports are all present. Their presence does not itself certify executable replay.
-
-## Dependencies and paths
-
-- `documentation/migration/EXTERNAL_DEPENDENCIES.csv` distinguishes imports, environment variables, absolute paths, and execution-like path references.
-- `documentation/migration/UNRESOLVED_DEPENDENCIES.csv` lists potential execution dependencies that were not validated during the static migration.
-- `documentation/migration/PATH_ADAPTATIONS.csv` records the only applied path adaptation.
-- Historical macOS and Jean Zay paths remain unchanged in copied files because they are part of provenance.
-
-The large unresolved register contains repeated historical/run-specific paths and static imports. A row is not automatically proof of a currently required missing package; its `reference_context` and `resolution_status` must be read before execution planning.
-
-## Cloning the complete scientific record
-
-Git LFS is mandatory:
+The following command passed for one frozen case per regime:
 
 ```bash
-git clone https://github.com/Emma-Grspl/Compressible_Kelvin_Helmholtz_eigenvalues_eigenmodes_with_PINNs.git
-cd Compressible_Kelvin_Helmholtz_eigenvalues_eigenmodes_with_PINNs
-git lfs install
-git lfs pull
-git lfs fsck
+python scripts/verify/run_cpu_canaries.py --regime all
 ```
 
-Verify that LFS did not leave pointer files in place of required checkpoints or datasets before running any analysis. The final migration audit records whether the remote LFS transfer was actually completed.
+- Subsonic `T2000_0000`: frozen routing to `HM2_NEUTRAL2`, strict checkpoint
+  load, archived metric implementation, PASS; maximum absolute numeric metric
+  delta `1.1102230246251565e-15`.
+- Supersonic REFERENCE target 667: frozen routing to `PINN_09`, strict
+  checkpoint load, historical F04 reconstruction and acceptance tolerances,
+  PASS; maximum spectral delta `2.9802322387695312e-08` against the archived
+  tolerance `5e-5`, with all modal, mask, classification, grid, and alignment
+  checks passing.
+
+The non-exhaustive repository suite also passed in the clean environment:
+
+```text
+12 passed, 2 deselected
+```
+
+These are inference-only reproduction canaries. They are not new population
+evaluations and do not prove full training, shooting, classical reconstruction,
+benchmark, or cross-platform reproducibility.
+
+## Minimal versus complete Git LFS materialization
+
+Clone without automatic LFS smudging, install the tested environment, and pull
+only the representative canary objects as documented in `README.md`. The four
+large objects total 14,248,077 bytes (13.59 MiB): one checkpoint and one
+reference mode/label per regime. Small JSON, CSV, configuration, architecture,
+and scoring sources arrive through ordinary Git.
+
+`git lfs pull` materializes the complete current checkout. The final
+publication attestation reports approximately 17 GB for its all-reference LFS
+scope; the exact transfer depends on selected refs and already cached objects.
+The earlier migration baseline separately verified 9,881 unique current-tree
+objects totaling 5.283 GiB before later publication additions. Do not equate
+either transfer-progress value with the four-object minimal example.
+
+## Historical specifications and portability
+
+There is no single historically certified training environment for both
+regimes. The reconstructed subsonic specification remains at
+`subsonic/reports/source_repository/environment.yml`; supersonic executed
+configurations and dependencies remain next to their pipeline trainers and
+release manifests. `requirements/cpu-canary-py311.txt` is an active, tested CPU
+configuration for reading the repository and reproducing the two canaries, not
+a historical lockfile.
+
+The new canary wrapper performs only path adaptation and calls the preserved
+implementations:
+
+- `subsonic/scripts/verify/validate_local_inference.py::p3_canaries`;
+- `supersonic/provenance/historical_figure_tree/historical/GENERATION_SCRIPTS/export_f04_neural_fields.py::infer_one`.
+
+General portability remains partial. Many historical launchers retain macOS or
+Jean Zay paths, scheduler assumptions, and campaign-specific dependencies. The
+active figure-conversion path is portable by design and depends on
+`rsvg-convert`; it was actually tested only on macOS/arm64 with librsvg 2.61.3.
+
+## Integrity audit versus numerical reproduction
+
+The following claims must remain separate:
+
+1. **Migration/remote integrity:** tracked artifacts and Git LFS objects were
+   hashed and remotely verified by the migration audits.
+2. **Minimal installation:** the pinned practical CPU requirements installed in
+   a clean Python 3.11 environment.
+3. **Canary reproduction:** two existing frozen inference cases passed with the
+   original acceptance logic.
+4. **Campaign reproduction:** not performed in this intervention. Training,
+   shooting populations, new classical solves, and timing benchmarks were not
+   rerun.
 
 ## Safe verification order
 
-1. Validate JSON syntax and CSV readability.
-2. Run the migration hash verifier against `MANIFEST.json`.
-3. Check Git LFS object integrity.
-4. Review the unresolved dependency register for the exact script of interest.
-5. Reconstruct a regime-specific environment without changing frozen source files.
-6. Only after explicit authorization, run a small non-production canary appropriate to that regime.
+1. Run `python -m pytest -m "not exhaustive" -q` without full LFS data.
+2. Pull the four targeted LFS objects and run
+   `python scripts/verify/run_cpu_canaries.py --regime all`.
+3. Read the regime manifests before expanding scope.
+4. Pull the complete LFS checkout only when an exhaustive local audit or a
+   larger archived workflow is actually required.
+5. Run `python -m pytest -q` only with the full materialized scientific tree;
+   missing large artifacts are failures, not silent skips.
 
-Subsonic harmonization results must be imported as a later, separately inventoried commit when their external campaigns finish.
+The known malformed byte-preserved historical `MANIFEST_S8.json`, unresolved
+historical paths, and untested full campaign environments remain documented
+limitations. No PASS is inferred for those scopes.

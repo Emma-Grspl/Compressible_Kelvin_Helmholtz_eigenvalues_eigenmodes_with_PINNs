@@ -1,17 +1,47 @@
 # Compressible Kelvin–Helmholtz eigenvalues and eigenmodes with PINNs
 
-This repository is the unified, provenance-preserving record of numerical work
-on the spectral instability of compressible shear layers in subsonic and
-supersonic regimes. It combines certified classical references, local
-physics-informed neural-network experts, deterministic atlas routing, direct
-neural inference, PINN-seeded classical shooting, independent validation,
-computational timing, and publication assets.
+This repository studies the temporal spectral instability of a compressible
+shear layer in subsonic and supersonic regimes. The target quantities are the
+complex phase speed, its temporal growth rate, and the associated complex
+eigenmodes. Local physics-informed neural networks (PINNs) are organized as
+parameter-space atlases: a frozen router selects an expert, which predicts the
+spectrum and modal fields directly or supplies an initial condition to the
+classical shooting solver.
 
-The repository is a scientific archive as well as an executable code base.
-Frozen datasets, checkpoints, historical releases, and their manifests are not
-silently recomputed. Active navigation uses descriptive English names; original
-campaign identifiers remain available in provenance records and immutable
-historical trees.
+The repository provides executable implementations, trained checkpoints,
+classical eigenvalue/eigenmode references, independent method comparisons,
+timing evidence, and manuscript-ready figures. It is also a
+provenance-preserving scientific archive: frozen datasets, checkpoints,
+historical releases, and their manifests are not silently recomputed.
+
+![Validated geometry of the 50-chart subsonic and 17-expert supersonic PINN atlases](assets_article/main/section_04_physics_informed_spectral_atlas/subsection_04_02_atlas_construction_and_routing/subsonic_and_supersonic_atlas_geometry.svg)
+
+*Validated atlas geometry. The subsonic atlas uses 50 local charts and three
+modal representations; the supersonic atlas uses 17 routed experts over the
+sampled Mach–wavenumber support. See the [full PDF](assets_article/main/section_04_physics_informed_spectral_atlas/subsection_04_02_atlas_construction_and_routing/subsonic_and_supersonic_atlas_geometry.pdf).*
+
+## Key validated populations
+
+| Scope | Exact configuration and population | Joint-success result |
+|---|---|---:|
+| Canonical subsonic atlas | 50 experts; 720 unique TRAIN eigenpairs; historical sealed TEST of 2,000 points | 1,984 / 2,000 |
+| Canonical supersonic REFERENCE atlas | 17 experts; 246 unique training eigenpairs (358 local assignments); FIX1 REFERENCE of 2,000 points | 1,879 / 2,000 |
+| Independent subsonic C1 comparison | Direct and PINN-seeded: 9 configurations (`N680`, `N720`, `N800` × seeds 1234, 2345, 3456), 18,000 paired attempts each; random: seeds 11939, 24471, 39077, 6,000 attempts | direct 17,878/18,000; PINN-seeded 17,991/18,000; random 4,580/6,000 |
+| Independent supersonic release | Three 2,000-point atlases: `REFERENCE`, `SEED_2345`, `SEED_3456`; 6,000 attempts per method | direct 5,602/6,000; PINN-seeded 5,847/6,000; random 3,079/6,000 |
+
+These are different populations and protocols. They do not establish an
+equal-accuracy speedup, a global stability boundary, or physical certification
+from prediction metrics alone.
+
+## Start here
+
+- [Physical and numerical methodology](documentation/methodology/README.md)
+- [Canonical models and scientific assets](CANONICAL_ASSETS.md)
+- [Subsonic](subsonic/atlas/README.md) and [supersonic](supersonic/atlas/README.md) model registries
+- [Classical references](supersonic/classical/README.md) and the [subsonic data index](subsonic/data/README.md)
+- [Independent validation](documentation/complementary_scientific_validation/README.md)
+- [Active figures](figures/README.md) and [publication assets](assets_article/README.md)
+- [Reproducibility status and tested CPU canaries](REPRODUCIBILITY.md)
 
 ## Scientific scope
 
@@ -60,23 +90,53 @@ Classical TRAIN and sealed TEST data remain in the regime-specific scientific
 trees. Large binary objects are managed by Git LFS. Run `git lfs pull` before
 exhaustive validation.
 
-## Software environments
+## Tested minimal CPU setup
 
-There is no single historically certified environment for both regimes. Do not
-replace the preserved regime-specific specifications with a newly invented lock.
-The reconstructed subsonic environment is
-`subsonic/reports/source_repository/environment.yml`; supersonic dependencies and
-executed configurations are preserved beside the pipeline trainers and release
-manifests. A practical local setup is:
+There is no single *historically certified* environment for both regimes. The
+following practical environment was installed from scratch and both frozen CPU
+canaries passed on macOS/arm64 with Python 3.11.14, PyTorch 2.1.1, and NumPy
+1.26.4. The active requirement file is a tested reproduction configuration,
+not an invented historical lock; preserved historical specifications remain in
+the regime trees.
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-# Install only a reviewed regime-specific dependency specification.
-git lfs pull
+git lfs install
+GIT_LFS_SKIP_SMUDGE=1 git clone \
+  https://github.com/Emma-Grspl/Compressible_Kelvin_Helmholtz_eigenvalues_eigenmodes_with_PINNs.git
+cd Compressible_Kelvin_Helmholtz_eigenvalues_eigenmodes_with_PINNs
+
+python3.11 -m venv .venv-cpu
+source .venv-cpu/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements/cpu-canary-py311.txt
 ```
 
-No repository command automatically installs dependencies.
+Fetch only the four LFS objects used by the first representative canary in each
+regime (14,248,077 bytes, 13.59 MiB total):
+
+```bash
+git lfs pull --exclude="" --include="subsonic/atlas/models/p3_atlas/checkpoints/HM2_NEUTRAL2/joint/model_state.pt,subsonic/data/p3/sealed_test2000_v1/labels/T2000_0000.npz,supersonic/atlas/checkpoints/REFERENCE/PINN_09/selected_checkpoint.pt,supersonic/classical/references/REF2000_FIX1/points/ID0667/mode_strict.npz"
+```
+
+Run the lightweight repository tests, then strictly load the two historical
+models and reproduce their archived CPU canaries:
+
+```bash
+python -m pytest -p no:cacheprovider -m "not exhaustive" -q
+python scripts/verify/run_cpu_canaries.py --regime all
+```
+
+The subsonic example is `T2000_0000` routed to `HM2_NEUTRAL2`; the supersonic
+example is REFERENCE target 667 routed to `PINN_09`. The wrapper calls the
+preserved validators and strict state-dictionary loading; it performs no
+training, optimization, shooting, or new classical solve. To materialize the
+complete current archive instead, run `git lfs pull`. The final publication
+attestation reports an approximately 17 GB all-reference LFS scope; transfer
+volume depends on the selected refs and the local LFS cache.
+
+No repository command installs dependencies implicitly. Figure conversion
+additionally requires `rsvg-convert` from librsvg; the scripts print
+platform-specific installation hints if it is missing.
 
 ## Publication assets
 
@@ -114,15 +174,12 @@ models or solvers. See `documentation/publication/FINAL_PUBLICATION_CLOSEOUT_REP
 
 ## Representative read-only workflows
 
-Subsonic strict-loading and CPU-inference canaries are implemented by
-`subsonic/scripts/verify/validate_local_inference.py`. Supersonic trainers and
-resolved configurations are under `supersonic/scripts/pipelines/`; canonical
-checkpoint paths are resolved through the model registry. Always use strict
-state-dictionary loading and the architecture paired with the checkpoint.
+The minimal cross-regime command above calls the subsonic strict-loading
+validator and the historical supersonic F04 inference adapter on one archived
+case per regime. For the larger subsonic historical validation scope:
 
 ```bash
 python subsonic/scripts/verify/validate_local_inference.py --skip-all-frozen
-python -m pytest -m "not exhaustive" -q
 ```
 
 Classical and shooting entry points are preserved in `subsonic/classical/`,
@@ -147,9 +204,9 @@ python -m pytest -q
 Missing large artifacts are failures in exhaustive mode, not silent skips.
 Historical solver and inference canaries retain their original tolerances.
 
-Start with [`documentation/README.md`](documentation/README.md), then consult
-the regime README files and the final handover report under
-`documentation/repository_restructuring/`.
+Installation and two reproduced canaries are not equivalent to a full campaign
+reproduction or a complete archive-integrity audit. See
+[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) for the exact distinction.
 
 ## Licence status
 

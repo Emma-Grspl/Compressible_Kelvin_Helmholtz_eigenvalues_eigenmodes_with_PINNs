@@ -32,11 +32,17 @@ The retained release-level headline counts are 5,602/6,000 joint successes for d
 
 The internal `REF2000_FIX1` link was rewritten only to point to the copied target inside this repository. Its resolved scientific directory is byte-preserved.
 
-## Subsonic assets available at migration time
+## Subsonic canonical and harmonized assets
 
-The local subsonic repository contains article-facing figures and tables under `subsonic/figures/article/`, plus classical references, selected checkpoints, P1–P4 results, validation evidence, and generation sources. Those artifacts are preserved in full.
-
-They are not declared to be the final selection for the common manuscript. The source repository describes its figure set as a proposal requiring author approval, and the harmonized subsonic classical/shooting campaigns are still pending. Historical P4 outputs therefore remain historical evidence rather than the final common-protocol result.
+The local subsonic repository contains article-facing figures and tables under
+`subsonic/figures/article/`, plus classical references, selected checkpoints,
+P1–P4 results, validation evidence, and generation sources. Those artifacts are
+preserved in full. The migration-era note that harmonization was still pending
+has been superseded: the frozen harmonized P4 release is now present at
+`subsonic/experiments/results/p4/KH_SUB_P4_HARMONIZED_20261212_V1/`. Its active
+C1 comparison covers nine direct/PINN-seeded configurations (18,000 paired
+attempts) and three random seeds (6,000 attempts). Earlier P4 variants remain
+historical evidence and are not rewritten.
 
 Key preserved collections include:
 
@@ -49,7 +55,10 @@ Key preserved collections include:
 
 ## Common manuscript
 
-`manuscript/` is intentionally not populated with copied regime-specific manuscripts. It is the clean workspace for the future joint article. Promotion into this directory requires an explicit editorial decision and must not overwrite the regime-specific provenance copies.
+`manuscript/` contains the organized joint-article workspace. The active
+manuscript-integration assets are under `assets_article/`. Regime-specific
+provenance copies remain separate and must not be overwritten by editorial
+updates.
 
 ## Known documentary discrepancy
 

@@ -52,6 +52,12 @@ export_publication_figure(figure, output_stem)
 exports. The repository QA checks format triplets, PNG resolution, font embedding
 markers, and registered provenance.
 
+SVG-only active generators use `vector_export.py`, which centralizes
+`rsvg-convert` discovery, PDF/PNG conversion, and PNG resolution verification.
+No active converter requires macOS `sips`. The path was tested with librsvg
+2.61.3 on macOS/arm64; Linux and conda installation hints are emitted when the
+renderer is missing, but those platforms were not tested in this intervention.
+
 ## Historical-asset limitation
 
 The current active collections were materialized from validated historical

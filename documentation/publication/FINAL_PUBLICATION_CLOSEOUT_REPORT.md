@@ -24,7 +24,7 @@ The generator is
 `scripts/figure_generation/regenerate_critical_figures_svg.py`. The source and
 output hashes are recorded in
 `data/figure_sources/critical_figure_corrections_manifest.json`. It creates SVG,
-vector PDF, and 320 dpi PNG exports without a plotting-library installation.
+vector PDF, and true 360 dpi PNG exports without a plotting-library installation.
 The 24 affected registry rows and all 12 central publication copies were
 verified against their recorded SHA-256 values.
 
@@ -47,7 +47,7 @@ Generator and manifest:
 - `data/figure_sources/complex_eigenmode_composition_manifest.json`.
 
 All three formats are synchronized between `figures/article/` and the central
-Section 5 asset directory. The PNG is 320 dpi and 2,400 pixels wide.
+Section 5 asset directory. The PNG is 360 dpi and 2,700 pixels wide.
 
 ## Manuscript integration and diagnostic definitions
 
@@ -95,10 +95,19 @@ relicensed.
 - corrected registry hashes: 24/24 PASS;
 - central corrected-copy hashes: 12/12 PASS;
 - complex composition manifest: PASS;
-- corrected PNG resolution: five active publication PNGs at 320 dpi;
+- corrected PNG resolution: five active publication PNGs at 360 dpi;
 - manuscript mapping: 7 main + 20 Supplementary, 27/27 sources present;
 - Python syntax parsing for the three affected generators: PASS;
+- clean Python 3.11 CPU installation: PASS;
+- frozen subsonic and supersonic inference canaries: PASS;
 - non-exhaustive repository suite: 12 passed, 2 exhaustive tests deselected.
+
+The active vector conversion is centralized in
+`scripts/figure_generation/vector_export.py`. It uses `rsvg-convert` for true
+rasterization and writes the standard PNG physical-resolution chunk directly;
+the previous mandatory macOS `sips` dependency has been removed. This path was
+tested with librsvg 2.61.3 on macOS/arm64. Linux/conda use is supported by the
+design and installation hints but was not executed in this closeout.
 
 The 61,000-plus-file inventory and strict loading of all checkpoints were not
 rerun because no scientific binary was modified. Earlier exhaustive evidence
@@ -111,9 +120,9 @@ misrepresented here as a new run.
 python3 -B scripts/figure_generation/regenerate_critical_figures_svg.py \
   --output /private/tmp/kh_critical_fast --synchronize
 python3 -B scripts/figure_generation/compose_complex_eigenmode_publication.py
-PYTHONDONTWRITEBYTECODE=1 \
-  /Users/emma.grospellier/Documents/KH_ARTICLE_SUBSONIC/.venv/bin/python \
-  -m pytest -p no:cacheprovider -m "not exhaustive" -q
+python -m pip install -r requirements/cpu-canary-py311.txt
+python scripts/verify/run_cpu_canaries.py --regime all
+python -m pytest -p no:cacheprovider -m "not exhaustive" -q
 ```
 
 ## Git publication

@@ -1,5 +1,12 @@
 # Final graphical regeneration report
 
+> Historical execution record. For the current 360 dpi correction, portable
+> conversion path, synchronized hashes, and final repository status, see
+> `FINAL_PUBLICATION_CLOSEOUT_REPORT.md` and
+> `PROFESSIONAL_REPOSITORY_FINISHING_REPORT.md`. The unresolved gates recorded
+> below describe this earlier regeneration stage and are not rewritten as if
+> they had passed at that time.
+
 > Historical intermediate report. Its “PARTIAL PASS” and Git status describe
 > the earlier regeneration stage and are superseded by
 > `FINAL_PUBLICATION_CLOSEOUT_REPORT.md`.

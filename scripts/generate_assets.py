@@ -12,9 +12,9 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
-import shutil
-import subprocess
 from pathlib import Path
+
+from figure_generation.vector_export import render_png as render_svg_png
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,12 +42,7 @@ def selected(row: dict[str, str], scope: str, figure: str | None) -> bool:
 
 
 def render_png(svg: Path, png: Path) -> None:
-    renderer = shutil.which("rsvg-convert")
-    metadata = shutil.which("sips")
-    if renderer is None or metadata is None:
-        raise RuntimeError("rsvg-convert and sips are required to create 360 dpi PNG exports")
-    subprocess.run([renderer, "--format", "png", "--dpi-x", "360", "--dpi-y", "360", "--output", str(png), str(svg)], check=True)
-    subprocess.run([metadata, "--setProperty", "dpiWidth", "360", "--setProperty", "dpiHeight", "360", str(png)], check=True, stdout=subprocess.DEVNULL)
+    render_svg_png(svg, png)
 
 
 def materialize(scope: str, figure: str | None, verify_only: bool) -> tuple[int, int]:

@@ -15,11 +15,12 @@ import json
 import math
 import os
 import shutil
-import subprocess
 from collections import Counter, defaultdict
 from html import escape
 from pathlib import Path
 from typing import Iterable
+
+from vector_export import PUBLICATION_DPI, export_svg, update_manuscript_sync_manifest
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -134,10 +135,7 @@ def ecdf_points(values: list[float], x, y, w, h, lo, hi, max_points=450) -> list
 
 
 def export(svg_path: Path):
-    subprocess.run(["rsvg-convert", "-f", "pdf", "-o", str(svg_path.with_suffix(".pdf")), str(svg_path)], check=True)
-    png = svg_path.with_suffix(".png")
-    subprocess.run(["rsvg-convert", "-f", "png", "-d", "320", "-p", "320", "-o", str(png), str(svg_path)], check=True)
-    subprocess.run(["sips", "--setProperty", "dpiWidth", "320", "--setProperty", "dpiHeight", "320", str(png)], check=True, stdout=subprocess.DEVNULL)
+    export_svg(svg_path)
 
 
 def method_figure(out: Path) -> list[Path]:
@@ -377,7 +375,7 @@ def synchronize(output: Path, selected: list[str], manifest: dict) -> int:
         copied += 1
     temporary = registry.with_suffix(".csv.tmp")
     with temporary.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fieldnames)
+        writer = csv.DictWriter(stream, fieldnames=fieldnames, lineterminator="\n")
         writer.writeheader(); writer.writerows(registry_rows)
     os.replace(temporary, registry)
     for name in selected:
@@ -386,6 +384,16 @@ def synchronize(output: Path, selected: list[str], manifest: dict) -> int:
         for extension in ("pdf", "png", "svg"):
             shutil.copy2(output / f"{name}.{extension}", stem.with_suffix(f".{extension}"))
             copied += 1
+    active_sources = {
+        "method_success_and_spectral_error": ROOT / "subsonic/figures/main/method_success_and_spectral_error",
+        "acceptance_rescoring_transitions": ROOT / "subsonic/figures/main/acceptance_rescoring_transitions",
+        "spectral_prediction_accuracy": ROOT / "supersonic/figures/main/spectral_prediction_accuracy",
+        "robustness_and_local_failure_structure": ROOT / "supersonic/figures/main/robustness_and_local_failure_structure",
+    }
+    update_manuscript_sync_manifest(
+        ROOT,
+        {ARTICLE_COPIES[name].name: active_sources[name] for name in selected},
+    )
     manifest_path = ROOT / "data/figure_sources/critical_figure_corrections_manifest.json"
     manifest_path.write_text(json.dumps({**manifest, "synchronized_outputs": copied}, indent=2) + "\n", encoding="utf-8")
     return copied
@@ -408,8 +416,11 @@ def main() -> None:
         "scientific_computation_performed": False,
         "figures": selected,
         "sources": [{"path": path.relative_to(ROOT).as_posix(), "sha256": sha256(path)} for path in sources if path.exists()],
-        "outputs": [{"path": str(path), "sha256": sha256(path)} for path in outputs],
-        "export": {"svg": "native vector", "pdf": "rsvg-convert vector PDF", "png_dpi": 320},
+        "outputs": [
+            {"path": path.relative_to(args.output).as_posix(), "sha256": sha256(path)}
+            for path in outputs
+        ],
+        "export": {"svg": "native vector", "pdf": "rsvg-convert vector PDF", "png_dpi": PUBLICATION_DPI},
     }
     (args.output / "CRITICAL_FIGURES_MANIFEST.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     if args.synchronize:

@@ -15,9 +15,10 @@ import json
 import os
 import re
 import shutil
-import subprocess
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+from vector_export import PUBLICATION_DPI, export_svg, update_manuscript_sync_manifest
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -142,12 +143,7 @@ def build(destination: Path) -> dict:
         xpos += width * scale_factor + gap
     destination.parent.mkdir(parents=True, exist_ok=True)
     ET.ElementTree(canvas).write(destination, encoding="utf-8", xml_declaration=True)
-    pdf = destination.with_suffix(".pdf")
-    png = destination.with_suffix(".png")
-    subprocess.run(["rsvg-convert", "-f", "pdf", "-o", str(pdf), str(destination)], check=True)
-    subprocess.run(["rsvg-convert", "-f", "png", "-d", "320", "-p", "320", "-o", str(png), str(destination)], check=True)
-    subprocess.run(["sips", "--setProperty", "dpiWidth", "320", "--setProperty", "dpiHeight", "320", str(png)], check=True, stdout=subprocess.DEVNULL)
-    return {"svg": destination, "pdf": pdf, "png": png}
+    return export_svg(destination)
 
 
 def update_registry() -> int:
@@ -182,7 +178,7 @@ def update_registry() -> int:
             updated += 1
     temporary = registry.with_suffix(".csv.tmp")
     with temporary.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fieldnames)
+        writer = csv.DictWriter(stream, fieldnames=fieldnames, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     os.replace(temporary, registry)
@@ -199,6 +195,7 @@ def main() -> None:
     manifest = {
         "status": "PASS",
         "scientific_computation_performed": False,
+        "png_dpi": PUBLICATION_DPI,
         "panel_mapping": {
             "a-b": "subsonic M=0.9266, eta=0.8623, alpha=0.3243; pressure and transverse velocity; eta-aware (p,q)",
             "c-d": "subsonic M=0.3937, eta=0.1512, alpha=0.1390; pressure and transverse velocity; scaled derivative",
@@ -217,6 +214,10 @@ def main() -> None:
     }
     manifest_path = ROOT / "data/figure_sources/complex_eigenmode_composition_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    print(
+        "complex_eigenmode_sync_rows="
+        f"{update_manuscript_sync_manifest(ROOT, {'complex_eigenmode_reconstruction': OUTPUTS[0]})}"
+    )
     print(f"complex_eigenmode_registry_rows={update_registry()}")
     print("complex_eigenmode_composition=PASS")
 
