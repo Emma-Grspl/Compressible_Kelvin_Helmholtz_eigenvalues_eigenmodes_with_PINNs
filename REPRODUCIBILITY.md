@@ -54,8 +54,11 @@ benchmark, or cross-platform reproducibility.
 
 Clone without automatic LFS smudging, install the tested environment, and pull
 only the representative canary objects as documented in `README.md`. The four
-large objects total 14,248,077 bytes (13.59 MiB): one checkpoint and one
-reference mode/label per regime. Small JSON, CSV, configuration, architecture,
+allowlisted objects total 14,248,077 bytes (13.588025 MiB): one checkpoint and one
+reference mode/label per regime. The supersonic mode is the classical reference
+mode consumed by `run_cpu_canaries.py` through the `REF2000_FIX1` symlink. This total is computed from the committed LFS
+pointers and is exposed by `scripts/verify/verify_tiers.py`; it is not a full
+archive download. Small JSON, CSV, configuration, architecture,
 and scoring sources arrive through ordinary Git.
 
 `git lfs pull` materializes the complete current checkout. The final
@@ -102,15 +105,49 @@ The following claims must remain separate:
 
 ## Safe verification order
 
-1. Run `python -m pytest -m "not exhaustive" -q` without full LFS data.
-2. Pull the four targeted LFS objects and run
+1. Run `python scripts/verify/verify_tiers.py --mode metadata` and
+   `python -m pytest -m metadata -q` without materializing LFS binaries.
+2. Inspect `python scripts/verify/verify_tiers.py --mode canary --dry-run`,
+   materialize only the four listed paths (including the symlink-resolved classical
+reference mode), then run
    `python scripts/verify/run_cpu_canaries.py --regime all`.
 3. Read the regime manifests before expanding scope.
-4. Pull the complete LFS checkout only when an exhaustive local audit or a
-   larger archived workflow is actually required.
-5. Run `python -m pytest -q` only with the full materialized scientific tree;
+4. Pull the complete LFS checkout only when an archive audit or larger archived
+   workflow is explicitly required.
+5. Run `python -m pytest -m figure -q` or `-m checkpoint_integrity -q` only
+   with the corresponding allowlist materialized. Run `python -m pytest -q`
+   only with the full materialized scientific tree;
    missing large artifacts are failures, not silent skips.
 
 The known malformed byte-preserved historical `MANIFEST_S8.json`, unresolved
 historical paths, and untested full campaign environments remain documented
 limitations. No PASS is inferred for those scopes.
+
+## Final lightweight verification on 2026-12-30
+
+A new isolated environment was created at `/private/tmp/kh_repo_verify_20261230`
+with Python 3.11.14 on macOS/arm64. The pinned metadata and CPU-canary
+requirements installed successfully: pytest 9.2.0, Pillow 13.0.0, PyTorch 2.1.1,
+NumPy 1.26.4, SciPy 1.17.1, pandas 3.0.6, Matplotlib 3.11.2, PyYAML 6.0.4,
+and h5py 3.16.0.
+
+A clean checkout at `/private/tmp/kh_repo_clean_20261230` was created from the
+local branch with LFS smudging disabled and an isolated `.git/lfs` directory.
+The metadata tier passed with `8 passed, 12 deselected` and zero LFS objects
+materialized. The four committed canary objects were then materialized and
+verified against their OIDs. The existing frozen CPU canaries passed with exit
+code 0:
+
+- Subsonic `T2000_0000`: maximum absolute metric delta
+  `1.1102230246251565e-15`; route `HM2_NEUTRAL2`; mask size 1,938.
+- Supersonic REFERENCE target 667: maximum spectral delta
+  `2.9802322387695312e-08` (tolerance `5e-5`); modal metric deltas were
+  `3.430073362495345e-08`, `3.773716894528434e-10`, and
+  `1.4654033542171874e-10` for `p_rel_l2`, `p_overlap`, and `dp_overlap`;
+  mask size 241; route `PINN_09`.
+
+The run emitted only the historical PyTorch `TypedStorage` deprecation warning.
+No training, shooting, classical solve, timing measurement or Slurm job ran.
+The claim-register generator was also replayed in the clean checkout after a
+single syntax correction; its 19-row CSV and JSON outputs matched the committed
+register byte-for-byte.

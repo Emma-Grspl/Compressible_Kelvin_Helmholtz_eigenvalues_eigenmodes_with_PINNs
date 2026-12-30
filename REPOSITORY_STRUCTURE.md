@@ -4,18 +4,21 @@ This document describes the implemented repository, not a proposed layout.
 
 ```text
 ARTICLE_KH/
-├── README.md
-├── REPOSITORY_STRUCTURE.md
+├── README.md / REPRODUCIBILITY.md / CANONICAL_ASSETS.md
+├── REPOSITORY_STRUCTURE.md / METHODOLOGICAL_DIFFERENCES.md / pytest.ini
 ├── documentation/
 │   ├── methodology/ publication/ reproducibility/
 │   ├── complementary_scientific_validation/
 │   ├── computational_benchmark/ cross_regime_audit/
 │   ├── historical_publication_releases/ migration/
 │   └── repository_restructuring/
-├── data/figure_sources/
-├── scripts/{figure_generation,repository}/
+├── archives/                         # historical figure/archive locators
+├── data/figure_sources/              # active figure provenance and sync
+├── requirements/                     # practical, non-historical environments
+├── scripts/{figure_generation,repository,verify}/
 ├── figures/{main,supplementary,article}/
 ├── assets_article/{main,supplementary}/
+├── manuscript/{main,supplementary,bibliography}/  # organized workspace; no imported final manuscript
 ├── subsonic/
 │   ├── atlas/ classical/ configs/ data/ evaluation/ experiments/
 │   ├── figures/{main,supplementary,article}/
@@ -24,7 +27,7 @@ ARTICLE_KH/
 │   ├── atlas/ benchmarks/ classical/ evaluation/ experiments/
 │   ├── figures/{main,supplementary,article}/
 │   └── provenance/ reports/ scripts/
-└── test/
+└── test/                             # tiered metadata, figure, checkpoint and archive tests
 ```
 
 ## Separation of concerns
@@ -68,6 +71,9 @@ its preserved release asset, SHA-256, destination, style contract, and
 materialization status. Numerical source paths and original plotting scripts
 remain documented in the adjacent release manifests.
 
-The `test/` suite has a small CPU-only smoke mode and an exhaustive local mode.
-Regime-specific frozen validators retain strict checkpoint loading and scientific
-canaries instead of duplicating architectures or tolerances in a new wrapper.
+The `test/` suite is tiered. `metadata` is pointer-safe; `figure`,
+`checkpoint_integrity`, `archive_integrity` and `exhaustive` require their
+explicit materialized scopes. `scripts/verify/verify_tiers.py` lists selectors
+and canary inputs. Regime-specific frozen validators retain strict checkpoint
+loading and scientific canaries instead of duplicating architectures or
+tolerances in a new wrapper.

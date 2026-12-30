@@ -5,6 +5,7 @@ import hashlib
 import re
 from pathlib import Path
 
+import pytest
 from PIL import Image
 
 
@@ -59,6 +60,7 @@ def test_central_style_contract(repository_root: Path) -> None:
     assert 'FONT_FAMILY = "DejaVu Sans"' in style
 
 
+@pytest.mark.figure
 def test_figure_registry_and_materialized_hashes(repository_root: Path) -> None:
     registry = repository_root / "data/figure_sources/figure_provenance_registry.csv"
     rows = list(csv.DictReader(registry.open(encoding="utf-8", newline="")))
@@ -78,6 +80,7 @@ def test_figure_registry_and_materialized_hashes(repository_root: Path) -> None:
         assert (repository_root / row["original_plotting_script"]).is_file(), row["original_plotting_script"]
 
 
+@pytest.mark.figure
 def test_publication_png_resolution(repository_root: Path) -> None:
     for collection in FIGURE_COLLECTIONS + ("assets_article",):
         for path in (repository_root / collection).rglob("*.png"):
@@ -89,6 +92,7 @@ def test_publication_png_resolution(repository_root: Path) -> None:
             assert min(dpi) >= 299.5, (path, dpi)
 
 
+@pytest.mark.figure
 def test_corrected_publication_pngs_are_360_dpi(repository_root: Path) -> None:
     names = {
         "subsonic_method_success_and_spectral_error.png",
@@ -128,3 +132,45 @@ def test_core_markdown_links_resolve(repository_root: Path) -> None:
                 continue
             path = (document.parent / target.split("#", 1)[0]).resolve()
             assert path.exists(), f"broken link in {document}: {target}"
+
+
+@pytest.mark.metadata
+def test_active_document_links_and_anchors(repository_root: Path) -> None:
+    documents = [
+        "README.md", "REPOSITORY_STRUCTURE.md", "REPRODUCIBILITY.md",
+        "CANONICAL_ASSETS.md", "METHODOLOGICAL_DIFFERENCES.md",
+        "documentation/methodology/README.md",
+        "documentation/publication/README.md",
+        "documentation/publication/CLAIM_EVIDENCE_REGISTER.md",
+        "documentation/computational_benchmark/T0_T1_T2_RESULTS_V1_20261215/README.md",
+    ]
+    pattern = re.compile(r"\[[^]]+\]\(([^)]+)\)")
+    heading_pattern = re.compile(r"^#+\s+(.+?)\s*$", re.MULTILINE)
+    for relative in documents:
+        document = repository_root / relative
+        assert document.is_file(), relative
+        text = document.read_text(encoding="utf-8")
+        headings = {re.sub(r"[^a-z0-9 -]", "", h.lower()).replace(" ", "-") for h in heading_pattern.findall(text)}
+        for target in pattern.findall(text):
+            if "://" in target:
+                continue
+            path_text, _, fragment = target.partition("#")
+            path = (document.parent / path_text).resolve() if path_text else document
+            assert repository_root.resolve() in path.parents or path == repository_root.resolve(), f"path escapes root: {target}"
+            assert path.exists(), f"broken active link in {document}: {target}"
+            if fragment:
+                assert fragment.lower() in headings, f"missing active anchor in {document}: {target}"
+
+
+@pytest.mark.metadata
+def test_active_wrappers_have_no_personal_absolute_paths(repository_root: Path) -> None:
+    forbidden = re.compile(r"/(?:Users|home|lustre|gpfs|ccc)/")
+    active = [
+        repository_root / "scripts/generate_assets.py",
+        repository_root / "scripts/figure_generation/kh_publication_style.py",
+        repository_root / "scripts/verify/verify_tiers.py",
+        repository_root / "scripts/verify/run_cpu_canaries.py",
+        repository_root / "scripts/verify/build_claim_evidence_register.py",
+    ]
+    for path in active:
+        assert not forbidden.search(path.read_text(encoding="utf-8")), path

@@ -1,0 +1,35 @@
+name: metadata-tier
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out text and metadata only
+        uses: actions/checkout@v4.2.2
+        with:
+          fetch-depth: 1
+          lfs: false
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5.6.0
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements/metadata-ci.txt
+      - name: Install metadata requirements
+        run: python -m pip install -r requirements/metadata-ci.txt
+      - name: List verification tiers
+        run: python scripts/verify/verify_tiers.py --list
+      - name: Run pointer-safe metadata tests
+        run: python -m pytest -m metadata -q
+
+# This workflow is a local branch draft. It has not been pushed or observed in
+# a public Actions run; no README badge or green CI claim is authorized yet.
