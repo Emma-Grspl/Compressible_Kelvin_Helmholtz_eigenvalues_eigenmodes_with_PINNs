@@ -54,8 +54,10 @@ benchmark, or cross-platform reproducibility.
 
 Clone without automatic LFS smudging, install the tested environment, and pull
 only the representative canary objects as documented in `README.md`. The four
-large objects total 14,248,077 bytes (13.59 MiB): one checkpoint and one
-reference mode/label per regime. Small JSON, CSV, configuration, architecture,
+allowlisted objects total 14,302,838 bytes (13.640249 MiB): one checkpoint and one
+reference mode/label per regime. This total is computed from the committed LFS
+pointers and is exposed by `scripts/verify/verify_tiers.py`; it is not a full
+archive download. Small JSON, CSV, configuration, architecture,
 and scoring sources arrive through ordinary Git.
 
 `git lfs pull` materializes the complete current checkout. The final
@@ -102,13 +104,17 @@ The following claims must remain separate:
 
 ## Safe verification order
 
-1. Run `python -m pytest -m "not exhaustive" -q` without full LFS data.
-2. Pull the four targeted LFS objects and run
+1. Run `python scripts/verify/verify_tiers.py --mode metadata` and
+   `python -m pytest -m metadata -q` without materializing LFS binaries.
+2. Inspect `python scripts/verify/verify_tiers.py --mode canary --dry-run`,
+   materialize only the four listed paths, then run
    `python scripts/verify/run_cpu_canaries.py --regime all`.
 3. Read the regime manifests before expanding scope.
-4. Pull the complete LFS checkout only when an exhaustive local audit or a
-   larger archived workflow is actually required.
-5. Run `python -m pytest -q` only with the full materialized scientific tree;
+4. Pull the complete LFS checkout only when an archive audit or larger archived
+   workflow is explicitly required.
+5. Run `python -m pytest -m figure -q` or `-m checkpoint_integrity -q` only
+   with the corresponding allowlist materialized. Run `python -m pytest -q`
+   only with the full materialized scientific tree;
    missing large artifacts are failures, not silent skips.
 
 The known malformed byte-preserved historical `MANIFEST_S8.json`, unresolved

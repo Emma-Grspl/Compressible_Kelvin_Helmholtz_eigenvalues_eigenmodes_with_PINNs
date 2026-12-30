@@ -26,7 +26,7 @@ The subsonic P3 atlas uses its frozen deterministic atlas metadata and local cha
 
 Both regimes contain direct PINN, PINN-seeded shooting, and random-shooting evidence, but the campaign definitions, random initializations, evaluation masks, certifications, and timing scopes are regime-specific. Historical timing values must not be combined into a single cost comparison without verifying matched hardware and end-to-end boundaries.
 
-The current supersonic publication release uses nearest-anchor results. The subsonic P4 comparison is preserved as historical evidence while harmonized classical and shooting campaigns remain in progress externally.
+The current supersonic publication release uses nearest-anchor results. The subsonic P4 comparison is preserved as historical evidence, and the completed harmonized P4 release is present at `subsonic/experiments/results/p4/KH_SUB_P4_HARMONIZED_20261212_V1/`. Its status is documented in `CANONICAL_ASSETS.md`; the migration-era pending note remains historical.
 
 ## Reproducibility boundary
 

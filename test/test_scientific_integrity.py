@@ -19,6 +19,7 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+@pytest.mark.checkpoint_integrity
 def test_canonical_checkpoint_manifests(repository_root: Path) -> None:
     sub_registry = repository_root / "subsonic/atlas/models/MODEL_REGISTRY.csv"
     sub_rows = list(csv.DictReader(sub_registry.open(newline="", encoding="utf-8")))
@@ -41,7 +42,8 @@ def test_canonical_checkpoint_manifests(repository_root: Path) -> None:
         assert sha256(path) == row["checkpoint_sha256"], path
 
 
-def test_relocation_mapping_is_byte_identical(repository_root: Path) -> None:
+@pytest.mark.metadata
+def test_relocation_mapping_records_historical_byte_identity(repository_root: Path) -> None:
     mapping = repository_root / "documentation/repository_restructuring/old_to_new_path_mapping.csv"
     rows = list(csv.DictReader(mapping.open(newline="", encoding="utf-8")))
     assert rows
@@ -49,6 +51,7 @@ def test_relocation_mapping_is_byte_identical(repository_root: Path) -> None:
     assert all(row["sha256_before"] == row["sha256_after"] for row in rows)
 
 
+@pytest.mark.metadata
 def test_archived_strict_load_reports_cover_canonical_experts(repository_root: Path) -> None:
     validation = repository_root / "documentation/repository_restructuring/validation"
     sub = json.loads((validation / "subsonic_cpu_checkpoint_validation/CHECKPOINT_LOADABILITY_SUMMARY.json").read_text())
@@ -60,6 +63,7 @@ def test_archived_strict_load_reports_cover_canonical_experts(repository_root: P
     assert sup["strict_state_dict_loading"] is True
 
 
+@pytest.mark.archive_integrity
 @pytest.mark.exhaustive
 def test_all_preserved_artifacts_against_post_inventory(repository_root: Path) -> None:
     inventory = repository_root / "documentation/repository_restructuring/post_restructuring_inventory.csv"
@@ -73,6 +77,7 @@ def test_all_preserved_artifacts_against_post_inventory(repository_root: Path) -
         assert sha256(path) == row["sha256"], path
 
 
+@pytest.mark.checkpoint_integrity
 @pytest.mark.exhaustive
 def test_strict_checkpoint_loading_is_delegated_to_frozen_validators(repository_root: Path) -> None:
     sub_validator = repository_root / "subsonic/scripts/verify/validate_local_inference.py"

@@ -9,7 +9,7 @@ spectrum and modal fields directly or supplies an initial condition to the
 classical shooting solver.
 
 The repository provides executable implementations, trained checkpoints,
-classical eigenvalue/eigenmode references, independent method comparisons,
+classical eigenvalue/eigenmode references, historical and independent method comparisons,
 timing evidence, and manuscript-ready figures. It is also a
 provenance-preserving scientific archive: frozen datasets, checkpoints,
 historical releases, and their manifests are not silently recomputed.
@@ -26,12 +26,26 @@ sampled Mach–wavenumber support. See the [full PDF](assets_article/main/sectio
 |---|---|---:|
 | Canonical subsonic atlas | 50 experts; 720 unique TRAIN eigenpairs; historical sealed TEST of 2,000 points | 1,984 / 2,000 |
 | Canonical supersonic REFERENCE atlas | 17 experts; 246 unique training eigenpairs (358 local assignments); FIX1 REFERENCE of 2,000 points | 1,879 / 2,000 |
-| Independent subsonic C1 comparison | Direct and PINN-seeded: 9 configurations (`N680`, `N720`, `N800` × seeds 1234, 2345, 3456), 18,000 paired attempts each; random: seeds 11939, 24471, 39077, 6,000 attempts | direct 17,878/18,000; PINN-seeded 17,991/18,000; random 4,580/6,000 |
-| Independent supersonic release | Three 2,000-point atlases: `REFERENCE`, `SEED_2345`, `SEED_3456`; 6,000 attempts per method | direct 5,602/6,000; PINN-seeded 5,847/6,000; random 3,079/6,000 |
+| Historical subsonic C1 comparison | Development-era evaluation coordinates; direct and PINN-seeded: 9 configurations (`N680`, `N720`, `N800` × seeds 1234, 2345, 3456), 18,000 paired attempts each; random: seeds 11939, 24471, 39077, 6,000 attempts | direct 17,878/18,000; PINN-seeded 17,991/18,000; random 4,580/6,000 |
+| Historical supersonic FIX1 release | Development-era REF2000/FIX1 evaluation coordinates; three 2,000-point atlases: `REFERENCE`, `SEED_2345`, `SEED_3456`; 6,000 attempts per method | direct 5,602/6,000; PINN-seeded 5,847/6,000; random 3,079/6,000 |
 
-These are different populations and protocols. They do not establish an
-equal-accuracy speedup, a global stability boundary, or physical certification
-from prediction metrics alone.
+These are different populations and protocols. The historical rows above are
+not independent post-freeze coordinates.
+
+## Independent post-freeze validation
+
+The frozen P2 primary releases use 1,000 subsonic coordinates and 999 scorable
+supersonic coordinates. The canonical-budget comparisons are direct SUB
+2,979/3,000, PINN-seeded SUB 3,000/3,000, direct SUP 2,806/2,997, PINN-seeded
+SUP 2,943/2,997, nearest-anchor SUP 983/999, IDW SUP 965/999, and random
+SUB/SUP 2,304/3,000 and 1,577/2,997. The independent all-nine subsonic direct
+aggregate is 8,939/9,000 and is a distinct configuration aggregate.
+`P2_SUP_0571` remains ambiguous and is not substituted. See the [claim-to-evidence
+register](documentation/publication/CLAIM_EVIDENCE_REGISTER.md) for exact rows,
+filters, source hashes and limitations.
+
+They do not establish an equal-accuracy speedup, a global stability boundary, or
+physical certification from prediction metrics alone.
 
 ## Start here
 
@@ -39,7 +53,7 @@ from prediction metrics alone.
 - [Canonical models and scientific assets](CANONICAL_ASSETS.md)
 - [Subsonic](subsonic/atlas/README.md) and [supersonic](supersonic/atlas/README.md) model registries
 - [Classical references](supersonic/classical/README.md) and the [subsonic data index](subsonic/data/README.md)
-- [Independent validation](documentation/complementary_scientific_validation/README.md)
+- [Independent validation](documentation/complementary_scientific_validation/README.md) and [claim-to-evidence register](documentation/publication/CLAIM_EVIDENCE_REGISTER.md)
 - [Active figures](figures/README.md) and [publication assets](assets_article/README.md)
 - [Reproducibility status and tested CPU canaries](REPRODUCIBILITY.md)
 
@@ -112,17 +126,27 @@ python -m pip install -r requirements/cpu-canary-py311.txt
 ```
 
 Fetch only the four LFS objects used by the first representative canary in each
-regime (14,248,077 bytes, 13.59 MiB total):
+regime (14,302,838 bytes, 13.640249 MiB total; computed from the committed LFS
+pointers):
 
 ```bash
-git lfs pull --exclude="" --include="subsonic/atlas/models/p3_atlas/checkpoints/HM2_NEUTRAL2/joint/model_state.pt,subsonic/data/p3/sealed_test2000_v1/labels/T2000_0000.npz,supersonic/atlas/checkpoints/REFERENCE/PINN_09/selected_checkpoint.pt,supersonic/classical/references/REF2000_FIX1/points/ID0667/mode_strict.npz"
+git lfs pull --exclude="" --include="subsonic/atlas/models/p3_atlas/checkpoints/HM2_NEUTRAL2/joint/model_state.pt,subsonic/data/p3/sealed_test2000_v1/labels/T2000_0000.npz,supersonic/atlas/checkpoints/REFERENCE/PINN_09/selected_checkpoint.pt,supersonic/experiments/runtime/WORK/KH_SUP_REF2000_V1/experiments/baseline/campaign/ref2000_production_v2/results/block_068/target_0667/mode_strict.npz"
 ```
 
-Run the lightweight repository tests, then strictly load the two historical
-models and reproduce their archived CPU canaries:
+Run the pointer-safe metadata tier first. It does not open LFS-managed
+checkpoints or figures:
 
 ```bash
-python -m pytest -p no:cacheprovider -m "not exhaustive" -q
+python scripts/verify/verify_tiers.py --list
+python scripts/verify/verify_tiers.py --mode metadata
+python -m pytest -m metadata -q
+```
+
+After materializing exactly the four allowlisted objects above, strictly load
+the two historical models and reproduce their archived CPU canaries:
+
+```bash
+python scripts/verify/verify_tiers.py --mode canary --check-inputs
 python scripts/verify/run_cpu_canaries.py --regime all
 ```
 
@@ -194,10 +218,16 @@ defaults or recomputing a dataset.
 ## Validation modes
 
 ```bash
-# CPU-only CI/smoke checks; no scientific recomputation
-python -m pytest -m "not exhaustive" -q
+# Pointer-safe metadata checks; no LFS materialization
+python -m pytest -m metadata -q
 
-# Full local integrity pass; requires all Git LFS objects
+# Existing figure outputs, once their LFS inputs are materialized
+python -m pytest -m figure -q
+
+# Canonical checkpoint registry hashes, once 65+17 paths are materialized
+python -m pytest -m checkpoint_integrity -q
+
+# Complete local integrity pass; requires all Git LFS objects
 python -m pytest -q
 ```
 
