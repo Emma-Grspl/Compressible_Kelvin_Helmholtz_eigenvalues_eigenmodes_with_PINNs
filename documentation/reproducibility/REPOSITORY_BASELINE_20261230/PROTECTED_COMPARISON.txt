@@ -6,3 +6,11 @@ Protected scopes: subsonic/, supersonic/, archives/, documentation/complementary
 Result: no changed tracked path in protected scopes between baseline and audit commit.
 Result: no untracked path in protected scopes.
 No checkpoint, reference, result table, historical figure, manifest, archive or raw receipt was modified.
+
+Post-verification working-tree comparison
+----------------------------------------
+Command: git diff --name-only c34965deccc33acbf8955e86719a18456f10d971 HEAD -- subsonic supersonic archives documentation/complementary_scientific_validation data/figure_sources
+Exit code: 0; changed tracked paths: 0.
+Command: git ls-files --others --exclude-standard -- subsonic supersonic archives documentation/complementary_scientific_validation data/figure_sources
+Exit code: 0; untracked paths in protected scopes: 0.
+The lightweight verification changed only active documentation and verification tooling outside the protected scopes.

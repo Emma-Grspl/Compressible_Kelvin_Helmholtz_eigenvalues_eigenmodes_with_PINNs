@@ -126,11 +126,11 @@ python -m pip install -r requirements/cpu-canary-py311.txt
 ```
 
 Fetch only the four LFS objects used by the first representative canary in each
-regime (14,302,838 bytes, 13.640249 MiB total; computed from the committed LFS
+regime (14,248,077 bytes, 13.588025 MiB total; computed from the committed LFS
 pointers):
 
 ```bash
-git lfs pull --exclude="" --include="subsonic/atlas/models/p3_atlas/checkpoints/HM2_NEUTRAL2/joint/model_state.pt,subsonic/data/p3/sealed_test2000_v1/labels/T2000_0000.npz,supersonic/atlas/checkpoints/REFERENCE/PINN_09/selected_checkpoint.pt,supersonic/experiments/runtime/WORK/KH_SUP_REF2000_V1/experiments/baseline/campaign/ref2000_production_v2/results/block_068/target_0667/mode_strict.npz"
+git lfs pull --exclude="" --include="subsonic/atlas/models/p3_atlas/checkpoints/HM2_NEUTRAL2/joint/model_state.pt,subsonic/data/p3/sealed_test2000_v1/labels/T2000_0000.npz,supersonic/atlas/checkpoints/REFERENCE/PINN_09/selected_checkpoint.pt,supersonic/experiments/runtime/WORK/KH_SUP_REF2000_V1/references/CLASSICAL_REF2000_REBUILD_FIX1_20261205/points/ID0667/mode_strict.npz"
 ```
 
 Run the pointer-safe metadata tier first. It does not open LFS-managed
@@ -142,7 +142,9 @@ python scripts/verify/verify_tiers.py --mode metadata
 python -m pytest -m metadata -q
 ```
 
-After materializing exactly the four allowlisted objects above, strictly load
+After materializing exactly the four allowlisted objects above, including the
+classical reference mode consumed through the `supersonic/classical/references/REF2000_FIX1`
+symlink, strictly load
 the two historical models and reproduce their archived CPU canaries:
 
 ```bash

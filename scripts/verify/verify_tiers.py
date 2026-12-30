@@ -23,8 +23,8 @@ ALLOWLIST = (
     "subsonic/atlas/models/p3_atlas/checkpoints/HM2_NEUTRAL2/joint/model_state.pt",
     "subsonic/data/p3/sealed_test2000_v1/labels/T2000_0000.npz",
     "supersonic/atlas/checkpoints/REFERENCE/PINN_09/selected_checkpoint.pt",
-    "supersonic/experiments/runtime/WORK/KH_SUP_REF2000_V1/experiments/baseline/campaign/"
-    "ref2000_production_v2/results/block_068/target_0667/mode_strict.npz",
+    "supersonic/experiments/runtime/WORK/KH_SUP_REF2000_V1/references/"
+    "CLASSICAL_REF2000_REBUILD_FIX1_20261205/points/ID0667/mode_strict.npz",
 )
 TIERS = {
     "metadata": {

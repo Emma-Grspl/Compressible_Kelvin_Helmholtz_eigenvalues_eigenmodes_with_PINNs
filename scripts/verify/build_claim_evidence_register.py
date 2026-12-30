@@ -198,7 +198,7 @@ def main() -> None:
             rows.append(make_row(
                 f"P9_{regime.upper()}_{threshold.upper()}", source=p9, regime=regime,
                 campaign="KH_P9_FINAL_SCORING_V1", population="P9 paired threshold sensitivity",
-                configuration="ALL", method="PINN/direct paired comparison", result_column="both/pinn_only/dataonly_only/neither", result_value=f"both={row["both"]};pinn_only={row["pinn_only"]};dataonly_only={row["dataonly_only"]};neither={row["neither"]}",
+                configuration="ALL", method="PINN/direct paired comparison", result_column="both/pinn_only/dataonly_only/neither", result_value=f"both={row['both']};pinn_only={row['pinn_only']};dataonly_only={row['dataonly_only']};neither={row['neither']}",
                 attempts=row["n"], denominator=row["n"], unique_coordinates=row["distinct_coordinates"],
                 filter_id=f"population=scoring_primary;chart=ALL;threshold={threshold}", threshold=threshold,
                 scoring_script="documentation/complementary_scientific_validation/KH_P9_FINAL_SCORING_V1/score_p9.py",
