@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "KH_PROFESSIONAL_REPOSITORY_AUDIT_20261230",
+  "audit_date": "2026-12-30",
+  "status": "PARTIAL",
+  "status_vocabulary": [
+    "OK",
+    "FIXED",
+    "PARTIAL",
+    "BLOCKED",
+    "ABSENT",
+    "DECISION",
+    "NOT_RUN"
+  ],
+  "repository": {
+    "path": "/Users/emma.grospellier/Documents/ARTICLE_KH",
+    "baseline_head": "c34965deccc33acbf8955e86719a18456f10d971",
+    "technical_audit_commit": "c635417c94c6fcbfc353d8881aae756098c939f2",
+    "branch": "codex/professional-audit-20261230",
+    "remote": "https://github.com/Emma-Grspl/Compressible_Kelvin_Helmholtz_eigenvalues_eigenmodes_with_PINNs.git",
+    "remote_verified_at_baseline": true,
+    "push_performed": false,
+    "tags_created": false,
+    "licence_changed": false,
+    "untracked_user_file_preserved": "phasediagram (2).jpg"
+  },
+  "baseline_inventory": {
+    "path": "documentation/reproducibility/REPOSITORY_BASELINE_20261230/BASELINE.json",
+    "tracked_paths": 62360,
+    "protected_scientific_paths": 59819,
+    "lfs_pointer_paths": 11647,
+    "materialized_paths": 62351,
+    "materialized_lfs_paths": 11647,
+    "missing_tracked_paths": 0,
+    "lfs_fetch_performed": false,
+    "scientific_execution_performed": false
+  },
+  "protected_snapshot": {
+    "scopes": [
+      "subsonic/",
+      "supersonic/",
+      "archives/",
+      "documentation/complementary_scientific_validation/",
+      "data/figure_sources/"
+    ],
+    "comparison_receipt": "documentation/reproducibility/REPOSITORY_BASELINE_20261230/PROTECTED_COMPARISON.txt",
+    "changed_tracked_paths": 0,
+    "untracked_paths": 0,
+    "scientific_artifacts_modified": false,
+    "comparison_status": "OK"
+  },
+  "deliverables": {
+    "claim_register_csv": {
+      "path": "documentation/publication/CLAIM_EVIDENCE_REGISTER.csv",
+      "rows": 19,
+      "status": "OK"
+    },
+    "claim_register_json": {
+      "path": "documentation/publication/CLAIM_EVIDENCE_REGISTER.json",
+      "rows": 19,
+      "status": "OK"
+    },
+    "claim_register_guide": {
+      "path": "documentation/publication/CLAIM_EVIDENCE_REGISTER.md",
+      "status": "OK"
+    },
+    "baseline_receipt": {
+      "path": "documentation/reproducibility/REPOSITORY_BASELINE_20261230/",
+      "status": "OK"
+    },
+    "tier_verifier": {
+      "path": "scripts/verify/verify_tiers.py",
+      "status": "OK"
+    },
+    "metadata_workflow_draft": {
+      "path": ".github/workflows/metadata.yml",
+      "status": "DRAFT_NOT_OBSERVED"
+    },
+    "final_report": {
+      "path": "documentation/publication/PROFESSIONAL_REPOSITORY_AUDIT_20261230.md",
+      "status": "OK"
+    },
+    "status_json": {
+      "path": "documentation/publication/AUDIT_STATUS.json",
+      "status": "OK"
+    }
+  },
+  "checks": [
+    {
+      "id": "syntax_compile",
+      "status": "OK",
+      "command": "PYTHONPYCACHEPREFIX=/private/tmp/article_kh_audit_pycache python3 -m py_compile scripts/repository/build_baseline_inventory.py scripts/verify/verify_tiers.py scripts/verify/run_cpu_canaries.py scripts/verify/build_claim_evidence_register.py scripts/verify/validation_primitives.py test/test_repository_smoke.py test/test_scientific_integrity.py test/test_verification_primitives.py scripts/figure_generation/vector_export.py"
+    },
+    {
+      "id": "git_diff_check",
+      "status": "OK",
+      "command": "git diff --check"
+    },
+    {
+      "id": "active_document_links",
+      "status": "OK",
+      "evidence": "ACTIVE_DOC_LINK_CHECK PASS errors=[]"
+    },
+    {
+      "id": "active_wrapper_paths",
+      "status": "OK",
+      "evidence": "5 active wrappers checked; no absolute-path violation"
+    },
+    {
+      "id": "canary_lfs_inputs",
+      "status": "OK",
+      "command": "python3 scripts/verify/verify_tiers.py --mode canary --check-inputs",
+      "evidence": "4/4 materialized; SHA-256 equals declared LFS OID"
+    },
+    {
+      "id": "claim_register_hashes",
+      "status": "OK",
+      "evidence": "CLAIM_REGISTER_CHECK:PASS rows=19"
+    },
+    {
+      "id": "baseline_uniqueness",
+      "status": "OK",
+      "evidence": "BASELINE_UNIQUENESS:PASS rows=62360"
+    },
+    {
+      "id": "metadata_pytest",
+      "status": "BLOCKED",
+      "command": "python3 scripts/verify/verify_tiers.py --mode metadata",
+      "evidence": "No pytest module in current Python 3.14 environment; no dependency installed"
+    },
+    {
+      "id": "metadata_workflow_remote",
+      "status": "NOT_RUN",
+      "evidence": "Workflow is a local draft; no remote CI claim"
+    },
+    {
+      "id": "fresh_clone",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "full_lfs_fetch",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "archive_integrity",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "checkpoint_integrity",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "figure_tests",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "historical_execution",
+      "status": "NOT_RUN"
+    }
+  ],
+  "canary_allowlist": {
+    "path": "scripts/verify/CANARY_LFS_ALLOWLIST.csv",
+    "count": 4,
+    "declared_total_bytes": 14302838,
+    "status": "OK",
+    "entries": [
+      {
+        "role": "subsonic checkpoint",
+        "path": "subsonic/atlas/models/p3_atlas/checkpoints/HM2_NEUTRAL2/joint/model_state.pt",
+        "oid": "1559159e16fc755887ac28c061e0d3c365bceeca273040108792d3b843265d94",
+        "bytes": 10201634
+      },
+      {
+        "role": "subsonic label",
+        "path": "subsonic/data/p3/sealed_test2000_v1/labels/T2000_0000.npz",
+        "oid": "53755ad48870dc3e8ca6e03e14ddc3974990d624a60296cb56aa710c7a88ef25",
+        "bytes": 403819
+      },
+      {
+        "role": "supersonic checkpoint",
+        "path": "supersonic/atlas/checkpoints/REFERENCE/PINN_09/selected_checkpoint.pt",
+        "oid": "6ffb47513d4e84c3169d36ebbe921b4aca9f4f9a4997b6e54717c7420881d940",
+        "bytes": 3332421
+      },
+      {
+        "role": "supersonic reference mode",
+        "path": "supersonic/experiments/runtime/WORK/KH_SUP_REF2000_V1/experiments/baseline/campaign/ref2000_production_v2/results/block_068/target_0667/mode_strict.npz",
+        "oid": "d330e4acb93430198c0679e7f333c0cbce883ee19421f3f341e747945433240f",
+        "bytes": 364964
+      }
+    ]
+  },
+  "scientific_scope": {
+    "training": "NOT_RUN",
+    "shooting": "NOT_RUN",
+    "classical_solver": "NOT_RUN",
+    "slurm": "NOT_RUN",
+    "timing_rerun": "NOT_RUN",
+    "full_evaluation": "NOT_RUN",
+    "historical_results_changed": false,
+    "fresh_inference": false,
+    "interpretation": "Documentation and verification hardening only; no new scientific result is asserted."
+  },
+  "known_blockers_and_decisions": [
+    {
+      "id": "pytest_dependency",
+      "status": "BLOCKED",
+      "detail": "pytest is absent from both checked local Python environments; installing dependencies requires explicit authorization."
+    },
+    {
+      "id": "licence",
+      "status": "DECISION",
+      "detail": "No licence was added or inferred."
+    },
+    {
+      "id": "authorship_citation_doi",
+      "status": "DECISION",
+      "detail": "Author, citation and DOI metadata remain for maintainer decision."
+    },
+    {
+      "id": "publication_release",
+      "status": "DECISION",
+      "detail": "Tag/release/public visibility remain intentionally untouched."
+    },
+    {
+      "id": "manuscript",
+      "status": "PARTIAL",
+      "detail": "The external LaTeX manuscript was not imported or compiled."
+    }
+  ]
+}
