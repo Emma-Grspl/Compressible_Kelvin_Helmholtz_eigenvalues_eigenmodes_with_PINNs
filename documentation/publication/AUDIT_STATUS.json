@@ -13,7 +13,7 @@
     "DECISION",
     "NOT_RUN"
   ],
-  "status_interpretation": "The authorized lightweight reproducibility verification passed. Full archive, figure, checkpoint, archive, historical-execution, remote-CI and publication-release scopes remain intentionally unexecuted.",
+  "status_interpretation": "The authorized lightweight reproducibility verification passed at the tested commit 4506603a4ce2b3c7c968f4e9ede2b496134d5d0a. This turn is a bounded documentary correction/extension of the claim register only; no scientific verification was rerun. Full archive, figure, checkpoint, historical-execution, remote-CI and publication-release scopes remain intentionally unexecuted.",
   "repository": {
     "path": "/Users/emma.grospellier/Documents/ARTICLE_KH",
     "baseline_head": "c34965deccc33acbf8955e86719a18456f10d971",
@@ -25,7 +25,9 @@
     "push_performed": false,
     "tags_created": false,
     "licence_changed": false,
-    "untracked_user_file_preserved": "phasediagram (2).jpg"
+    "untracked_user_file_preserved": "phasediagram (2).jpg",
+    "tested_commit_before_documentary_corrections": "4506603a4ce2b3c7c968f4e9ede2b496134d5d0a",
+    "current_change_scope": "documentation-only claim-register correction after the tested commit"
   },
   "environment": {
     "venv": "/private/tmp/kh_repo_verify_20261230",
@@ -161,14 +163,42 @@
   },
   "claim_register_validation": {
     "status": "OK",
-    "rows": 19,
-    "hashed_paths_checked": 36,
+    "rows": 39,
+    "unique_claim_ids": 39,
+    "hashed_path_associations": 64,
+    "distinct_referenced_files": 21,
+    "historical_pre_extension_counts": {
+      "unique_claims": 19,
+      "path_hash_associations": 36,
+      "distinct_referenced_files": 12
+    },
     "generator_command": "python scripts/verify/build_claim_evidence_register.py",
     "generator_exit_code": 0,
-    "clean_checkout_csv_byte_compare": 0,
-    "clean_checkout_json_byte_compare": 0,
+    "csv_json_consistency": "PASS",
+    "source_hash_validation": "PASS",
+    "population_metadata_validation": "PASS",
+    "population_metadata_source": "frozen pointwise/reference records; generator assertions",
+    "population_metadata": {
+      "historical_subsonic_direct_unique_coordinates": 2000,
+      "historical_supersonic_direct_unique_coordinates": 2000,
+      "independent_subsonic_pinn_seeded_unique_coordinates": 1000,
+      "independent_subsonic_random_unique_coordinates": 1000,
+      "independent_supersonic_pinn_seeded_unique_coordinates": 999,
+      "independent_supersonic_random_unique_coordinates": 999,
+      "reference_release_subsonic_rows": 1000,
+      "reference_release_supersonic_rows": 1000,
+      "reference_release_supersonic_primary": 999,
+      "reference_release_supersonic_conservative": 988
+    },
+    "reference_branch_identity_regime": "subsonic+supersonic combined release; not supersonic-only",
+    "tested_commit": "4506603a4ce2b3c7c968f4e9ede2b496134d5d0a",
+    "documentation_only_after_tested_commit": true,
     "scoring_definitions_changed": false,
-    "masks_or_thresholds_changed": false
+    "masks_or_thresholds_changed": false,
+    "historical_reports_changed": false,
+    "protected_scientific_artifacts_changed": false,
+    "validation_command": "python3 scripts/verify/validate_claim_evidence_register.py",
+    "validation_exit_code": 0
   },
   "checks": [
     {
@@ -204,14 +234,14 @@
       "status": "OK",
       "command": "python scripts/verify/build_claim_evidence_register.py",
       "exit_code": 0,
-      "evidence": "19 rows; clean CSV/JSON byte-identical to committed outputs"
+      "evidence": "39 rows; 64 path/hash associations; 21 distinct referenced files; frozen population assertions passed"
     },
     {
       "id": "claim_register_hashes",
       "status": "OK",
       "command": "frozen register hash validation",
       "exit_code": 0,
-      "evidence": "19 rows; 36 source/scoring/output hashes"
+      "evidence": "39 unique claim IDs; 64 source/scoring/output hashes; all hashes match local files"
     },
     {
       "id": "active_document_paths",
@@ -285,7 +315,21 @@
     {
       "id": "full_publication_reproducibility",
       "status": "PARTIAL",
-      "evidence": "Not certified by two canaries or metadata checks."
+      "evidence": "Not certified by the bounded checks alone; full publication reproducibility remains outside scope."
+    },
+    {
+      "id": "claim_register_csv_json_consistency",
+      "status": "OK",
+      "command": "documentary CSV/JSON row and field comparison",
+      "exit_code": 0,
+      "evidence": "39 rows and fields match exactly"
+    },
+    {
+      "id": "claim_register_population_metadata",
+      "status": "OK",
+      "command": "python scripts/verify/build_claim_evidence_register.py",
+      "exit_code": 0,
+      "evidence": "Frozen pointwise counts asserted: historical 2,000/2,000; independent SUB 1,000; independent SUP 999"
     }
   ],
   "scientific_scope": {
@@ -345,21 +389,21 @@
   "deliverables": {
     "claim_register_csv": {
       "path": "documentation/publication/CLAIM_EVIDENCE_REGISTER.csv",
-      "rows": 19,
+      "rows": 39,
       "status": "OK"
     },
     "claim_register_json": {
       "path": "documentation/publication/CLAIM_EVIDENCE_REGISTER.json",
-      "rows": 19,
+      "rows": 39,
       "status": "OK"
     },
     "claim_register_generator": {
       "path": "scripts/verify/build_claim_evidence_register.py",
-      "status": "FIXED_SYNTAX_AND_REPLAYED"
+      "status": "FIXED_POPULATION_ASSERTIONS_AND_REPLAYED"
     },
     "claim_register_guide": {
       "path": "documentation/publication/CLAIM_EVIDENCE_REGISTER.md",
-      "status": "OK"
+      "status": "UPDATED_SCOPE_AND_COVERAGE"
     },
     "baseline_receipt": {
       "path": "documentation/reproducibility/REPOSITORY_BASELINE_20261230/",
@@ -379,11 +423,15 @@
     },
     "final_report": {
       "path": "documentation/publication/PROFESSIONAL_REPOSITORY_AUDIT_20261230.md",
-      "status": "UPDATED"
+      "status": "UPDATED_WITH_REGISTER_CORRECTIONS"
     },
     "status_json": {
       "path": "documentation/publication/AUDIT_STATUS.json",
-      "status": "UPDATED"
+      "status": "UPDATED_WITH_REGISTER_CORRECTIONS"
+    },
+    "claim_register_validator": {
+      "path": "scripts/verify/validate_claim_evidence_register.py",
+      "status": "ADDED_AND_PASSED"
     }
   }
 }

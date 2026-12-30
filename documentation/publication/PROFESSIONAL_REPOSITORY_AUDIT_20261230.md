@@ -1,223 +1,166 @@
-# Professional repository audit — final lightweight verification — 2026-12-30
+# Professional repository audit — final claim-register correction — 2026-12-30
 
 ## Executive status
 
-The authorized lightweight reproducibility verification is complete and passed.
-The repository status remains **PARTIAL**, because the task explicitly excluded a
-full LFS fetch, full archive/checkpoint/figure execution, historical campaign
-replay, remote CI observation and publication release actions.
+The accepted lightweight reproducibility verification remains valid at the
+tested commit 4506603a4ce2b3c7c968f4e9ede2b496134d5d0a. This bounded follow-up
+is documentation-only: it corrects population metadata, extends the frozen
+claim-to-evidence index, and validates its CSV/JSON/hash integrity. It does
+not rerun the metadata tier, CPU canaries, timing, inference, shooting,
+classical solvers, training, Slurm, full LFS fetch, remote CI or publication
+release actions.
 
-The work continues on local branch `codex/professional-audit-20261230`, starting
-from `3ad78088f36d9cbc8413249def0e453dfe09d9e8`. No push, tag, release, licence
-change or remote CI run was performed.
+The repository status remains PARTIAL. The changes are being committed locally
+after the tested commit; no push, tag, release, licence change or manuscript
+import was performed.
 
-## Newly executed checks
+## Newly executed documentary checks
 
-### Isolated environment
-
-A new environment was created outside the scientific repository at
-`/private/tmp/kh_repo_verify_20261230` with Python 3.11.14 on
-`macOS-26.6.2-arm64-arm-64bit`. The installed versions were:
-
-- pytest 9.2.0 and Pillow 13.0.0;
-- PyTorch 2.1.1 and NumPy 1.26.4;
-- SciPy 1.17.1, pandas 3.0.6, Matplotlib 3.11.2;
-- PyYAML 6.0.4 and h5py 3.16.0;
-- pip 26.3.1, Git 2.52.0 and Git LFS 3.8.1.
-
-No historical environment was modified. The requirements were installed only in
-this isolated temporary environment.
-
-### Metadata tier in the source checkout
+### Register generation
 
 Command:
 
-```text
-PYTEST_ADDOPTS=-p no:cacheprovider python scripts/verify/verify_tiers.py --mode metadata
-```
+    python3 scripts/verify/build_claim_evidence_register.py
 
-Exit code: `0`; result: **8 passed, 12 deselected**.
+Exit code: 0. The generator derived populations from frozen pointwise/reference
+records and asserted the following counts before writing the outputs:
 
-The earlier cache warning is avoided by disabling pytest's cache provider; no
-repository cache is needed for this tier.
+| frozen population | unique coordinates |
+| --- | ---: |
+| historical subsonic direct | 2,000 |
+| historical supersonic direct | 2,000 |
+| independent subsonic PINN-seeded | 1,000 |
+| independent subsonic random | 1,000 |
+| independent supersonic PINN-seeded | 999 |
+| independent supersonic random | 999 |
+| independent nearest-anchor and IDW, subsonic | 1,000 |
+| independent nearest-anchor and IDW, supersonic | 999 |
 
-### Clean checkout without LFS smudging
+The historical counts were checked against the frozen historical pointwise
+tables, while the independent counts were checked against the frozen P2
+pointwise tables and primary masks. Attempt counts, denominators, thresholds,
+masks and scientific result values were not changed.
 
-A clean checkout was created at `/private/tmp/kh_repo_clean_20261230` from the
-local branch with `GIT_LFS_SKIP_SMUDGE=1`, a private local LFS directory at
-`/private/tmp/kh_repo_clean_20261230/.git/lfs`, and no shared LFS cache.
-
-The same metadata command passed in that checkout with exit code `0` and
-**8 passed, 12 deselected** while the local LFS object count was exactly zero.
-This verifies that the metadata tier does not require scientific LFS
-materialization. For the canary phase, only the four exact OID objects were
-copied from the source repository's existing local LFS cache into the private
-checkout cache and materialized with `git lfs checkout`; no shared cache or
-additional object was used.
-
-### Canary materialization and input integrity
-
-The current canary allowlist is
-[`CANARY_LFS_ALLOWLIST.csv`](../../scripts/verify/CANARY_LFS_ALLOWLIST.csv).
-It contains four objects totaling exactly **14,248,077 bytes (13.588025 MiB)**:
-
-1. subsonic checkpoint `HM2_NEUTRAL2/joint/model_state.pt`, OID
-   `1559159e16fc755887ac28c061e0d3c365bceeca273040108792d3b843265d94`;
-2. subsonic label `T2000_0000.npz`, OID
-   `53755ad48870dc3e8ca6e03e14ddc3974990d624a60296cb56aa710c7a88ef25`;
-3. supersonic checkpoint `PINN_09/selected_checkpoint.pt`, OID
-   `6ffb47513d4e84c3169d36ebbe921b4aca9f4f9a4997b6e54717c7420881d940`;
-4. the classical supersonic reference mode consumed by the runner through the
-   `REF2000_FIX1` symlink, OID
-   `356f9632231a17d60c9b10f338014d31e96490f26a1565222b4d97894f2807ca`.
+### CSV/JSON and hash validation
 
 Command:
 
-```text
-python scripts/verify/verify_tiers.py --mode canary --check-inputs
-```
+    python3 scripts/verify/validate_claim_evidence_register.py
 
-Exit code: `0`; all four objects were materialized and each actual SHA-256
-matched its committed LFS OID. The four-object set was the only LFS content
-materialized in the clean checkout (four local LFS objects).
+Exit code: 0. The regenerated outputs contain 39 unique claim IDs, 64 populated
+path/hash associations and 21 distinct referenced files. CSV and JSON rows and
+field order match exactly. Every populated source, scoring-script and output
+path exists and its SHA-256 equals the register value.
 
-This verification exposed and corrected an active documentation/tooling
-mismatch: the previous allowlist named a similarly named runtime-results mode
-(OID `d330...`, 364,964 bytes), while the preserved supersonic canary actually
-reads the classical reference mode at the `references/CLASSICAL_REF2000...`
-path (OID `356f...`, 310,203 bytes). The active allowlist and instructions now
-match the actual runner. No scientific artifact or historical record was
-modified; the old historical finishing report was left untouched.
+The previous pre-extension coverage is recorded explicitly: 19 unique claims,
+36 path/hash associations and 12 distinct referenced files. These are not
+interchangeable counts; the report now defines all three quantities.
 
-### Frozen CPU canaries
+### Protected-scope and formatting checks
 
-Command:
+Commands:
 
-```text
-python scripts/verify/run_cpu_canaries.py --regime all --output /private/tmp/kh_cpu_canaries_20261230.json
-```
+    BASE=c34965deccc33acbf8955e86719a18456f10d971
+    git diff --name-only $BASE HEAD -- subsonic/ supersonic/ archives/ documentation/complementary_scientific_validation/ data/figure_sources/
+    git diff --check
 
-Exit code: `0`; both existing read-only validators passed. No training,
-optimization, shooting, classical solve, timing measurement or Slurm job ran.
+Both completed successfully. The protected scientific scopes have zero changed
+paths relative to the baseline, and the diff has no whitespace errors. The
+untracked user file phasediagram (2).jpg remains untouched and unstaged.
 
-Subsonic `T2000_0000`:
+## Corrected and extended evidence
 
-- route: `HM2_NEUTRAL2`;
-- mask: 1,938 points;
-- maximum absolute numerical difference between archived and reproduced
-  metrics: `1.1102230246251565e-15`;
-- historical six-threshold gate: passed.
+The register now includes explicit rows for:
 
-Supersonic REFERENCE target 667:
+- canonical frozen SUB and SUP reference-atlas populations;
+- historical PINN-seeded and random shooting outcomes;
+- independent subsonic nearest-anchor and IDW comparisons, in addition to the
+  existing SUP rows;
+- T0 historical spectral-search timing summaries;
+- T1 direct-inference timing summaries in both regimes;
+- T2 subsonic fixed-root timing and historical supersonic modal reconstruction;
+- frozen supersonic seed-robustness and targeted-ablation summaries.
 
-- route: `PINN_09`, representation: Riccati `(kappa, q, centered log-amplitude)`;
-- mask/grid: 241 points, grid check passed;
-- spectral maximum absolute difference:
-  `2.9802322387695312e-08` against the preserved tolerance `5e-5`;
-- modal metric absolute differences: `p_rel_l2 = 3.430073362495345e-08`,
-  `p_overlap = 3.773716894528434e-10`,
-  `dp_overlap = 1.4654033542171874e-10`;
-- checkpoint SHA, mode SHA, spectral reproduction, modal reproduction,
-  classification, mask, grid, and the single complex alignment factor shared by
-  pressure and derivative all passed.
+P9 descriptions now identify a paired physics-informed PINN versus data-only
+comparison, with paired-profile units, common routed coordinates, the
+241-point grid, the native-reference-pressure mask and complex pressure
+alignment. It is not described as an independent or causal comparison.
 
-The only runtime warning was PyTorch's historical `TypedStorage` deprecation
-warning. It did not affect the numerical result.
+P11 is described as exact mode-SHA attribution coverage: 87 of 246 profiles.
+The remaining 159 are unattributed; allocation hours are not utilization, and
+the entry does not claim full construction cost, break-even or speedup.
 
-### Claim/evidence register
-
-The fixed generator was replayed in the clean checkout:
-
-```text
-python scripts/verify/build_claim_evidence_register.py
-```
-
-Exit code: `0`. It produced 19 rows. The generated CSV and JSON were each
-byte-identical to the committed outputs. A separate frozen hash check passed for
-19 unique claims and 36 source/scoring/output paths. No scoring definition,
-threshold or mask was changed.
-
-### Active documentation and commands
-
-A static check over 12 active README/guide documents passed with exit code `0`:
-59 local Markdown links resolved, 54 unique paths were inspected, and 7
-reproduction command paths existed. The active docs no longer advertise the
-runtime-results mode as the supersonic canary dependency and no longer contain
-the obsolete 14,302,838-byte total.
-
-The metadata workflow was parsed locally with PyYAML. The local contract check
-passed with exit code `0`: `pull_request` and `workflow_dispatch` triggers,
-read-only contents permission, checkout `lfs: false`, five steps, pinned metadata
-requirements, and metadata pytest command were present. The workflow was not
-pushed or observed in GitHub Actions.
-
-The active generator modules were syntax-compiled with Python 3.11 after the
-single invalid P9 f-string was corrected in
-`scripts/verify/build_claim_evidence_register.py`. This was a non-scientific
-verification-tool fix required to replay the frozen register.
-
-## Baseline and protected scientific snapshot
-
-The baseline receipt remains in
-[`REPOSITORY_BASELINE_20261230`](../reproducibility/REPOSITORY_BASELINE_20261230/):
-
-- 62,360 tracked paths;
-- 59,819 protected scientific paths;
-- 11,647 LFS pointer paths;
-- 11,647 materialized LFS paths in the source checkout;
-- zero missing tracked paths.
-
-The protected comparison was repeated after verification. The scopes
-`subsonic/`, `supersonic/`, `archives/`,
-`documentation/complementary_scientific_validation/` and `data/figure_sources/`
-show zero changed tracked paths and zero untracked paths relative to baseline.
-The unrelated untracked user file `phasediagram (2).jpg` remains untouched.
+The REFERENCE_BRANCH_IDENTITY entry is labelled subsonic+supersonic. The
+release contains 2,000 combined rows, 1,999 primary coordinates and 1,988
+conservative coordinates. Those values are not presented as a
+supersonic-only population, and global branch identity remains explicitly
+unproven.
 
 ## Historical evidence versus newly executed checks
 
-Historical release rows, previous migration receipts, prior figure attestations
-and existing benchmark reports remain historical evidence. They were not
-recomputed here. The newly executed evidence in this turn is limited to the
-isolated metadata checks, the four-object canary input hash check, the two
-frozen CPU inference canaries, the frozen claim-register replay/hash comparison,
-active documentation path checks and local workflow parsing.
+The numerical result, timing, robustness, ablation and cost values in the
+register are historical frozen evidence. They were read and hashed; no scorer,
+solver, model, timing driver or training code was executed for them in this
+turn.
 
-The two canaries do not certify full training, all atlas points, shooting
-populations, classical reconstruction, timing, complete LFS availability,
-archive integrity, figure integrity or cross-platform reproducibility.
+The newly executed checks in this turn are limited to:
 
-## Failed, blocked and unexecuted scopes
+- the register generator and its frozen population assertions;
+- exact CSV/JSON row comparison;
+- source/scoring/output SHA-256 validation;
+- duplicate-ID validation;
+- protected-scope and whitespace checks.
 
-No authorized check failed after the tooling correction. The following scopes
-remain deliberately unexecuted rather than being presented as passes:
+The previously accepted lightweight checks (metadata tier and the two frozen
+CPU canaries) remain historical evidence at tested commit
+4506603a4ce2b3c7c968f4e9ede2b496134d5d0a and were not rerun unnecessarily.
 
-- full LFS fetch and full fresh-clone materialization;
-- result-table, figure, checkpoint-integrity and archive-integrity pytest tiers;
-- historical execution, training, shooting, classical solver, Slurm and timing;
-- remote GitHub Actions execution;
-- LaTeX manuscript import or compilation;
-- publication tag, release, licence, citation/DOI or push.
+## Failed, blocked and unresolved items
+
+No authorized documentary check failed. The following limitations remain:
+
+- No historical-specific nearest-anchor or IDW pointwise release was
+  established. The register records this as
+  HISTORICAL_NEAREST_IDW_SOURCE_GAP rather than relabelling independent
+  CLASSIC rows as historical.
+- The external LaTeX manuscript was not imported; the register is therefore a
+  scientific evidence index, not a complete manuscript-level audit.
+- Global branch identity is not proven and P2_SUP_0571 remains unresolved.
+- P9 remains a paired protocol-specific ablation, not a causal or
+  statistically independent comparison.
+- P11 remains partial cost attribution, not full construction accounting.
+- The archived timing values preserve their original populations, hardware
+  qualifications, repeat policies and non-end-to-end perimeters.
+- Full LFS/archive/checkpoint/figure/result tiers, historical execution,
+  remote GitHub Actions and publication-release checks remain unexecuted.
 
 ## Exact changes made
 
-- corrected the active canary allowlist and `verify_tiers.py` to use the actual
-  classical reference mode consumed by the supersonic canary;
-- corrected active README/reproducibility instructions and the canary byte total;
-- fixed the invalid P9 f-string in the claim-register generator;
-- updated this report and `AUDIT_STATUS.json` with commands, exit codes,
-  environment versions, artifact counts, numerical differences and limitations.
+- updated scripts/verify/build_claim_evidence_register.py to derive and assert
+  coordinate populations from frozen records, correct the historical and
+  independent counts, clarify P9/P11 metadata, and add traceable frozen
+  evidence groups;
+- added scripts/verify/validate_claim_evidence_register.py for local
+  CSV/JSON/ID/hash validation;
+- regenerated documentation/publication/CLAIM_EVIDENCE_REGISTER.csv and
+  CLAIM_EVIDENCE_REGISTER.json;
+- updated CLAIM_EVIDENCE_REGISTER.md with the evidence-index classification,
+  coverage-count distinction and population/selection caveats;
+- updated AUDIT_STATUS.json with the tested commit, documentation-only scope,
+  current counts, validation commands and remaining limitations;
+- updated this report.
 
-No scientific checkpoint, reference mode, result table, figure, manifest,
-archive, historical report or untracked user file was altered.
+No protected scientific artifact, result table, checkpoint, reference mode,
+figure, historical report, scoring definition, mask, threshold, licence or
+untracked user file was modified.
 
-## Readiness for publication
+## Remaining author decisions and readiness
 
-The repository is ready for author review of the lightweight reproducibility
-surface, not for an unconditional reproducibility claim. The metadata tier and
-two bounded frozen CPU canaries are reproducible in the isolated local
-environment. Publication should remain conditional on author decisions about
-licensing/citation/DOI/release and on whether the authors want to authorize any
-broader archive, figure or historical-execution verification.
+Author decisions are still required for licence, citation/DOI, manuscript
+locators, release/tag/push policy and whether broader reproducibility tiers
+should be authorized.
 
-The machine-readable status is in
-[`AUDIT_STATUS.json`](AUDIT_STATUS.json). It intentionally remains `PARTIAL`.
+The repository is ready for author review of the corrected scientific evidence
+index and the bounded local reproducibility surface. It is not ready for an
+unconditional global reproducibility or publication-release PASS. The machine
+status remains PARTIAL by design.
