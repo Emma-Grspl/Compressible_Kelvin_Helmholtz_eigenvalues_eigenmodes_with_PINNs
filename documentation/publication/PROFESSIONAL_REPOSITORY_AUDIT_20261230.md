@@ -50,7 +50,10 @@ local branch with `GIT_LFS_SKIP_SMUDGE=1`, a private local LFS directory at
 The same metadata command passed in that checkout with exit code `0` and
 **8 passed, 12 deselected** while the local LFS object count was exactly zero.
 This verifies that the metadata tier does not require scientific LFS
-materialization.
+materialization. For the canary phase, only the four exact OID objects were
+copied from the source repository's existing local LFS cache into the private
+checkout cache and materialized with `git lfs checkout`; no shared cache or
+additional object was used.
 
 ### Canary materialization and input integrity
 

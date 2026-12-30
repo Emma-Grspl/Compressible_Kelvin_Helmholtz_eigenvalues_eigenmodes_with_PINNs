@@ -62,13 +62,15 @@
   "clean_checkout": {
     "status": "OK",
     "source": "local branch codex/professional-audit-20261230",
-    "head": "3ad78088f36d9cbc8413249def0e453dfe09d9e8",
+    "head": "e06464b664aa0ee3a629064e788ad05b5c04d763",
     "lfs_smudge_disabled_during_clone": true,
     "local_lfs_storage": "/private/tmp/kh_repo_clean_20261230/.git/lfs",
     "shared_lfs_cache": false,
     "metadata_lfs_objects_before_canary": 0,
     "lfs_objects_after_canary_materialization": 4,
-    "metadata_tier_without_lfs": "PASS"
+    "metadata_tier_without_lfs": "PASS",
+    "checkout_command": "GIT_LFS_SKIP_SMUDGE=1 git clone --no-local --no-checkout --branch codex/professional-audit-20261230 /Users/emma.grospellier/Documents/ARTICLE_KH /private/tmp/kh_repo_clean_20261230",
+    "materialization_method": "Four exact OID objects were copied from the source repository local LFS cache into the private clean-checkout LFS cache, then materialized with git lfs checkout; no shared LFS cache was used."
   },
   "protected_snapshot": {
     "scopes": [
